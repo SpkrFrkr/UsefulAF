@@ -259,3 +259,62 @@ html{background:#020306}body{position:relative;min-height:100vh}canvas.matrix-ra
 
 /* Remote artwork: contain the original title/logo without cutting it off. */
 .game-banner-art-panel{background:transparent}.game-banner-art-panel::before{display:none}.game-banner-art{object-fit:contain;background:transparent}.game-banner[data-artwork-state="loaded"] .game-banner-art-panel{background:#0d0d13}
+
+/* 2.6.11 — wider artwork, no black letterbox panel. */
+.game-banner{grid-template-columns:minmax(0,1fr) minmax(0,64%) 34px;min-height:152px;background:linear-gradient(95deg,#1b1424,#100e19)}
+.game-banner-content,.game-banner-art-panel{min-height:152px}
+.game-banner-art-panel,.game-banner[data-artwork-state="loaded"] .game-banner-art-panel{background:transparent!important}
+.game-banner-art-panel::before{display:none}
+.game-banner-art{object-fit:contain;object-position:center right;background:transparent}
+.game-banner-content{padding:10px 10px 10px 16px}
+.game-banner-chevron{right:6px}
+#resourceTable .game-banner-row td.game-banner-cell{padding:3px 4px!important}
+@media(max-width:900px){.game-banner{grid-template-columns:minmax(0,1fr) minmax(0,60%) 30px;min-height:136px}.game-banner-content,.game-banner-art-panel{min-height:136px}}
+@media(max-width:650px){.game-banner{grid-template-columns:minmax(0,1fr) minmax(0,56%) 25px;min-height:112px}.game-banner-content,.game-banner-art-panel{min-height:112px}.game-banner-content{padding:8px}.game-banner-chevron{right:4px}}
+
+/* 2.6.14 — yellow scroll controls and phone/tablet layout. */
+:root{--scroll-thumb:var(--yellow);--scroll-track:#14101d}
+*{scrollbar-color:var(--scroll-thumb) var(--scroll-track);scrollbar-width:thin}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:var(--scroll-track)}
+::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border:2px solid var(--scroll-track);border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:#fff29a}
+input[type="range"]{accent-color:var(--yellow)}
+.mobile-directory-toggle,.mobile-scroll-hint{display:none}
+.mobile-scroll-hint[hidden]{display:none!important}
+@media(max-width:900px){
+ html,body{max-width:100%;overflow-x:clip}
+ .topbar{grid-template-columns:minmax(0,1fr) 46px!important;gap:8px!important;height:auto!important;min-height:0!important;padding:12px 14px!important;position:relative!important}
+ .brand{min-width:0;gap:0}.brand-stack{min-width:0}.brand-line{gap:8px}.brand-name{font-size:clamp(26px,7vw,36px)!important;white-space:nowrap}.brand .version-line{font-size:12px!important}.brand-tagline{font-size:10px!important;letter-spacing:1px!important}
+ .top-meta{grid-row:2!important;grid-column:1/-1!important;align-items:flex-start!important;min-width:0;white-space:normal!important}.top-meta .status-line{justify-content:flex-start;gap:5px 10px;font-size:10px;line-height:1.35}.status-line .archive-caption{display:none}
+ .settings-icon{grid-column:2!important;grid-row:1!important;min-width:44px;min-height:44px;width:44px;height:44px;font-size:23px}
+ .shell{grid-template-columns:minmax(0,1fr)!important;padding:10px 10px 26px!important;gap:12px!important;max-width:100%}
+ .sidebar{position:relative!important;top:auto!important;min-height:0!important;padding:8px!important;border-radius:5px!important;min-width:0}
+ .sidebar .side-title{display:none}.mobile-directory-toggle{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:8px 9px;border:1px solid #634c70;background:#171321;color:var(--yellow);font:700 13px/1.3 Consolas,monospace;text-align:left;cursor:pointer}
+ .mobile-directory-current{flex:1;min-width:0;text-align:right;overflow-wrap:anywhere;font-size:11px;color:var(--cyan)}.mobile-directory-chevron{flex:none;color:var(--pink);font-size:23px}.mobile-directory-toggle[aria-expanded="true"] .mobile-directory-chevron{transform:rotate(180deg)}
+ .sidebar:not(.mobile-directory-open) .directory-contents{display:none}.sidebar #sheetNav{display:flex;flex-direction:column;max-height:min(48dvh,440px);padding:6px 0;overflow-y:auto;overscroll-behavior-y:contain}
+ #sheetNav .nav-item{min-height:44px;align-items:center;padding:8px 10px;font-size:14px!important;gap:8px}.nav-item span:first-child{min-width:0;overflow-wrap:anywhere}
+ .social-links{margin-top:8px;padding-top:8px;gap:5px}.social-link{min-height:44px;padding:8px 10px}.social-links-heading{font-size:11px}
+ .workspace{padding:0!important;max-width:100%;min-width:0}.breadcrumbs{font-size:10px;overflow-wrap:anywhere;letter-spacing:.025em;margin:0 0 7px}.hero-line{margin:0 0 10px!important;gap:8px;min-width:0}.hero-line>div{min-width:0}.hero-line h1{font-size:clamp(21px,5.7vw,34px)!important;line-height:1.13;letter-spacing:0;overflow-wrap:anywhere}
+ .search-row{margin:0 0 10px!important}.search-row .searchbox{width:100%!important;flex:1 1 100%!important;height:48px;max-width:100%}.search-row .searchbox input{font-size:16px!important;min-width:0}
+ .settings{padding:10px;gap:10px}.settings .reset{min-height:44px}.settings-note{font-size:12px}
+ .table-shell{width:100%;max-width:100%;min-width:0}.table-topline{padding:9px 8px;font-size:10px;gap:5px;flex-wrap:wrap}.mobile-scroll-hint:not([hidden]){display:block;font:700 10px/1.3 Consolas,monospace;color:var(--yellow);padding:6px 8px;border-bottom:1px solid #59406c}
+ .table-scroll{width:100%;max-width:100%;min-height:0!important;max-height:68vh!important;max-height:68dvh!important;overflow:auto!important;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+ #resourceTable{width:100%;min-width:calc(var(--mobile-column-count,2)*155px)!important;table-layout:fixed}
+ #resourceTable col{width:auto!important}#resourceTable[data-mobile-columns="2"]{min-width:0!important}#resourceTable[data-mobile-columns="2"] col:first-child{width:47%!important}#resourceTable[data-mobile-columns="2"] col:last-child{width:53%!important}
+ #resourceTable thead th{min-width:0!important;font-size:11px!important;padding:9px 7px!important;white-space:normal!important;overflow-wrap:anywhere;vertical-align:middle}
+ #resourceTable tbody td{font-size:13px!important;padding:8px 7px!important;white-space:normal!important;overflow-wrap:anywhere;word-break:normal}
+ #resourceTable .resize-handle{display:none}.resource-name{gap:6px;min-width:0;overflow-wrap:anywhere}.resource-name>span{min-width:0;overflow-wrap:anywhere}.resource-logo{width:19px!important;height:19px!important;flex-basis:19px!important}.link-cell a{display:inline-block;max-width:100%;overflow-wrap:anywhere;word-break:break-word;line-height:1.5}
+ .section-title-text{white-space:normal!important;overflow-wrap:anywhere;font-size:15px!important}
+ .game-controls{gap:6px;margin-bottom:8px}.game-controls>span{font-size:10px}.game-controls>div{display:flex;flex-wrap:wrap;gap:6px}.game-controls button{min-height:44px;padding:8px 10px;font-size:11px}
+ .game-banner{grid-template-columns:minmax(0,1fr) 34px;grid-template-rows:auto auto;min-height:0;gap:0;align-items:center;width:100%;background:linear-gradient(95deg,#1b1424,#100e19)}
+ .game-banner-art-panel{grid-column:1/-1;grid-row:1;min-height:0;aspect-ratio:460/215;width:100%;max-height:245px;background:transparent!important}
+ .game-banner-art{object-fit:contain;object-position:center;background:transparent!important}
+ .game-banner-content,.fallback-banner .game-banner-content{grid-column:1;grid-row:2;min-height:56px;padding:9px 10px;gap:4px;justify-content:center}.game-banner-name{font-size:clamp(14px,3.7vw,20px)!important;line-height:1.15}.game-banner-count{font-size:11px!important}.game-banner-chevron{position:relative;grid-column:2;grid-row:2;top:auto;right:auto;transform:none;width:30px;font-size:25px}.game-banner[aria-expanded=true] .game-banner-chevron{transform:rotate(180deg)}
+ .game-banner.fallback-banner .game-banner-art-panel{display:none!important}.game-banner.fallback-banner .game-banner-content,.game-banner.fallback-banner .game-banner-chevron{grid-row:1}
+ #resourceTable .game-banner-row td.game-banner-cell{padding:3px!important}
+ .archive-footer{margin:0 10px 10px!important;padding:10px!important;gap:8px;overflow-wrap:anywhere;font-size:11px}
+ .archive-footer a{display:flex;align-items:center;min-height:44px}.scanlines{opacity:.06}
+}
+@media(max-width:380px){.shell{padding-left:6px!important;padding-right:6px!important}.topbar{padding:10px!important}.game-banner-name{font-size:14px!important}.mobile-directory-current{font-size:10px}}
+@media(pointer:coarse){.resize-handle{display:none}.nav-item,.control-btn,.social-link,.game-controls button{touch-action:manipulation}.game-banner{touch-action:manipulation}}

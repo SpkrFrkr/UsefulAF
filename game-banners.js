@@ -174,6 +174,19 @@ const GAME_BANNERS = {
     "RUN THESE NEXT 2 TOGETHER"
   ],
   "customUrls": {
+    "Age of Empires III: The Asian Dynasties": [
+      "./assets/banners/age-of-empires-iii-the-asian-dynasties.png"
+    ],
+    "Age of Empires III Definitive Edition": [
+      "./assets/banners/age-of-empires-iii-definitive-edition.png"
+    ],
+    "The Elder Scrolls: Oblivion – Remastered": [
+      "./assets/banners/oblivion-remastered.png"
+    ],
+    "Peak": [
+      "./assets/banners/peak.png"
+    ],
+
     "Bloodborne": [
       "https://media.fromsoftware.jp/fromsoftware/jp/static/img/top/sp/banner/bb.jpg",
       "https://static.nexilia.it/mangaforever/2016/03/Bloodborne-15.jpg",
@@ -254,6 +267,16 @@ const GAME_BANNERS = {
     "Falcon 4.0": "Falcon 4.0",
     "Final Fantasy Tactics": "Final Fantasy Tactics",
     "Kingdom Hearts": "Kingdom Hearts (video game)",
-    "Neverwinter Nights 2": "Neverwinter Nights 2"
+    "Neverwinter Nights 2": "Neverwinter Nights 2",
+    "Pokémon Red Version": "Pokémon Red and Blue",
+    "Pokémon Crystal Version": "Pokémon Crystal",
+    "Pokémon FireRed Version": "Pokémon FireRed and LeafGreen",
+    "Pokémon Emerald Version": "Pokémon Emerald",
+    "Pokémon Black Version 2 / White Version 2": "Pokémon Black 2 and White 2",
+    "Pokémon Pinball: Ruby & Sapphire": "Pokémon Pinball: Ruby & Sapphire",
+    "Pokémon Brilliant Diamond / Shining Pearl": "Pokémon Brilliant Diamond and Shining Pearl",
+    "Pokémon Standalone Fan Games & Multiplayer": "Pokémon",
+    "Pokémon Misc. / Base Unconfirmed": "Pokémon",
+    "Pokémon Resources": "Pokémon"
   }
 };
