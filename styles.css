@@ -336,7 +336,7 @@ input[type="range"]{accent-color:var(--yellow)}
 /* v2.6.22 — remove the entire visible column header row in both archives. */
 #resourceTable > thead{display:none!important;position:static!important;visibility:hidden!important}
 
-/* v2.6.24: static background */
+/* v2.6.25: static background */
 
   .matrix-rain,.scanlines{display:none !important;}
   html{background:#0a0d14;}
@@ -358,3 +358,23 @@ input[type="range"]{accent-color:var(--yellow)}
     background:radial-gradient(circle at center, rgba(0,0,0,0) 36%, rgba(0,0,0,.18) 72%, rgba(0,0,0,.34) 100%);
   }
   body::before,body::after{z-index:-1;}
+/* v2.6.27: preserve official wide artwork; use consistent, contained frames. */
+@media(min-width:901px){.game-banner-art-panel:not(.cover-strip){height:152px;min-height:152px;max-width:326px;width:100%;justify-self:end}.game-banner-art-panel:not(.cover-strip) .game-banner-art{object-fit:contain;object-position:center}.game-banner-content{min-height:152px}}
+.game-library[hidden],.table-shell[hidden]{display:none!important}
+.game-library{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:14px;align-items:start;min-width:0}.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;padding:10px;max-height:72vh;overflow:auto;border:1px solid #634c70;background:#100e19;border-radius:8px}.lib-card{display:flex;flex-direction:column;min-width:0;gap:4px;padding:5px 5px 8px;color:var(--yellow);background:#171321;border:1px solid #3c304d;border-radius:5px;text-align:left;cursor:pointer;touch-action:manipulation}.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border-color:var(--pink);box-shadow:0 0 12px #ff2daa44}.lib-cover{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;background:#11101b;border-radius:3px}.lib-card-title{font-size:12px;font-weight:750;line-height:1.2;overflow-wrap:anywhere}.lib-card-count{color:var(--cyan);font:10px Consolas,monospace}.lib-detail{min-width:0;padding:15px;background:#100e19;border:1px solid #634c70;border-radius:8px;position:sticky;top:10px}.lib-title{font-size:20px;line-height:1.15;color:var(--yellow);margin:0 0 6px}.lib-info,.lib-media-label{font-size:12px;line-height:1.4;color:#bcb4cd;margin:6px 0 10px}.lib-media{position:relative;aspect-ratio:16/9;display:grid;place-items:center;background:#171321;overflow:hidden;border-radius:4px}.lib-media:empty::after{content:'PREVIEW';color:#9386aa;font:12px Consolas,monospace}.lib-preview-image,.lib-video{width:100%;height:100%;object-fit:contain;border:0;min-width:0}.lib-play{position:absolute;bottom:8px;right:8px;border:1px solid #634c70;color:var(--yellow);background:#171321ed;padding:9px;cursor:pointer;border-radius:3px}.lib-media-label a,.lib-resource a{color:var(--cyan);overflow-wrap:anywhere}.lib-resources{max-height:36vh;overflow:auto}.lib-resources h3,.lib-resources h4{color:var(--yellow);font-size:13px}.lib-resource{padding:8px 0;border-bottom:1px solid #34263e;font-size:12px}.lib-resource a{display:block;margin-top:4px;font-size:11px}.lib-resource strong{color:#f0e7ff}
+@media(max-width:900px){.game-library{grid-template-columns:1fr;gap:10px}.lib-grid{grid-template-columns:repeat(auto-fill,minmax(90px,1fr));max-height:55vh;gap:8px;padding:8px}.lib-detail{position:static;scroll-margin-top:8px}.lib-resources{max-height:50vh}.lib-card{min-height:44px}}
+
+/* v2.6.28: consistent PC key-art frames, never stretched or filled with retail scans. */
+.lib-cover-frame{width:100%;aspect-ratio:2/3;display:grid;grid-template-rows:minmax(0,1fr);overflow:hidden;border-radius:3px;background:#11101b}
+.lib-cover-frame.lib-double-cover{grid-template-rows:repeat(2,minmax(0,1fr));gap:2px}
+.lib-cover-slot{position:relative;display:grid;place-items:center;min-height:0;min-width:0;overflow:hidden;background:#11101b}
+.lib-cover-slot .lib-cover{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:0}
+.lib-cover-slot .lib-cover:not([data-ready=true]){visibility:hidden}
+.lib-cover-slot:has(.lib-cover[data-ready=true]) .lib-cover-placeholder{visibility:hidden}
+.lib-cover-placeholder{font:700 9px/1.35 Consolas,monospace;color:#9386aa;padding:6px;text-align:center;letter-spacing:.04em}
+.lib-double-cover .lib-cover{object-fit:contain}
+
+.lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder{font-size:0}.lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder::after{content:"LOADING ARTWORK";font-size:9px}
+
+/* v2.6.30: grouped editions share one fixed 2:3 library card. */
+.lib-cover-frame.lib-multi-cover{grid-template-rows:repeat(var(--cover-count,2),minmax(0,1fr));gap:2px}

@@ -1,4 +1,4 @@
-// Game artwork sources. Direct HTTPS image URLs; no API keys required.
+// Game artwork sources. PC key art sources are isolated from retail cover fallbacks.
 const GAME_BANNERS = {
   "steamAppIds": {
     "Age of Empires III": 105450,
@@ -161,7 +161,10 @@ const GAME_BANNERS = {
     "The Elder Scrolls: Daggerfall": 1812390,
     "Halo: Combat Evolved Anniversary": 1064221,
     "Halo 3: ODST": 1064272,
-    "Halo 4": 1064273
+    "Halo 4": 1064273,
+    "Age of Empires III Definitive Edition": 933110,
+    "Freespace Open Source": 273620,
+    "Stellaris Galaxy Edition": 281990
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -568,5 +571,92 @@ const GAME_BANNERS = {
     "Pokémon Standalone Fan Games & Multiplayer": "./assets/banners/pokemon-fangames-group.png",
     "Pokémon Misc. / Base Unconfirmed": "./assets/banners/pokemon-misc-group.png",
     "Pokémon Resources": "./assets/banners/pokemon-resources-group.png"
+  },
+  "pcKeyArt": {
+    "Age of Empires III: The Asian Dynasties": [
+      "https://images.gamegator.net/ar7rn"
+    ],
+    "Age of Empires III Definitive Edition": [
+      "./assets/banners/age-of-empires-iii-definitive-edition.png"
+    ],
+    "The Elder Scrolls: Oblivion – Remastered": [
+      "./assets/banners/oblivion-remastered.png"
+    ],
+    "Peak": [
+      "./assets/banners/peak.png"
+    ],
+    "Halo: Combat Evolved": [
+      "https://www.halopedia.org/images/8/8e/HCE_Cover_Art.jpg?52bf0="
+    ],
+    "Total War: Rome II": [
+      "https://media.moddb.com/images/games/1/19/18349/Rome_II_Total_War.jpg"
+    ],
+    "Pirates of the Caribbean": [
+      "https://m.media-amazon.com/images/M/MV5BYzU2NjQyN2MtOWNiOC00YzJmLTg2OWUtNmEyNGMyYWIxNmI3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    ],
+    "Minecraft": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "Starcraft 2": [
+      "https://bnetcmsus-a.akamaihd.net/cms/blog_header/2g/2G4VZH5TIWJF1602720144046.jpg"
+    ],
+    "Diablo: Hellfire": [
+      "https://images.gog-statics.com/2a351ec2315d2b082c120a1499434480758e56603d2cf21a93e544300c0f3829.jpg"
+    ],
+    "Star Trek Armada II": [
+      "https://images.gog-statics.com/8a18d4e3e5803b19f7498f1dadd3075e404d4fe179a6e50dc18506c579216e50.jpg"
+    ],
+    "Star Trek Bridge Commander": [
+      "https://images.gog-statics.com/1f6c1f8517e9ea19b659860f77151a9ec875b41cf3dd174dbca15b49a758ed7e.jpg"
+    ],
+    "Cyberpunk 2077": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg"
+    ],
+    "Neverwinter Nights 2": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738630/333f2514318e892d1c2a383afc24c8f4485b23d1/header.jpg"
+    ],
+    "Escape from Tarkov": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg"
+    ],
+    "Final Fantasy Tactics": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004640/2d8e4389e157b62f07bdc7c9468bf04010d574c0/header.jpg"
+    ],
+    "Falcon 4.0": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/429530/c7633d149013580bb5b6ab31d73f087a203a8b62/header.jpg"
+    ],
+    "Halo: Combat Evolved Anniversary": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064221/header.jpg?t=1634231276"
+    ],
+    "Halo 3: ODST": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064272/header.jpg?t=1634231263"
+    ],
+    "Halo 4": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064273/header.jpg?t=1634239399"
+    ],
+    "Total War: Rome II – Emperor Edition": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214950/header.jpg?t=1768912466"
+    ],
+    "Fallout 3": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097"
+    ],
+    "Fallout: New Vegas": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ],
+    "Age of Empires II: The Conquerors": [
+      "https://f.rpp-noticias.io/2025/03/24/1721463sin-titulo-1jpg.jpg"
+    ],
+    "Starcraft": [
+      "https://media.vandal.net/m/11159/starcraft-201610621426_1.jpg"
+    ],
+    "Homeworld 2": [
+      "https://hw.hiigara.net/i/concept/hw2/homeworld210.jpg"
+    ],
+    "Bloodborne": [
+      "https://media.fromsoftware.jp/fromsoftware/jp/static/img/top/sp/banner/bb.jpg"
+    ],
+    "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
+      "https://typelish.com/c/WbzKdVr"
+    ]
   }
 };
