@@ -273,7 +273,7 @@ const GAME_BANNERS = {
     "Pokémon FireRed Version": "Pokémon FireRed and LeafGreen",
     "Pokémon Emerald Version": "Pokémon Emerald",
     "Pokémon Black Version 2 / White Version 2": "Pokémon Black 2 and White 2",
-    "Pokémon Pinball: Ruby & Sapphire": "Pokémon Pinball: Ruby & Sapphire",
+    "Pokémon Pinball (GBC)": "Pokémon Pinball",
     "Pokémon Brilliant Diamond / Shining Pearl": "Pokémon Brilliant Diamond and Shining Pearl",
     "Pokémon Standalone Fan Games & Multiplayer": "Pokémon",
     "Pokémon Misc. / Base Unconfirmed": "Pokémon",
