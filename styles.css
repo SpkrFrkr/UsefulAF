@@ -376,5 +376,8 @@ input[type="range"]{accent-color:var(--yellow)}
 
 .lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder{font-size:0}.lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder::after{content:"LOADING ARTWORK";font-size:9px}
 
-/* v2.6.30: grouped editions share one fixed 2:3 library card. */
+/* v2.6.31: grouped editions share one fixed 2:3 library card. */
 .lib-cover-frame.lib-multi-cover{grid-template-rows:repeat(var(--cover-count,2),minmax(0,1fr));gap:2px}
+
+/* Hide empty preview captions; retain genuine project and video source links. */
+.lib-media-label:empty{display:none!important}
