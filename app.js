@@ -21,22 +21,26 @@ async function coverBackup(title){
  const params=new URLSearchParams({action:'query',titles:page,prop:'pageimages',pithumbsize:'640',pilicense:'any',redirects:'1',format:'json',formatversion:'2',origin:'*'});
  try{const res=await fetch('https://en.wikipedia.org/w/api.php?'+params,{signal:AbortSignal.timeout(7000),credentials:'omit'});if(!res.ok)return null;const json=await res.json();const result=json.query?.pages?.[0];const url=result?.thumbnail?.source;return typeof url==='string'&&url.startsWith('https://upload.wikimedia.org/')?url:null}catch{return null}
 }
-// Only start image downloads near the viewport. Use direct image elements, which do not need CORS permission.
+function makeFallbackBanner(title){
+ const str=String(title);let hash=2166136261;for(const ch of str)hash=Math.imul(hash^ch.codePointAt(0),16777619)>>>0;
+ const a=hash%360,b=(a+55+(hash>>>12)%110)%360;const words=str.split(/\s+/);const lines=[];let line='';for(const w of words){if(line&&(line+' '+w).length>26){lines.push(line);line=w}else line+=(line?' ':'')+w}if(line)lines.push(line);
+ const visible=lines.slice(0,5);const fs=Math.min(42,Math.floor(680/Math.max(14,...visible.map(s=>s.length))*1.6));const text=visible.map((s,i)=>`<tspan x="40" dy="${i?fs*1.23:0}">${escapeText(s)}</tspan>`).join('');
+ const shape=Array.from({length:11},(_,i)=>{const x=590+((hash>>>((i%4)*8))+i*79)%310,y=30+((hash>>>((i%3)*9))+i*53)%370;return `<circle cx="${x}" cy="${y}" r="${16+(hash+i*13)%53}" fill="none" stroke="hsl(${i%2?a:b},85%,65%)" stroke-opacity=".23" stroke-width="2"/>`}).join('');
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430"><defs><linearGradient id="bg"><stop stop-color="#13111e"/><stop offset="1" stop-color="hsl(${a},40%,18%)"/></linearGradient></defs><rect width="920" height="430" rx="12" fill="url(#bg)"/>${shape}<path d="M0 360L920 70M0 394L920 104" stroke="hsl(${b},90%,62%)" stroke-opacity=".18" stroke-width="8"/><rect x="15" y="15" width="890" height="400" rx="12" fill="none" stroke="hsl(${a},90%,60%)" stroke-opacity=".6" stroke-width="3"/><text x="40" y="${Math.max(72,210-(visible.length-1)*fs*.6)}" fill="#ffe66d" font-family="Arial,sans-serif" font-size="${fs}" font-weight="800">${text}</text><text x="42" y="385" fill="hsl(${b},90%,70%)" font-size="18" font-family="monospace">USEFULAF / ARTWORK BACKUP</text></svg>`;
+ return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
+}
 const bannerObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){bannerObserver.unobserve(entry.target);entry.target.startArtwork?.()}}},{rootMargin:'500px 0px'}):null;
+function artworkImage(url){return new Promise(resolve=>{const img=new Image();img.className='game-banner-art';img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';let done=false;const timer=setTimeout(()=>finish(false),6500);function finish(ok){if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(!ok)img.removeAttribute('src');resolve(ok&&img.naturalWidth>=100&&img.naturalHeight>=40?img:null)}img.onload=()=>finish(true);img.onerror=()=>finish(false);img.src=url})}
 function loadBannerArt(title,b,art){
- const urls=bannerUrls(title);let attempt=0,done=false,backupTried=false;
- b.dataset.artworkState='pending';
- async function next(){
-  if(done||!b.isConnected)return;
-  if(attempt>=urls.length){if(!backupTried){backupTried=true;const extra=await coverBackup(title);if(!b.isConnected)return;if(extra&&!urls.includes(extra))urls.push(extra)}
-   if(attempt>=urls.length){done=true;b.dataset.artworkState='unavailable';b.classList.add('fallback-banner');art.hidden=true;return}}
-  const url=urls[attempt++];const img=document.createElement('img');img.className='game-banner-art';img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';
-  let settled=false;const timer=setTimeout(()=>finish(false),9000);
-  function finish(ok){if(settled)return;settled=true;clearTimeout(timer);img.onload=img.onerror=null;if(!b.isConnected)return;
-   if(ok&&img.naturalWidth>=100&&img.naturalHeight>=40){done=true;bannerSuccess.set(title,url);b.dataset.artworkState='loaded';b.classList.remove('fallback-banner');art.hidden=false;art.replaceChildren(img)}else{img.removeAttribute('src');next()}}
-  img.onload=()=>finish(true);img.onerror=()=>finish(false);img.src=url;
- }
- b.startArtwork=()=>{if(b.dataset.artworkState!=='pending')return;b.dataset.artworkState='loading';next()};
+ const fallback=document.createElement('img');fallback.className='game-banner-art';fallback.alt='';fallback.src=makeFallbackBanner(title);art.replaceChildren(fallback);art.hidden=false;b.dataset.artworkState='pending';
+ const local=GAME_BANNERS.localFallbacks?.[title];if(local){artworkImage(local).then(img=>{if(img&&b.isConnected&&b.dataset.artworkState!=='loaded'&&b.dataset.artworkState!=='partial')art.replaceChildren(img)})}
+ function show(images,partial=false){if(!b.isConnected)return;art.classList.toggle('cover-strip',images.length>1);art.classList.toggle('landscape-strip',images.length>1&&title==='Fallout 3 / Fallout: New Vegas');art.replaceChildren(...images);b.dataset.artworkState=partial?'partial':'loaded'}
+ b.startArtwork=async()=>{if(b.dataset.artworkState!=='pending')return;b.dataset.artworkState='loading';
+  const strip=GAME_BANNERS.coverStrips?.[title];if(strip?.length){const images=(await Promise.all(strip.map(artworkImage))).filter(Boolean);if(!b.isConnected)return;if(images.length){show(images,images.length<strip.length);return}}
+  // Try the known sources in parallel batches, respecting their order, then an exact-title cover lookup.
+  const urls=bannerUrls(title);for(let i=0;i<urls.length;i+=3){const batch=urls.slice(i,i+3);const images=await Promise.all(batch.map(artworkImage));if(!b.isConnected)return;const index=images.findIndex(Boolean);if(index>=0){bannerSuccess.set(title,batch[index]);show([images[index]]);return}}
+  const url=await coverBackup(title);if(!b.isConnected)return;if(url){const image=await artworkImage(url);if(!b.isConnected)return;if(image){show([image]);return}}b.dataset.artworkState='fallback';
+ };
  if(bannerObserver)bannerObserver.observe(b);else queueMicrotask(b.startArtwork);
 }
 function gameBanner(title,group,si){
@@ -65,7 +69,7 @@ function makeContinuationCell(){const td=document.createElement('td');td.classNa
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
 function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;const gameContext=new Map();if(global){db.sheets.forEach((s,si)=>{if(isAccordionSheet(s))for(const g of gameGroups(s).values())for(const ri of g.rows)gameContext.set(si+':'+ri,g.title)})}let records=global?allRows().filter(x=>(x.sheet.name+' '+(gameContext.get(x.si+':'+x.ri)||'')+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
- $('categoryTotal').textContent=db.sheets.length+' CATEGORIES';$('breadcrumbs').textContent='DIRECTORY / '+(global?'SEARCH':db.sheets[activeSheet].name);$('pageTitle').textContent=global?'SEARCH RESULTS':db.sheets[activeSheet].name;$('pageDescription').textContent='';$('tableLabel').textContent=global?'GLOBAL SEARCH TABLE':'CATEGORY RESOURCE TABLE';$('recordCount').textContent=records.length.toLocaleString();$('totalCount').textContent=`${allRows().length.toLocaleString()} SOURCE ROWS`;$('versionLabel').textContent='2.6.15';
+ $('categoryTotal').textContent=db.sheets.length+' CATEGORIES';document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('totalCount').textContent=`${allRows().length.toLocaleString()} SOURCE ROWS`;$('versionLabel').textContent='2.6.21';
  const maxCols=Math.max(2,...records.map(x=>x.row.length));const headers=global?['Category','Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>`Field ${i+3}`)]:['Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
  const cg=$('tableCols'),head=$('tableHead'),body=$('tableBody');cg.replaceChildren();head.replaceChildren();document.querySelectorAll('#resourceTable > tbody.game-content, #resourceTable > tbody.game-header-body').forEach(el=>el.remove());body.replaceChildren();const accordion=!global&&isAccordionSheet(db.sheets[activeSheet]);const groups=accordion?gameGroups(db.sheets[activeSheet]):new Map();let target=body;$('resourceTable').classList.toggle('game-accordion-table',accordion);$('gameControls').hidden=!accordion;
@@ -83,7 +87,7 @@ $('collapseGames').addEventListener('click',()=>{for(const b of document.querySe
 $('searchInput').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,90)});
 $('settingsToggle').addEventListener('click',()=>{const panel=$('settingsPanel');panel.hidden=!panel.hidden;$('settingsToggle').setAttribute('aria-expanded',String(!panel.hidden))});
 $('resetSettings').addEventListener('click',()=>{prefs={widths:{},orders:{}};savePrefs();applyPrefs();render()});
-async function start(){try{db=JSON.parse(document.getElementById('embeddedData').textContent);applyPrefs();render()}catch(e){$('pageTitle').textContent='UNABLE TO LOAD DATABASE';$('pageDescription').textContent='Open this website through GitHub Pages or a local web server. Do not open index.html directly.'}}
+async function start(){try{db=JSON.parse(document.getElementById('embeddedData').textContent);applyPrefs();render()}catch(e){console.error(e);$('emptyState').textContent='UNABLE TO LOAD DATABASE // Try refreshing the page.';$('emptyState').hidden=false;}}
 start();
 
 ;(()=>{

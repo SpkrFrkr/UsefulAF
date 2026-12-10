@@ -318,3 +318,17 @@ input[type="range"]{accent-color:var(--yellow)}
 }
 @media(max-width:380px){.shell{padding-left:6px!important;padding-right:6px!important}.topbar{padding:10px!important}.game-banner-name{font-size:14px!important}.mobile-directory-current{font-size:10px}}
 @media(pointer:coarse){.resize-handle{display:none}.nav-item,.control-btn,.social-link,.game-controls button{touch-action:manipulation}.game-banner{touch-action:manipulation}}
+
+/* 2.6.19: original cover art, including multiple editions side by side. */
+.game-banner-art-panel.cover-strip{display:flex;justify-content:flex-end;align-items:center;gap:5px;padding:3px 0;min-width:0}
+.game-banner-art-panel.cover-strip .game-banner-art{position:static;flex:0 1 auto;width:auto;min-width:0;max-width:calc((100% - 10px)/2);height:146px;max-height:100%;object-fit:contain;object-position:center}
+.game-banner-art-panel.cover-strip:has(> img:nth-child(3)) .game-banner-art{max-width:calc((100% - 10px)/3)}
+@media(max-width:900px){.game-banner-art-panel.cover-strip{justify-content:center;padding:3px;box-sizing:border-box}.game-banner-art-panel.cover-strip .game-banner-art{height:100%;max-height:100%;width:auto}.game-banner.fallback-banner .game-banner-art-panel{display:block!important}.game-banner.fallback-banner .game-banner-content,.game-banner.fallback-banner .game-banner-chevron{grid-row:2}}
+
+/* Combined Fallout artwork: two landscape headers, no crop or stretching. */
+.game-banner-art-panel.cover-strip.landscape-strip{justify-content:center}
+.game-banner-art-panel.cover-strip.landscape-strip .game-banner-art{flex:1 1 0;width:0;max-width:calc((100% - 5px)/2);height:100%;object-fit:contain}
+
+/* v2.6.21: category content starts at the search bar, with no redundant title bar. */
+.workspace{padding-top:0!important}
+@media(min-width:951px){.table-scroll{max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px)}.game-controls:not([hidden]) + .table-shell .table-scroll{max-height:calc(100vh - 220px);max-height:calc(100dvh - 220px)}}
