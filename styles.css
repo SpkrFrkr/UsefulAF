@@ -376,8 +376,41 @@ input[type="range"]{accent-color:var(--yellow)}
 
 .lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder{font-size:0}.lib-cover-slot:has(.lib-cover[data-ready=pending]) .lib-cover-placeholder::after{content:"LOADING ARTWORK";font-size:9px}
 
-/* v2.6.31: grouped editions share one fixed 2:3 library card. */
+/* v2.6.33: grouped editions share one fixed 2:3 library card. */
 .lib-cover-frame.lib-multi-cover{grid-template-rows:repeat(var(--cover-count,2),minmax(0,1fr));gap:2px}
 
 /* Hide empty preview captions; retain genuine project and video source links. */
 .lib-media-label:empty{display:none!important}
+
+/* v2.6.36 — no empty settings panel or reserved gear column. */
+.topbar{grid-template-columns:minmax(220px,1fr) minmax(0,1fr);}
+@media(max-width:950px){.topbar{grid-template-columns:minmax(0,1fr) auto}}
+@media(max-width:900px){.topbar{grid-template-columns:minmax(0,1fr)!important}.topbar .brand{grid-column:1;grid-row:1}.topbar .top-meta{grid-column:1!important;grid-row:2!important}}
+
+/* v2.6.39 — animated shortcut replaces public header metadata. */
+.topbar .konami-header{display:flex;align-items:center!important;justify-content:flex-end;justify-self:end;min-width:0;white-space:nowrap}
+.konami-shortcut{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 7px;margin:0;border:0;border-radius:3px;text-decoration:none;font:600 10px/1.4 Consolas,monospace;letter-spacing:.04em;white-space:nowrap;opacity:1;cursor:pointer;touch-action:manipulation}
+@media(max-width:900px){.topbar .konami-header{flex-direction:row;justify-content:flex-end;justify-self:end}.konami-shortcut{min-height:32px}}
+
+/* v2.6.38 — classic Konami warm-color sequential glow. */
+.konami-shortcut{gap:.34em;color:#ff9c38!important;text-shadow:none}
+.konami-shortcut span{display:inline-block;color:#ff9c38;animation:konami-code-wave 3.6s ease-in-out infinite;animation-delay:calc(var(--step) * .18s);}
+.konami-shortcut span:nth-child(3n+1){--rest:#ff6657}
+.konami-shortcut span:nth-child(3n+2){--rest:#ff9c38}
+.konami-shortcut span:nth-child(3n){--rest:#ffd261}
+.konami-shortcut span{color:var(--rest,#ff9c38)}
+@keyframes konami-code-wave{
+  0%, 33%, 100%{color:var(--rest,#ff9c38);text-shadow:none;transform:translateY(0)}
+  9%{color:#ffdf80;text-shadow:0 0 5px #ffb43d,0 0 9px #f75b32aa;transform:translateY(-1px)}
+  19%{color:#ff7841;text-shadow:0 0 4px #ff673b88;transform:translateY(0)}
+}
+.konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:none;outline:1px solid #ff9c3877;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none;transform:none;text-shadow:none}}
+
+/* v2.6.40 — caption above the animated shortcut; no separate background. */
+.topbar .konami-header{flex-direction:column;align-items:center!important;justify-content:center;justify-self:end;gap:2px;background:transparent!important;box-shadow:none!important;border:0!important}
+.konami-caption{display:block;color:#b66bff;font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
+.topbar .konami-shortcut,.topbar .konami-shortcut:hover,.topbar .konami-shortcut:active,.topbar .konami-shortcut:focus-visible{background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;padding:0;margin:0;border-radius:0;min-height:22px}
+.topbar .konami-shortcut:hover{outline:none}
+.topbar .konami-shortcut:focus-visible{outline:1px solid #ff9c38;outline-offset:3px}
+@media(max-width:900px){.topbar .konami-header{flex-direction:column;align-items:center!important;justify-self:end;gap:2px}.topbar .konami-shortcut{min-height:28px}}

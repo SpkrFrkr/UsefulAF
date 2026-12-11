@@ -81,7 +81,7 @@ function makeContinuationCell(){const td=document.createElement('td');td.classNa
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
 function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;const gameContext=new Map();if(global){db.sheets.forEach((s,si)=>{if(isAccordionSheet(s))for(const g of gameGroups(s).values())for(const ri of g.rows)gameContext.set(si+':'+ri,g.title)})}let records=global?allRows().filter(x=>(x.sheet.name+' '+(gameContext.get(x.si+':'+x.ri)||'')+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
- $('categoryTotal').textContent=db.sheets.length+' CATEGORIES';document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('totalCount').textContent=`${allRows().length.toLocaleString()} SOURCE ROWS`;$('versionLabel').textContent='2.6.31';
+ document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('versionLabel').textContent='2.6.40';
  const maxCols=Math.max(2,...records.map(x=>x.row.length));const headers=global?['Category','Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>`Field ${i+3}`)]:['Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
  const cg=$('tableCols'),head=$('tableHead'),body=$('tableBody');cg.replaceChildren();head.replaceChildren();document.querySelectorAll('#resourceTable > tbody.game-content, #resourceTable > tbody.game-header-body').forEach(el=>el.remove());body.replaceChildren();const libraryOnly=!global&&isAccordionSheet(db.sheets[activeSheet])&&typeof syncGameLibrary==='function';const accordion=!global&&!libraryOnly&&isAccordionSheet(db.sheets[activeSheet]);const groups=accordion?gameGroups(db.sheets[activeSheet]):new Map();let target=body;$('resourceTable').classList.toggle('game-accordion-table',accordion);$('gameControls').hidden=!accordion;
@@ -98,8 +98,6 @@ function applyPrefs(){document.body.classList.remove('comfortable')}
 $('expandGames').addEventListener('click',()=>{for(const b of document.querySelectorAll('.game-banner[aria-expanded=false]'))b.click()});
 $('collapseGames').addEventListener('click',()=>{for(const b of document.querySelectorAll('.game-banner[aria-expanded=true]'))b.click()});
 $('searchInput').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,90)});
-$('settingsToggle').addEventListener('click',()=>{const panel=$('settingsPanel');panel.hidden=!panel.hidden;$('settingsToggle').setAttribute('aria-expanded',String(!panel.hidden))});
-$('resetSettings').addEventListener('click',()=>{prefs={widths:{},orders:{}};savePrefs();applyPrefs();render()});
 async function start(){try{db=JSON.parse(document.getElementById('embeddedData').textContent);applyPrefs();render()}catch(e){console.error(e);$('emptyState').textContent='UNABLE TO LOAD DATABASE // Try refreshing the page.';$('emptyState').hidden=false;}}
 start();
 
@@ -160,3 +158,6 @@ start();
 })();
 
 ;(()=>{const input=document.getElementById('searchInput');const code=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let pos=0;input.addEventListener('blur',()=>pos=0);input.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;const key=e.key.length===1?e.key.toLowerCase():e.key;if(key===code[pos]){e.preventDefault();pos++;if(pos===code.length){pos=0;sessionStorage.setItem('ua-secret','1');location.href='./secret.html';}}else{pos=key===code[0]?1:0;if(pos)e.preventDefault();}});})();
+
+// Discreet direct shortcut; preserve the keyboard and ten-tap access methods.
+document.getElementById('konamiShortcut')?.addEventListener('click', function(){sessionStorage.setItem('ua-secret','1');});
