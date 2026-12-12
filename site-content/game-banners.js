@@ -704,91 +704,127 @@ const GAME_BANNERS = {
     "ViveCraft ( Minecraft )": [
       "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
       "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "Dragon Age: Origins": [
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/17450/header.jpg",
+      "https://m.media-amazon.com/images/M/MV5BZDIyYTI0YTUtYWU5MC00YjZhLWE4NzItNDk2NWZhOGQwYTUxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    ]
+  },
+  "libraryIcons": {
+    "Nucleus CoOp": [
+      "./site-content/assets/library/nucleus-coop.svg"
+    ],
+    "ReadyM": [
+      "./site-content/assets/library/readym.svg"
+    ],
+    "MULTIPLAYER MOD MEGALIST": [
+      "./site-content/assets/library/multiplayer-megalist.svg"
+    ],
+    "SOURCES": [
+      "./site-content/assets/library/console-sources.svg"
+    ]
+  },
+  "hardwareArtwork": {
+    "NINTENDO SNES MINI": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
+      "./site-content/assets/library/snes-mini.svg"
+    ],
+    "NINTENDO SWITCH": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg/960px-Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+      "./site-content/assets/library/switch.svg"
+    ],
+    "NINTENDO GAMECUBE": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/960px-GameCube-Set.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/GameCube-Set.jpg",
+      "./site-content/assets/library/gamecube.svg"
+    ],
+    "NINTENDO WII": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wii-console.jpg/960px-Wii-console.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/1/14/Wii-console.jpg",
+      "./site-content/assets/library/wii.svg"
+    ],
+    "PC": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg/960px-RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+      "./site-content/assets/library/pc.svg"
+    ],
+    "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png/960px-PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+      "./site-content/assets/library/ps-classic.svg"
+    ]
+  },
+  "hardwareCredits": {
+    "NINTENDO SNES MINI": {
+      "url": "https://commons.wikimedia.org/wiki/File:Super_NES_Classic_Edition_console_FL.jpg",
+      "author": "FreeMediaKid!",
+      "license": "CC BY 4.0"
+    },
+    "NINTENDO SWITCH": {
+      "url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain"
+    },
+    "NINTENDO GAMECUBE": {
+      "url": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain"
+    },
+    "NINTENDO WII": {
+      "url": "https://commons.wikimedia.org/wiki/File:Wii-console.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain"
+    },
+    "PC": {
+      "url": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+      "author": "SankalpSasnur",
+      "license": "CC0 1.0"
+    },
+    "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": {
+      "url": "https://commons.wikimedia.org/wiki/File:PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+      "author": "MarcelBuehner; transparent edit by Ubcule",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "portraitArtwork": {
+    "Bloodborne": [
+      "https://www.creativeuncut.com/gallery-29/art/bb-box-art.jpg",
+      "https://i1.sndcdn.com/artworks-000108712229-piojvl-t500x500.jpg"
+    ],
+    "Dragon Age: Origins": [
+      "https://m.media-amazon.com/images/M/MV5BZDIyYTI0YTUtYWU5MC00YjZhLWE4NzItNDk2NWZhOGQwYTUxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/17450/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/47810/library_600x900.jpg",
+      "https://cdn2.steamgriddb.com/grid/619c82c2f8d8f9708ffcb8c85b5559fe.jpg"
+    ],
+    "Age of Empires III: The Asian Dynasties": [
+      "https://cdn2.steamgriddb.com/grid/60a865996bd99b4f305ae40e5f0d830a.png"
+    ],
+    "Minecraft": [
+      "https://cdn2.steamgriddb.com/grid/726c858fb9844f1d203177e1bebdff2d.png"
+    ],
+    "Starcraft 2": [
+      "https://m.media-amazon.com/images/M/MV5BYzVhNTM5OTctMjU2Yy00ZTI5LWFlM2MtNzIxMWM1NGJkZWRjXkEyXkFqcGc%40._V1_.jpg"
+    ],
+    "Starcraft": [
+      "https://pbs.twimg.com/media/HFklQ9HXEAAvAg2.jpg"
+    ],
+    "Star Trek Armada II": [
+      "https://m.media-amazon.com/images/M/MV5BOTNhMDc1Y2MtZDEwYy00YWQzLWE5OGYtYjEyMDFlYTEzYTc5XkEyXkFqcGc%40._V1_.jpg"
+    ],
+    "Star Trek Bridge Commander": [
+      "https://m.media-amazon.com/images/M/MV5BN2QxYmIwOWQtNGIxZi00MjkwLWJhNTktZjY5NmY5ZjQzNGU5XkEyXkFqcGc%40._V1_.jpg"
+    ],
+    "Halo: Combat Evolved": [
+      "https://cdn2.steamgriddb.com/grid/4852445378ccc31ae0f1c7317d433b8f.png"
+    ],
+    "Total War: Rome II": [
+      "https://m.media-amazon.com/images/M/MV5BZjg3NWFhZWMtNTg0ZC00ZDdmLWFhNGUtNWZmYWIxMDcxYmYzXkEyXkFqcGc%40._V1_.jpg"
+    ],
+    "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
+      "https://m.media-amazon.com/images/M/MV5BMmM5ZmRiYjUtYjQyMi00MjQ2LWFmYzAtN2Y5MWEyZmFiNmUzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
     ]
   }
-,
-  "libraryIcons": {
-  "Nucleus CoOp": [
-    "./site-content/assets/library/nucleus-coop.svg"
-  ],
-  "ReadyM": [
-    "./site-content/assets/library/readym.svg"
-  ],
-  "MULTIPLAYER MOD MEGALIST": [
-    "./site-content/assets/library/multiplayer-megalist.svg"
-  ],
-  "SOURCES": [
-    "./site-content/assets/library/console-sources.svg"
-  ]
-},
-  "hardwareArtwork": {
-  "NINTENDO SNES MINI": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
-    "./site-content/assets/library/snes-mini.svg"
-  ],
-  "NINTENDO SWITCH": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg/960px-Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
-    "./site-content/assets/library/switch.svg"
-  ],
-  "NINTENDO GAMECUBE": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/960px-GameCube-Set.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/d/d1/GameCube-Set.jpg",
-    "./site-content/assets/library/gamecube.svg"
-  ],
-  "NINTENDO WII": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wii-console.jpg/960px-Wii-console.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/1/14/Wii-console.jpg",
-    "./site-content/assets/library/wii.svg"
-  ],
-  "PC": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg/960px-RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-    "https://upload.wikimedia.org/wikipedia/commons/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-    "./site-content/assets/library/pc.svg"
-  ],
-  "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": [
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png/960px-PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
-    "https://upload.wikimedia.org/wikipedia/commons/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
-    "./site-content/assets/library/ps-classic.svg"
-  ]
-},
-  "hardwareCredits": {
-  "NINTENDO SNES MINI": {
-    "url": "https://commons.wikimedia.org/wiki/File:Super_NES_Classic_Edition_console_FL.jpg",
-    "author": "FreeMediaKid!",
-    "license": "CC BY 4.0"
-  },
-  "NINTENDO SWITCH": {
-    "url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
-    "author": "Evan-Amos",
-    "license": "Public domain"
-  },
-  "NINTENDO GAMECUBE": {
-    "url": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg",
-    "author": "Evan-Amos",
-    "license": "Public domain"
-  },
-  "NINTENDO WII": {
-    "url": "https://commons.wikimedia.org/wiki/File:Wii-console.jpg",
-    "author": "Evan-Amos",
-    "license": "Public domain"
-  },
-  "PC": {
-    "url": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-    "author": "SankalpSasnur",
-    "license": "CC0 1.0"
-  },
-  "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": {
-    "url": "https://commons.wikimedia.org/wiki/File:PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
-    "author": "MarcelBuehner; transparent edit by Ubcule",
-    "license": "CC BY-SA 4.0"
-  }
-},
-  "portraitArtwork": {
-  "Bloodborne": [
-    "https://www.creativeuncut.com/gallery-29/art/bb-box-art.jpg",
-    "https://i1.sndcdn.com/artworks-000108712229-piojvl-t500x500.jpg"
-  ]
-}
 };

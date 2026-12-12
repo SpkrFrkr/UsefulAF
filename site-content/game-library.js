@@ -15,12 +15,24 @@ function libArtworkUrls(title,portrait,rom){
  if(portrait&&GAME_BANNERS.portraitArtwork?.[title])return [...new Set([...GAME_BANNERS.portraitArtwork[title],...pc])];
  return rom?[...new Set([...pc,...bannerUrls(title)])]:pc;
 }
+// Single Modlists covers prefer real portrait images. A landscape image is retained
+// only as a crop-safe fallback, while the loader continues searching for a portrait.
 async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  const sources=explicit||libArtworkUrls(title,portrait,rom);
+ const normalize=portrait&&img.closest('.lib-portrait-fit')!==null;
  const local=sources.find(u=>u.startsWith('./site-content/assets/library/'));
  if(local&&valid()){img.src=local;img.dataset.ready='true';img.dataset.source=local;}
- function apply(first){img.src=first.src;img.dataset.ready='true';img.dataset.shape=first.naturalWidth/first.naturalHeight>1?'wide':'portrait';img.dataset.source=first.src}
- for(let i=0;i<sources.length;i+=3){const result=await Promise.all(sources.slice(i,i+3).map(artworkImage));if(!valid())return;const first=result.find(Boolean);if(first){apply(first);return}}
+ const ratio=image=>image.naturalWidth/image.naturalHeight;
+ const isTall=image=>ratio(image)<=0.85;
+ function apply(first){img.src=first.src;img.dataset.ready='true';img.dataset.shape=isTall(first)?'portrait':ratio(first)>1?'wide':'square';img.dataset.source=first.src;}
+ let backup=null;
+ for(let i=0;i<sources.length;i+=3){
+  const result=await Promise.all(sources.slice(i,i+3).map(artworkImage));if(!valid())return;
+  if(!normalize){const first=result.find(Boolean);if(first){apply(first);return}continue}
+  const tall=result.find(image=>image&&isTall(image));if(tall){apply(tall);return}
+  const first=result.find(Boolean);if(first&&!backup){backup=first;apply(first)}
+ }
+ if(backup)return;
  if(rom&&!explicit&&valid()){const url=await coverBackup(title);if(!valid())return;if(url){const image=await artworkImage(url);if(!valid())return;if(image){apply(image);return}}}
  if(valid()&&!local)img.dataset.ready='false';
 }
@@ -89,6 +101,7 @@ function syncGameLibrary(global){
   const strip=rom?GAME_BANNERS.coverStrips?.[group.title]:null;
   const covers=strip?.length?strip.map(url=>libCoverSlot(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>libCoverSlot(t));
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
+  else if(sheet.name==='MODLISTS & TOTAL CONVERSION MODS')frame.classList.add('lib-portrait-fit');
   for(const {slot} of covers)frame.append(slot);
   card.libraryArtwork=covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));
   card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>libPreview(group,sheet,true),150)});

@@ -423,7 +423,7 @@ input[type="range"]{accent-color:var(--yellow)}
 /* v2.6.44: animated RGB selection highlights; retain readable text and static page background. */
 @property --ua-highlight-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-highlight-rgb{from{--ua-highlight-hue:190}to{--ua-highlight-hue:550}}
-.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:190;animation:ua-highlight-rgb 5s linear infinite;background:linear-gradient(90deg,hsl(var(--ua-highlight-hue) 75% 24% / .48),hsl(calc(var(--ua-highlight-hue) + 75) 65% 20% / .23) 65%,#151725)!important}
+.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:190;animation:ua-highlight-rgb 5s linear infinite;background:linear-gradient(90deg,hsl(var(--ua-highlight-hue) 75% 24% / .48),hsl(calc(var(--ua-highlight-hue) + 75) 65% 20% / .23) 65%,#000)!important}
 .nav-item:hover,.nav-item.active{border-left:8px solid hsl(var(--ua-highlight-hue) 96% 63%)!important;box-shadow:none!important}
 #resourceTable tbody tr:not(.section-row):hover td:first-child{box-shadow:inset 6px 0 hsl(var(--ua-highlight-hue) 96% 63%)!important}
 #resourceTable tbody tr:not(.section-row):hover td{border-bottom-color:hsl(var(--ua-highlight-hue) 45% 32%)!important}
@@ -433,3 +433,79 @@ input[type="range"]{accent-color:var(--yellow)}
 .lib-cover-slot.lib-hardware-cover .lib-cover{object-fit:contain;padding:6px;background:#11101b}
 .lib-art-credit{font-size:10px;color:#a49ab9;margin:6px 0}.lib-art-credit:empty{display:none}.lib-art-credit a{color:var(--cyan)}
 @media(prefers-reduced-motion:reduce){.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{animation:none!important}}
+
+/* v2.6.46: fill the standard 2:3 Modlists frame without distorting art.
+   Grouped editions and hardware photographs retain their existing composition. */
+.lib-portrait-fit .lib-cover-slot .lib-cover{object-fit:cover;object-position:center;background:transparent}
+
+
+/* v2.6.47 — integrated header search and adjoining content panels. */
+.topbar .search-row{grid-column:2;grid-row:1;min-width:0;width:100%;margin:0!important;align-self:center;justify-self:center}
+.topbar .search-row .searchbox{width:100%!important;max-width:620px;flex:0 1 620px!important;min-width:0;height:42px;padding:0 12px}
+.topbar .searchbox input{min-width:0;width:100%}
+.shell{gap:0!important}
+.workspace{padding:0!important;min-width:0}
+@media(min-width:951px){
+ .topbar{grid-template-columns:minmax(220px,1fr) minmax(180px,1.4fr) minmax(200px,1fr)!important;gap:16px!important}
+ .topbar .brand{grid-column:1;grid-row:1;min-width:0}
+ .topbar .top-meta{grid-column:3;grid-row:1;min-width:0;white-space:normal;justify-self:end}
+ .sidebar{border-top-right-radius:0!important;border-bottom-right-radius:0!important}
+ .workspace>.table-shell,.workspace>.game-library>.lib-grid{border-top-left-radius:0!important;border-bottom-left-radius:0!important}
+}
+@media(max-width:950px){
+ .topbar{grid-template-columns:minmax(0,1fr) auto!important;gap:8px 12px!important;height:auto!important;padding:10px 14px!important}
+ .topbar .brand{grid-column:1;grid-row:1;min-width:0}
+ .topbar .top-meta{grid-column:2!important;grid-row:1!important;min-width:0;white-space:normal}
+ .topbar .search-row{grid-column:1/-1;grid-row:2}
+ .topbar .search-row .searchbox{height:44px}
+ .sidebar{border-bottom-left-radius:0!important;border-bottom-right-radius:0!important}
+ .workspace>.table-shell,.workspace>.game-library>.lib-grid{border-top-left-radius:0!important;border-top-right-radius:0!important}
+}
+@media(max-width:600px){
+ .topbar{grid-template-columns:minmax(0,1fr)!important}
+ .topbar .brand{grid-column:1;grid-row:1}
+ .topbar .top-meta{grid-column:1!important;grid-row:2!important}
+ .topbar .search-row{grid-column:1;grid-row:3}
+ .topbar .search-row .searchbox input{font-size:16px!important}
+}
+
+/* v2.6.49 — pure black surfaces, compact centered search, RGB accents. */
+:root{--bg:#000;--panel:#000;--panel2:#080808;--scroll-track:#000}
+html,body{background:#000!important;background-image:none!important}
+body::before,body::after{display:none!important}
+.topbar,.sidebar,.workspace,.table-shell,.table-scroll,.archive-footer,.searchbox,.topbar .search-row .searchbox,.lib-grid,.lib-detail,.lib-media,.lib-cover-frame,.lib-cover-slot,.lib-cover-slot.lib-hardware-cover .lib-cover,.mobile-directory-toggle{background:#000!important}
+.lib-card:not(:hover):not(:focus-visible):not([aria-pressed=true]),.nav-item:not(:hover):not(.active){background:#000!important}
+#resourceTable tbody tr:not(.section-row):not(:hover),#resourceTable .section-row,#resourceTable .section-row td{background:#000!important}
+.lib-resource{background:#000!important}
+.topbar .search-row{width:min(100%,340px);max-width:340px;justify-self:center}
+.topbar .search-row .searchbox{width:100%!important;max-width:340px;flex:0 1 340px!important;height:36px;padding:0 10px}
+.topbar .search-row .searchbox>span{font-size:22px}
+.topbar .search-row .searchbox input{font-size:14px}
+/* Keep the heading yellow; animate only the line underneath. */
+.side-title{border-bottom:0!important;position:relative}
+.side-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#00eaff,#a95aff,#ff27a8,#ffdc38,#39ff88,#00eaff);background-size:200% 100%;animation:ua-directory-rgb 5s linear infinite;pointer-events:none}
+@keyframes ua-directory-rgb{to{background-position:200% 0}}
+.social-link,.social-link:hover,.social-link:focus-visible{background:#000!important;border:1px solid hsl(var(--ua-highlight-hue) 96% 63%)!important;animation:ua-highlight-rgb 5s linear infinite;box-shadow:0 0 7px hsl(var(--ua-highlight-hue) 90% 60% / .22)}
+.social-link:hover,.social-link:focus-visible{box-shadow:0 0 12px hsl(var(--ua-highlight-hue) 90% 60% / .55)}
+@media(max-width:950px){.topbar .search-row{width:min(100%,300px);max-width:300px}.topbar .search-row .searchbox{height:40px}}
+@media(max-width:600px){.topbar .search-row .searchbox input{font-size:16px!important}}
+@media(prefers-reduced-motion:reduce){.side-title::after,.social-link{animation:none!important}}
+
+/* v2.6.49 — RGB framing for previously static purple borders.
+   One shared hue keeps idle frames synchronized without animating text or backgrounds. */
+@property --ua-frame-hue{syntax:'<number>';inherits:true;initial-value:190}
+@keyframes ua-frame-rgb{from{--ua-frame-hue:190}to{--ua-frame-hue:550}}
+:root{--ua-frame-hue:190;animation:ua-frame-rgb 8s linear infinite;--line:hsl(var(--ua-frame-hue) 72% 42%);--ua-frame:hsl(var(--ua-frame-hue) 96% 61%);--ua-frame-soft:hsl(var(--ua-frame-hue) 76% 43%);--ua-frame-divider:hsl(var(--ua-frame-hue) 55% 27%)}
+/* Major frames, including the adjoining directory/content panels. */
+.topbar,.sidebar,.table-shell{animation:none!important;border-color:var(--ua-frame)!important;box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important}
+.topbar .search-row .searchbox,.lib-grid,.lib-detail,.mobile-directory-toggle{border-color:var(--ua-frame)!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) 90% 58% / .18)}
+/* Individual game cards and smaller interactive controls. Active highlights retain their own RGB animation. */
+.lib-card:not(:hover):not(:focus-visible):not([aria-pressed=true]),.game-controls button,.lib-play,.game-banner:not(:hover):not([aria-expanded=true]){border-color:var(--ua-frame-soft)!important}
+.game-banner:not(:hover):not([aria-expanded=true]){box-shadow:inset 4px 0 var(--ua-frame-soft)}
+.game-controls button:hover,.lib-play:hover,.game-banner:hover,.game-banner[aria-expanded=true]{border-color:var(--ua-frame)!important}
+/* Thin dividers use a dimmer version of the same RGB hue for readability. */
+.social-links,.archive-footer,.table-topline,.mobile-scroll-hint:not([hidden]),.lib-section-label,.lib-resource{border-color:var(--ua-frame-divider)!important}
+#resourceTable tbody tr:not(:hover) td,#resourceTable tbody .section-row td{border-bottom-color:var(--ua-frame-divider)!important}
+.continuation-cell::before{border-left-color:var(--ua-frame-soft)}
+/* Keep the existing gradient outlines, underline, social borders, and Konami animation. */
+@media(prefers-reduced-motion:reduce){:root{animation:none!important;--ua-frame-hue:190}}
