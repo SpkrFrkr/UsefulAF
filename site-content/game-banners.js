@@ -1,0 +1,794 @@
+// Game artwork sources. Direct HTTPS image URLs; no API keys required.
+const GAME_BANNERS = {
+  "steamAppIds": {
+    "Age of Empires III": 105450,
+    "Arcanum: Of Steamworks and Magick Obscura": 500810,
+    "ARMA 2": 33900,
+    "ARMA 3": 107410,
+    "ARK: Survival Ascended": 2399830,
+    "Arx Fatalis": 1700,
+    "BATTLETECH": 637090,
+    "Blade & Sorcery": 629730,
+    "Call To Arms": 302670,
+    "Call to Arms – Gates of Hell: Osfront": 400750,
+    "Civilization III": 3910,
+    "Civilization IV: Beyond the Sword": 8800,
+    "Civilization V": 8930,
+    "Civilization VI": 289070,
+    "Command & Conquer : Remastered Collection": 1213210,
+    "Command & Conquer – Generals: Zero Hour": 2732960,
+    "Command & Conquer – Red Alert 3": 17480,
+    "Command & Conquer – Tiberium Wars": 24790,
+    "Command & Conquer – Tiberium Wars: Kane’s Wraith": 24810,
+    "Company of Heroes": 228200,
+    "Conan Exiles": 440900,
+    "Crusader Kings II": 203770,
+    "Crusader Kings III": 1158310,
+    "Cyberpunk 2077": 1091500,
+    "Duke Nukem 3D": 225140,
+    "Dark Souls 3": 374320,
+    "Dead Island": 91310,
+    "Dead Island Definitive Edition": 383150,
+    "Deus Ex": 6910,
+    "DCS": 223750,
+    "Dragon Age: Origins": 47810,
+    "Dungeon Siege": 39190,
+    "Dying Light": 239140,
+    "Dying Light 2": 534380,
+    "Easy Red 2": 1324780,
+    "Elden Ring": 1245620,
+    "The Elder Scrolls: Morrowind": 22320,
+    "The Elder Scrolls: Oblivion": 22330,
+    "The Elder Scrolls: Oblivion – Remastered": 2623190,
+    "The Elder Scrolls: Skyrim": 72850,
+    "The Elder Scrolls: Skyrim VR": 611670,
+    "Faster Than Light": 212680,
+    "Fallout Tactics: Brotherhood of Steel": 38420,
+    "Fallout 2": 38410,
+    "Fallout 3": 22370,
+    "Fallout: New Vegas": 22380,
+    "Fallout 4": 377160,
+    "Fallout 4 VR": 611660,
+    "Far Cry 3": 220240,
+    "Final Fantasy VII (7)": 39140,
+    "Final Fantasy VIII (8)": 39150,
+    "Final Fantasy IX (9)": 377840,
+    "Gothic 2": 39510,
+    "Gothic 3": 39500,
+    "Grand Theft Auto: San Andreas": 12120,
+    "Grand Theft Auto V": 271590,
+    "Grid": 12750,
+    "Grim Dawn": 219990,
+    "GTFO": 493520,
+    "Half Life": 70,
+    "Half Life 2": 220,
+    "Half Life 2: Episode Two": 420,
+    "Black Mesa ( Fan remake of Half-Life )": 362890,
+    "Half-Life: Alyx": 546560,
+    "Halo: The Master Chief Collection": 976730,
+    "Halo Wars Definitive Edition": 459220,
+    "Hatred": 341940,
+    "Hearts of Iron IV": 394360,
+    "Hollow Knight": 367520,
+    "Homeworld Remastered": 244160,
+    "Insurgency": 222880,
+    "Insurgency: Sandstorm": 581320,
+    "Kenshi": 233860,
+    "Knights of Honor": 25830,
+    "Mass Effect: Legendary Edition": 1328670,
+    "Max Payne": 12140,
+    "Mech Warrior 5: Mercenaries": 784080,
+    "Men of War: Assault Squad 2": 244450,
+    "Mount & Blade: Warband": 48700,
+    "Mount & Blade II: Bannerlord": 261550,
+    "Neverwinter Nights": 704450,
+    "Peak": 3527290,
+    "Portal 2": 620,
+    "Quake": 2310,
+    "REPO": 3241660,
+    "Return to Castle Wolfenstein": 9010,
+    "Rimworld": 294100,
+    "Risen 3: Titan Lords": 249230,
+    "Stalker: Call of Pripyat": 41700,
+    "Stalker: Shadow of Chernobyl": 4500,
+    "Sekiro": 814380,
+    "Starbound": 211820,
+    "Stardew Valley": 413150,
+    "Star Wars Battlefront": 1058020,
+    "Star Wars Battlefront II ( 2005 )": 6060,
+    "Star Wars Battlefront II ( EA 2017 )": 1237950,
+    "Star Wars Empire at War Gold Pack": 32470,
+    "Star Wars Galactic Battlegrounds Saga": 356500,
+    "Star Wars Jedi Knight Jedi Academy": 6020,
+    "Star Wars Jedi Knight Dark Forces II": 32380,
+    "Star Wars Jedi Knight Mysteries of the Sith": 32390,
+    "Star Wars Knights of the Old Republic": 32370,
+    "Star Wars Knights of the Old Republic 2": 208580,
+    "Star Wars X-Wing Alliance": 361670,
+    "Starfield": 1716740,
+    "Sins of a Solar Empire: Rebellion": 204880,
+    "Sins of a Solar Empire II": 1575940,
+    "Supreme Commander Forged Alliance": 9420,
+    "Squad": 393380,
+    "Thief 2": 211740,
+    "Terraria": 105600,
+    "Terminator: Dark Fate – Defiance": 1839950,
+    "Total War: Rome": 4760,
+    "Total War: Rome Remastered": 885970,
+    "Total War: Rome II – Emperor Edition": 214950,
+    "Medieval II: Total War: Kingdoms": 4700,
+    "Empire: Total War": 10500,
+    "Total War: Attila": 325610,
+    "Napolean: Total War": 34030,
+    "Total War: Shogun 2": 34330,
+    "Total War: Warhammer 3": 1142710,
+    "A Total War Saga: Throne of Britannia": 712100,
+    "A Total War Saga: TROY": 1099410,
+    "Titanfall 2": 1237970,
+    "Undertale": 391540,
+    "Unreal Tournament 2004": 13230,
+    "Valheim": 892970,
+    "V Rising": 1604030,
+    "Warhammer 40K: Dawn of War": 4570,
+    "Warhammer 40K: Dawn of War II": 15620,
+    "Warhammer 40K: Dawn of War III": 285190,
+    "Warlords Battlecry III": 433280,
+    "Watch Dogs": 243470,
+    "Watchdogs 2": 447040,
+    "The Witcher 3": 292030,
+    "X3: Terran Conflict": 2820,
+    "X4: Foundations": 392160,
+    "XCOM": 200510,
+    "XCOM 2": 268500,
+    "Battlefield 3": 1238820,
+    "Dark Souls 2": 236430,
+    "Command & Conquer – Tiberian Sun": 2229880,
+    "Command & Conquer – Renegade": 2229890,
+    "Command & Conquer – Red Alert 2": 2229850,
+    "Escape from Tarkov": 3932890,
+    "Falcon 4.0": 429530,
+    "Final Fantasy Tactics": 1004640,
+    "Kingdom Hearts": 2552430,
+    "Alien Swarm": 630,
+    "Command & Conquer - Renegade": 2229890,
+    "Doom II": 2300,
+    "Doom 3": 9050,
+    "Stalker": 4500,
+    "Neverwinter Nights 2": 2738630,
+    "Empires": 17740,
+    "OpenTTD ( Transport Tycoon Deluxe )": 1536610,
+    "WWII Online": 251950,
+    "The Elder Scrolls: Daggerfall": 1812390,
+    "Halo: Combat Evolved Anniversary": 1064221,
+    "Halo 3: ODST": 1064272,
+    "Halo 4": 1064273,
+    "Age of Empires III Definitive Edition": 933110,
+    "Freespace Open Source": 273620,
+    "Stellaris Galaxy Edition": 281990,
+    "Age of Empires II: Definitive Edition": 813780,
+    "Max Payne 2": 12150,
+    "Max Payne 3": 204100,
+    "Metal Gear Solid V: The Phantom Pain": 287700,
+    "Weird West": 1097350,
+    "A Hat In Time": 253230,
+    "Armored Core VI": 1888160,
+    "BeamNG": 284160,
+    "BlackMesa": 362890,
+    "Bomb Rush Cyberfunk": 1353230,
+    "Content Warning": 2881650,
+    "Crysis": 17300,
+    "Dark Messiah of Might and Magic": 2100,
+    "Dark Souls Remastered": 570940,
+    "Devil May Cry 5": 601150,
+    "Doom Eternal": 782330,
+    "Dyson Sphere Program": 1366540,
+    "Gothic": 65540,
+    "Grand Theft Auto III": 12100,
+    "Grand Theft Auto: Vice City": 12110,
+    "Hades": 1145360,
+    "Hogwarts Legacy": 990080,
+    "Noita": 881100,
+    "Read Dead Redemption 2": 1174180,
+    "Subnautica": 264710,
+    "Subnautica: Below Zero": 848450,
+    "Return To Castle Wolfenstein": 9010,
+    "Lambda1VR ( Half-Life )": 70,
+    "Lambda2VR ( Half-Life2 )": 220
+  },
+  "inlineHeadings": [
+    "*These 2 overhaul mods below work in synchrony*",
+    "A Dance with Rogues 2.0",
+    "Swordflight",
+    "The Aielund Saga Act IV: The Fall of Aielund",
+    "Demonheart ( NSFW )",
+    "The Wink & Kiss ( NSFW )",
+    "Tales from the Lake of Sorrows",
+    "RUN THESE NEXT 2 TOGETHER"
+  ],
+  "customUrls": {
+    "Age of Empires III: The Asian Dynasties": [
+      "https://images.launchbox-app.com/b2e87f40-4bf1-4232-ab25-a26e13de825b.png",
+      "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/egwAAOSwMQhh4uO9/%24_12.JPG?set_id=880000500F"
+    ],
+    "Age of Empires III Definitive Edition": [
+      "./site-content/assets/banners/age-of-empires-iii-definitive-edition.png"
+    ],
+    "The Elder Scrolls: Oblivion – Remastered": [
+      "./site-content/assets/banners/oblivion-remastered.png"
+    ],
+    "Peak": [
+      "./site-content/assets/banners/peak.png"
+    ],
+    "Bloodborne": [
+      "https://media.fromsoftware.jp/fromsoftware/jp/static/img/top/sp/banner/bb.jpg",
+      "https://static.nexilia.it/mangaforever/2016/03/Bloodborne-15.jpg",
+      "https://cdn2.steamgriddb.com/hero/7500f543d4d00b34abc82287370d1b5d.jpg",
+      "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2023/04/25/690d6659d9fbc.png",
+      "https://image.api.playstation.com/vulcan/img/rnd/202010/2614/O2Z66UWrZH8zcejxopwWxhGu.png"
+    ],
+    "Diablo: Hellfire": [
+      "https://images.gog-statics.com/2a351ec2315d2b082c120a1499434480758e56603d2cf21a93e544300c0f3829.jpg",
+      "https://i.computer-bild.de/imgs/1/1/3/7/4/4/9/9/Diablo-1024x576-c06c4348ed4691a1.jpg?impolicy=full_content",
+      "https://tm.ibxk.com.br/2019/06/05/05151241067152.jpg",
+      "https://cdn.mobygames.com/covers/5880244-diablo-hellfire-windows-front-cover.jpg"
+    ],
+    "Cyberpunk 2077": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/CP2077LOGO.jpg/3840px-CP2077LOGO.jpg",
+      "https://images.gog-statics.com/c75e674590b8947542c809924df30bbef2190341163dd08668e243c266be70c5.jpg",
+      "https://images.pushsquare.com/c1143ad56a9e2/1280x720.jpg"
+    ],
+    "Minecraft": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://s7d9.scene7.com/is/image/xboxprod/GDC2024_MinecraftHero%3AImage-open-graph",
+      "https://cdn2.steamgriddb.com/hero/55d7bfc270b101f7ce074ae6396e54f5.png",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "Neverwinter Nights 2": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738630/333f2514318e892d1c2a383afc24c8f4485b23d1/header.jpg",
+      "https://images.gog-statics.com/6765258c586b4397ea7e05273f20b59693cdbea84a7d96af102c35cab07c6339.jpg"
+    ],
+    "Pirates of the Caribbean": [
+      "https://images.stopgame.ru/games/logos/2271/c1120x1120/3EB0KBhzMR8EH8LT2CIWOA/piraty_karibskogo_morja-square.jpg",
+      "https://a.allegroimg.com/original/1152f5/28d82ed14e47b2e7fa0574fa9714/Piraci-z-Karaibow-PC-Pirates-ot-the-Caribbean-PC-CD-ROM-3"
+    ],
+    "Starcraft": [
+      "https://img.khan.co.kr/news/2016/03/11/l_2016031101001691000127321.jpg",
+      "https://ask.qcloudimg.com/http-save/yehe-1308977/t4dcm0235u.jpeg",
+      "https://papik.pro/grafic/uploads/posts/2023-04/1680563787_papik-pro-p-poster-starcraft-49.jpg"
+    ],
+    "Starcraft 2": [
+      "https://bnetcmsus-a.akamaihd.net/cms/blog_header/2g/2G4VZH5TIWJF1602720144046.jpg",
+      "https://gaming-cdn.com/images/products/70/orig/starcraft-2-wings-of-liberty-pc-mac-game-battle-net-cover.jpg?v=1747207532",
+      "https://media.wow-europe.com/email/2017/SCII/jan-newsletter/images/header.jpg"
+    ],
+    "Star Trek Armada II": [
+      "https://images.gog-statics.com/8a18d4e3e5803b19f7498f1dadd3075e404d4fe179a6e50dc18506c579216e50.jpg"
+    ],
+    "Star Trek Bridge Commander": [
+      "https://images.gog-statics.com/1f6c1f8517e9ea19b659860f77151a9ec875b41cf3dd174dbca15b49a758ed7e.jpg"
+    ],
+    "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
+      "https://www.vice.com/wp-content/uploads/sites/2/2025/04/Retro-Runback-Lord-of-the-Rings-Battle-for-Middle-Earth-II.jpg?resize=2000%2C1028",
+      "https://www.speedrun.com/static/theme/qrvl9lwn/background.jpg?v=4b7d46e",
+      "https://www.gry-online.pl/i/h/23/-1484122078.jpg",
+      "https://typelish.com/c/WbzKdVr"
+    ],
+    "Escape from Tarkov": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg"
+    ],
+    "Final Fantasy Tactics": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004640/2d8e4389e157b62f07bdc7c9468bf04010d574c0/header.jpg"
+    ],
+    "Falcon 4.0": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/429530/c7633d149013580bb5b6ab31d73f087a203a8b62/header.jpg"
+    ],
+    "Pokémon Crystal Version": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20-%20Crystal%20Version%20%28USA%29.png"
+    ],
+    "Pokémon Emerald Version": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Emerald%20Version%20%28USA%2C%20Europe%29.png"
+    ],
+    "Pokémon Pinball (GBC)": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Pokemon%20Pinball%20%28USA%2C%20Australia%29%20%28Rumble%20Version%29%20%28SGB%20Enhanced%29%20%28GB%20Compatible%29.png"
+    ],
+    "Banjo Kazooie": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Banjo-Kazooie%20%28USA%29.png"
+    ],
+    "Super Mario 64": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Super%20Mario%2064%20%28USA%29.png"
+    ],
+    "F-ZERO": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/F-Zero%20%28USA%29.png"
+    ],
+    "Super Smash Bros Brawl": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Smash%20Bros.%20Brawl%20%28USA%29.png"
+    ],
+    "Altered Beast Remake": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Altered%20Beast%20%28USA%2C%20Europe%29.png"
+    ],
+    "0 A.D. ( Ancient Warfare )": [
+      "https://play0ad.com/wp-content/uploads/2014/10/Empires-Ascendant-2048.png"
+    ],
+    "OpenTyrian ( Tyrian )": [
+      "https://raw.githubusercontent.com/wiki/opentyrian/opentyrian/opentyrian_torm.png"
+    ],
+    "OpenTTD ( Transport Tycoon Deluxe )": [
+      "https://www.openttd.org/screenshots/1.9-alexthedacian_1.png"
+    ],
+    "Halo: Combat Evolved": [
+      "https://images.launchbox-app.com/3c4cc1f6-051a-43f5-b904-b60eed55b074.jpg",
+      "https://images.launchbox-app.com/7999f4b1-2dcb-4be1-b410-936c7c2a2fdb.jpg"
+    ],
+    "Halo: Combat Evolved Anniversary": [
+      "https://cdn.suwalls.com/wallpapers/games/halo-combat-evolved-anniversary-10365-1920x1200.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064221/header.jpg?t=1634231276"
+    ],
+    "Halo 3: ODST": [
+      "https://images.launchbox-app.com/r2_c25903e1-130e-4aad-8832-3281809c6e61.png",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064272/header.jpg?t=1634231263"
+    ],
+    "Halo 4": [
+      "https://images.launchbox-app.com/r2_a5a601a0-c11c-43ea-802d-ee90b1f7ea4a.png",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064273/header.jpg?t=1634239399"
+    ],
+    "Homeworld 2": [
+      "https://images.launchbox-app.com/bbc0c544-7539-4e6d-92d9-071dc2fd88c2.jpg",
+      "https://images.launchbox-app.com/ed75663c-8244-4008-8f5a-654a362f7997.jpg"
+    ],
+    "Total War: Rome II": [
+      "https://m.media-amazon.com/images/M/MV5BZjg3NWFhZWMtNTg0ZC00ZDdmLWFhNGUtNWZmYWIxMDcxYmYzXkEyXkFqcGc%40._V1_.jpg",
+      "https://images.launchbox-app.com/c7e7682a-b776-4a2c-9216-412b178571f3.jpg"
+    ],
+    "Total War: Rome II – Emperor Edition": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214950/header.jpg?t=1768912466",
+      "https://images.launchbox-app.com/b5ec6eb1-4e1d-44bb-9677-d5ea7ecf8eaf.jpg"
+    ],
+    "Fallout 3": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097"
+    ],
+    "Fallout: New Vegas": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ]
+  },
+  "coverPages": {
+    "Bloodborne": "Bloodborne",
+    "Diablo: Hellfire": "Diablo: Hellfire",
+    "Minecraft": "Minecraft",
+    "Pirates of the Caribbean": "Pirates of the Caribbean (video game)",
+    "Starcraft": "StarCraft (video game)",
+    "Starcraft 2": "StarCraft II: Wings of Liberty",
+    "Star Trek Armada II": "Star Trek: Armada II",
+    "Star Trek Bridge Commander": "Star Trek: Bridge Commander",
+    "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": "The Lord of the Rings: The Battle for Middle-earth II",
+    "Cyberpunk 2077": "Cyberpunk 2077",
+    "Escape from Tarkov": "Escape from Tarkov",
+    "Falcon 4.0": "Falcon 4.0",
+    "Final Fantasy Tactics": "Final Fantasy Tactics",
+    "Kingdom Hearts": "Kingdom Hearts (video game)",
+    "Neverwinter Nights 2": "Neverwinter Nights 2",
+    "Pokémon Red / Blue / Yellow Version": "Pokémon Red and Blue",
+    "Pokémon Crystal Version": "Pokémon Crystal",
+    "Pokémon FireRed / LeafGreen Version": "Pokémon FireRed and LeafGreen",
+    "Pokémon Emerald Version": "Pokémon Emerald",
+    "Pokémon Black Version 2 / White Version 2": "Pokémon Black 2 and White 2",
+    "Pokémon Pinball (GBC)": "Pokémon Pinball",
+    "Pokémon Brilliant Diamond / Shining Pearl": "Pokémon Brilliant Diamond and Shining Pearl",
+    "0 A.D. ( Ancient Warfare )": "0 A.D. (video game)",
+    "Alien Swarm": "Alien Swarm",
+    "Altered Beast Remake": "Altered Beast",
+    "Banjo Kazooie": "Banjo-Kazooie",
+    "Battlefield 2": "Battlefield 2",
+    "Beyond All Reason": "Beyond All Reason",
+    "C-EVO": "C-evo",
+    "Clone Hero": "Clone Hero",
+    "Command & Conquer - Renegade": "Command & Conquer: Renegade",
+    "CorsixTH ( Theme Hospital )": "Theme Hospital",
+    "Diablo 2": "Diablo II",
+    "Doom / Zdoom": "Doom (1993 video game)",
+    "Doom II": "Doom II",
+    "Doom 3": "Doom 3",
+    "The Elder Scrolls: Daggerfall": "The Elder Scrolls II: Daggerfall",
+    "Empire Earth": "Empire Earth (video game)",
+    "Empires": "Empires Mod",
+    "F-ZERO": "F-Zero",
+    "Free Heroes 2 ( Heroes of Might and Magic II )": "Heroes of Might and Magic II",
+    "Freeciv ( Civilization )": "Freeciv",
+    "Freecol ( Colonization )": "FreeCol",
+    "Fate of the Galaxy ( Star Wars built in the FSO engine )": "Fate of the Galaxy",
+    "GoldenEye: Source": "GoldenEye: Source",
+    "MUGEN": "Mugen (game engine)",
+    "MECH WARRIOR: LIVING LEGENDS": "MechWarrior: Living Legends",
+    "Mega Man Maker": "Mega Man Maker",
+    "Mother 4": "Oddity (video game)",
+    "Nazi Zombies Portable ( Call of Duty: Zombies demake )": "Nazi Zombies Portable",
+    "OpenLara ( Tomb Raider )": "Tomb Raider (1996 video game)",
+    "OpenRA ( Command & Conquer, Dune 2000 )": "OpenRA",
+    "OpenRCT2 ( Rollercoaster Tycoon 2 )": "RollerCoaster Tycoon 2",
+    "OpenTOMB ( Tomb Raider 1-5 )": "Tomb Raider (1996 video game)",
+    "OpenTTD ( Transport Tycoon Deluxe )": "OpenTTD",
+    "OpenTyrian ( Tyrian )": "OpenTyrian",
+    "Richard Burns Rally": "Richard Burns Rally",
+    "Star Wars Dark Forces 2 (in Unreal Engine )": "Star Wars Jedi Knight: Dark Forces II",
+    "Stalker": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+    "Sonic": "Sonic the Hedgehog (1991 video game)",
+    "Super Mario 64": "Super Mario 64",
+    "Super Smash Bros Brawl": "Super Smash Bros. Brawl",
+    "World of Warcraft": "World of Warcraft",
+    "Wing Commander Saga": "Wing Commander Saga",
+    "WWII Online": "World War II Online",
+    "YARG": "YARG",
+    "Halo: Combat Evolved": "Halo: Combat Evolved",
+    "Age of Empires II: The Conquerors": "Age of Empires II: The Conquerors",
+    "Freespace Open Source": "FreeSpace 2",
+    "Stellaris Galaxy Edition": "Stellaris (video game)",
+    "Age of Empires III Definitive Edition": "Age of Empires III: Definitive Edition",
+    "Age of Empires III": "Age of Empires III",
+    "Arcanum: Of Steamworks and Magick Obscura": "Arcanum: Of Steamworks and Magick Obscura",
+    "ARMA 2": "ARMA 2",
+    "ARMA 3": "ARMA 3",
+    "ARK: Survival Ascended": "ARK: Survival Ascended",
+    "Arx Fatalis": "Arx Fatalis",
+    "BATTLETECH": "BATTLETECH",
+    "Blade & Sorcery": "Blade & Sorcery",
+    "Call To Arms": "Call To Arms",
+    "Call to Arms – Gates of Hell: Osfront": "Call to Arms – Gates of Hell: Osfront",
+    "Civilization III": "Civilization III",
+    "Civilization IV: Beyond the Sword": "Civilization IV: Beyond the Sword",
+    "Civilization V": "Civilization V",
+    "Civilization VI": "Civilization VI",
+    "Command & Conquer : Remastered Collection": "Command & Conquer : Remastered Collection",
+    "Command & Conquer – Generals: Zero Hour": "Command & Conquer – Generals: Zero Hour",
+    "Command & Conquer – Red Alert 3": "Command & Conquer – Red Alert 3",
+    "Command & Conquer – Tiberium Wars": "Command & Conquer – Tiberium Wars",
+    "Command & Conquer – Tiberium Wars: Kane’s Wraith": "Command & Conquer – Tiberium Wars: Kane’s Wraith",
+    "Company of Heroes": "Company of Heroes",
+    "Conan Exiles": "Conan Exiles",
+    "Crusader Kings II": "Crusader Kings II",
+    "Crusader Kings III": "Crusader Kings III",
+    "Duke Nukem 3D": "Duke Nukem 3D",
+    "Dark Souls 3": "Dark Souls 3",
+    "Dead Island": "Dead Island",
+    "Dead Island Definitive Edition": "Dead Island Definitive Edition",
+    "Deus Ex": "Deus Ex",
+    "DCS": "DCS",
+    "Dragon Age: Origins": "Dragon Age: Origins",
+    "Dungeon Siege": "Dungeon Siege",
+    "Dying Light": "Dying Light",
+    "Dying Light 2": "Dying Light 2",
+    "Easy Red 2": "Easy Red 2",
+    "Elden Ring": "Elden Ring",
+    "The Elder Scrolls: Morrowind": "The Elder Scrolls: Morrowind",
+    "The Elder Scrolls: Oblivion": "The Elder Scrolls: Oblivion",
+    "The Elder Scrolls: Oblivion – Remastered": "The Elder Scrolls: Oblivion – Remastered",
+    "The Elder Scrolls: Skyrim": "The Elder Scrolls: Skyrim",
+    "The Elder Scrolls: Skyrim VR": "The Elder Scrolls: Skyrim VR",
+    "Faster Than Light": "Faster Than Light",
+    "Fallout Tactics: Brotherhood of Steel": "Fallout Tactics: Brotherhood of Steel",
+    "Fallout 2": "Fallout 2",
+    "Fallout 3": "Fallout 3",
+    "Fallout: New Vegas": "Fallout: New Vegas",
+    "Fallout 4": "Fallout 4",
+    "Fallout 4 VR": "Fallout 4 VR",
+    "Far Cry 3": "Far Cry 3",
+    "Final Fantasy VII (7)": "Final Fantasy VII (7)",
+    "Final Fantasy VIII (8)": "Final Fantasy VIII (8)",
+    "Final Fantasy IX (9)": "Final Fantasy IX (9)",
+    "Gothic 2": "Gothic 2",
+    "Gothic 3": "Gothic 3",
+    "Grand Theft Auto: San Andreas": "Grand Theft Auto: San Andreas",
+    "Grand Theft Auto V": "Grand Theft Auto V",
+    "Grid": "Grid",
+    "Grim Dawn": "Grim Dawn",
+    "GTFO": "GTFO",
+    "Half Life": "Half Life",
+    "Half Life 2": "Half Life 2",
+    "Half Life 2: Episode Two": "Half Life 2: Episode Two",
+    "Black Mesa ( Fan remake of Half-Life )": "Black Mesa ( Fan remake of Half-Life )",
+    "Half-Life: Alyx": "Half-Life: Alyx",
+    "Halo: The Master Chief Collection": "Halo: The Master Chief Collection",
+    "Halo Wars Definitive Edition": "Halo Wars Definitive Edition",
+    "Hatred": "Hatred",
+    "Hearts of Iron IV": "Hearts of Iron IV",
+    "Hollow Knight": "Hollow Knight",
+    "Homeworld Remastered": "Homeworld Remastered",
+    "Insurgency": "Insurgency",
+    "Insurgency: Sandstorm": "Insurgency: Sandstorm",
+    "Kenshi": "Kenshi",
+    "Knights of Honor": "Knights of Honor",
+    "Mass Effect: Legendary Edition": "Mass Effect: Legendary Edition",
+    "Max Payne": "Max Payne",
+    "Mech Warrior 5: Mercenaries": "Mech Warrior 5: Mercenaries",
+    "Men of War: Assault Squad 2": "Men of War: Assault Squad 2",
+    "Mount & Blade: Warband": "Mount & Blade: Warband",
+    "Mount & Blade II: Bannerlord": "Mount & Blade II: Bannerlord",
+    "Neverwinter Nights": "Neverwinter Nights",
+    "Peak": "Peak",
+    "Portal 2": "Portal 2",
+    "Quake": "Quake",
+    "REPO": "REPO",
+    "Return to Castle Wolfenstein": "Return to Castle Wolfenstein",
+    "Rimworld": "Rimworld",
+    "Risen 3: Titan Lords": "Risen 3: Titan Lords",
+    "Stalker: Call of Pripyat": "Stalker: Call of Pripyat",
+    "Stalker: Shadow of Chernobyl": "Stalker: Shadow of Chernobyl",
+    "Sekiro": "Sekiro",
+    "Starbound": "Starbound",
+    "Stardew Valley": "Stardew Valley",
+    "Star Wars Battlefront": "Star Wars Battlefront",
+    "Star Wars Battlefront II ( 2005 )": "Star Wars Battlefront II ( 2005 )",
+    "Star Wars Battlefront II ( EA 2017 )": "Star Wars Battlefront II ( EA 2017 )",
+    "Star Wars Empire at War Gold Pack": "Star Wars Empire at War Gold Pack",
+    "Star Wars Galactic Battlegrounds Saga": "Star Wars Galactic Battlegrounds Saga",
+    "Star Wars Jedi Knight Jedi Academy": "Star Wars Jedi Knight Jedi Academy",
+    "Star Wars Jedi Knight Dark Forces II": "Star Wars Jedi Knight Dark Forces II",
+    "Star Wars Jedi Knight Mysteries of the Sith": "Star Wars Jedi Knight Mysteries of the Sith",
+    "Star Wars Knights of the Old Republic": "Star Wars Knights of the Old Republic",
+    "Star Wars Knights of the Old Republic 2": "Star Wars Knights of the Old Republic 2",
+    "Star Wars X-Wing Alliance": "Star Wars X-Wing Alliance",
+    "Starfield": "Starfield",
+    "Sins of a Solar Empire: Rebellion": "Sins of a Solar Empire: Rebellion",
+    "Sins of a Solar Empire II": "Sins of a Solar Empire II",
+    "Supreme Commander Forged Alliance": "Supreme Commander Forged Alliance",
+    "Squad": "Squad",
+    "Thief 2": "Thief 2",
+    "Terraria": "Terraria",
+    "Terminator: Dark Fate – Defiance": "Terminator: Dark Fate – Defiance",
+    "Total War: Rome": "Total War: Rome",
+    "Total War: Rome Remastered": "Total War: Rome Remastered",
+    "Medieval II: Total War: Kingdoms": "Medieval II: Total War: Kingdoms",
+    "Empire: Total War": "Empire: Total War",
+    "Total War: Attila": "Total War: Attila",
+    "Napolean: Total War": "Napolean: Total War",
+    "Total War: Shogun 2": "Total War: Shogun 2",
+    "Total War: Warhammer 3": "Total War: Warhammer 3",
+    "A Total War Saga: Throne of Britannia": "A Total War Saga: Throne of Britannia",
+    "A Total War Saga: TROY": "A Total War Saga: TROY",
+    "Titanfall 2": "Titanfall 2",
+    "Undertale": "Undertale",
+    "Unreal Tournament 2004": "Unreal Tournament 2004",
+    "Valheim": "Valheim",
+    "V Rising": "V Rising",
+    "Warhammer 40K: Dawn of War": "Warhammer 40K: Dawn of War",
+    "Warhammer 40K: Dawn of War II": "Warhammer 40K: Dawn of War II",
+    "Warhammer 40K: Dawn of War III": "Warhammer 40K: Dawn of War III",
+    "Warlords Battlecry III": "Warlords Battlecry III",
+    "Watch Dogs": "Watch Dogs",
+    "Watchdogs 2": "Watchdogs 2",
+    "The Witcher 3": "The Witcher 3",
+    "X3: Terran Conflict": "X3: Terran Conflict",
+    "X4: Foundations": "X4: Foundations",
+    "XCOM": "XCOM",
+    "XCOM 2": "XCOM 2",
+    "Battlefield 3": "Battlefield 3",
+    "Dark Souls 2": "Dark Souls 2",
+    "Command & Conquer – Tiberian Sun": "Command & Conquer – Tiberian Sun",
+    "Command & Conquer – Renegade": "Command & Conquer – Renegade",
+    "Command & Conquer – Red Alert 2": "Command & Conquer – Red Alert 2",
+    "NINTENDO SNES MINI": "Super NES Classic Edition",
+    "NINTENDO SWITCH": "Nintendo Switch",
+    "NINTENDO GAMECUBE": "GameCube",
+    "NINTENDO WII": "Wii",
+    "PC": "Personal computer",
+    "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": "PlayStation Classic",
+    "Star Trek Elite Force II": "Star Trek: Elite Force II"
+  },
+  "coverStrips": {
+    "Pokémon Red / Blue / Yellow Version": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Blue%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png",
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Yellow%20Version%20-%20Special%20Pikachu%20Edition%20%28USA%2C%20Europe%29%20%28CGB%2BSGB%20Enhanced%29.png"
+    ],
+    "Pokémon FireRed / LeafGreen Version": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20%28USA%29.png",
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20LeafGreen%20Version%20%28USA%29.png"
+    ],
+    "Pokémon Black Version 2 / White Version 2": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20Black%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png",
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20-%20White%20Version%202%20%28USA%2C%20Europe%29%20%28NDSi%20Enhanced%29.png"
+    ],
+    "Pokémon Brilliant Diamond / Shining Pearl": [
+      "https://diamondpearl.pokemon.com/en-us/assets/boxart_bd.png",
+      "https://diamondpearl.pokemon.com/en-us/assets/boxart_sp.png"
+    ],
+    "Fallout 3 / Fallout: New Vegas": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ]
+  },
+  "localFallbacks": {
+    "Pokémon Red / Blue / Yellow Version": "./site-content/assets/banners/pokemon-rby-group.png",
+    "Pokémon Crystal Version": "./site-content/assets/banners/pokemon-crystal-group.png",
+    "Pokémon FireRed / LeafGreen Version": "./site-content/assets/banners/pokemon-frlg-group.png",
+    "Pokémon Emerald Version": "./site-content/assets/banners/pokemon-emerald-group.png",
+    "Pokémon Black Version 2 / White Version 2": "./site-content/assets/banners/pokemon-b2w2-group.png",
+    "Pokémon Pinball (GBC)": "./site-content/assets/banners/pokemon-pinball-group.png",
+    "Pokémon Brilliant Diamond / Shining Pearl": "./site-content/assets/banners/pokemon-bdsp-group.png",
+    "Pokémon Standalone Fan Games & Multiplayer": "./site-content/assets/banners/pokemon-fangames-group.png",
+    "Pokémon Misc. / Base Unconfirmed": "./site-content/assets/banners/pokemon-misc-group.png",
+    "Pokémon Resources": "./site-content/assets/banners/pokemon-resources-group.png"
+  },
+  "pcKeyArt": {
+    "Age of Empires III: The Asian Dynasties": [
+      "https://images.gamegator.net/ar7rn"
+    ],
+    "Age of Empires III Definitive Edition": [
+      "./site-content/assets/banners/age-of-empires-iii-definitive-edition.png"
+    ],
+    "The Elder Scrolls: Oblivion – Remastered": [
+      "./site-content/assets/banners/oblivion-remastered.png"
+    ],
+    "Peak": [
+      "./site-content/assets/banners/peak.png"
+    ],
+    "Halo: Combat Evolved": [
+      "https://www.halopedia.org/images/8/8e/HCE_Cover_Art.jpg?52bf0="
+    ],
+    "Total War: Rome II": [
+      "https://media.moddb.com/images/games/1/19/18349/Rome_II_Total_War.jpg"
+    ],
+    "Pirates of the Caribbean": [
+      "https://m.media-amazon.com/images/M/MV5BYzU2NjQyN2MtOWNiOC00YzJmLTg2OWUtNmEyNGMyYWIxNmI3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    ],
+    "Minecraft": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "Starcraft 2": [
+      "https://bnetcmsus-a.akamaihd.net/cms/blog_header/2g/2G4VZH5TIWJF1602720144046.jpg"
+    ],
+    "Diablo: Hellfire": [
+      "https://images.gog-statics.com/2a351ec2315d2b082c120a1499434480758e56603d2cf21a93e544300c0f3829.jpg"
+    ],
+    "Star Trek Armada II": [
+      "https://images.gog-statics.com/8a18d4e3e5803b19f7498f1dadd3075e404d4fe179a6e50dc18506c579216e50.jpg"
+    ],
+    "Star Trek Bridge Commander": [
+      "https://images.gog-statics.com/1f6c1f8517e9ea19b659860f77151a9ec875b41cf3dd174dbca15b49a758ed7e.jpg"
+    ],
+    "Cyberpunk 2077": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg"
+    ],
+    "Neverwinter Nights 2": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738630/333f2514318e892d1c2a383afc24c8f4485b23d1/header.jpg"
+    ],
+    "Escape from Tarkov": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg"
+    ],
+    "Final Fantasy Tactics": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1004640/2d8e4389e157b62f07bdc7c9468bf04010d574c0/header.jpg"
+    ],
+    "Falcon 4.0": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/429530/c7633d149013580bb5b6ab31d73f087a203a8b62/header.jpg"
+    ],
+    "Halo: Combat Evolved Anniversary": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1064221/header.jpg?t=1634231276"
+    ],
+    "Halo 3: ODST": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064272/header.jpg?t=1634231263"
+    ],
+    "Halo 4": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1064273/header.jpg?t=1634239399"
+    ],
+    "Total War: Rome II – Emperor Edition": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214950/header.jpg?t=1768912466"
+    ],
+    "Fallout 3": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097"
+    ],
+    "Fallout: New Vegas": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ],
+    "Age of Empires II: The Conquerors": [
+      "https://f.rpp-noticias.io/2025/03/24/1721463sin-titulo-1jpg.jpg"
+    ],
+    "Starcraft": [
+      "https://media.vandal.net/m/11159/starcraft-201610621426_1.jpg"
+    ],
+    "Homeworld 2": [
+      "https://hw.hiigara.net/i/concept/hw2/homeworld210.jpg"
+    ],
+    "Bloodborne": [
+      "https://media.fromsoftware.jp/fromsoftware/jp/static/img/top/sp/banner/bb.jpg"
+    ],
+    "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
+      "https://typelish.com/c/WbzKdVr"
+    ],
+    "Starcraft & Brood Wars": [
+      "https://media.vandal.net/m/11159/starcraft-201610621426_1.jpg"
+    ],
+    "QuestCraft ( Minecraft running natively )": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "ViveCraft ( Minecraft )": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ]
+  }
+,
+  "libraryIcons": {
+  "Nucleus CoOp": [
+    "./site-content/assets/library/nucleus-coop.svg"
+  ],
+  "ReadyM": [
+    "./site-content/assets/library/readym.svg"
+  ],
+  "MULTIPLAYER MOD MEGALIST": [
+    "./site-content/assets/library/multiplayer-megalist.svg"
+  ],
+  "SOURCES": [
+    "./site-content/assets/library/console-sources.svg"
+  ]
+},
+  "hardwareArtwork": {
+  "NINTENDO SNES MINI": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
+    "./site-content/assets/library/snes-mini.svg"
+  ],
+  "NINTENDO SWITCH": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg/960px-Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/88/Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+    "./site-content/assets/library/switch.svg"
+  ],
+  "NINTENDO GAMECUBE": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/960px-GameCube-Set.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d1/GameCube-Set.jpg",
+    "./site-content/assets/library/gamecube.svg"
+  ],
+  "NINTENDO WII": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wii-console.jpg/960px-Wii-console.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/14/Wii-console.jpg",
+    "./site-content/assets/library/wii.svg"
+  ],
+  "PC": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg/960px-RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+    "./site-content/assets/library/pc.svg"
+  ],
+  "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png/960px-PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+    "./site-content/assets/library/ps-classic.svg"
+  ]
+},
+  "hardwareCredits": {
+  "NINTENDO SNES MINI": {
+    "url": "https://commons.wikimedia.org/wiki/File:Super_NES_Classic_Edition_console_FL.jpg",
+    "author": "FreeMediaKid!",
+    "license": "CC BY 4.0"
+  },
+  "NINTENDO SWITCH": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain"
+  },
+  "NINTENDO GAMECUBE": {
+    "url": "https://commons.wikimedia.org/wiki/File:GameCube-Set.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain"
+  },
+  "NINTENDO WII": {
+    "url": "https://commons.wikimedia.org/wiki/File:Wii-console.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain"
+  },
+  "PC": {
+    "url": "https://commons.wikimedia.org/wiki/File:RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
+    "author": "SankalpSasnur",
+    "license": "CC0 1.0"
+  },
+  "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": {
+    "url": "https://commons.wikimedia.org/wiki/File:PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+    "author": "MarcelBuehner; transparent edit by Ubcule",
+    "license": "CC BY-SA 4.0"
+  }
+},
+  "portraitArtwork": {
+  "Bloodborne": [
+    "https://www.creativeuncut.com/gallery-29/art/bb-box-art.jpg",
+    "https://i1.sndcdn.com/artworks-000108712229-piojvl-t500x500.jpg"
+  ]
+}
+};
