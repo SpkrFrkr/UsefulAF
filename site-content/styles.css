@@ -23,7 +23,6 @@ body.comfortable{--cell-y:13px}body.dragging-cols{cursor:col-resize;user-select:
 .section-heading .section-title-text{color:var(--yellow)!important}
 @media(max-width:600px){.top-meta{font-size:8px}.brand-title-row{gap:7px}.brand .version-line{font-size:8px!important;padding:2px 4px}}
 
-
 /* UsefulAF 2.0.3 — refined cyberpunk table frame */
 .table-shell{position:relative;isolation:isolate;border:1px solid #2a5872;box-shadow:0 0 0 1px #07101b,0 0 22px #18cfff18,0 12px 34px #0008,inset 0 0 28px #0b263a55}
 .table-shell:before{content:"";position:absolute;inset:5px;z-index:2;pointer-events:none;border:1px solid #37e8ff12;box-shadow:inset 0 0 24px #37e8ff08}
@@ -40,7 +39,6 @@ tbody tr:hover:not(.section-row) td:first-child{box-shadow:inset 2px 0 #37e8ff55
 .section-row .section-title-text{text-shadow:0 0 12px #ffe66d55}
 @media(max-width:600px){.table-shell:before{inset:3px}.table-topline{background:linear-gradient(90deg,#10283b,#171a2d)}}
 
-
 /* UsefulAF 2.0.4 refinements */
 /* Directory names and counts stay neutral white in every state. */
 #sheetNav .nav-item span:first-child,
@@ -55,7 +53,6 @@ tbody tr:hover:not(.section-row) td:first-child{box-shadow:inset 2px 0 #37e8ff55
 .logo-upload-empty{width:18px;height:22px;flex:0 0 18px;justify-content:center;align-items:center;color:var(--cyan);font:14px Consolas,monospace;opacity:.65}
 .logo-upload-empty:hover{color:var(--pink);opacity:1}
 .logo-upload-empty .resource-logo{display:none}
-
 
 /* UsefulAF 2.0.5 — minimal cyberpunk palette */
 :root{--bg:#070b12;--panel:#0b121d;--panel2:#0e1926;--line:#23394e;--cyan:#35dff5;--pink:#ff55c8;--yellow:#ffd84d;--text:#d5e2ee;--muted:#9aafc2;--glow:0 0 12px #27dfff0d}
@@ -90,7 +87,6 @@ tr:nth-child(even):not(.section-row){background:#0c1622}tbody tr:hover:not(.sect
 .settings{box-shadow:none}.empty{color:var(--muted)}
 @media(max-width:600px){.brand .version-line{font-size:9px!important}.top-meta{display:flex}}
 
-
 /* UsefulAF 2.0.6 — faithful AI preview layout, preserving 2.0.4/2.0.5 features */
 
 :root{--bg:#050a12;--panel:#09121d;--panel2:#0b1724;--line:#243b50;--cyan:#12d9f2;--pink:#ed2cae;--green:#62f59d;--yellow:#ffdf36;--blue:#28aaff;--text:#c4d6e6;--muted:#8fa8bb;--cell-y:9px;--glow:none}
@@ -114,7 +110,6 @@ table{min-width:760px;border-spacing:0 0}th{background:transparent;color:var(--y
 .settings{border:1px solid #244459;background:#08131e;border-radius:10px}.control-btn{border-radius:6px}
 @media(max-width:950px){.topbar{height:auto;min-height:82px;grid-template-columns:1fr auto;gap:12px;padding:14px}.brand{grid-column:1}.searchbox{grid-column:1/-1;grid-row:2}.top-meta{grid-column:2;grid-row:1}.settings-icon{grid-column:2;grid-row:2;width:46px;height:46px}.shell{grid-template-columns:1fr;padding:0 14px}.sidebar{min-height:0;border-top:1px solid #16354a;border-radius:0 0 12px 12px}.sidebar #sheetNav{max-height:190px}.workspace{padding-top:20px}}
 @media(max-width:600px){.topbar{grid-template-columns:1fr auto}.brand-name{font-size:30px}.version-line{font-size:15px!important}.top-meta{font-size:12px}.searchbox{grid-column:1/-1}.settings-icon{grid-column:2;grid-row:2}.shell{padding:0 10px}.sidebar{padding:16px 12px}.side-title{font-size:22px}.nav-item,.nav-count{font-size:14px}.workspace{padding-top:16px}.section-row td,.section-heading .section-title-text{font-size:20px}th,td{font-size:14px;padding:10px 9px}.table-scroll{max-height:none;padding:4px}}
-
 
 /* 2.0.6 functionality-preserving refinements */
 .logo-control{cursor:pointer;flex:0 0 auto}
@@ -168,7 +163,6 @@ tbody tr:hover:not(.section-row) td:first-child{box-shadow:inset 6px 0 var(--pin
 tbody tr:hover:not(.section-row) td{border-bottom-color:#71345f!important}
 .brand-tagline,.discord-link,.discord-link .discord-mark,.discord-link .discord-arrow{color:var(--yellow)!important}
 
-
 /* 2.1.0: opaque sticky table headers and permanently compact rows */
 .table-scroll{position:relative;isolation:isolate}
 #resourceTable thead{position:relative;z-index:20}
@@ -192,11 +186,11 @@ body{background-color:#09090f;background-image:linear-gradient(#b66bff08 1px,tra
 /* Blacklight 2.2.1: additive artwork and animated circuit framing */
 body{background:#09090f url('blacklight-background.svg') center top/cover fixed no-repeat!important}
 .brand-name{color:#e5f0f8!important;text-shadow:0 0 12px #00d9ff55!important;font-family:Arial Black,Arial,sans-serif!important}.brand-af{color:#00d9ff!important;text-shadow:0 0 12px #00d9ff88,2px 2px #ff2daa77}.brand-tagline{color:var(--yellow)!important}
-.shell{padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px);gap:24px}.sidebar,.table-shell{position:relative;border:1px solid #8655a4!important;box-shadow:0 0 16px #b66bff35,inset 0 0 12px #b66bff12!important;background:#100e19!important}.sidebar:before,.table-shell:before,.topbar:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:25;border:0!important;border-radius:inherit;background:linear-gradient(90deg,#00d9ff,#b66bff,#ff2daa,#39ff88,#f5f500,#00d9ff) 0 0/300% 2px no-repeat,linear-gradient(90deg,#ff2daa,#00d9ff,#39ff88,#ff2daa) 100% 100%/300% 2px no-repeat;animation:rgb-circuit 9s linear infinite;box-shadow:none!important}.table-shell:after,.sidebar:after{content:"";position:absolute;inset:5px;width:auto;height:auto;pointer-events:none;z-index:24;background:linear-gradient(#00d9ff,#00d9ff) left top/18px 2px no-repeat,linear-gradient(#00d9ff,#00d9ff) left top/2px 18px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/18px 2px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/2px 18px no-repeat;animation:rgb-hue 12s linear infinite}.topbar{position:sticky;top:0}.topbar:after{inset:auto 0 0;height:2px}.workspace{min-width:0}.category-glyph svg{width:16px;height:16px;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.archive-footer{background:#100e19e8;padding:14px}.hero-line,.breadcrumbs{ text-shadow:0 1px 4px #000,0 1px 8px #000}.search-row .searchbox{box-shadow:0 0 12px #00d9ff22}.nav-item:hover,.nav-item.active{border-left-color:var(--pink)!important} @keyframes rgb-circuit{to{background-position:300% 0,-200% 100%}}@keyframes rgb-hue{to{filter:hue-rotate(360deg)}}@media(prefers-reduced-motion:reduce){.sidebar:before,.sidebar:after,.table-shell:before,.table-shell:after,.topbar:after{animation:none!important}}@media(max-width:600px){.shell{padding:12px;gap:12px}.topbar{position:relative}}
+.shell{padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px);gap:24px}.sidebar,.table-shell{position:relative;border:1px solid #8655a4!important;box-shadow:0 0 16px #b66bff35,inset 0 0 12px #b66bff12!important;background:#100e19!important}.sidebar:before,.table-shell:before,.topbar:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:25;border:0!important;border-radius:inherit;background:linear-gradient(90deg,#00d9ff,#b66bff,#ff2daa,#39ff88,#f5f500,#00d9ff) 0 0/300% 2px no-repeat,linear-gradient(90deg,#ff2daa,#00d9ff,#39ff88,#ff2daa) 100% 100%/300% 2px no-repeat;animation:rgb-circuit 14s linear infinite;box-shadow:none!important}.table-shell:after,.sidebar:after{content:"";position:absolute;inset:5px;width:auto;height:auto;pointer-events:none;z-index:24;background:linear-gradient(#00d9ff,#00d9ff) left top/18px 2px no-repeat,linear-gradient(#00d9ff,#00d9ff) left top/2px 18px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/18px 2px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/2px 18px no-repeat;animation:rgb-hue 18s linear infinite}.topbar{position:sticky;top:0}.topbar:after{inset:auto 0 0;height:2px}.workspace{min-width:0}.category-glyph svg{width:16px;height:16px;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.archive-footer{background:#100e19e8;padding:14px}.hero-line,.breadcrumbs{ text-shadow:0 1px 4px #000,0 1px 8px #000}.search-row .searchbox{box-shadow:0 0 12px #00d9ff22}.nav-item:hover,.nav-item.active{border-left-color:var(--pink)!important} @keyframes rgb-circuit{to{background-position:300% 0,-200% 100%}}@keyframes rgb-hue{to{filter:hue-rotate(360deg)}}@media(prefers-reduced-motion:reduce){.sidebar:before,.sidebar:after,.table-shell:before,.table-shell:after,.topbar:after{animation:none!important}}@media(max-width:600px){.shell{padding:12px;gap:12px}.topbar{position:relative}}
 
 /* Matrix RGB edition */
 body{background:#030807!important;isolation:isolate} .matrix-rain{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#030807;display:flex;justify-content:space-around;gap:4px;opacity:.85}.matrix-stream{flex:1;min-width:0;white-space:pre;text-align:center;font:15px/20px 'Noto Sans',sans-serif;color:#21d66e;text-shadow:0 0 7px #00ff88;animation:matrix-fall var(--speed) linear infinite;animation-delay:var(--delay);opacity:var(--alpha);height:max-content}.matrix-stream::first-line{color:#d4ffdc} @keyframes matrix-fall{from{transform:translateY(-55%)}to{transform:translateY(0)}}
-.sidebar,.table-shell,.topbar{border:2px solid #00eaff!important;box-shadow:0 0 9px #00eaff88,0 0 20px #b66bff55!important;animation:rgb-full 8s linear infinite!important}.sidebar:before,.table-shell:before,.topbar:after{inset:0!important;height:auto!important;background:none!important;border:2px solid transparent!important;border-radius:inherit; background:linear-gradient(120deg,#00eaff,#a95aff,#ff27a8,#ffdc38,#39ff88,#00eaff) border-box!important;mask:linear-gradient(#fff 0 0) padding-box,linear-gradient(#fff 0 0);mask-composite:exclude;animation:rgb-hue 8s linear infinite!important}.sidebar:after,.table-shell:after{display:none!important}@keyframes rgb-full{0%,100%{border-color:#00eaff;box-shadow:0 0 10px #00eaff99,0 0 20px #00eaff44}33%{border-color:#ff27a8;box-shadow:0 0 10px #ff27a899,0 0 20px #ff27a844}66%{border-color:#39ff88;box-shadow:0 0 10px #39ff8899,0 0 20px #39ff8844}}.category-glyph{display:none!important}.shell{gap:30px;padding-left:clamp(18px,4vw,65px);padding-right:clamp(18px,4vw,65px)}@media(prefers-reduced-motion:reduce){.matrix-stream,.sidebar,.table-shell,.topbar,.sidebar:before,.table-shell:before,.topbar:after{animation:none!important}} 
+.sidebar,.table-shell,.topbar{border:2px solid #00eaff!important;box-shadow:0 0 9px #00eaff88,0 0 20px #b66bff55!important;animation:rgb-full 12s linear infinite!important}.sidebar:before,.table-shell:before,.topbar:after{inset:0!important;height:auto!important;background:none!important;border:2px solid transparent!important;border-radius:inherit; background:linear-gradient(120deg,#00eaff,#a95aff,#ff27a8,#ffdc38,#39ff88,#00eaff) border-box!important;mask:linear-gradient(#fff 0 0) padding-box,linear-gradient(#fff 0 0);mask-composite:exclude;animation:rgb-hue 12s linear infinite!important}.sidebar:after,.table-shell:after{display:none!important}@keyframes rgb-full{0%,100%{border-color:#00eaff;box-shadow:0 0 10px #00eaff99,0 0 20px #00eaff44}33%{border-color:#ff27a8;box-shadow:0 0 10px #ff27a899,0 0 20px #ff27a844}66%{border-color:#39ff88;box-shadow:0 0 10px #39ff8899,0 0 20px #39ff8844}}.category-glyph{display:none!important}.shell{gap:30px;padding-left:clamp(18px,4vw,65px);padding-right:clamp(18px,4vw,65px)}@media(prefers-reduced-motion:reduce){.matrix-stream,.sidebar,.table-shell,.topbar,.sidebar:before,.table-shell:before,.topbar:after{animation:none!important}} 
 
 /* Sparse cinematic RGB rain */
 canvas.matrix-rain{display:block;width:100%;height:100%;opacity:1;background:#020306;}
@@ -393,26 +387,21 @@ input[type="range"]{accent-color:var(--yellow)}
 @media(max-width:900px){.topbar .konami-header{flex-direction:row;justify-content:flex-end;justify-self:end}.konami-shortcut{min-height:32px}}
 
 /* v2.6.38 — classic Konami warm-color sequential glow. */
-.konami-shortcut{gap:.34em;color:#ff9c38!important;text-shadow:none}
-.konami-shortcut span{display:inline-block;color:#ff9c38;animation:konami-code-wave 3.6s ease-in-out infinite;animation-delay:calc(var(--step) * .18s);}
-.konami-shortcut span:nth-child(3n+1){--rest:#ff6657}
-.konami-shortcut span:nth-child(3n+2){--rest:#ff9c38}
-.konami-shortcut span:nth-child(3n){--rest:#ffd261}
-.konami-shortcut span{color:var(--rest,#ff9c38)}
-@keyframes konami-code-wave{
-  0%, 33%, 100%{color:var(--rest,#ff9c38);text-shadow:none;transform:translateY(0)}
-  9%{color:#ffdf80;text-shadow:0 0 5px #ffb43d,0 0 9px #f75b32aa;transform:translateY(-1px)}
-  19%{color:#ff7841;text-shadow:0 0 4px #ff673b88;transform:translateY(0)}
-}
-.konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:none;outline:1px solid #ff9c3877;outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none;transform:none;text-shadow:none}}
+.konami-shortcut{gap:.34em;color:hsl(var(--ua-frame-hue) 96% 63%)!important;text-shadow:0 0 6px hsl(var(--ua-frame-hue) 95% 55% / .24)}
+.konami-shortcut span{display:inline-block;animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}
+.konami-shortcut span:nth-child(3n+1){color:hsl(var(--ua-frame-hue) 96% 63%)}
+.konami-shortcut span:nth-child(3n+2){color:hsl(calc(var(--ua-frame-hue) + 75) 95% 67%)}
+.konami-shortcut span:nth-child(3n){color:hsl(calc(var(--ua-frame-hue) + 135) 96% 61%)}
+
+.konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:0 0 8px hsl(var(--ua-frame-hue) 95% 60% / .34);outline:1px solid hsl(var(--ua-frame-hue) 96% 63% / .5);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}}
 
 /* v2.6.41 — caption above the animated shortcut; no separate background. */
 .topbar .konami-header{flex-direction:column;align-items:center!important;justify-content:center;justify-self:end;gap:2px;background:transparent!important;box-shadow:none!important;border:0!important}
-.konami-caption{display:block;color:#b66bff;font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
+.konami-caption{display:block;color:hsl(calc(var(--ua-frame-hue) + 40) 92% 68%);text-shadow:0 0 8px hsl(var(--ua-frame-hue) 95% 55% / .24);font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
 .topbar .konami-shortcut,.topbar .konami-shortcut:hover,.topbar .konami-shortcut:active,.topbar .konami-shortcut:focus-visible{background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;padding:0;margin:0;border-radius:0;min-height:22px}
 .topbar .konami-shortcut:hover{outline:none}
-.topbar .konami-shortcut:focus-visible{outline:1px solid #ff9c38;outline-offset:3px}
+.topbar .konami-shortcut:focus-visible{outline:1px solid hsl(var(--ua-frame-hue) 96% 63%);outline-offset:3px}
 @media(max-width:900px){.topbar .konami-header{flex-direction:column;align-items:center!important;justify-self:end;gap:2px}.topbar .konami-shortcut{min-height:28px}}
 
 /* v2.6.42: full hover details and library group labels. */
@@ -423,12 +412,12 @@ input[type="range"]{accent-color:var(--yellow)}
 /* v2.6.44: animated RGB selection highlights; retain readable text and static page background. */
 @property --ua-highlight-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-highlight-rgb{from{--ua-highlight-hue:190}to{--ua-highlight-hue:550}}
-.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:190;animation:ua-highlight-rgb 5s linear infinite;background:linear-gradient(90deg,hsl(var(--ua-highlight-hue) 75% 24% / .48),hsl(calc(var(--ua-highlight-hue) + 75) 65% 20% / .23) 65%,#000)!important}
-.nav-item:hover,.nav-item.active{border-left:8px solid hsl(var(--ua-highlight-hue) 96% 63%)!important;box-shadow:none!important}
-#resourceTable tbody tr:not(.section-row):hover td:first-child{box-shadow:inset 6px 0 hsl(var(--ua-highlight-hue) 96% 63%)!important}
-#resourceTable tbody tr:not(.section-row):hover td{border-bottom-color:hsl(var(--ua-highlight-hue) 45% 32%)!important}
-.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border-color:hsl(var(--ua-highlight-hue) 96% 63%)!important;box-shadow:0 0 12px hsl(var(--ua-highlight-hue) 95% 60% / .28)!important}
-.nav-item.active .category-glyph{color:hsl(var(--ua-highlight-hue) 96% 63%)}
+.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:var(--ua-frame-hue);animation:none!important;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) 75% 24% / .48),hsl(calc(var(--ua-frame-hue) + 75) 65% 20% / .23) 65%,#000)!important}
+.nav-item:hover,.nav-item.active{border-left:8px solid hsl(var(--ua-frame-hue) 96% 63%)!important;box-shadow:none!important}
+#resourceTable tbody tr:not(.section-row):hover td:first-child{box-shadow:inset 6px 0 hsl(var(--ua-frame-hue) 96% 63%)!important}
+#resourceTable tbody tr:not(.section-row):hover td{border-bottom-color:hsl(var(--ua-frame-hue) 45% 32%)!important}
+.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border-color:hsl(var(--ua-frame-hue) 96% 63%)!important;box-shadow:0 0 12px hsl(var(--ua-frame-hue) 95% 60% / .28)!important}
+.nav-item.active .category-glyph{color:hsl(var(--ua-frame-hue) 96% 63%)}
 .lib-cover-slot.lib-normalized-portrait .lib-cover{object-fit:cover;object-position:center}
 .lib-cover-slot.lib-hardware-cover .lib-cover{object-fit:contain;padding:6px;background:#11101b}
 .lib-art-credit{font-size:10px;color:#a49ab9;margin:6px 0}.lib-art-credit:empty{display:none}.lib-art-credit a{color:var(--cyan)}
@@ -437,7 +426,6 @@ input[type="range"]{accent-color:var(--yellow)}
 /* v2.6.46: fill the standard 2:3 Modlists frame without distorting art.
    Grouped editions and hardware photographs retain their existing composition. */
 .lib-portrait-fit .lib-cover-slot .lib-cover{object-fit:cover;object-position:center;background:transparent}
-
 
 /* v2.6.47 — integrated header search and adjoining content panels. */
 .topbar .search-row{grid-column:2;grid-row:1;min-width:0;width:100%;margin:0!important;align-self:center;justify-self:center}
@@ -483,9 +471,9 @@ body::before,body::after{display:none!important}
 .topbar .search-row .searchbox input{font-size:14px}
 /* Keep the heading yellow; animate only the line underneath. */
 .side-title{border-bottom:0!important;position:relative}
-.side-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#00eaff,#a95aff,#ff27a8,#ffdc38,#39ff88,#00eaff);background-size:200% 100%;animation:ua-directory-rgb 5s linear infinite;pointer-events:none}
+.side-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) 96% 61%),hsl(calc(var(--ua-frame-hue) + 75) 95% 67%),hsl(calc(var(--ua-frame-hue) + 135) 96% 61%),hsl(calc(var(--ua-frame-hue) + 225) 95% 60%),hsl(calc(var(--ua-frame-hue) + 290) 95% 60%),hsl(var(--ua-frame-hue) 96% 61%));pointer-events:none}
 @keyframes ua-directory-rgb{to{background-position:200% 0}}
-.social-link,.social-link:hover,.social-link:focus-visible{background:#000!important;border:1px solid hsl(var(--ua-highlight-hue) 96% 63%)!important;animation:ua-highlight-rgb 5s linear infinite;box-shadow:0 0 7px hsl(var(--ua-highlight-hue) 90% 60% / .22)}
+.social-link,.social-link:hover,.social-link:focus-visible{background:#000!important;border:1px solid hsl(var(--ua-frame-hue) 96% 63%)!important;animation:none!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) 90% 60% / .22)}
 .social-link:hover,.social-link:focus-visible{box-shadow:0 0 12px hsl(var(--ua-highlight-hue) 90% 60% / .55)}
 @media(max-width:950px){.topbar .search-row{width:min(100%,300px);max-width:300px}.topbar .search-row .searchbox{height:40px}}
 @media(max-width:600px){.topbar .search-row .searchbox input{font-size:16px!important}}
@@ -495,7 +483,7 @@ body::before,body::after{display:none!important}
    One shared hue keeps idle frames synchronized without animating text or backgrounds. */
 @property --ua-frame-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-frame-rgb{from{--ua-frame-hue:190}to{--ua-frame-hue:550}}
-:root{--ua-frame-hue:190;animation:ua-frame-rgb 8s linear infinite;--line:hsl(var(--ua-frame-hue) 72% 42%);--ua-frame:hsl(var(--ua-frame-hue) 96% 61%);--ua-frame-soft:hsl(var(--ua-frame-hue) 76% 43%);--ua-frame-divider:hsl(var(--ua-frame-hue) 55% 27%)}
+:root{--ua-frame-hue:190;animation:ua-frame-rgb 12s linear infinite;--line:hsl(var(--ua-frame-hue) 72% 42%);--ua-frame:hsl(var(--ua-frame-hue) 96% 61%);--ua-frame-soft:hsl(var(--ua-frame-hue) 76% 43%);--ua-frame-divider:hsl(var(--ua-frame-hue) 55% 27%)}
 /* Major frames, including the adjoining directory/content panels. */
 .topbar,.sidebar,.table-shell{animation:none!important;border-color:var(--ua-frame)!important;box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important}
 .topbar .search-row .searchbox,.lib-grid,.lib-detail,.mobile-directory-toggle{border-color:var(--ua-frame)!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) 90% 58% / .18)}
@@ -509,3 +497,22 @@ body::before,body::after{display:none!important}
 .continuation-cell::before{border-left-color:var(--ua-frame-soft)}
 /* Keep the existing gradient outlines, underline, social borders, and Konami animation. */
 @media(prefers-reduced-motion:reduce){:root{animation:none!important;--ua-frame-hue:190}}
+
+/* v2.6.50 — one synchronized outer frame style; clean, unoutlined artwork cards. */
+:root{--ua-outer-gradient:linear-gradient(120deg,hsl(var(--ua-frame-hue) 96% 61%),hsl(calc(var(--ua-frame-hue) + 75) 95% 67%),hsl(calc(var(--ua-frame-hue) + 135) 96% 61%),hsl(calc(var(--ua-frame-hue) + 225) 95% 60%),hsl(calc(var(--ua-frame-hue) + 290) 95% 60%),hsl(var(--ua-frame-hue) 96% 61%))}
+.topbar,.sidebar,.table-shell,.lib-grid,.lib-detail{
+ border:2px solid transparent!important;
+ background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+}
+/* Remove old overlay frames so the grid and preview match exactly. */
+.sidebar::before,.table-shell::before,.topbar::after{display:none!important;animation:none!important}
+/* Transparent border preserves card dimensions; retain RGB fill highlights on interaction. */
+.lib-card,.lib-card:not(:hover):not(:focus-visible):not([aria-pressed=true]),.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border:1px solid transparent!important;box-shadow:none!important}
+.lib-card:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+
+/* v2.6.53: synchronized footer motto, no redundant branding or top link. */
+.archive-footer{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.archive-footer .footer-credit{grid-column:1;justify-self:start}
+.archive-footer .footer-motto{grid-column:2;justify-self:center;color:hsl(var(--ua-frame-hue) 96% 63%);text-shadow:0 0 6px hsl(var(--ua-frame-hue) 90% 60% / .28)}
+@media(max-width:600px){.archive-footer{grid-template-columns:minmax(0,1fr) auto}.archive-footer .footer-motto{justify-self:end}}
