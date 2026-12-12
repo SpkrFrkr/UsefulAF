@@ -4,10 +4,27 @@ const $=id=>document.getElementById(id);
 let db, activeSheet=0, searchTimer=null;
 let prefs=loadPrefs();
 const expandedGames=new Set();
-const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES']);
+const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS']);
 const isAccordionSheet=s=>ACCORDION_SHEETS.has(s.name.toUpperCase());
 const isGameHeading=(row)=>isSection(row)&&!GAME_BANNERS.inlineHeadings.includes(clean(row[0]));
-function gameGroups(sheet){const groups=new Map();let group=null;sheet.rows.forEach((row,ri)=>{if(isGameHeading(row)){group={title:clean(row[0]),start:ri,count:0,rows:[]};groups.set(ri,group)}else if(group){group.rows.push(ri);if(!isSection(row))group.count++}});return groups;}
+function gameGroups(sheet){
+ const mode=sheet.name==='CONSOLE MODDING'?'headings':['1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','VR MODS'].includes(sheet.name)?'named':'original';
+ if(mode==='named'){
+  const groups=new Map();let group=null,section='';
+  for(const [ri,row] of sheet.rows.entries()){
+   const title=clean(row[0]);
+   if(isSection(row)){
+    section=title;group=null;
+    // Section-only labels are not games; a standalone directory with links below is.
+    if(title.toUpperCase()==='MULTIPLAYER MOD MEGALIST'){group={title,start:ri,count:0,rows:[],section:'RESOURCES'};groups.set(ri,group)}
+    continue;
+   }
+   if(title||!group){group={title:title||section||'Additional resources',start:ri,count:0,rows:[],section};groups.set(ri,group)}
+   group.rows.push(ri);group.count++;
+  }
+  return groups;
+ }
+ const groups=new Map();let group=null;sheet.rows.forEach((row,ri)=>{if(isGameHeading(row)){group={title:clean(row[0]),start:ri,count:0,rows:[]};groups.set(ri,group)}else if(group){group.rows.push(ri);if(!isSection(row))group.count++}});return groups;}
 const bannerSuccess=new Map();
 function bannerUrls(title){
  const custom=GAME_BANNERS.customUrls[title]||[];
@@ -81,7 +98,7 @@ function makeContinuationCell(){const td=document.createElement('td');td.classNa
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
 function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;const gameContext=new Map();if(global){db.sheets.forEach((s,si)=>{if(isAccordionSheet(s))for(const g of gameGroups(s).values())for(const ri of g.rows)gameContext.set(si+':'+ri,g.title)})}let records=global?allRows().filter(x=>(x.sheet.name+' '+(gameContext.get(x.si+':'+x.ri)||'')+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
- document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('versionLabel').textContent='2.6.40';
+ document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('versionLabel').textContent='2.6.42';
  const maxCols=Math.max(2,...records.map(x=>x.row.length));const headers=global?['Category','Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>`Field ${i+3}`)]:['Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
  const cg=$('tableCols'),head=$('tableHead'),body=$('tableBody');cg.replaceChildren();head.replaceChildren();document.querySelectorAll('#resourceTable > tbody.game-content, #resourceTable > tbody.game-header-body').forEach(el=>el.remove());body.replaceChildren();const libraryOnly=!global&&isAccordionSheet(db.sheets[activeSheet])&&typeof syncGameLibrary==='function';const accordion=!global&&!libraryOnly&&isAccordionSheet(db.sheets[activeSheet]);const groups=accordion?gameGroups(db.sheets[activeSheet]):new Map();let target=body;$('resourceTable').classList.toggle('game-accordion-table',accordion);$('gameControls').hidden=!accordion;

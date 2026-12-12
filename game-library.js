@@ -1,5 +1,5 @@
 // Both game collection pages use the permanent game-box library.
-const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES']);
+const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS']);
 const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
 let libraryEpoch=0, previewEpoch=0, previewTimer, videoTimer, chosenGame=null;
 const libraryGalleryCache=new Map();
@@ -22,7 +22,7 @@ async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
 function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slot');const image=libEl('img','lib-cover');image.alt='';image.dataset.ready='pending';slot.append(libEl('span','lib-cover-placeholder','ARTWORK UNAVAILABLE'),image);return {slot,image,title,explicit}}
 const libView=libEl('section','game-library');libView.hidden=true;libView.setAttribute('aria-label','Game box library');
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
-const libTitle=libEl('h2','lib-title','Choose a game');const libInfo=libEl('p','lib-info','Hover or focus a game box to preview. Select a game to open its resources.');
+const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
 const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('p','lib-media-label');const libResources=libEl('div','lib-resources');
 libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);libView.append(libGrid,libDetail);
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
@@ -32,14 +32,37 @@ function libProject(slug){if(!libraryGalleryCache.has(slug))libraryGalleryCache.
 function libSource(label,url){libMediaLabel.replaceChildren(document.createTextNode(label+' · '));const a=libEl('a','','Original source ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';libMediaLabel.append(a)}
 function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;const frame=libEl('iframe','lib-video');frame.title=name+' video preview';frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay='+(auto?'1':'0')+'&mute=1&playsinline=1&rel=0';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';libMedia.replaceChildren(frame);libSource('Linked video: '+name,url)}
 async function libPreview(group,sheet,auto){libStop();const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
- libTitle.textContent=group.title;libInfo.textContent=group.count+' resources · Select a game to browse its '+(sheet.name===romLibrary?'ROM hacks and fan projects':'modlists');
+ libTitle.textContent=group.title;libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
- const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,sheet.name===romLibrary,GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
+ const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
  // Actual media from existing project URLs, not scraped from arbitrary third-party HTML.
  const direct=entries.find(e=>libVideo(e.url));if(direct){const id=libVideo(direct.url);const play=libEl('button','lib-play','▶ Play linked video');play.type='button';play.onclick=()=>libVideoPreview(id,direct.url,direct.name,token,true);libMedia.append(play);libSource('Video available: '+direct.name,direct.url);if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)videoTimer=setTimeout(()=>libVideoPreview(id,direct.url,direct.name,token,true),1200);return}
  for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);libSource('Project gallery: '+entry.name,entry.url);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
 }
-function libSelect(group,sheet,card){chosenGame=group.title;for(const b of libGrid.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===card));libPreview(group,sheet,false);libResources.replaceChildren();const title=libEl('h3','',group.title+' · Resources');libResources.append(title);for(const ri of group.rows){const row=sheet.rows[ri];if(isSection(row)){libResources.append(libEl('h4','',clean(row[0])));continue}const entry=libEl('div','lib-resource');entry.append(libEl('strong','',clean(row[0])||'Additional resource'));for(const url of libLinks(row)){const a=libEl('a','',url.replace(/^https?:\/\//,''));a.href=url;a.target='_blank';a.rel='noopener noreferrer';entry.append(a)}libResources.append(entry)}if(matchMedia('(max-width: 900px)').matches)libDetail.scrollIntoView({block:'start',behavior:'auto'});}
+function libRenderResources(group,sheet){
+ libResources.replaceChildren();libResources.scrollTop=0;
+ libResources.append(libEl('h3','','Resources · '+group.count));
+ let previous=null;
+ for(const ri of group.rows){
+  const row=sheet.rows[ri];
+  if(isSection(row)){libResources.append(libEl('h4','',clean(row[0])));previous=null;continue}
+  const name=clean(row[0]);
+  const entry=!name&&previous?previous:libEl('div','lib-resource');
+  if(entry!==previous){entry.append(libEl('strong','',name||'Additional resource'));libResources.append(entry)}
+  for(const url of libLinks(row)){
+   if([...entry.querySelectorAll('a')].some(a=>a.href===url))continue;
+   const a=libEl('a','',url.replace(/^https?:\/\//,''));a.href=url;a.target='_blank';a.rel='noopener noreferrer';entry.append(a);
+  }
+  for(let i=1;i<row.length;i++){
+   const value=clean(row[i]);if(!value)continue;
+   const detail=value.replace(/https?:\/\/[^\s<>"']+/g,'').trim();if(!detail)continue;
+   const field=libEl('p','lib-resource-detail');
+   const label=sheet.headers?.[i];if(i>=2&&label){field.append(libEl('span','lib-field-label',label+': '))}field.append(document.createTextNode(detail));entry.append(field);
+  }
+  previous=entry;
+ }
+}
+function libSelect(group,sheet,card){chosenGame=group.title;for(const b of libGrid.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===card));libPreview(group,sheet,false);if(matchMedia('(max-width: 900px)').matches)libDetail.scrollIntoView({block:'start',behavior:'auto'});}
 let libBuilt=null, libObserver=null;
 function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);
@@ -48,21 +71,23 @@ function syncGameLibrary(global){
  // A category change must cancel previous media requests and rebuild the grid.
  libStop();libraryEpoch++;libObserver?.disconnect();libObserver=null;libBuilt=null;libGrid.replaceChildren();libResources.replaceChildren();
  if(!on)return;
- libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary;const groups=[...gameGroups(sheet).values()];
- libGrid.scrollTop=0;libTitle.textContent='Choose a game';libInfo.textContent=groups.length+' game collections · Hover to preview, select to browse';chosenGame=null;
+ libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const groups=[...gameGroups(sheet).values()];
+ libGrid.scrollTop=0;libTitle.textContent='Choose a collection';libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
- const load=card=>{for(const {image,title,explicit} of card.libraryArtwork)libPicture(image,title,true,()=>valid(card),rom,explicit)};
+ const load=card=>{for(const {image,title,explicit} of card.libraryArtwork)libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',explicit)};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
+ let lastSection=null;
  for(const group of groups){
+  if(group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
   const card=libEl('button','lib-card');card.type='button';card.setAttribute('aria-pressed','false');
   const frame=libEl('div','lib-cover-frame');
   const strip=rom?GAME_BANNERS.coverStrips?.[group.title]:null;
   const covers=strip?.length?strip.map(url=>libCoverSlot(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>libCoverSlot(t));
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
   for(const {slot} of covers)frame.append(slot);
-  card.libraryArtwork=covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' resources'));
-  card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>libPreview(group,sheet,true),250)});
-  card.addEventListener('pointerleave',()=>{clearTimeout(previewTimer);clearTimeout(videoTimer);if(libMedia.querySelector('iframe'))libStop()});
+  card.libraryArtwork=covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));
+  card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>libPreview(group,sheet,true),150)});
+  card.addEventListener('pointerleave',()=>{clearTimeout(previewTimer);clearTimeout(videoTimer)});
   card.addEventListener('focus',()=>{clearTimeout(previewTimer);previewTimer=setTimeout(()=>libPreview(group,sheet,false),180)});
   card.addEventListener('blur',()=>clearTimeout(previewTimer));card.onclick=()=>{clearTimeout(previewTimer);libSelect(group,sheet,card)};
   libGrid.append(card);if(io)io.observe(card);else load(card);

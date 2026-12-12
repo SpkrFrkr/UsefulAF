@@ -1,4 +1,4 @@
-// Game artwork sources. PC key art sources are isolated from retail cover fallbacks.
+// Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
     "Age of Empires III": 105450,
@@ -164,7 +164,36 @@ const GAME_BANNERS = {
     "Halo 4": 1064273,
     "Age of Empires III Definitive Edition": 933110,
     "Freespace Open Source": 273620,
-    "Stellaris Galaxy Edition": 281990
+    "Stellaris Galaxy Edition": 281990,
+    "Age of Empires II: Definitive Edition": 813780,
+    "Max Payne 2": 12150,
+    "Max Payne 3": 204100,
+    "Metal Gear Solid V: The Phantom Pain": 287700,
+    "Weird West": 1097350,
+    "A Hat In Time": 253230,
+    "Armored Core VI": 1888160,
+    "BeamNG": 284160,
+    "BlackMesa": 362890,
+    "Bomb Rush Cyberfunk": 1353230,
+    "Content Warning": 2881650,
+    "Crysis": 17300,
+    "Dark Messiah of Might and Magic": 2100,
+    "Dark Souls Remastered": 570940,
+    "Devil May Cry 5": 601150,
+    "Doom Eternal": 782330,
+    "Dyson Sphere Program": 1366540,
+    "Gothic": 65540,
+    "Grand Theft Auto III": 12100,
+    "Grand Theft Auto: Vice City": 12110,
+    "Hades": 1145360,
+    "Hogwarts Legacy": 990080,
+    "Noita": 881100,
+    "Read Dead Redemption 2": 1174180,
+    "Subnautica": 264710,
+    "Subnautica: Below Zero": 848450,
+    "Return To Castle Wolfenstein": 9010,
+    "Lambda1VR ( Half-Life )": 70,
+    "Lambda2VR ( Half-Life2 )": 220
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -535,7 +564,14 @@ const GAME_BANNERS = {
     "Dark Souls 2": "Dark Souls 2",
     "Command & Conquer – Tiberian Sun": "Command & Conquer – Tiberian Sun",
     "Command & Conquer – Renegade": "Command & Conquer – Renegade",
-    "Command & Conquer – Red Alert 2": "Command & Conquer – Red Alert 2"
+    "Command & Conquer – Red Alert 2": "Command & Conquer – Red Alert 2",
+    "NINTENDO SNES MINI": "Super NES Classic Edition",
+    "NINTENDO SWITCH": "Nintendo Switch",
+    "NINTENDO GAMECUBE": "GameCube",
+    "NINTENDO WII": "Wii",
+    "PC": "Personal computer",
+    "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": "PlayStation Classic",
+    "Star Trek Elite Force II": "Star Trek: Elite Force II"
   },
   "coverStrips": {
     "Pokémon Red / Blue / Yellow Version": [
@@ -657,6 +693,17 @@ const GAME_BANNERS = {
     ],
     "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
       "https://typelish.com/c/WbzKdVr"
+    ],
+    "Starcraft & Brood Wars": [
+      "https://media.vandal.net/m/11159/starcraft-201610621426_1.jpg"
+    ],
+    "QuestCraft ( Minecraft running natively )": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
+    ],
+    "ViveCraft ( Minecraft )": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191"
     ]
   }
 };

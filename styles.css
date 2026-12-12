@@ -407,10 +407,15 @@ input[type="range"]{accent-color:var(--yellow)}
 .konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:none;outline:1px solid #ff9c3877;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none;transform:none;text-shadow:none}}
 
-/* v2.6.40 — caption above the animated shortcut; no separate background. */
+/* v2.6.41 — caption above the animated shortcut; no separate background. */
 .topbar .konami-header{flex-direction:column;align-items:center!important;justify-content:center;justify-self:end;gap:2px;background:transparent!important;box-shadow:none!important;border:0!important}
 .konami-caption{display:block;color:#b66bff;font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
 .topbar .konami-shortcut,.topbar .konami-shortcut:hover,.topbar .konami-shortcut:active,.topbar .konami-shortcut:focus-visible{background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;padding:0;margin:0;border-radius:0;min-height:22px}
 .topbar .konami-shortcut:hover{outline:none}
 .topbar .konami-shortcut:focus-visible{outline:1px solid #ff9c38;outline-offset:3px}
 @media(max-width:900px){.topbar .konami-header{flex-direction:column;align-items:center!important;justify-self:end;gap:2px}.topbar .konami-shortcut{min-height:28px}}
+
+/* v2.6.42: full hover details and library group labels. */
+.lib-section-label{grid-column:1/-1;font:700 12px/1.4 Consolas,monospace;letter-spacing:.06em;color:var(--yellow);padding:5px 2px;border-bottom:1px solid #634c70}
+.lib-resource-detail{font-size:12px;line-height:1.5;margin:5px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:#e0d9eb}.lib-field-label{color:var(--yellow);font-weight:650}.lib-resources{max-height:42vh;overscroll-behavior:contain}.lib-resource a:hover{text-decoration:underline}.lib-resource a:focus-visible{outline:1px solid var(--cyan);outline-offset:2px}
+@media(max-width:900px){.lib-resources{max-height:55vh}}
