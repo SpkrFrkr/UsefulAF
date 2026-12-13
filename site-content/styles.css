@@ -805,7 +805,7 @@ body::before,body::after{display:none!important}
 @media(max-width:600px){.ua-header-toggle{padding:0 5px;gap:4px;}.ua-header-mode{width:34px;font-size:10px;}.ua-settings-panel{left:0;right:auto;}.topbar .search-row{gap:5px;}}
 @media(forced-colors:active){.ua-header-mode{background:none;color:CanvasText}.ua-header-toggle{border-color:ButtonText;}}
 
-/* v2.7.30 — a single shared static color when animation is disabled. */
+/* v2.7.31 — a single shared static color when animation is disabled. */
 :root[data-ua-rgb="off"]{--ua-outer-gradient:linear-gradient(120deg,var(--ua-static-color,#fff),var(--ua-static-color,#fff));--ua-frame:var(--ua-static-color,#fff);--ua-frame-soft:var(--ua-static-color,#fff);--ua-frame-divider:var(--ua-static-color,#fff);--line:var(--ua-static-color,#fff);}
 :root[data-ua-rgb="off"][data-ua-static="color"]{--ua-rgb-saturation:1;--ua-rgb-white:0;}
 /* The same root-clock gradient on every directory text node, including active names and counts. */
@@ -818,3 +818,37 @@ body::before,body::after{display:none!important}
 .ua-static-range input::-moz-range-thumb{width:13px;height:13px;border:2px solid #fff;border-radius:50%;background:var(--ua-static-color,#fff);box-shadow:0 0 0 1px #222;}
 .ua-static-hint{display:block;font-size:10px;color:#aaa;margin-top:4px;}
 @media(forced-colors:active){:root .sidebar .uaf-rgb-text.uaf-rgb-text,:root #sheetNav .nav-item .uaf-rgb-text.uaf-rgb-text{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;}}
+
+/* v2.7.34 — resource counts beneath titles share the preview and frame spectrum. */
+:root :is(.lib-card .lib-card-count,.game-banner .game-banner-count,.game-banner-count,.lib-detail .lib-info.is-resource-count,.hb-category .hb-count),
+:root :is(.lib-card-count,.game-banner-count,.lib-info.is-resource-count,.hb-count) .uaf-rgb-text {
+ background:var(--ua-outer-gradient)!important;
+ -webkit-background-clip:text!important;background-clip:text!important;
+ color:transparent!important;-webkit-text-fill-color:transparent!important;
+ text-shadow:none!important;animation:none!important;
+}
+@media(forced-colors:active){
+ :root :is(.lib-card .lib-card-count,.game-banner .game-banner-count,.game-banner-count,.lib-detail .lib-info.is-resource-count,.hb-category .hb-count),
+ :root :is(.lib-card-count,.game-banner-count,.lib-info.is-resource-count,.hb-count) .uaf-rgb-text{
+ background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;
+ }
+}
+
+/* v2.7.34 — relocate the original Konami shortcut to the footer's left slot. */
+.archive-footer .konami-shortcut {
+ grid-column:1;grid-row:1;justify-self:start;align-self:center;
+ display:inline-flex;gap:.34em;min-height:24px;padding:0;margin:0;
+ cursor:default;white-space:nowrap;touch-action:manipulation;
+ animation:none!important;background:var(--ua-outer-gradient)!important;
+ -webkit-background-clip:text!important;background-clip:text!important;
+ color:transparent!important;-webkit-text-fill-color:transparent;
+ text-shadow:none!important;border:0!important;box-shadow:none!important;
+ filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .35));
+}
+.archive-footer .konami-shortcut>span {color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;animation:none!important;}
+.archive-footer .konami-shortcut:hover {outline:none;}
+.archive-footer .konami-shortcut:focus-visible {outline:1px solid var(--ua-frame);outline-offset:3px;}
+.archive-footer .footer-motto {grid-row:1;}
+:root[data-ua-rgb="off"] .archive-footer .konami-shortcut {filter:none!important;text-shadow:none!important;}
+@media(max-width:600px){.archive-footer .konami-shortcut{min-height:44px;}}
+@media(forced-colors:active){.archive-footer .konami-shortcut,.archive-footer .konami-shortcut>span{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;filter:none;}}
