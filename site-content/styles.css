@@ -525,53 +525,7 @@ body::before,body::after{display:none!important}
 .lib-resource .resource-link-list a{display:inline;margin:0}
 .lib-resource .resource-link-list{margin-top:4px}
 
-/* v2.6.59 — optional true 3D shelf of game cases; default table/grid view remains unchanged. */
-.topbar .search-row:has(.cover-view-toggle){gap:6px;max-width:440px;width:min(100%,440px);align-items:center}
-.topbar .search-row:has(.cover-view-toggle) .searchbox{width:auto!important;flex:1 1 220px!important;min-width:0;max-width:340px}
-.cover-view-toggle,.lib-carousel-arrow{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--ua-frame);border-radius:6px;background:#000;color:var(--yellow);font:700 11px/1.2 Consolas,monospace;cursor:pointer;white-space:nowrap;padding:0 9px;min-height:36px;flex:none}
-.cover-view-toggle[aria-pressed=true]{background:hsl(var(--ua-frame-hue) 60% 18%);color:var(--ua-frame)}
-.cover-view-toggle:disabled,.lib-carousel-arrow:disabled{opacity:.45;cursor:default}
-.cover-view-toggle:focus-visible,.lib-carousel-arrow:focus-visible{outline:2px solid var(--ua-frame);outline-offset:2px}
-.lib-carousel-controls[hidden]{display:none!important}
-.game-library.is-carousel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
-.lib-carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 8px;color:var(--yellow);font:700 11px/1.3 Consolas,monospace;min-width:0}
-.lib-carousel-arrow{font-size:24px;min-width:40px;min-height:34px;color:var(--ua-frame)}
-.lib-carousel-status{text-align:center;overflow-wrap:anywhere}
-/* Shelf scroll container and non-transformed button slots. Each scene has its own perspective. */
-.is-carousel .lib-grid{--case-w:clamp(132px,15vw,190px);--case-h:calc(var(--case-w) * 1.5);--case-d:29px;--shelf-step:clamp(80px,8vw,112px);display:flex;align-items:center;gap:0;position:relative;padding:30px 0 32px;max-height:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-color:var(--ua-frame-soft) #000;min-width:0;max-width:100%;border-radius:0 4px 4px 0}
-.is-carousel .lib-grid::before,.is-carousel .lib-grid::after{content:'';flex:0 0 max(0px,calc((100% - var(--shelf-step))/2));height:1px;pointer-events:none}
-.is-carousel .lib-card.shelf-case-card{position:relative;display:block;flex:0 0 var(--shelf-step);height:calc(var(--case-h) + 45px);min-width:0;max-width:none;margin:0;padding:0;scroll-snap-align:center;background:transparent!important;border:0!important;box-shadow:none!important;outline-offset:-2px;opacity:1;filter:none;transform:none;overflow:visible;isolation:auto;touch-action:pan-x pan-y}
-.is-carousel .shelf-case-card>.lib-card-title,.is-carousel .shelf-case-card>.lib-card-count,.is-carousel .shelf-case-card>.lib-carousel-section{display:none}
-.is-carousel .shelf-scene{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--case-w);height:var(--case-h);perspective:900px;perspective-origin:50% 35%;pointer-events:none}
-.is-carousel .shelf-scene::after{content:'';position:absolute;left:0;right:0;bottom:-17px;height:14px;background:radial-gradient(ellipse,#45454585,transparent 72%);transform:scaleX(.9);pointer-events:none}
-/* No overflow clipping, opacity, filter, or isolation on the cube: all six faces share its 3D coordinate system. */
-.is-carousel .shelf-cube{position:absolute;inset:0;transform-style:preserve-3d;transform:translateZ(var(--shelf-z,0px)) rotateX(-5deg) rotateY(var(--shelf-angle,0deg));transform-origin:center center;transition:transform .18s ease-out;overflow:visible;isolation:auto;opacity:1;filter:none}
-.is-carousel .case-face,.is-carousel .case-front{position:absolute;display:grid;place-items:center;box-sizing:border-box;backface-visibility:hidden;pointer-events:none;border:1px solid #555b64;border-radius:2px;overflow:hidden}
-.is-carousel .case-front{inset:0;display:grid;grid-template-rows:minmax(0,1fr);aspect-ratio:auto;width:100%;height:100%;padding:2px;background:#101014!important;transform:translateZ(calc(var(--case-d)/2));box-shadow:inset 0 0 0 1px #000}
-.is-carousel .case-front.lib-multi-cover{grid-template-columns:repeat(var(--cover-count,2),minmax(0,1fr));gap:2px}
-.is-carousel .case-front .lib-cover{object-fit:contain!important;object-position:center!important;border-radius:0}
-.is-carousel .case-left,.is-carousel .case-right{top:0;bottom:0;left:50%;width:var(--case-d);background:linear-gradient(90deg,#101116,var(--case-color,#30343c) 35%,#15171b);transform:translateX(-50%) rotateY(-90deg) translateZ(calc(var(--case-w)/2))}
-.is-carousel .case-right{transform:translateX(-50%) rotateY(90deg) translateZ(calc(var(--case-w)/2))}
-.is-carousel .case-face-title{writing-mode:vertical-rl;text-orientation:mixed;max-height:94%;overflow:hidden;white-space:nowrap;color:#fff;font:700 10px/1.1 Arial,sans-serif;letter-spacing:.035em;text-shadow:0 1px 2px #000}
-.is-carousel .case-spine-art{width:100%;height:100%;object-fit:cover}
-.is-carousel .case-back{inset:0;background:linear-gradient(130deg,#2a2d33,#0c0d10);transform:rotateY(180deg) translateZ(calc(var(--case-d)/2))}
-.is-carousel .case-back .case-face-title{writing-mode:horizontal-tb;white-space:normal;text-align:center;padding:10px}
-.is-carousel .case-top,.is-carousel .case-bottom{left:0;right:0;top:50%;height:var(--case-d);background:linear-gradient(#3b3e44,#101116);transform:translateY(-50%) rotateX(90deg) translateZ(calc(var(--case-h)/2))}
-.is-carousel .case-bottom{transform:translateY(-50%) rotateX(-90deg) translateZ(calc(var(--case-h)/2))}
-.is-carousel .shelf-case-card:focus-visible{outline:1px solid var(--ua-frame)}
-.lib-carousel-section{display:block;min-height:14px;font:600 9px/1.3 Consolas,monospace;color:var(--yellow);overflow-wrap:anywhere;opacity:.84}
-.is-carousel .lib-card-title{white-space:normal;overflow-wrap:anywhere;display:block;min-height:2.6em;line-height:1.3;text-align:center;color:#f3f1ff;text-shadow:0 1px 0 rgba(0,0,0,.5)}
-.is-carousel .lib-card-count{margin-top:auto;opacity:.9}
-.is-carousel .lib-detail{position:static;min-width:0;max-height:none;display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:8px 14px;align-items:start}
-.is-carousel .lib-title,.is-carousel .lib-info{grid-column:1/-1;margin:0}
-.is-carousel .lib-media{grid-column:1;min-width:0;max-width:none;min-height:0;aspect-ratio:auto!important;overflow:hidden}
-.is-carousel .lib-media .lib-preview-image,.is-carousel .lib-media .lib-official-preview,.is-carousel .lib-media .lib-video{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:0}
-.is-carousel .lib-resources{grid-column:2;grid-row:3/6;max-height:48vh;min-width:0}
-.is-carousel .lib-media-label:empty,.is-carousel .lib-art-credit:empty{display:none}
-@media(max-width:600px){.topbar .search-row:has(.cover-view-toggle){width:100%;max-width:360px}.cover-view-toggle{min-height:40px}.is-carousel .lib-grid{--case-w:138px;--case-d:25px;--shelf-step:83px;padding-block:22px 24px}.is-carousel .lib-detail{grid-template-columns:minmax(0,1fr)}.is-carousel .lib-media{max-width:145px}.is-carousel .lib-resources{grid-column:1;grid-row:auto;max-height:55vh}}
-@media(prefers-reduced-motion:reduce){.is-carousel .lib-grid{scroll-behavior:auto}.is-carousel .shelf-cube{transition:none}}
-
-/* v2.6.57 — consistent VR project portraits and VR-specific case tint overrides. */
+/* VR project portrait artwork, retained in standard grid and previews. */
 .vr-project-cover .lib-cover{object-fit:contain!important;object-position:center!important}
 .lib-media.vr-preview-media{aspect-ratio:auto;min-height:0;overflow:hidden}
 .vr-preview-cover{width:min(100%,200px);aspect-ratio:2/3;margin:auto}
@@ -584,7 +538,3 @@ body::before,body::after{display:none!important}
 .vr-project-cover.vr-sourced-art::after{content:attr(data-project-name);position:absolute;bottom:6%;left:5%;right:5%;z-index:2;color:#fff;font:700 clamp(9px,1.05vw,15px)/1.2 Arial,sans-serif;text-align:center;text-shadow:0 2px 5px #000;pointer-events:none;overflow-wrap:anywhere}
 .vr-project-cover.vr-native-portrait .lib-cover{padding:0;object-fit:cover!important;object-position:center!important}
 .vr-project-cover.vr-native-portrait::before,.vr-project-cover.vr-native-portrait::after{display:none}
-/* Stretch the front art across the physical front face, rather than centering a min-content grid slot. */
-.is-carousel .case-front{place-items:stretch}
-.is-carousel .case-front>.lib-cover-slot{width:100%;height:100%;min-width:0;min-height:0}
-.lib-launchbox-render{display:block;width:100%;max-height:300px;object-fit:contain;object-position:center}
