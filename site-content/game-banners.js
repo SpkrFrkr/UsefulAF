@@ -1,6 +1,8 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Forza Horizon 5": 1551360,
+    "Forza Horizon 6": 2483190,
     "F.E.A.R.": 21090,
     "Outer Wilds": 753640,
     "Age of Empires III": 105450,

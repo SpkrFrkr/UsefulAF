@@ -5,7 +5,7 @@ let db, activeSheet=0, searchTimer=null;
 // Navigation resets content scroll without changing directory focus or artwork selection behavior.
 let topResetFrame=0;
 function resetContentScroll(){
- for(const panel of document.querySelectorAll('.workspace,.table-shell,.table-scroll,.game-library,.lib-grid,.lib-detail,.lib-resources')){
+ for(const panel of document.querySelectorAll('.workspace,.table-shell,.table-scroll,.game-library,.lib-grid,.lib-detail,.lib-resources,.hb-scroll,.hb-preview')){
   panel.scrollTo({top:0,left:0,behavior:'instant'});
  }
  window.scrollTo({top:0,left:0,behavior:'instant'});
@@ -118,7 +118,7 @@ function makeContinuationCell(){const td=document.createElement('td');td.classNa
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
 function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;const gameContext=new Map();if(global){db.sheets.forEach((s,si)=>{if(isAccordionSheet(s))for(const g of gameGroups(s).values())for(const ri of g.rows)gameContext.set(si+':'+ri,g.title)})}let records=global?allRows().filter(x=>(x.sheet.name+' '+(gameContext.get(x.si+':'+x.ri)||'')+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
- document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('versionLabel').textContent='2.6.75';
+ document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':db.sheets[activeSheet].name);$('versionLabel').textContent='2.6.86';
  const maxCols=Math.max(2,...records.map(x=>x.row.length));const headers=global?['Category','Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>`Field ${i+3}`)]:['Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
  const cg=$('tableCols'),head=$('tableHead'),body=$('tableBody');cg.replaceChildren();head.replaceChildren();document.querySelectorAll('#resourceTable > tbody.game-content, #resourceTable > tbody.game-header-body').forEach(el=>el.remove());body.replaceChildren();const libraryOnly=!global&&isAccordionSheet(db.sheets[activeSheet])&&typeof syncGameLibrary==='function';const accordion=!global&&!libraryOnly&&isAccordionSheet(db.sheets[activeSheet]);const groups=accordion?gameGroups(db.sheets[activeSheet]):new Map();let target=body;$('resourceTable').classList.toggle('game-accordion-table',accordion);$('gameControls').hidden=!accordion;
@@ -130,6 +130,7 @@ function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInpu
  order.forEach(index=>{if(global&&index===0){const cat=makeTextCell(sheet.name);cat.style.color=palette[si%palette.length];cat.style.fontWeight='700';cat.style.fontFamily='Consolas,monospace';tr.append(cat);return}const logical=global?index-1:index; if(logical===0){if(!info.title&&info.url){tr.append(makeContinuationCell())}else{const td=document.createElement('td');td.append(createLogoCell(row,si,ri,info.url));tr.append(td)}}else if(logical===1){const td=document.createElement('td');td.className='link-cell';appendWebsiteLinks(td,info.urls);tr.append(td)}else{const value=clean(row[logical]);tr.append(makeTextCell(isUrl(value)?'':value))}});target.append(tr)});
  $('emptyState').hidden=records.length!==0;
  if(typeof syncGameLibrary==='function')syncGameLibrary(global);
+ if(typeof syncHobbyBrowser==='function')syncHobbyBrowser(global);
 }
 function applyPrefs(){document.body.classList.remove('comfortable')}
 $('expandGames').addEventListener('click',()=>{for(const b of document.querySelectorAll('.game-banner[aria-expanded=false]'))b.click()});

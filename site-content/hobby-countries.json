@@ -1,0 +1,1661 @@
+{
+  "20": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "21": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "22": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "27": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "32": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "36": {
+    "code": "US",
+    "location": "USA, New Jersey",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "38": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "39": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "40": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "41": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "42": {
+    "code": "IE",
+    "location": "Ireland",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Ireland"
+  },
+  "43": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "44": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "46": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "47": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "48": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "49": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "50": {
+    "code": "US",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "51": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "52": {
+    "code": "US",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "53": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "54": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "55": {
+    "code": "GB",
+    "location": "UK, Manchester",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "56": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "57": {
+    "code": "US",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "58": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "59": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "61": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "62": {
+    "code": "US",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "63": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "65": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "66": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "67": {
+    "code": "US",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "68": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "70": {
+    "code": "US",
+    "location": "USA, Illinois",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "71": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "72": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "73": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "74": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "76": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Japan"
+  },
+  "78": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "79": {
+    "code": "US",
+    "location": "USA, Texas",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "80": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "81": {
+    "code": "HK",
+    "location": "Hong Kong",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Hong Kong"
+  },
+  "84": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "85": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "87": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "88": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "89": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "90": {
+    "code": "GB",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "92": {
+    "code": "SG",
+    "location": "Singapore",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Singapore"
+  },
+  "93": {
+    "code": "US",
+    "location": "USA, Pennsylvania",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "94": {
+    "code": "NL",
+    "location": "Netherlands",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Netherlands"
+  },
+  "24": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "26": {
+    "code": "US",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "31": {
+    "code": "CN",
+    "location": "China",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "China"
+  },
+  "35": {
+    "code": "US",
+    "location": "USA, Georgia",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "37": {
+    "code": "US",
+    "location": "USA, Massachusetts",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "60": {
+    "code": "US",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "75": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Canada"
+  },
+  "77": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "Canada"
+  },
+  "82": {
+    "code": "US",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "United States"
+  },
+  "83": {
+    "code": "CN",
+    "location": "China",
+    "status": "Existing directory location",
+    "source": "",
+    "country": "China"
+  },
+  "8": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "10": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "13": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "25": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "86": {
+    "code": "US",
+    "location": "USA, Massachusetts",
+    "status": "Location source reviewed",
+    "source": "https://www.thegundamgalaxy.com/shipping-returns.html",
+    "country": "United States"
+  },
+  "91": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "105": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "106": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "108": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "109": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "110": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "111": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "112": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "113": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "114": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "115": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "117": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "118": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "119": {
+    "code": "US",
+    "location": "USA, New York",
+    "status": "Location source reviewed",
+    "source": "https://www.toyshnip.com/policies/contact-information",
+    "country": "United States"
+  },
+  "120": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "121": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "122": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "124": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "125": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "128": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "129": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "130": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "132": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "133": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "134": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "139": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "141": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "142": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "145": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "148": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "151": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "153": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "154": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "155": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "157": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "160": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "161": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "162": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "163": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "164": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "165": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "166": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "168": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "169": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "173": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "175": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "177": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "178": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "180": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "182": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "189": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "195": {
+    "code": "",
+    "location": "USA registered agent; operational base unclear",
+    "status": "Location unverified",
+    "source": "https://www.mostarle.com/policies/terms-of-service",
+    "country": "Unknown / other"
+  },
+  "198": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "202": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "203": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "204": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "207": {
+    "code": "US",
+    "location": "United States",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "208": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "213": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "214": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "216": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "217": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "218": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "229": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "231": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "234": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "236": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "237": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "238": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "250": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "251": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "255": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "256": {
+    "code": "US",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United States"
+  },
+  "19": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "23": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "147": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "156": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "186": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "243": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "248": {
+    "code": "GB",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "United Kingdom"
+  },
+  "14": {
+    "code": "JP",
+    "location": "Japan",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Japan"
+  },
+  "167": {
+    "code": "JP",
+    "location": "Japan, Chiba",
+    "status": "Location source reviewed",
+    "source": "https://teamreved.com/about-us",
+    "country": "Japan"
+  },
+  "7": {
+    "code": "CN",
+    "location": "China — brand owner",
+    "status": "Location source reviewed",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2379219",
+    "country": "China"
+  },
+  "29": {
+    "code": "CN",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "30": {
+    "code": "CN",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "34": {
+    "code": "CN",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "96": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "103": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "116": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "152": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "158": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "171": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "172": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "176": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "188": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "192": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "194": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "197": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "212": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "221": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "222": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "225": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "232": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "235": {
+    "code": "CN",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "China"
+  },
+  "107": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Canada"
+  },
+  "135": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Canada"
+  },
+  "179": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Canada"
+  },
+  "181": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Canada"
+  },
+  "193": {
+    "code": "CA",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Canada"
+  },
+  "159": {
+    "code": "HK",
+    "location": "Hong Kong",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Hong Kong"
+  },
+  "242": {
+    "code": "HK",
+    "location": "Hong Kong",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Hong Kong"
+  },
+  "12": {
+    "code": "TW",
+    "location": "Taiwan",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Taiwan"
+  },
+  "1": {
+    "code": "KR",
+    "location": "South Korea",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "South Korea"
+  },
+  "11": {
+    "code": "KR",
+    "location": "South Korea",
+    "status": "Location source reviewed",
+    "source": "https://www.gunprimer.com/about",
+    "country": "South Korea"
+  },
+  "101": {
+    "code": "KR",
+    "location": "South Korea, Busan",
+    "status": "Location source reviewed",
+    "source": "https://delpidecal.com/shopinfo/company.html",
+    "country": "South Korea"
+  },
+  "97": {
+    "code": "MY",
+    "location": "Malaysia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Malaysia"
+  },
+  "245": {
+    "code": "MY",
+    "location": "Malaysia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Malaysia"
+  },
+  "4": {
+    "code": "ES",
+    "location": "Spain",
+    "status": "Location source reviewed",
+    "source": "https://ak-interactive.com/who-we-are/",
+    "country": "Spain"
+  },
+  "17": {
+    "code": "ES",
+    "location": "Spain",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Spain"
+  },
+  "64": {
+    "code": "ES",
+    "location": "Spain",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Spain"
+  },
+  "223": {
+    "code": "ES",
+    "location": "Spain",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Spain"
+  },
+  "205": {
+    "code": "ES",
+    "location": "Spain",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Spain"
+  },
+  "174": {
+    "code": "DE",
+    "location": "Germany",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Germany"
+  },
+  "131": {
+    "code": "AU",
+    "location": "Australia",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Australia"
+  },
+  "206": {
+    "code": "AU",
+    "location": "Australia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Australia"
+  },
+  "220": {
+    "code": "DK",
+    "location": "Denmark",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Denmark"
+  },
+  "15": {
+    "code": "SK",
+    "location": "Slovakia",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Slovakia"
+  },
+  "200": {
+    "code": "CZ",
+    "location": "Czechia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": "",
+    "country": "Czechia"
+  },
+  "2": {
+    "code": "BE",
+    "location": "Belgium",
+    "status": "Likely base — not independently verified",
+    "source": "",
+    "country": "Belgium"
+  },
+  "227": {
+    "code": "NZ",
+    "location": "New Zealand — business operator; stock ships from China",
+    "status": "Location source reviewed",
+    "source": "https://www.mocbrickstore.com/policies/privacy-policy",
+    "country": "New Zealand"
+  },
+  "28": {
+    "code": "US",
+    "location": "USA, Nevada",
+    "status": "Location source reviewed",
+    "source": "https://goblinhobbies.com/policies/privacy-policy",
+    "country": "United States"
+  },
+  "33": {
+    "code": "US",
+    "location": "USA, California — local pickup",
+    "status": "Location source reviewed",
+    "source": "https://gundamaker.com/policies/shipping-policy",
+    "country": "United States"
+  },
+  "45": {
+    "code": "",
+    "location": "Europe — exact country not published",
+    "status": "Region only",
+    "source": "https://hobbyisthaven.com/pages/shipping-information",
+    "country": "Unknown / other"
+  },
+  "5": {
+    "code": "",
+    "location": "UK and USA — production in both",
+    "status": "Multiple locations; storefront base unclear",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "9": {
+    "code": "",
+    "location": "Multiple regional warehouses; base not established",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "210": {
+    "code": "",
+    "location": "Online directory — not a store",
+    "status": "Not applicable",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "6": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "16": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "69": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "98": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "99": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "102": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "126": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "127": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "137": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "140": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "144": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "146": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "149": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "150": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "184": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "190": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "191": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "196": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "199": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "215": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "219": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "224": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "226": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "228": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "230": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "239": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "240": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "241": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "244": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "246": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "247": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "249": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  },
+  "253": {
+    "code": "",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": "",
+    "country": "Unknown / other"
+  }
+}
