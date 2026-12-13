@@ -201,3 +201,13 @@ start();
 
 // Discreet direct shortcut; preserve the keyboard and ten-tap access methods.
 document.getElementById('konamiShortcut')?.addEventListener('click', function(){try{sessionStorage.setItem('ua-secret','1');}catch{}});
+
+// Clicking the logo returns the current view to the top without changing its selection or search.
+document.querySelector('.topbar .brand')?.addEventListener('click', event => {
+ if(event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+ event.preventDefault();
+ resetNavigationScroll();
+ for(const panel of document.querySelectorAll('.sidebar,.directory-contents,#sheetNav')){
+  panel.scrollTo({top:0,left:0,behavior:'instant'});
+ }
+});

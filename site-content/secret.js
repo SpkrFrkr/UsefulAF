@@ -127,3 +127,13 @@ start();
   if(reduced)window.addEventListener("uaf:rgb-change",()=>requestAnimationFrame(draw));
 })();
 
+
+// Clicking the logo returns the current view to the top without changing its selection or search.
+document.querySelector('.topbar .brand')?.addEventListener('click', event => {
+ if(event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+ event.preventDefault();
+ resetNavigationScroll();
+ for(const panel of document.querySelectorAll('.sidebar,.directory-contents,#sheetNav')){
+  panel.scrollTo({top:0,left:0,behavior:'instant'});
+ }
+});
