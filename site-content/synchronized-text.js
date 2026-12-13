@@ -1,9 +1,9 @@
-/* Convert actual legacy yellow text only; do not recolor artwork, backgrounds,
+/* Convert directory lettering and actual legacy yellow text; do not recolor artwork, backgrounds,
    links in other colors, flags, or the independently randomized Matrix canvas. */
 (()=>{
  'use strict';
  const legacy=new Set(['rgb(245, 245, 0)','rgb(255, 230, 109)','rgb(255, 216, 77)','rgb(255, 223, 54)','rgb(255, 255, 0)','rgb(255, 240, 160)','rgb(249, 213, 141)','rgb(255, 220, 56)']);
- const exclude='script,style,textarea,input,select,option,svg,canvas,noscript,.uaf-rgb-text';
+ const exclude='script,style,textarea,input,select,option,svg,canvas,noscript,.uaf-rgb-text,.social-rgb-label';
  function isYellow(c){if(legacy.has(c))return true;const m=c.match(/^rgba?\(\s*(\d+),\s*(\d+),\s*(\d+)/);if(!m)return false;const [r,g,b]=m.slice(1).map(Number);return r>=190&&g>=170&&b<=155&&r-g<=85&&g-b>=65;}
  function convert(root){
   if(!root?.isConnected)return;
@@ -17,7 +17,7 @@
    if(!node.textContent.trim()||!parent||parent.closest(exclude))continue;
    if(!styles.has(parent)){
     const s=getComputedStyle(parent);
-    styles.set(parent,isYellow(s.color)||isYellow(s.webkitTextFillColor));
+    styles.set(parent,!!parent.closest('.sidebar')||isYellow(s.color)||isYellow(s.webkitTextFillColor));
    }
    if(!styles.get(parent))continue;
    const span=document.createElement('span');span.className='uaf-rgb-text';

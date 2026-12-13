@@ -793,14 +793,8 @@ body::before,body::after{display:none!important}
 /* v2.7.26 — all legacy yellow lettering and existing RGB accents use the same spectrum. */
 :root{--ua-highlight-hue:var(--ua-frame-hue);}
 
-/* v2.7.26 — hue offset is shared by every RGB accent; slider shows the same live spectrum. */
-#uaRGBShift{-webkit-appearance:none;appearance:none;background:transparent;}
-#uaRGBShift::-webkit-slider-runnable-track{height:6px;border-radius:5px;background:var(--ua-outer-gradient);}
-#uaRGBShift::-moz-range-track{height:6px;border-radius:5px;background:var(--ua-outer-gradient);}
-#uaRGBShift::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:16px;height:16px;border:2px solid #fff;border-radius:50%;background:var(--ua-frame);margin-top:-5px;box-shadow:0 0 3px #000;}
-#uaRGBShift::-moz-range-thumb{width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:var(--ua-frame);}
 
-/* 2.7.28: persistent appearance controls to the left of search. */
+/* 2.7.29: persistent appearance controls to the left of search. */
 .topbar .search-row{width:min(100%,480px);max-width:480px;}
 .topbar .search-row .searchbox{max-width:340px;height:var(--ua-settings-height);}
 .ua-header-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;height:var(--ua-settings-height);padding:0 8px;border:2px solid transparent;border-radius:6px;background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box;cursor:pointer;color:var(--ua-frame);white-space:nowrap;}
@@ -810,3 +804,17 @@ body::before,body::after{display:none!important}
 @media(max-width:950px){.topbar .search-row{width:min(100%,480px);max-width:480px;}}
 @media(max-width:600px){.ua-header-toggle{padding:0 5px;gap:4px;}.ua-header-mode{width:34px;font-size:10px;}.ua-settings-panel{left:0;right:auto;}.topbar .search-row{gap:5px;}}
 @media(forced-colors:active){.ua-header-mode{background:none;color:CanvasText}.ua-header-toggle{border-color:ButtonText;}}
+
+/* v2.7.30 — a single shared static color when animation is disabled. */
+:root[data-ua-rgb="off"]{--ua-outer-gradient:linear-gradient(120deg,var(--ua-static-color,#fff),var(--ua-static-color,#fff));--ua-frame:var(--ua-static-color,#fff);--ua-frame-soft:var(--ua-static-color,#fff);--ua-frame-divider:var(--ua-static-color,#fff);--line:var(--ua-static-color,#fff);}
+:root[data-ua-rgb="off"][data-ua-static="color"]{--ua-rgb-saturation:1;--ua-rgb-white:0;}
+/* The same root-clock gradient on every directory text node, including active names and counts. */
+:root .sidebar .uaf-rgb-text.uaf-rgb-text,
+:root #sheetNav .nav-item .uaf-rgb-text.uaf-rgb-text{
+ background:var(--ua-outer-gradient)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;animation:none!important;
+}
+.ua-static-range input[type=range]{appearance:none;-webkit-appearance:none;height:8px;border-radius:5px;background:linear-gradient(90deg,#fff 0%,#f33 5%,#ff3 20%,#3f3 36%,#3ff 52%,#33f 68%,#f3f 84%,#f33 100%);margin:12px 0 7px;}
+.ua-static-range input::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border:2px solid #fff;border-radius:50%;background:var(--ua-static-color,#fff);box-shadow:0 0 0 1px #222;}
+.ua-static-range input::-moz-range-thumb{width:13px;height:13px;border:2px solid #fff;border-radius:50%;background:var(--ua-static-color,#fff);box-shadow:0 0 0 1px #222;}
+.ua-static-hint{display:block;font-size:10px;color:#aaa;margin-top:4px;}
+@media(forced-colors:active){:root .sidebar .uaf-rgb-text.uaf-rgb-text,:root #sheetNav .nav-item .uaf-rgb-text.uaf-rgb-text{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;}}
