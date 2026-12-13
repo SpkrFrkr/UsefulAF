@@ -383,15 +383,13 @@ input[type="range"]{accent-color:var(--yellow)}
 
 /* v2.6.39 — animated shortcut replaces public header metadata. */
 .topbar .konami-header{display:flex;align-items:center!important;justify-content:flex-end;justify-self:end;min-width:0;white-space:nowrap}
-.konami-shortcut{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 7px;margin:0;border:0;border-radius:3px;text-decoration:none;font:600 10px/1.4 Consolas,monospace;letter-spacing:.04em;white-space:nowrap;opacity:1;cursor:pointer;touch-action:manipulation}
+.konami-shortcut{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 7px;margin:0;border:0;border-radius:3px;text-decoration:none;font:600 10px/1.4 Consolas,monospace;letter-spacing:.04em;white-space:nowrap;opacity:1;cursor:default;touch-action:manipulation}
 @media(max-width:900px){.topbar .konami-header{flex-direction:row;justify-content:flex-end;justify-self:end}.konami-shortcut{min-height:32px}}
 
 /* v2.6.38 — classic Konami warm-color sequential glow. */
 .konami-shortcut{gap:.34em;color:hsl(var(--ua-frame-hue) 96% 63%)!important;text-shadow:0 0 6px hsl(var(--ua-frame-hue) 95% 55% / .24)}
 .konami-shortcut span{display:inline-block;animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}
-.konami-shortcut span:nth-child(3n+1){color:hsl(var(--ua-frame-hue) 96% 63%)}
-.konami-shortcut span:nth-child(3n+2){color:hsl(calc(var(--ua-frame-hue) + 75) 95% 67%)}
-.konami-shortcut span:nth-child(3n){color:hsl(calc(var(--ua-frame-hue) + 135) 96% 61%)}
+/* Character colors are defined by the rolling header wave below. */
 
 .konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:0 0 8px hsl(var(--ua-frame-hue) 95% 60% / .34);outline:1px solid hsl(var(--ua-frame-hue) 96% 63% / .5);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}}
@@ -500,7 +498,7 @@ body::before,body::after{display:none!important}
 
 /* v2.6.50 — one synchronized outer frame style; clean, unoutlined artwork cards. */
 :root{--ua-outer-gradient:linear-gradient(120deg,hsl(var(--ua-frame-hue) 96% 61%),hsl(calc(var(--ua-frame-hue) + 75) 95% 67%),hsl(calc(var(--ua-frame-hue) + 135) 96% 61%),hsl(calc(var(--ua-frame-hue) + 225) 95% 60%),hsl(calc(var(--ua-frame-hue) + 290) 95% 60%),hsl(var(--ua-frame-hue) 96% 61%))}
-.topbar,.sidebar,.table-shell,.lib-grid,.lib-detail{
+.topbar,.sidebar,.table-shell,.lib-grid,.lib-detail,.hb-top,.hb-scroll,.hb-preview{
  border:2px solid transparent!important;
  background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
  box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
@@ -589,3 +587,27 @@ body::before,body::after{display:none!important}
  .workspace .lib-detail,.workspace .hb-preview{align-self:start;height:auto;}
  .workspace .hb-split{grid-auto-rows:max-content;}
 }
+
+/* Keep the hidden shortcut clickable without a hand cursor. */
+.topbar .konami-shortcut,.topbar .konami-shortcut *{cursor:default!important}
+
+/* v2.6.95 — rolling neon wave across individual letters and Konami symbols. */
+@property --ua-header-hue{syntax:'<number>';inherits:true;initial-value:190}
+@keyframes ua-header-wave{from{--ua-header-hue:190}to{--ua-header-hue:550}}
+.topbar .konami-header{--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
+.topbar .konami-caption>span,.topbar .konami-shortcut>span{
+ color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%);
+ text-shadow:0 0 6px currentColor;
+}
+/* The lower row follows slightly behind the caption, with the same left-to-right flow. */
+.topbar .konami-shortcut>span{color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28 - 42) 96% 66%);}
+@media(prefers-reduced-motion:reduce){.topbar .konami-header{animation:none!important;--ua-header-hue:190;}}
+
+/* v2.6.97 — stronger directory and category lettering; counts unchanged. */
+#sheetNav .nav-item > span:first-child,
+.hb-category > span:first-child { font-weight: 700; }
+.section-row td,
+.section-heading .section-title-text,
+.lib-section-label,
+.hb-top h2,
+.hero-line h1 { font-weight: 900; }

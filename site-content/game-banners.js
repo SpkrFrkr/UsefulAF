@@ -770,11 +770,12 @@ const GAME_BANNERS = {
     "MULTIPLAYER MOD MEGALIST": [
       "./site-content/assets/library/multiplayer-megalist.svg"
     ],
-    "SOURCES": [
+    "RESOURCES": [
       "./site-content/assets/library/console-sources.svg"
     ]
   },
   "hardwareArtwork": {
+    "SONY PLAYSTATION PSP": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sony-PSP-1000-Body.png/960px-Sony-PSP-1000-Body.png", "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony-PSP-1000-Body.png", "./site-content/assets/library/psp.svg"],
     "NINTENDO SNES MINI": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
@@ -807,6 +808,7 @@ const GAME_BANNERS = {
     ]
   },
   "hardwareCredits": {
+    "SONY PLAYSTATION PSP": {"url": "https://commons.wikimedia.org/wiki/File:Sony-PSP-1000-Body.png", "author": "Evan-Amos", "license": "Public domain"},
     "NINTENDO SNES MINI": {
       "url": "https://commons.wikimedia.org/wiki/File:Super_NES_Classic_Edition_console_FL.jpg",
       "author": "FreeMediaKid!",
