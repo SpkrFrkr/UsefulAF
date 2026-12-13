@@ -99,6 +99,24 @@ const vrProjectCovers={
     "artSource": "https://www.vivecraft.org/vivecraft-logo-2/",
     "credit": "Official project logo",
     "fit": "contain"
+  },
+  "OFXR-Bridge": {
+    "cover": "./site-content/assets/library/vr/ofxr-bridge.svg",
+    "name": "OFXR-Bridge",
+    "source": "https://github.com/tig3rmast3r/OFXR-Bridge",
+    "color": "#38e4ff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "contain"
+  },
+  "Neural-VR": {
+    "cover": "./site-content/assets/library/vr/neural-vr.svg",
+    "name": "Neural-VR",
+    "source": "https://github.com/BerZerker96/Neural-VR",
+    "color": "#bf8aff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "contain"
   }
 };
 function vrCoverSlot(title){const project=vrProjectCovers[title];const result=libCoverSlot(title);result.slot.classList.add('vr-project-cover');result.image.src=project.cover;result.image.dataset.ready='true';result.image.dataset.source=project.cover;result.image.alt=project.name+' project cover';return result;}
@@ -112,6 +130,7 @@ function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!pro
   img.title=project.credit;img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
+const vrGameTitles=new Set(["Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved"]);
 const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
 let libraryEpoch=0, previewEpoch=0, previewTimer, videoTimer, chosenGame=null;
 const libraryGalleryCache=new Map();
@@ -208,7 +227,7 @@ function syncGameLibrary(global){
  libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const groups=[...gameGroups(sheet).values()];
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
- const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',explicit)}};
+ const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:explicit)}};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
  for(const group of groups){
@@ -219,7 +238,7 @@ function syncGameLibrary(global){
   const vrProject=sheet.name==='VR MODS'?vrProjectCovers[group.title]:null;const slotMaker=vrProject?vrCoverSlot:libCoverSlot;
   const covers=strip?.length?strip.map(url=>slotMaker(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>slotMaker(t));
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
-  else if(sheet.name==='MODLISTS & TOTAL CONVERSION MODS')frame.classList.add('lib-portrait-fit');
+  else if(sheet.name==='MODLISTS & TOTAL CONVERSION MODS'||(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)))frame.classList.add('lib-portrait-fit');
   for(const {slot} of covers)frame.append(slot);
   if(vrProject)card.classList.add('vr-project-card');
   card.libraryArtwork=covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));

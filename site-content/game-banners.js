@@ -193,7 +193,11 @@ const GAME_BANNERS = {
     "Subnautica: Below Zero": 848450,
     "Return To Castle Wolfenstein": 9010,
     "Lambda1VR ( Half-Life )": 70,
-    "Lambda2VR ( Half-Life2 )": 220
+    "Lambda2VR ( Half-Life2 )": 220,
+    "Metro 2033": 286690,
+    "Metro Exodus": 412020,
+    "Helldivers 2": 553850,
+    "Black Mesa": 362890
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
