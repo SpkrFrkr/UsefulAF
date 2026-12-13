@@ -691,3 +691,32 @@ body::before,body::after{display:none!important}
  color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;filter:none;
  }
 }
+
+/* v2.7.14 — synchronized curator and motto, directory counts, and dividers. */
+.brand .brand-tagline,
+.archive-footer .footer-credit,
+.archive-footer .footer-motto {
+ animation:none!important;
+ background:var(--ua-outer-gradient)!important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ color:transparent!important;
+ -webkit-text-fill-color:transparent;
+ text-shadow:none!important;
+ filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) 90% 58% / .35));
+}
+.brand .brand-tagline{align-self:flex-start;}
+#sheetNav .nav-item .nav-count,
+#sheetNav .nav-item:hover .nav-count,
+#sheetNav .nav-item.active .nav-count,
+.hb-category .hb-count{color:var(--yellow)!important;-webkit-text-fill-color:var(--yellow);}
+/* The same live spectrum as the outer frames, at a thin divider weight. */
+.lib-section-label,.lib-resource,.archive-footer,.table-topline,
+#resourceTable tbody tr td,.hb-table tbody tr td,.hb-table thead th{
+ border-image:var(--ua-outer-gradient) 1!important;
+}
+@media(forced-colors:active){
+ .brand .brand-tagline,.archive-footer .footer-credit,.archive-footer .footer-motto{color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;filter:none;}
+ #sheetNav .nav-item .nav-count,.hb-category .hb-count{color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;}
+ .lib-section-label,.lib-resource,.archive-footer,.table-topline,#resourceTable tbody tr td,.hb-table tbody tr td,.hb-table thead th{border-image:none!important;}
+}
