@@ -17,6 +17,6 @@
  // ten quick taps on the curator tagline on the public archive.
  if(document.getElementById('gameControls')){
   const tagline=document.querySelector('.brand-tagline');let taps=0,last=0;
-  tagline?.addEventListener('pointerup',e=>{if(e.pointerType!=='touch')return;const now=performance.now();taps=now-last>900?1:taps+1;last=now;if(taps===10){sessionStorage.setItem('ua-secret','1');location.href='./site-content/secret.html';}});
+  tagline?.addEventListener('pointerup',e=>{if(e.pointerType!=='touch')return;const now=performance.now();taps=now-last>900?1:taps+1;last=now;if(taps===10){location.href='./site-content/secret.html#konami';}});
  }
 })();

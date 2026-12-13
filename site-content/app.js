@@ -197,7 +197,7 @@ start();
   if(reduced)window.addEventListener("uaf:rgb-change",()=>requestAnimationFrame(draw));
 })();
 
-;(()=>{const input=document.getElementById('searchInput');const code=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let pos=0;input.addEventListener('blur',()=>pos=0);input.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;const key=e.key.length===1?e.key.toLowerCase():e.key;if(key===code[pos]){e.preventDefault();pos++;if(pos===code.length){pos=0;sessionStorage.setItem('ua-secret','1');location.href='./site-content/secret.html';}}else{pos=key===code[0]?1:0;if(pos)e.preventDefault();}});})();
+;(()=>{const input=document.getElementById('searchInput');const code=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let pos=0;input.addEventListener('blur',()=>pos=0);input.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;const key=e.key.length===1?e.key.toLowerCase():e.key;if(key===code[pos]){e.preventDefault();pos++;if(pos===code.length){pos=0;location.href='./site-content/secret.html#konami';}}else{pos=key===code[0]?1:0;if(pos)e.preventDefault();}});})();
 
 // Discreet direct shortcut; preserve the keyboard and ten-tap access methods.
-document.getElementById('konamiShortcut')?.addEventListener('click', function(){sessionStorage.setItem('ua-secret','1');});
+document.getElementById('konamiShortcut')?.addEventListener('click', function(){try{sessionStorage.setItem('ua-secret','1');}catch{}});
