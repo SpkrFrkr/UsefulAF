@@ -1,6 +1,8 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "F.E.A.R.": 21090,
+    "Outer Wilds": 753640,
     "Age of Empires III": 105450,
     "Arcanum: Of Steamworks and Magick Obscura": 500810,
     "ARMA 2": 33900,
@@ -49,7 +51,10 @@ const GAME_BANNERS = {
     "Fallout: New Vegas": 22380,
     "Fallout 4": 377160,
     "Fallout 4 VR": 611660,
+    "Far Cry": 13520,
+    "Far Cry 2": 19900,
     "Far Cry 3": 220240,
+    "Far Cry 5": 552520,
     "Final Fantasy VII (7)": 39140,
     "Final Fantasy VIII (8)": 39150,
     "Final Fantasy IX (9)": 377840,
@@ -481,7 +486,10 @@ const GAME_BANNERS = {
     "Fallout: New Vegas": "Fallout: New Vegas",
     "Fallout 4": "Fallout 4",
     "Fallout 4 VR": "Fallout 4 VR",
+    "Far Cry": "Far Cry (video game)",
+    "Far Cry 2": "Far Cry 2",
     "Far Cry 3": "Far Cry 3",
+    "Far Cry 5": "Far Cry 5",
     "Final Fantasy VII (7)": "Final Fantasy VII (7)",
     "Final Fantasy VIII (8)": "Final Fantasy VIII (8)",
     "Final Fantasy IX (9)": "Final Fantasy IX (9)",
@@ -609,6 +617,8 @@ const GAME_BANNERS = {
     ]
   },
   "localFallbacks": {
+    "YARG": "./site-content/assets/library/rom/yarg.svg",
+    "OpenTOMB ( Tomb Raider 1-5 )": "./site-content/assets/library/rom/opentomb.svg",
     "Pokémon Red / Blue / Yellow Version": "./site-content/assets/banners/pokemon-rby-group.png",
     "Pokémon Crystal Version": "./site-content/assets/banners/pokemon-crystal-group.png",
     "Pokémon FireRed / LeafGreen Version": "./site-content/assets/banners/pokemon-frlg-group.png",
@@ -848,5 +858,139 @@ const GAME_BANNERS = {
       "https://images.launchbox-app.com/r2_cc9b4e7b-faad-4507-af27-179b64c03794.jpg",
       "https://images.launchbox-app.com/d17ce24a-ca99-40a2-94fa-330708c82d9f.jpg"
     ]
+  },
+  "romArtwork": {
+    "Battlefield 2": [
+      "https://images.launchbox-app.com/d0a92a2c-abd2-4ea8-abfe-941d62fee94e.jpg"
+    ],
+    "Diablo 2": [
+      "https://images.launchbox-app.com/d1fe0aa2-755f-4b13-ba78-a906b8ca39bb.jpg"
+    ],
+    "Empire Earth": [
+      "https://media.vandal.net/m/4219/empire-earth-2014213211259_1.jpg",
+      "https://images.launchbox-app.com/5ed452e8-b3d1-468a-8b5b-197cb0ea73a5.jpg"
+    ],
+    "Richard Burns Rally": [
+      "https://rbrfan.onlineracing.cz/Game%20Info/obal/obal_RBR_CD_front.jpg",
+      "https://images.launchbox-app.com/cb81cc79-bb40-42e7-8a3b-ee9efe650253.png"
+    ],
+    "CorsixTH ( Theme Hospital )": [
+      "https://images.launchbox-app.com/2b22d012-3d54-4015-990a-f7c29906dda2.jpg"
+    ],
+    "Star Wars Dark Forces 2 (in Unreal Engine )": [
+      "https://images.launchbox-app.com/a7aca951-1bb1-45a0-b803-0bb5a4f5bfe2.png",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/32380/library_600x900.jpg"
+    ],
+    "World of Warcraft": [
+      "https://images.launchbox-app.com/8395c77d-c436-4877-b469-616deb47cb7e.jpg"
+    ],
+    "OpenLara ( Tomb Raider )": [
+      "https://images.launchbox-app.com/d7ef86db-9799-4622-b66f-eed89c2561a2.jpg"
+    ],
+    "OpenTOMB ( Tomb Raider 1-5 )": [
+      "https://opentomb.github.io/img/media/01.jpg",
+      "https://opentomb.github.io/img/media/02.jpg",
+      "https://core-design.com/community/tools/opentomb/screen3.jpg"
+    ],
+    "OpenRCT2 ( Rollercoaster Tycoon 2 )": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285330/library_600x900.jpg",
+      "https://images.launchbox-app.com/d63043fc-550b-4e8e-ae3f-3c09168c6bd1.jpg"
+    ],
+    "Beyond All Reason": [
+      "https://assets.website-files.com/5c68622246b367adf6f3041d/5cda8b3a330b9a413c96ed6c_BAR_RTS_poster.jpg"
+    ],
+    "C-EVO": [
+      "https://images.igdb.com/igdb/image/upload/t_720p/zbplbdhlqitdkygw8pta.jpg"
+    ],
+    "Clone Hero": [
+      "https://cdn2.steamgriddb.com/grid/1be42486b669cf3f7b8a4bbc89f2b776.png"
+    ],
+    "GoldenEye: Source": [
+      "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co3x5m.jpg",
+      "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1440%2Car_1440%3A810%2Cf_auto%2Cq_auto%2Cg_auto/shape/cover/sport/6ef3cf7cfcce263421f30b3159e749b669a03e6fadcf893ea09433195d8a453f.jpg"
+    ],
+    "Freeciv ( Civilization )": [
+      "https://theopen.club/wp-content/uploads/2016/02/freeciv-screen02.png",
+      "https://i.gzn.jp/img/2026/03/19/freeciv-longturn/00.png"
+    ],
+    "Freecol ( Colonization )": [
+      "https://bestdosgames.com/prod/uploads/2024/11/colonization_481d28690d.png",
+      "https://images.sftcdn.net/images/t_app-cover-l%2Cf_auto/p/a20f69e0-9b26-11e6-8529-00163ec9f5fa/2783473684/freecol-screenshot.png"
+    ],
+    "Mother 4": [
+      "https://d1lss44hh2trtw.cloudfront.net/assets/article/2020/01/03/fan-made-mother-4-game-redubbed-oddity-in-charming-new-trailer_feature.jpg"
+    ],
+    "MECH WARRIOR: LIVING LEGENDS": [
+      "https://media.moddb.com/images/mods/1/9/8528/Owens_front1.jpg"
+    ],
+    "Fate of the Galaxy ( Star Wars built in the FSO engine )": [
+      "https://cdn.dbolical.com/videos/games/1/12/11616/Gravity.mp4.jpg",
+      "https://media.moddb.com/images/games/1/12/11616/V38andNebB.png"
+    ],
+    "MUGEN": [
+      "https://media.moddb.com/images/articles/1/57/56760/Mugen.jpg",
+      "https://fc07.deviantart.net/fs71/f/2014/116/7/f/mugen009_by_excahm-d7g5581.png"
+    ],
+    "Mega Man Maker": [
+      "https://images.launchbox-app.com/d29d2cf2-c00a-4081-92a8-a2b81d9bff67.png",
+      "https://wiki.megamanmaker.com/images/thumb/1/16/Eighth_anniversary_1.10_thumbnail.jpg/800px-Eighth_anniversary_1.10_thumbnail.jpg"
+    ],
+    "Nazi Zombies Portable ( Call of Duty: Zombies demake )": [
+      "https://media.indiedb.com/cache/images/games/1/13/12314/thumb_620x2000/nzp000014.jpg"
+    ],
+    "OpenRA ( Command & Conquer, Dune 2000 )": [
+      "https://i0.wp.com/www.reimarufiles.com/wp-content/uploads/2016/05/OpenRA_2014-01-26_15-16-29-83.jpg?fit=1920%2C1080&ssl=1",
+      "https://europe1.discourse-cdn.com/unity/original/4X/e/e/4/ee4057d17c30740714abfa8c581a523c93f8d7b4.jpeg"
+    ],
+    "Wing Commander Saga": [
+      "https://media.moddb.com/images/downloads/1/41/40943/wcs_feature_trailer.png"
+    ],
+    "YARG": [
+      "https://cdn2.steamgriddb.com/grid/ad40662ae1eb37b8764cd08a3dd35c74.png",
+      "https://cdn2.steamgriddb.com/grid/87054b4ac02a16fecef0ad4d3840f3a0.png"
+    ],
+    "Sonic": [
+      "https://i0.wp.com/aiptcomics.com/wp-content/uploads/2020/02/Sonic-the-Hedgehog-2.jpg?fit=740%2C675&ssl=1"
+    ],
+    "Free Heroes 2 ( Heroes of Might and Magic II )": [
+      "https://iv1.lisimg.com/image/25807401/640full-heroes-of-might-and-magic-ii%3A-the-succession-wars-cover.jpg",
+      "https://imgproxy.flathub.org/insecure/dpr%3A1/f%3Awebp/rs%3Afill-down/aHR0cHM6Ly9kbC5mbGF0aHViLm9yZy9tZWRpYS9pby9naXRodWIvaWhodWIuRmhlcm9lczIvMjI3MzU3ZjZkYjdhOWVkMjlmYWQ5MTdhMjc1OGE0YTUvc2NyZWVuc2hvdHMvaW1hZ2UtM19vcmlnLnBuZw"
+    ],
+    "Doom / Zdoom": [
+      "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/4/5/5/0/0/5/7/doom-coverart-hd-version-dff3df6d81c6eeb8.webp"
+    ],
+    "Duke Nukem 3D": [
+      "https://www.mobygames.com/images/covers/l/728780-duke-nukem-3d-dos-manual.png"
+    ],
+    "OpenTTD ( Transport Tycoon Deluxe )": [
+      "https://bestdosgames.com/prod/uploads/2024/11/transport_tacoon_deluxe_a5994a120a.png"
+    ],
+    "OpenTyrian ( Tyrian )": [
+      "https://store-images.s-microsoft.com/image/apps.33239.14523720855372567.17b5f0f0-5deb-4205-b235-f782c6befe66.5c221b91-bde0-47cf-ba2c-44b01e7eb9d4",
+      "https://images.steamusercontent.com/ugc/267213569376200088/D4E3EA4E847774D2C571E41F0C64CA3A3541529B/"
+    ],
+    "Pokémon Standalone Fan Games & Multiplayer": [
+      "https://staticg.sportskeeda.com/editor/2023/06/58ac0-16878729918576-1920.jpg",
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+    ],
+    "Pokémon Resources": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Pokemon%20-%20Red%20Version%20%28USA%2C%20Europe%29%20%28SGB%20Enhanced%29.png"
+    ],
+    "Need for Speed: Underground 2": [
+      "https://images.cgames.de/images/gamestar/4/need-for-speed-underground-2_1778016.jpg"
+    ]
+  },
+  "romCropPositions": {
+    "Sonic": "60% 48%",
+    "OpenTyrian ( Tyrian )": "40% 50%",
+    "YARG": "50% 0%",
+    "GoldenEye: Source": "50% 50%",
+    "OpenTOMB ( Tomb Raider 1-5 )": "50% 50%",
+    "Freeciv ( Civilization )": "50% 55%",
+    "MUGEN": "50% 60%",
+    "Wing Commander Saga": "50% 30%",
+    "Fate of the Galaxy ( Star Wars built in the FSO engine )": "50% 48%",
+    "Need for Speed: Underground 2": "50% 50%",
+    "Mother 4": "50% 65%"
   }
 };

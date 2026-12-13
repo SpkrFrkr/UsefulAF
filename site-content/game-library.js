@@ -2,6 +2,34 @@
 const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS']);
 // VR project names are sourced from their own pages. Local name covers are custom, not official box art.
 const vrProjectCovers={
+  "VR4ALL": {
+    "cover": "./site-content/assets/library/vr/vr4all.svg",
+    "name": "VR4ALL",
+    "source": "https://github.com/vr4all-standalone/vr4all-standalone",
+    "color": "#38e4ff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "cover"
+},
+"Raicuparta": {
+    "cover": "./site-content/assets/library/vr/raicuparta.svg",
+    "name": "Raicuparta",
+    "source": "https://raicuparta.com/",
+    "color": "#a586ff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "cover"
+  },
+  "UUVR": {
+    "cover": "./site-content/assets/library/vr/uuvr.svg",
+    "name": "UUVR",
+    "source": "https://github.com/raicuparta/uuvr",
+    "color": "#38e4ff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "cover"
+  },
+
   "Flat2VR": {
     "cover": "./site-content/assets/library/vr/flat2vr.svg",
     "name": "Flat2VR",
@@ -14,7 +42,7 @@ const vrProjectCovers={
     "credit": "Official community avatar",
     "fit": "cover"
   },
-  "UEVR ( 6DOF VR for thousands of games )": {
+  "UEVR": {
     "cover": "./site-content/assets/library/vr/uevr.svg",
     "name": "UEVR",
     "source": "https://uevr.io/",
@@ -157,7 +185,7 @@ function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!pro
   img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
-const vrGameTitles=new Set(["Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day"]);
+const vrGameTitles=new Set(["F.E.A.R.", "Max Payne 2", "Outer Wilds", "Portal 2", "Subnautica", "Far Cry", "Far Cry 2", "Far Cry 5", "Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day"]);
 function vrGameArtwork(title){return title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:[...new Set([...pcArtworkUrls(title,true),...(GAME_BANNERS.portraitArtwork?.[title]||[])])];}
 const vrDualTitles=['Big Walk','Titanfall 2'];
 function vrDualCover(frame){frame.classList.add('lib-multi-cover','vr-dual-cover');frame.style.setProperty('--cover-count',2);return vrDualTitles.map(title=>{const cover=libCoverSlot(title,pcArtworkUrls(title,false));cover.slot.querySelector('.lib-cover-placeholder').textContent=title;cover.slot.append(libEl('span','vr-dual-name',title));frame.append(cover.slot);return cover;});}
@@ -197,7 +225,52 @@ async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  if(rom&&!explicit&&valid()){const url=await coverBackup(title);if(!valid())return;if(url){const image=await artworkImage(url);if(!valid())return;if(image){apply(image);return}}}
  if(valid()&&!local)img.dataset.ready='false';
 }
-function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slot');if(title==='Bloodborne')slot.classList.add('lib-normalized-portrait');if(GAME_BANNERS.hardwareArtwork?.[title])slot.classList.add('lib-hardware-cover');const image=libEl('img','lib-cover');image.alt='';image.referrerPolicy='no-referrer';image.dataset.ready='pending';const fallback=(GAME_BANNERS.libraryIcons?.[title]||GAME_BANNERS.hardwareArtwork?.[title]||[]).find(u=>u.startsWith('./site-content/assets/library/'));if(fallback&&!explicit){image.src=fallback;image.dataset.ready='true';image.dataset.source=fallback;}slot.append(libEl('span','lib-cover-placeholder','ARTWORK UNAVAILABLE'),image);return {slot,image,title,explicit}}
+// ROMhacks: retry original cover sources without depending on a Wikipedia API request.
+function romMirror(url){
+ const match=url.match(/^https:\/\/raw\.githubusercontent\.com\/libretro-thumbnails\/([^/]+)\/master\/(.+)$/);
+ return match?'https://thumbnails.libretro.com/'+match[1]+'/'+match[2]:null;
+}
+function romCoverUrls(title,explicit=null){
+ const urls=explicit||[...(GAME_BANNERS.romArtwork?.[title]||[]),...(GAME_BANNERS.portraitArtwork?.[title]||[]),...libArtworkUrls(title,true,true)];
+ return [...new Set(urls.flatMap(url=>[url,romMirror(url)]).filter(Boolean))];
+}
+const romTitledCovers=new Set(["YARG","OpenTOMB ( Tomb Raider 1-5 )"]);
+const romArtCache=new Map();
+// Run independent hosts concurrently. A slow/broken host must not block a working image.
+async function firstRomArtwork(urls){
+ if(!urls.length)return null;
+ return new Promise(resolve=>{let remaining=urls.length, settled=false;
+  for(const url of urls)artworkImage(url).then(im=>{if(settled)return;if(im){settled=true;resolve(im.src);return}if(!--remaining){settled=true;resolve(null)}}).catch(()=>{if(!settled&&!--remaining){settled=true;resolve(null)}});
+ });
+}
+async function loadRomImage(image,title,valid,explicit=null){
+ const urls=romCoverUrls(title,explicit);const key=title+'|'+urls.join('|');
+ if(!explicit&&GAME_BANNERS.localFallbacks?.[title]&&valid()){
+  image.src=GAME_BANNERS.localFallbacks[title];image.dataset.ready='true';image.dataset.source=image.src;
+ }
+ let job=romArtCache.get(key);
+ if(!job){job=(async()=>{
+  // Try the curated sources first, including independent mirrors, before generic lookups.
+  const preferred=explicit?urls:romCoverUrls(title,GAME_BANNERS.romArtwork?.[title]||GAME_BANNERS.portraitArtwork?.[title]||[]);
+  let url=await firstRomArtwork(preferred);
+  if(!url&&!romTitledCovers.has(title))url=await firstRomArtwork(urls.filter(u=>!preferred.includes(u)));
+  if(!url&&!explicit&&!romTitledCovers.has(title)){const backup=await coverBackup(title);if(backup)url=await firstRomArtwork([backup]);}
+  return url;
+ })();romArtCache.set(key,job);job.then(url=>{if(!url)romArtCache.delete(key)});}
+ const url=await job;if(!valid())return false;
+ if(url){image.src=url;image.dataset.source=url;image.dataset.ready='true';image.style.objectPosition=GAME_BANNERS.romCropPositions?.[title]||'center';return true;}
+ if(!explicit&&GAME_BANNERS.localFallbacks?.[title])return true;
+ image.dataset.ready='false';return false;
+}
+async function loadRomCollection(frame,covers,title,valid){
+ const results=await Promise.all(covers.map(({image,title,explicit})=>loadRomImage(image,title,valid,explicit)));
+ if(!valid())return;
+ // Keep successful edition art even when another edition is missing.
+ if(results.some(Boolean)){for(let i=0;i<results.length;i++)if(!results[i])covers[i].slot.remove();frame.style.setProperty('--cover-count',results.filter(Boolean).length);return;}
+ const local=GAME_BANNERS.localFallbacks?.[title];
+ if(local){const image=libEl('img','lib-cover');image.alt=title+' backup title card';image.src=local;image.dataset.ready='true';image.dataset.source=local;frame.classList.remove('lib-multi-cover');frame.replaceChildren(image);frame.classList.add('rom-local-backup');}
+}
+function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slot');if(title==='Bloodborne')slot.classList.add('lib-normalized-portrait');if(GAME_BANNERS.hardwareArtwork?.[title])slot.classList.add('lib-hardware-cover');if(romTitledCovers.has(title)){slot.classList.add(title==='YARG'?'rom-yarg-title':'rom-opentomb-title');} const image=libEl('img','lib-cover');image.alt='';image.referrerPolicy='no-referrer';image.dataset.ready='pending';const fallback=(GAME_BANNERS.libraryIcons?.[title]||GAME_BANNERS.hardwareArtwork?.[title]||[]).find(u=>u.startsWith('./site-content/assets/library/'));if(fallback&&!explicit){image.src=fallback;image.dataset.ready='true';image.dataset.source=fallback;}slot.append(libEl('span','lib-cover-placeholder','ARTWORK UNAVAILABLE'),image);return {slot,image,title,explicit}}
 const libView=libEl('section','game-library');libView.hidden=true;libView.setAttribute('aria-label','Game box library');
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
 const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
@@ -215,7 +288,8 @@ async function libPreview(group,sheet,auto){libStop();const token=previewEpoch;c
  if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);return;}
  if(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)){const frame=libEl('div','lib-cover-frame lib-portrait-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);libPicture(cover.image,group.title,true,valid,false,vrGameArtwork(group.title));return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
- const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
+ if(sheet.name===romLibrary&&romTitledCovers.has(group.title)){const frame=libEl('div','lib-cover-frame rom-cover-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);loadRomImage(cover.image,group.title,valid);return;}
+ const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);if(sheet.name===romLibrary){loadRomImage(picture,group.title,valid,GAME_BANNERS.coverStrips?.[group.title]||null).then(ok=>{if(!ok&&valid()&&GAME_BANNERS.localFallbacks?.[group.title])picture.src=GAME_BANNERS.localFallbacks[group.title]});}else libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
  // Actual media from existing project URLs, not scraped from arbitrary third-party HTML.
  const direct=entries.find(e=>libVideo(e.url));if(direct){const id=libVideo(direct.url);const play=libEl('button','lib-play','▶ Play linked video');play.type='button';play.onclick=()=>libVideoPreview(id,direct.url,direct.name,token,true);libMedia.append(play);libSource('Video available: '+direct.name,direct.url);if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)videoTimer=setTimeout(()=>libVideoPreview(id,direct.url,direct.name,token,true),1200);return}
  for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
@@ -259,13 +333,14 @@ function syncGameLibrary(global){
  libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const groups=[...gameGroups(sheet).values()];
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
- const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&vrGameTitles.has(title)?vrGameArtwork(title):explicit)}};
+ const load=card=>{if(sheet.name===romLibrary){loadRomCollection(card.querySelector('.lib-cover-frame'),card.libraryArtwork,card.querySelector('.lib-card-title').textContent,()=>valid(card));return;}for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&vrGameTitles.has(title)?vrGameArtwork(title):explicit)}};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
  for(const group of groups){
   if(group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
   const card=libEl('button','lib-card');card.type='button';card.setAttribute('aria-pressed','false');
   const frame=libEl('div','lib-cover-frame');
+  if(sheet.name===romLibrary)frame.classList.add('rom-cover-fit');
   const strip=rom?GAME_BANNERS.coverStrips?.[group.title]:null;
   const vrProject=sheet.name==='VR MODS'?vrProjectCovers[group.title]:null;const slotMaker=vrProject?vrCoverSlot:libCoverSlot;
   const covers=sheet.name==='VR MODS'&&group.title==='CircuitLordVR'?vrDualCover(frame):strip?.length?strip.map(url=>slotMaker(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>slotMaker(t));
