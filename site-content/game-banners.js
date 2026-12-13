@@ -356,6 +356,10 @@ const GAME_BANNERS = {
     ],
     "Fallout: New Vegas": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ],
+    "Need for Speed: Underground 2": [
+      "https://images.launchbox-app.com/r2_cc9b4e7b-faad-4507-af27-179b64c03794.jpg",
+      "https://images.launchbox-app.com/d17ce24a-ca99-40a2-94fa-330708c82d9f.jpg"
     ]
   },
   "coverPages": {
@@ -578,7 +582,8 @@ const GAME_BANNERS = {
     "NINTENDO WII": "Wii",
     "PC": "Personal computer",
     "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": "PlayStation Classic",
-    "Star Trek Elite Force II": "Star Trek: Elite Force II"
+    "Star Trek Elite Force II": "Star Trek: Elite Force II",
+    "Need for Speed: Underground 2": "Need for Speed: Underground 2"
   },
   "coverStrips": {
     "Pokémon Red / Blue / Yellow Version": [
@@ -838,6 +843,10 @@ const GAME_BANNERS = {
     ],
     "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King": [
       "https://m.media-amazon.com/images/M/MV5BMmM5ZmRiYjUtYjQyMi00MjQ2LWFmYzAtN2Y5MWEyZmFiNmUzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    ],
+    "Need for Speed: Underground 2": [
+      "https://images.launchbox-app.com/r2_cc9b4e7b-faad-4507-af27-179b64c03794.jpg",
+      "https://images.launchbox-app.com/d17ce24a-ca99-40a2-94fa-330708c82d9f.jpg"
     ]
   }
 };

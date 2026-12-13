@@ -12,7 +12,7 @@ const vrProjectCovers={
     ],
     "artSource": "https://x.com/Flat2VR",
     "credit": "Official community avatar",
-    "fit": "contain"
+    "fit": "cover"
   },
   "UEVR ( 6DOF VR for thousands of games )": {
     "cover": "./site-content/assets/library/vr/uevr.svg",
@@ -24,7 +24,7 @@ const vrProjectCovers={
     ],
     "artSource": "https://www.uploadvr.com/praydogs-uevr-mod/",
     "credit": "Editorial UEVR illustration (UploadVR)",
-    "fit": "contain"
+    "fit": "cover"
   },
   "Team Beef VR ( PC games installable on headset for VR play )": {
     "cover": "./site-content/assets/library/vr/team-beef.svg",
@@ -36,7 +36,7 @@ const vrProjectCovers={
     ],
     "artSource": "https://x.com/TeamBeefVR",
     "credit": "Official team avatar",
-    "fit": "contain"
+    "fit": "cover"
   },
   "Lambda1VR ( Half-Life )": {
     "cover": "./site-content/assets/library/vr/lambda1vr.svg",
@@ -44,11 +44,13 @@ const vrProjectCovers={
     "source": "https://www.lambda1vr.com/",
     "color": "#ffa64c",
     "images": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/70/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/70/library_600x900.jpg",
       "https://www.lambda1vr.com/img/banner2.jpg"
     ],
-    "artSource": "https://www.lambda1vr.com/",
-    "credit": "Official project banner",
-    "fit": "contain"
+    "artSource": "https://store.steampowered.com/app/70/HalfLife/",
+    "credit": "Valve Half-Life base game artwork; Lambda1VR is a separate project.",
+    "fit": "cover"
   },
   "Lambda2VR ( Half-Life2 )": {
     "cover": "./site-content/assets/library/vr/lambda2vr.svg",
@@ -57,11 +59,12 @@ const vrProjectCovers={
     "color": "#f5bd59",
     "images": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658920/library_600x900.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/658920/library_600x900_2x.jpg",
       "https://clan.steamstatic.com/images/42865058/c4876490f0f29f425165e4ade5d957770f90684b.png"
     ],
     "artSource": "https://store.steampowered.com/app/658920/HalfLife_2_VR_Mod/",
     "credit": "Project Steam artwork",
-    "fit": "contain"
+    "fit": "cover"
   },
   "QuestCraft ( Minecraft running natively )": {
     "cover": "./site-content/assets/library/vr/questcraft.svg",
@@ -69,12 +72,13 @@ const vrProjectCovers={
     "source": "https://questcraft.org/",
     "color": "#6ddc98",
     "images": [
+      "https://questcraft.org/_next/image?q=75&url=%2Fimage%2Fmc-w-shader.png&w=2048",
       "https://cdn.mos.cms.futurecdn.net/WgY3yQmFBFZ6bsWXLCHk6m.jpg",
       "https://cdn.sidequestvr.com/file/171106/export202201240623549660.png"
     ],
-    "artSource": "https://www.pcgamer.com/questcraft-makes-minecraft-java-edition-playable-on-quest-2/",
-    "credit": "Project promotional image or SideQuest icon",
-    "fit": "contain"
+    "artSource": "https://questcraft.org/",
+    "credit": "QuestCraft project website screenshot",
+    "fit": "cover"
   },
   "REAL VR by Luke Ross ( premium Patreon project )": {
     "cover": "./site-content/assets/library/vr/real-vr.svg",
@@ -86,7 +90,7 @@ const vrProjectCovers={
     ],
     "artSource": "https://x.com/LukeRoss_00",
     "credit": "Creator profile banner",
-    "fit": "contain"
+    "fit": "cover"
   },
   "ViveCraft ( Minecraft )": {
     "cover": "./site-content/assets/library/vr/vivecraft.svg",
@@ -94,11 +98,13 @@ const vrProjectCovers={
     "source": "https://www.vivecraft.org/",
     "color": "#5bb1ff",
     "images": [
+      "https://www.minecraft.net/content/dam/minecraftnet/franchise/experiments/1346877/Bento_Slot-1_Vanilla_1920x1080.jpg",
+      "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/OV_PMP_GameModeCarousel_Art_Slide3_Desktop1.png?v=1720768804191",
       "https://i0.wp.com/www.vivecraft.org/wp-content/uploads/2016/07/vivecraft-logo-1.png?fit=512%2C512"
     ],
-    "artSource": "https://www.vivecraft.org/vivecraft-logo-2/",
-    "credit": "Official project logo",
-    "fit": "contain"
+    "artSource": "https://www.minecraft.net/",
+    "credit": "Minecraft base-game key artwork; Vivecraft is a separate project.",
+    "fit": "cover"
   },
   "OFXR-Bridge": {
     "cover": "./site-content/assets/library/vr/ofxr-bridge.svg",
@@ -107,7 +113,7 @@ const vrProjectCovers={
     "color": "#38e4ff",
     "images": [],
     "credit": "UsefulAF project title card (not official artwork)",
-    "fit": "contain"
+    "fit": "cover"
   },
   "Neural-VR": {
     "cover": "./site-content/assets/library/vr/neural-vr.svg",
@@ -116,7 +122,7 @@ const vrProjectCovers={
     "color": "#bf8aff",
     "images": [],
     "credit": "UsefulAF project title card (not official artwork)",
-    "fit": "contain"
+    "fit": "cover"
   },
   "VorpX": {
     "cover": "./site-content/assets/library/vr/vorpx.svg",
@@ -127,7 +133,7 @@ const vrProjectCovers={
       "https://www.vorpx.com/wp-content/uploads/2023/08/slider2023-2-1024x380.jpg"
     ],
     "credit": "Official vorpX promotional banner",
-    "fit": "contain",
+    "fit": "cover",
     "artSource": "https://www.vorpx.com/"
   },
   "PCVR": {
@@ -137,7 +143,7 @@ const vrProjectCovers={
     "color": "#a586ff",
     "images": [],
     "credit": "UsefulAF project title card (not official artwork)",
-    "fit": "contain"
+    "fit": "cover"
   }
 };
 function vrCoverSlot(title){const project=vrProjectCovers[title];const result=libCoverSlot(title);result.slot.classList.add('vr-project-cover');result.image.src=project.cover;result.image.dataset.ready='true';result.image.dataset.source=project.cover;result.image.alt=project.name+' project cover';return result;}
@@ -147,11 +153,12 @@ const vrOfficialArtCache=new Map();
 function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!project||!valid())return;
  if(!vrOfficialArtCache.has(title)){vrOfficialArtCache.set(title,(async()=>{for(const url of project.images){const image=await artworkImage(url);if(image)return {url:image.src,ratio:image.naturalWidth/image.naturalHeight};}return null;})());}
  vrOfficialArtCache.get(title).then(result=>{if(!result||!valid())return;const slot=img.closest('.vr-project-cover');if(!slot)return;
-  img.src=result.url;img.dataset.source=result.url;img.dataset.ready='true';slot.classList.add('vr-sourced-art');slot.classList.toggle('vr-native-portrait',result.ratio<=.8);slot.style.setProperty('--vr-backdrop','url('+JSON.stringify(result.url)+')');slot.dataset.projectName=project.name;
-  img.title=project.credit;img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
+  img.src=result.url;img.dataset.source=result.url;img.dataset.ready='true';slot.classList.add('vr-sourced-art');slot.classList.toggle('vr-native-portrait',result.ratio<=.8);slot.style.setProperty('--vr-backdrop','url('+JSON.stringify(result.url)+')');slot.dataset.projectName=project.name;slot.style.setProperty('--vr-project-color',project.color||'#15171e');
+  img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
 const vrGameTitles=new Set(["Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day"]);
+function vrGameArtwork(title){return title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:[...new Set([...pcArtworkUrls(title,true),...(GAME_BANNERS.portraitArtwork?.[title]||[])])];}
 const vrDualTitles=['Big Walk','Titanfall 2'];
 function vrDualCover(frame){frame.classList.add('lib-multi-cover','vr-dual-cover');frame.style.setProperty('--cover-count',2);return vrDualTitles.map(title=>{const cover=libCoverSlot(title,pcArtworkUrls(title,false));cover.slot.querySelector('.lib-cover-placeholder').textContent=title;cover.slot.append(libEl('span','vr-dual-name',title));frame.append(cover.slot);return cover;});}
 const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
@@ -190,27 +197,28 @@ async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  if(rom&&!explicit&&valid()){const url=await coverBackup(title);if(!valid())return;if(url){const image=await artworkImage(url);if(!valid())return;if(image){apply(image);return}}}
  if(valid()&&!local)img.dataset.ready='false';
 }
-function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slot');if(title==='Bloodborne')slot.classList.add('lib-normalized-portrait');if(GAME_BANNERS.hardwareArtwork?.[title])slot.classList.add('lib-hardware-cover');const image=libEl('img','lib-cover');image.alt='';image.dataset.ready='pending';const fallback=(GAME_BANNERS.libraryIcons?.[title]||GAME_BANNERS.hardwareArtwork?.[title]||[]).find(u=>u.startsWith('./site-content/assets/library/'));if(fallback&&!explicit){image.src=fallback;image.dataset.ready='true';image.dataset.source=fallback;}slot.append(libEl('span','lib-cover-placeholder','ARTWORK UNAVAILABLE'),image);return {slot,image,title,explicit}}
+function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slot');if(title==='Bloodborne')slot.classList.add('lib-normalized-portrait');if(GAME_BANNERS.hardwareArtwork?.[title])slot.classList.add('lib-hardware-cover');const image=libEl('img','lib-cover');image.alt='';image.referrerPolicy='no-referrer';image.dataset.ready='pending';const fallback=(GAME_BANNERS.libraryIcons?.[title]||GAME_BANNERS.hardwareArtwork?.[title]||[]).find(u=>u.startsWith('./site-content/assets/library/'));if(fallback&&!explicit){image.src=fallback;image.dataset.ready='true';image.dataset.source=fallback;}slot.append(libEl('span','lib-cover-placeholder','ARTWORK UNAVAILABLE'),image);return {slot,image,title,explicit}}
 const libView=libEl('section','game-library');libView.hidden=true;libView.setAttribute('aria-label','Game box library');
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
 const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
-const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('p','lib-media-label');const libResources=libEl('div','lib-resources');const libCredit=libEl('p','lib-art-credit');
-libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libCredit,libResources);libView.append(libGrid,libDetail);
+const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('p','lib-media-label');const libResources=libEl('div','lib-resources');
+libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);libView.append(libGrid,libDetail);
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
 const controls=document.getElementById('gameControls');
-function libStop(){libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';libCredit.replaceChildren();}
+function libStop(){libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';}
 function libProject(slug){if(!libraryGalleryCache.has(slug))libraryGalleryCache.set(slug,fetch('https://api.modrinth.com/v2/project/'+encodeURIComponent(slug),{credentials:'omit',signal:AbortSignal.timeout(7000)}).then(r=>r.ok?r.json():null).catch(()=>null));return libraryGalleryCache.get(slug)}
 function libSource(label,url){libMediaLabel.replaceChildren(document.createTextNode(label+' · '));const a=libEl('a','','Original source ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';libMediaLabel.append(a)}
 function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;const frame=libEl('iframe','lib-video');frame.title=name+' video preview';frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay='+(auto?'1':'0')+'&mute=1&playsinline=1&rel=0';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';libMedia.replaceChildren(frame);libSource('Linked video: '+name,url)}
 async function libPreview(group,sheet,auto){libStop();const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
  libTitle.textContent=group.title;libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);
  if(sheet.name==='VR MODS'&&group.title==='CircuitLordVR'){const frame=libEl('div','lib-cover-frame vr-preview-cover');const covers=vrDualCover(frame);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);for(const {image,title,explicit} of covers)libPicture(image,title,false,valid,false,explicit);return;}
- if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);libSource('Artwork / project: '+project.name,project.artSource||project.source);return;}
+ if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);return;}
+ if(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)){const frame=libEl('div','lib-cover-frame lib-portrait-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);libPicture(cover.image,group.title,true,valid,false,vrGameArtwork(group.title));return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
- const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null).then(()=>{const c=GAME_BANNERS.hardwareCredits?.[group.title];if(valid()&&c&&picture.dataset.source?.startsWith('https://')){const a=libEl('a','',c.author+' · '+c.license);a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';libCredit.replaceChildren(document.createTextNode('Console photo: '),a);}});
+ const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
  // Actual media from existing project URLs, not scraped from arbitrary third-party HTML.
  const direct=entries.find(e=>libVideo(e.url));if(direct){const id=libVideo(direct.url);const play=libEl('button','lib-play','▶ Play linked video');play.type='button';play.onclick=()=>libVideoPreview(id,direct.url,direct.name,token,true);libMedia.append(play);libSource('Video available: '+direct.name,direct.url);if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)videoTimer=setTimeout(()=>libVideoPreview(id,direct.url,direct.name,token,true),1200);return}
- for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);libSource('Project gallery: '+entry.name,entry.url);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
+ for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
 }
 function libRenderResources(group,sheet){
  libResources.replaceChildren();libResources.scrollTop=0;
@@ -251,7 +259,7 @@ function syncGameLibrary(global){
  libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const groups=[...gameGroups(sheet).values()];
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
- const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:explicit)}};
+ const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&vrGameTitles.has(title)?vrGameArtwork(title):explicit)}};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
  for(const group of groups){

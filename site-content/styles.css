@@ -525,20 +525,19 @@ body::before,body::after{display:none!important}
 .lib-resource .resource-link-list a{display:inline;margin:0}
 .lib-resource .resource-link-list{margin-top:4px}
 
-/* VR project portrait artwork, retained in standard grid and previews. */
-.vr-project-cover .lib-cover{object-fit:contain!important;object-position:center!important}
+/* v2.6.65 — full-bleed VR portraits, no letterboxed logo thumbnails. */
+.vr-project-cover .lib-cover{object-fit:cover!important;object-position:center!important;padding:0!important}
 .lib-media.vr-preview-media{aspect-ratio:auto;min-height:0;overflow:hidden}
 .vr-preview-cover{width:min(100%,200px);aspect-ratio:2/3;margin:auto}
-
-/* Original VR imagery: a cropped background fills the portrait, while the intact
-   logo stays legible in the foreground. Native portrait art fills the case. */
-.vr-project-cover.vr-sourced-art{position:relative;isolation:isolate;overflow:hidden;background:#05070b!important}
-.vr-project-cover.vr-sourced-art::before{content:"";position:absolute;inset:-12px;background:var(--vr-backdrop) center/cover no-repeat;filter:blur(15px) brightness(.28);z-index:0;pointer-events:none}
-.vr-project-cover.vr-sourced-art .lib-cover{position:absolute;inset:0;z-index:1;width:100%;height:100%;padding:0 4%;object-fit:contain!important;object-position:center 44%!important}
-.vr-project-cover.vr-sourced-art::after{content:attr(data-project-name);position:absolute;bottom:6%;left:5%;right:5%;z-index:2;color:#fff;font:700 clamp(9px,1.05vw,15px)/1.2 Arial,sans-serif;text-align:center;text-shadow:0 2px 5px #000;pointer-events:none;overflow-wrap:anywhere}
-.vr-project-cover.vr-native-portrait .lib-cover{padding:0;object-fit:cover!important;object-position:center!important}
-.vr-project-cover.vr-native-portrait::before,.vr-project-cover.vr-native-portrait::after{display:none}
-
-/* v2.6.64: combined game art for CircuitLordVR, no changes to the normal grid. */
-.vr-dual-cover .lib-cover-slot .lib-cover{object-fit:contain!important;object-position:center!important;padding:0 0 18px;background:#08090c}
-.vr-dual-cover .vr-dual-name{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;background:#000;color:var(--yellow);padding:3px 1px;font:700 10px/1.1 Arial,sans-serif;pointer-events:none}
+.vr-project-cover.vr-sourced-art{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at center,var(--vr-project-color,#15171e),#08090c)!important}
+.vr-project-cover.vr-sourced-art .lib-cover{position:absolute;inset:0;z-index:1;width:100%;height:100%;padding:0;object-fit:cover!important;object-position:center!important}
+/* Wide/square artwork is proportionally cropped; a readable project name remains. */
+.vr-project-cover.vr-sourced-art:not(.vr-native-portrait)::after{content:attr(data-project-name);position:absolute;inset:auto 0 0;z-index:2;color:#fff;font:700 clamp(10px,1.05vw,15px)/1.25 Arial,sans-serif;text-align:center;background:linear-gradient(transparent,#000e 45%);padding:20% 5% 7%;text-shadow:0 2px 5px #000;pointer-events:none;overflow-wrap:anywhere}
+.vr-project-cover.vr-native-portrait::after{display:none}
+/* Two games, one full portrait; no blank space between picture and label. */
+.vr-dual-cover .lib-cover-slot .lib-cover{object-fit:cover!important;object-position:center!important;padding:0!important}
+.vr-dual-cover .vr-dual-name{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;background:linear-gradient(transparent,#000e);color:#fff;padding:14px 3px 5px;font:700 10px/1.1 Arial,sans-serif;pointer-events:none}
+/* Required attribution is available separately, never inside a preview. */
+.archive-footer .footer-art-credits{grid-column:3;justify-self:end;color:#aaa;font-size:10px;text-decoration:none}
+.archive-footer .footer-art-credits:hover{color:var(--cyan)}
+@media(max-width:600px){.archive-footer .footer-art-credits{grid-column:1/-1;justify-self:center}}
