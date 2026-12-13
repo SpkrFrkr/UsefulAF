@@ -54,7 +54,7 @@ const vrProjectCovers={
     "credit": "Editorial UEVR illustration (UploadVR)",
     "fit": "cover"
   },
-  "Team Beef VR ( PC games installable on headset for VR play )": {
+  "Team Beef VR": {
     "cover": "./site-content/assets/library/vr/team-beef.svg",
     "name": "Team Beef",
     "source": "https://www.patreon.com/c/teambeef/home",
@@ -108,7 +108,7 @@ const vrProjectCovers={
     "credit": "QuestCraft project website screenshot",
     "fit": "cover"
   },
-  "REAL VR by Luke Ross ( premium Patreon project )": {
+  "R.E.A.L. VR": {
     "cover": "./site-content/assets/library/vr/real-vr.svg",
     "name": "R.E.A.L. VR",
     "source": "https://www.patreon.com/c/realvr/home",
@@ -185,8 +185,8 @@ function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!pro
   img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
-const vrGameTitles=new Set(["F.E.A.R.", "Max Payne 2", "Outer Wilds", "Portal 2", "Subnautica", "Far Cry", "Far Cry 2", "Far Cry 5", "Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day"]);
-function vrGameArtwork(title){return title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:[...new Set([...pcArtworkUrls(title,true),...(GAME_BANNERS.portraitArtwork?.[title]||[])])];}
+const vrGameTitles=new Set(["F.E.A.R.", "Max Payne 2", "Outer Wilds", "Portal 2", "Subnautica", "Far Cry", "Far Cry 2", "Far Cry 5", "Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day", "Dishonored", "Metal Gear Solid V: The Phantom Pain", "Bioshock Remastered", "Earth Defense Force 6", "Virtua Cop 2", "Star Wars: Episode 1 Racer", "S.T.A.L.K.E.R. Anomaly", "Sons of the Forest", "Resident Evil 9: Requiem", "Resident Evil 4", "Resident Evil 3", "Resident Evil 2", "R.E.P.O.", "Ready or Not", "Raft", "My Friendly Neighborhood", "Mass Effect Legendary Edition Trilogy", "Left 4 Dead 2", "Hytale", "Half Life", "Grand Theft Auto: Vice City", "F.E.A.R. 2: Project Origin", "Escape From Tarkov", "Call of Duty: World at War", "Call of Duty 4: Modern Warfare", "Bioshock Remastered Trilogy", "7 Days to Die"]);
+function vrGameArtwork(title){if(GAME_BANNERS.vrGameArt?.[title])return GAME_BANNERS.vrGameArt[title];return title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:[...new Set([...pcArtworkUrls(title,true),...(GAME_BANNERS.portraitArtwork?.[title]||[])])];}
 const vrDualTitles=['Big Walk','Titanfall 2'];
 function vrDualCover(frame){frame.classList.add('lib-multi-cover','vr-dual-cover');frame.style.setProperty('--cover-count',2);return vrDualTitles.map(title=>{const cover=libCoverSlot(title,pcArtworkUrls(title,false));cover.slot.querySelector('.lib-cover-placeholder').textContent=title;cover.slot.append(libEl('span','vr-dual-name',title));frame.append(cover.slot);return cover;});}
 const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
@@ -208,12 +208,14 @@ function libArtworkUrls(title,portrait,rom){
 // only as a crop-safe fallback, while the loader continues searching for a portrait.
 async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  const sources=explicit||libArtworkUrls(title,portrait,rom);
+ const vrFallback=explicit&&GAME_BANNERS.vrGameFallbacks?.[title];
+ if(vrFallback&&valid()){img.src=vrFallback;img.dataset.ready="true";img.dataset.source=vrFallback;}
  const normalize=portrait&&img.closest('.lib-portrait-fit')!==null;
  const local=sources.find(u=>u.startsWith('./site-content/assets/library/'));
  if(local&&valid()){img.src=local;img.dataset.ready='true';img.dataset.source=local;}
  const ratio=image=>image.naturalWidth/image.naturalHeight;
  const isTall=image=>ratio(image)<=0.85;
- function apply(first){img.src=first.src;img.dataset.ready='true';img.dataset.shape=isTall(first)?'portrait':ratio(first)>1?'wide':'square';img.dataset.source=first.src;}
+ function apply(first){if(vrFallback&&GAME_BANNERS.vrGameArt?.[title]&&ratio(first)>.85)img.style.objectFit='contain';img.src=first.src;img.dataset.ready='true';img.dataset.shape=isTall(first)?'portrait':ratio(first)>1?'wide':'square';img.dataset.source=first.src;}
  let backup=null;
  for(let i=0;i<sources.length;i+=3){
   const result=await Promise.all(sources.slice(i,i+3).map(artworkImage));if(!valid())return;
@@ -223,7 +225,7 @@ async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  }
  if(backup)return;
  if(rom&&!explicit&&valid()){const url=await coverBackup(title);if(!valid())return;if(url){const image=await artworkImage(url);if(!valid())return;if(image){apply(image);return}}}
- if(valid()&&!local)img.dataset.ready='false';
+ if(valid()&&!local&&!vrFallback)img.dataset.ready='false';
 }
 // ROMhacks: retry original cover sources without depending on a Wikipedia API request.
 function romMirror(url){

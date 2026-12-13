@@ -205,7 +205,27 @@ const GAME_BANNERS = {
     "Black Mesa": 362890,
     "Big Walk": 1478500,
     "Mirror's Edge": 17410,
-    "Gears of War: E-Day": 3010850
+    "Gears of War: E-Day": 3010850,
+    "Dishonored": 205100,
+    "Bioshock Remastered": 409710,
+    "Earth Defense Force 6": 2291060,
+    "Star Wars: Episode 1 Racer": 808910,
+    "Sons of the Forest": 1326470,
+    "Resident Evil 9: Requiem": 3764200,
+    "Resident Evil 4": 2050650,
+    "Resident Evil 3": 952060,
+    "Resident Evil 2": 883710,
+    "R.E.P.O.": 3241660,
+    "Ready or Not": 1144200,
+    "Raft": 648800,
+    "My Friendly Neighborhood": 1574260,
+    "Mass Effect Legendary Edition Trilogy": 1328670,
+    "Left 4 Dead 2": 550,
+    "F.E.A.R. 2: Project Origin": 16450,
+    "Escape From Tarkov": 3932890,
+    "Call of Duty: World at War": 10090,
+    "Call of Duty 4: Modern Warfare": 7940,
+    "7 Days to Die": 251570
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -992,5 +1012,67 @@ const GAME_BANNERS = {
     "Fate of the Galaxy ( Star Wars built in the FSO engine )": "50% 48%",
     "Need for Speed: Underground 2": "50% 50%",
     "Mother 4": "50% 65%"
+  },
+  "vrGameArt": {
+    "Virtua Cop 2": [
+      "https://images.launchbox-app.com/7d5a0fed-ac2c-4f1d-b65b-5fe7fcdddd08.png"
+    ],
+    "S.T.A.L.K.E.R. Anomaly": [
+      "https://media.moddb.com/images/downloads/1/173/172608/Anomaly-Logo-2.jpg"
+    ],
+    "Hytale": [
+      "https://img.asmedia.epimg.net/resizer/v2/VIL4CDECXNDQBCI5OGB4B7Y5WQ.jpg?auth=8bb5e8c5800fc9d29d5308f4ea5f3698cd2c2aba29bbe379064e4ca9165ffa67&height=1200&smart=true&width=1200"
+    ],
+    "Bioshock Remastered Trilogy": [
+      "https://cdn.2kgames.com/bioshock/BioShock_Collection-fob.jpg"
+    ]
+  },
+  "vrGameFallbacks": {
+    "Dishonored": "./site-content/assets/library/vr/game-dishonored.svg",
+    "Metal Gear Solid V: The Phantom Pain": "./site-content/assets/library/vr/game-metal-gear-solid-v-the-phantom-pain.svg",
+    "Bioshock Remastered": "./site-content/assets/library/vr/game-bioshock-remastered.svg",
+    "Earth Defense Force 6": "./site-content/assets/library/vr/game-earth-defense-force-6.svg",
+    "Virtua Cop 2": "./site-content/assets/library/vr/game-virtua-cop-2.svg",
+    "Star Wars: Episode 1 Racer": "./site-content/assets/library/vr/game-star-wars-episode-1-racer.svg",
+    "S.T.A.L.K.E.R. Anomaly": "./site-content/assets/library/vr/game-s-t-a-l-k-e-r-anomaly.svg",
+    "Sons of the Forest": "./site-content/assets/library/vr/game-sons-of-the-forest.svg",
+    "Resident Evil 9: Requiem": "./site-content/assets/library/vr/game-resident-evil-9-requiem.svg",
+    "Resident Evil 4": "./site-content/assets/library/vr/game-resident-evil-4.svg",
+    "Resident Evil 3": "./site-content/assets/library/vr/game-resident-evil-3.svg",
+    "Resident Evil 2": "./site-content/assets/library/vr/game-resident-evil-2.svg",
+    "R.E.P.O.": "./site-content/assets/library/vr/game-r-e-p-o.svg",
+    "Ready or Not": "./site-content/assets/library/vr/game-ready-or-not.svg",
+    "Raft": "./site-content/assets/library/vr/game-raft.svg",
+    "My Friendly Neighborhood": "./site-content/assets/library/vr/game-my-friendly-neighborhood.svg",
+    "Mass Effect Legendary Edition Trilogy": "./site-content/assets/library/vr/game-mass-effect-legendary-edition-trilogy.svg",
+    "Left 4 Dead 2": "./site-content/assets/library/vr/game-left-4-dead-2.svg",
+    "Hytale": "./site-content/assets/library/vr/game-hytale.svg",
+    "Half Life": "./site-content/assets/library/vr/game-half-life.svg",
+    "Grand Theft Auto: Vice City": "./site-content/assets/library/vr/game-grand-theft-auto-vice-city.svg",
+    "F.E.A.R. 2: Project Origin": "./site-content/assets/library/vr/game-f-e-a-r-2-project-origin.svg",
+    "Escape From Tarkov": "./site-content/assets/library/vr/game-escape-from-tarkov.svg",
+    "Call of Duty: World at War": "./site-content/assets/library/vr/game-call-of-duty-world-at-war.svg",
+    "Call of Duty 4: Modern Warfare": "./site-content/assets/library/vr/game-call-of-duty-4-modern-warfare.svg",
+    "Bioshock Remastered Trilogy": "./site-content/assets/library/vr/game-bioshock-remastered-trilogy.svg",
+    "7 Days to Die": "./site-content/assets/library/vr/game-7-days-to-die.svg",
+    "Black Mesa": "./site-content/assets/library/vr/game-black-mesa.svg",
+    "Cyberpunk 2077": "./site-content/assets/library/vr/game-cyberpunk-2077.svg",
+    "Dying Light": "./site-content/assets/library/vr/game-dying-light.svg",
+    "F.E.A.R.": "./site-content/assets/library/vr/game-f-e-a-r.svg",
+    "Far Cry": "./site-content/assets/library/vr/game-far-cry.svg",
+    "Far Cry 2": "./site-content/assets/library/vr/game-far-cry-2.svg",
+    "Far Cry 5": "./site-content/assets/library/vr/game-far-cry-5.svg",
+    "Gears of War: E-Day": "./site-content/assets/library/vr/game-gears-of-war-e-day.svg",
+    "Grand Theft Auto V": "./site-content/assets/library/vr/game-grand-theft-auto-v.svg",
+    "Halo: Combat Evolved": "./site-content/assets/library/vr/game-halo-combat-evolved.svg",
+    "Helldivers 2": "./site-content/assets/library/vr/game-helldivers-2.svg",
+    "Max Payne 2": "./site-content/assets/library/vr/game-max-payne-2.svg",
+    "Metro 2033": "./site-content/assets/library/vr/game-metro-2033.svg",
+    "Metro Exodus": "./site-content/assets/library/vr/game-metro-exodus.svg",
+    "Mirror's Edge": "./site-content/assets/library/vr/game-mirrors-edge.svg",
+    "Outer Wilds": "./site-content/assets/library/vr/game-outer-wilds.svg",
+    "Portal 2": "./site-content/assets/library/vr/game-portal-2.svg",
+    "Subnautica": "./site-content/assets/library/vr/game-subnautica.svg",
+    "The Witcher 3": "./site-content/assets/library/vr/game-the-witcher-3.svg"
   }
 };
