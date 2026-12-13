@@ -516,3 +516,64 @@ body::before,body::after{display:none!important}
 .archive-footer .footer-credit{grid-column:1;justify-self:start}
 .archive-footer .footer-motto{grid-column:2;justify-self:center;color:hsl(var(--ua-frame-hue) 96% 63%);text-shadow:0 0 6px hsl(var(--ua-frame-hue) 90% 60% / .28)}
 @media(max-width:600px){.archive-footer{grid-template-columns:minmax(0,1fr) auto}.archive-footer .footer-motto{justify-self:end}}
+
+/* v2.6.54: compact, readable alternative website lists. */
+.brand-tagline,.footer-credit{text-transform:none!important}
+.resource-link-list{list-style:disc;margin:0;padding-inline-start:1.25em;line-height:1.5}
+.resource-link-list li{padding:0;margin:2px 0;overflow-wrap:anywhere}
+.resource-link-list li::marker{color:var(--cyan)}
+.lib-resource .resource-link-list a{display:inline;margin:0}
+.lib-resource .resource-link-list{margin-top:4px}
+
+/* v2.6.55 — optional horizontal cover shelf; same black surfaces and master RGB hue. */
+.topbar .search-row:has(.cover-view-toggle){gap:6px;max-width:440px;width:min(100%,440px);align-items:center}
+.topbar .search-row:has(.cover-view-toggle) .searchbox{width:auto!important;flex:1 1 220px!important;min-width:0;max-width:340px}
+.cover-view-toggle,.lib-carousel-arrow{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--ua-frame);border-radius:6px;background:#000;color:var(--yellow);font:700 11px/1.2 Consolas,monospace;cursor:pointer;white-space:nowrap;padding:0 9px;min-height:36px;flex:none}
+.cover-view-toggle[aria-pressed=true]{background:hsl(var(--ua-frame-hue) 60% 18%);color:var(--ua-frame)}
+.cover-view-toggle:disabled,.lib-carousel-arrow:disabled{opacity:.45;cursor:default}
+.cover-view-toggle:focus-visible,.lib-carousel-arrow:focus-visible{outline:2px solid var(--ua-frame);outline-offset:2px}
+.lib-carousel-controls[hidden]{display:none!important}
+.game-library.is-carousel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0}
+.lib-carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 8px;color:var(--yellow);font:700 11px/1.3 Consolas,monospace;min-width:0}
+.lib-carousel-arrow{font-size:24px;min-width:40px;min-height:34px;color:var(--ua-frame)}
+.lib-carousel-status{text-align:center;overflow-wrap:anywhere}
+.is-carousel .lib-grid{display:flex;flex-direction:row;align-items:flex-end;gap:0;max-height:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:40%;overscroll-behavior-x:contain;touch-action:pan-x pan-y;padding:18px 24px 20px;scrollbar-color:var(--ua-frame-soft) #000;min-width:0;max-width:100%;border-radius:0 4px 4px 0;perspective:1800px;perspective-origin:center 45%}
+.is-carousel .lib-card{--shelf-angle:0deg;--shelf-shift:0px;--shelf-scale:1;--shelf-depth:0px;--shelf-opacity:1;display:flex;flex-direction:column;align-items:stretch;flex:0 0 clamp(124px,14vw,176px);min-width:0;max-width:none;scroll-snap-align:center;white-space:normal;height:auto;justify-content:flex-start;text-align:center;gap:6px;background:transparent!important;border:0!important;box-shadow:none!important;transform-style:preserve-3d;transform:translateX(var(--shelf-shift)) translateZ(var(--shelf-depth)) rotateY(var(--shelf-angle)) scale(var(--shelf-scale));transform-origin:center bottom;opacity:var(--shelf-opacity);transition:transform .42s ease,opacity .28s ease,filter .28s ease;filter:saturate(.82) brightness(.88);padding:0 2px 2px;margin-inline:-8px}
+.is-carousel .lib-card.is-shelf-active{filter:none;opacity:1}
+.is-carousel .lib-cover-frame{aspect-ratio:2/3;flex:none;width:100%;position:relative;overflow:visible;border-radius:5px;box-shadow:0 18px 26px rgba(0,0,0,.42),0 0 0 1px color-mix(in srgb,var(--ua-frame) 45%, transparent);background:#050505}
+.is-carousel .lib-cover-frame::before{content:'';position:absolute;top:2.3%;bottom:2.3%;left:-8px;width:10px;border-radius:3px 0 0 3px;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.04) 16%,rgba(0,0,0,.45) 17%,rgba(0,0,0,.74) 100%);box-shadow:inset 1px 0 0 rgba(255,255,255,.18),inset -1px 0 0 rgba(0,0,0,.45)}
+.is-carousel .lib-card.is-shelf-active .lib-cover-frame::before{left:-5px;width:7px}
+.is-carousel .lib-cover-slot .lib-cover{object-fit:cover!important;object-position:center top!important;border-radius:4px}
+.is-carousel .lib-cover-frame.lib-multi-cover{grid-template-rows:minmax(0,1fr);grid-template-columns:repeat(var(--cover-count,2),minmax(0,1fr))}
+.lib-carousel-section{display:block;min-height:14px;font:600 9px/1.3 Consolas,monospace;color:var(--yellow);overflow-wrap:anywhere;opacity:.84}
+.is-carousel .lib-card-title{white-space:normal;overflow-wrap:anywhere;display:block;min-height:2.6em;line-height:1.3;text-align:center;color:#f3f1ff;text-shadow:0 1px 0 rgba(0,0,0,.5)}
+.is-carousel .lib-card-count{margin-top:auto;opacity:.9}
+.is-carousel .lib-detail{position:static;min-width:0;max-height:none;display:grid;grid-template-columns:minmax(110px,180px) minmax(0,1fr);gap:8px 14px;align-items:start}
+.is-carousel .lib-title,.is-carousel .lib-info{grid-column:1/-1;margin:0}
+.is-carousel .lib-media{grid-column:1;min-width:0;max-width:none;min-height:0;aspect-ratio:auto!important;overflow:hidden}
+.is-carousel .lib-media .lib-preview-image,.is-carousel .lib-media .lib-official-preview,.is-carousel .lib-media .lib-video{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:0}
+.is-carousel .lib-resources{grid-column:2;grid-row:3/6;max-height:48vh;min-width:0}
+.is-carousel .lib-media-label:empty,.is-carousel .lib-art-credit:empty{display:none}
+@media(max-width:600px){.topbar .search-row:has(.cover-view-toggle){width:100%;max-width:360px}.cover-view-toggle{min-height:40px}.is-carousel .lib-grid{padding:14px 12px 16px;scroll-padding-inline:32%}.is-carousel .lib-card{flex-basis:118px;margin-inline:-4px}.is-carousel .lib-detail{grid-template-columns:minmax(0,1fr)}.is-carousel .lib-media{max-width:145px}.is-carousel .lib-resources{grid-column:1;grid-row:auto;max-height:55vh}}
+@media(prefers-reduced-motion:reduce){.is-carousel .lib-grid{scroll-behavior:auto}.is-carousel .lib-card{transition:none}}
+
+/* v2.6.57 — consistent VR project portraits and labeled shelf case edges. */
+.vr-project-cover .lib-cover{object-fit:contain!important;object-position:center!important}
+.lib-media.vr-preview-media{aspect-ratio:auto;min-height:0;overflow:hidden}
+.vr-preview-cover{width:min(100%,200px);aspect-ratio:2/3;margin:auto}
+.is-carousel .vr-project-card{filter:none;opacity:1;transform-style:preserve-3d}
+.is-carousel .vr-project-card .lib-cover-frame{transform-style:preserve-3d;overflow:visible}
+.is-carousel .vr-project-card .lib-cover-frame::before,.is-carousel .vr-project-card .lib-cover-frame::after{content:attr(data-spine);position:absolute;top:0;bottom:0;width:23px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;text-orientation:mixed;color:#f5f6fa;font:700 11px/1 Arial,sans-serif;letter-spacing:.06em;white-space:nowrap;overflow:hidden;background:linear-gradient(90deg,#080a0e,var(--vr-case-color),#171a21);border:1px solid #363b45;border-radius:2px;box-shadow:inset 0 0 8px #0008;backface-visibility:hidden;pointer-events:none}
+.is-carousel .vr-project-card .lib-cover-frame::before,.is-carousel .vr-project-card.is-shelf-active .lib-cover-frame::before{left:0;transform-origin:left center;transform:rotateY(90deg)}
+.is-carousel .vr-project-card .lib-cover-frame::after{right:0;transform-origin:right center;transform:rotateY(-90deg)}
+.is-carousel .vr-project-card:not(.is-shelf-active) .vr-project-cover{filter:brightness(.82)}
+.is-carousel .vr-project-card .lib-cover-frame{background:#090b10!important}
+
+/* Original VR imagery: a cropped background fills the portrait, while the intact
+   logo stays legible in the foreground. Native portrait art fills the case. */
+.vr-project-cover.vr-sourced-art{position:relative;isolation:isolate;overflow:hidden;background:#05070b!important}
+.vr-project-cover.vr-sourced-art::before{content:"";position:absolute;inset:-12px;background:var(--vr-backdrop) center/cover no-repeat;filter:blur(15px) brightness(.28);z-index:0;pointer-events:none}
+.vr-project-cover.vr-sourced-art .lib-cover{position:absolute;inset:0;z-index:1;width:100%;height:100%;padding:0 4%;object-fit:contain!important;object-position:center 44%!important}
+.vr-project-cover.vr-sourced-art::after{content:attr(data-project-name);position:absolute;bottom:6%;left:5%;right:5%;z-index:2;color:#fff;font:700 clamp(9px,1.05vw,15px)/1.2 Arial,sans-serif;text-align:center;text-shadow:0 2px 5px #000;pointer-events:none;overflow-wrap:anywhere}
+.vr-project-cover.vr-native-portrait .lib-cover{padding:0;object-fit:cover!important;object-position:center!important}
+.vr-project-cover.vr-native-portrait::before,.vr-project-cover.vr-native-portrait::after{display:none}
