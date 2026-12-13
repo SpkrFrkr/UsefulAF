@@ -8,14 +8,38 @@
     "notes": "",
     "name": "AB Video Arcades",
     "url": "https://abvideoarcades.com/",
-    "specialties": "Retro multicade cabinets",
+    "specialties": "Retro multicade cabinets and shooting cabinets",
     "shipping": "Factory dispatch; destination coverage not published in reviewed FAQ.",
     "country": "Las Vegas, Nevada, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Shooting cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://abvideoarcades.com/",
+        "https://abvideoarcades.com/pages/game-lists"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://americangearcompany.com/",
@@ -26,14 +50,41 @@
     "notes": "",
     "name": "American Gear Company",
     "url": "https://americangearcompany.com/",
-    "specialties": "Custom arcade cabinets and game-room builds",
+    "specialties": "Custom arcade cabinets, lightgun options and DIY arcade parts",
     "shipping": "Made-to-order cabinets; shipping charged separately. Destination coverage not stated.",
     "country": "St. George, Utah, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Sinden cabinet options",
+      "arcadeParts": "Encoders, unfinished control boxes",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://americangearcompany.com/",
+        "https://americangearcompany.com/collections/arcade-parts",
+        "https://americangearcompany.com/pages/choose-your-americade"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://arcade1up.com/",
@@ -51,7 +102,34 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Historical: Big Buck Hunter shooting cabinet; current collection empty",
+      "arcadeParts": "No current parts listing confirmed; parts collection empty and support referrals excluded",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Historical shooting cabinets"
+      ],
+      "sources": [
+        "https://arcade1up.com/",
+        "https://arcade1up.com/pages/support",
+        "https://arcade1up.com/collections/big-buck-hunter?page=1&pscroll=-608",
+        "https://arcade1up.com/collections/parts"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://arcadebox-games.com/",
@@ -69,7 +147,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country not published"
+    "final_outcome": "Country not published",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Retro consoles / handhelds"
+      ],
+      "sources": [
+        "https://arcadebox-games.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Retro consoles / handhelds"
+    },
+    "category": "Retro consoles / handhelds"
   },
   {
     "original_url": "https://arcadeclassics.myshopify.com/",
@@ -87,7 +184,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country not published"
+    "final_outcome": "Country not published",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Retro consoles / handhelds"
+      ],
+      "sources": [
+        "https://arcadeclassics.myshopify.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Retro consoles / handhelds"
+    },
+    "category": "Retro consoles / handhelds"
   },
   {
     "original_url": "https://www.arcadeimagination.com/",
@@ -98,14 +214,44 @@
     "notes": "",
     "name": "Arcade Imagination",
     "url": "https://www.arcadeimagination.com/",
-    "specialties": "Custom arcade cabinets and virtual pinball",
+    "specialties": "Custom arcade cabinets, lightgun cabinets and virtual pinball kits",
     "shipping": "Large cabinets palletized for freight; confirm destination with seller.",
     "country": "Oak Creek, Wisconsin, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Virtual pinball cabinet kits",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets",
+        "Pinball parts",
+        "DIY parts",
+        "Virtual pinball parts"
+      ],
+      "sources": [
+        "https://www.arcadeimagination.com/",
+        "https://www.arcadeimagination.com/virtual-pinball",
+        "https://www.arcadeimagination.com/?page=3"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://arcademodup.com/",
@@ -116,14 +262,45 @@
     "notes": "",
     "name": "Arcade ModUp",
     "url": "https://arcademodup.com/",
-    "specialties": "Arcade1Up conversion kits, control panels and parts",
+    "specialties": "Arcade1Up conversion kits, control panels and parts; Legends virtual pinball backbox upgrades",
     "shipping": "Contiguous USA free shipping on qualifying models; international quotes available.",
     "country": "Broken Arrow, Oklahoma, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Joysticks, trackballs, conversion kits",
+      "pinballParts": "Legends Pinball backbox",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY"
+      ],
+      "sources": [
+        "https://arcademodup.com/",
+        "https://arcademodup.com/shop/",
+        "https://arcademodup.com/accessories/",
+        "https://arcademodup.com/product/legends-pinball-back-box/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://arcade-one.com/",
@@ -134,14 +311,35 @@
     "notes": "Contact page has no verified address. Official contact provides Eastern Time hours and a US telephone area code but no physical business location.",
     "name": "Arcade One",
     "url": "https://arcade-one.com/",
-    "specialties": "Arcade PCs and frontend configurations",
+    "specialties": "Configured arcade PCs and drives; lightgun-compatible builds (guns sold separately by other vendors)",
     "shipping": "Regular shipping to Canada; other international destinations by prior arrangement. Typical orders use UPS Ground.",
     "country": "Country not publicly confirmed",
     "location_status": "Location checked — not published",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country not published"
+    "final_outcome": "Country not published",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Compatibility only — guns not included",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightgun-compatible software",
+        "Software / frontends"
+      ],
+      "sources": [
+        "https://arcade-one.com/",
+        "https://arcade-one.com/shop/light-gun-system/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Software / frontends"
+    },
+    "category": "Software / frontends"
   },
   {
     "original_url": "https://arcadesystems.co.uk/",
@@ -152,14 +350,36 @@
     "notes": "",
     "name": "Arcade Systems UK",
     "url": "https://arcadesystems.co.uk/",
-    "specialties": "Full-size and custom multicade cabinets",
+    "specialties": "Configured arcade PCs and frontend downloads; lightgun-compatible software, not guns",
     "shipping": "UK delivery; worldwide cabinet freight quoted by order. Smaller products have tracked international options.",
     "country": "United Kingdom",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Compatibility only — vendor does not supply lightguns",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightgun-compatible software",
+        "Software / frontends"
+      ],
+      "sources": [
+        "https://arcadesystems.co.uk/",
+        "https://arcadesystems.co.uk/light-gun.html",
+        "https://arcadesystems.co.uk/retro-arcade-pc-pre-configured-for-plug-play.html"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Software / frontends"
+    },
+    "category": "Software / frontends"
   },
   {
     "original_url": "https://arcadesrfun.com/",
@@ -170,14 +390,41 @@
     "notes": "",
     "name": "Arcades R Fun",
     "url": "https://arcadesrfun.com/",
-    "specialties": "Custom upright and cocktail multicades",
+    "specialties": "Custom arcade cabinets, virtual pinball and dual wired lightgun options",
     "shipping": "Local delivery within about 200 miles of Flemington, NJ; other freight costs vary.",
     "country": "Flemington, New Jersey, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Dual wired lightguns with cabinet options",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://arcadesrfun.com/",
+        "https://arcadesrfun.com/about-us/",
+        "https://arcadesrfun.com/product/mean-extreme-machines/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.arcooda.com",
@@ -188,14 +435,41 @@
     "notes": "Retained existing URL; direct verification unsuccessful.; Official homepage retry failed; retained manufacturer link, not substituted with retailer. Active ABN 20 608 664 231; corroboration: https://fccid.io/frn/0026653212 ; original manufacturer homepage still inaccessible to research tools.",
     "name": "Arcooda",
     "url": "https://www.arcooda.com",
-    "specialties": "Arcade and virtual pinball cabinets, monitors and components; official website access unconfirmed",
+    "specialties": "Arcade and virtual pinball cabinets; replacement arcade monitors documented through resellers",
     "shipping": "Australian retailer delivery available; manufacturer direct shipping and international coverage not confirmed.",
     "country": "New South Wales, Australia (registered company)",
     "location_status": "Country corroborated by public business sources",
     "date": "2026-12-13",
     "shipping_status": "Third-party retailer only — direct shipping unconfirmed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Replacement arcade monitors documented by resellers; direct store purchase not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Arcade monitor manufacturer"
+      ],
+      "sources": [
+        "https://www.retrocade.store/product/arcooda-entertainer-arcade-machine/",
+        "https://retrorgb.com/arcooda-26-43-2880x2160-4k-lcd-arcade-monitor-tested.html",
+        "https://ddrpad.com/collections/arcade-parts/products/26-inch-4-3-ratio-arcooda-retro-gaming-lcd-monitor",
+        "https://www.arcooda.com/buy/Arcade-Parts/monitors"
+      ],
+      "basis": "Third-party listings confirm manufactured replacement monitors; official direct catalog inaccessible",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.arkrocket.com",
@@ -213,7 +487,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Jukeboxes / audio"
+      ],
+      "sources": [
+        "https://www.arkrocket.com"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Jukeboxes / audio"
+    },
+    "category": "Jukeboxes / audio"
   },
   {
     "original_url": "https://www.atgames.us",
@@ -224,14 +517,45 @@
     "notes": "",
     "name": "AtGames",
     "url": "https://www.atgames.us",
-    "specialties": "Legends arcade cabinets, virtual pinball and accessories",
+    "specialties": "Legends arcade cabinets, virtual pinball, accessories and replacement boards / trackballs",
     "shipping": "US e-store: contiguous USA only on reviewed hardware listings.",
     "country": "United States (regional storefront)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Arcade boards and trackballs",
+      "pinballParts": "Pinball legs and backglass switchboards",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts"
+      ],
+      "sources": [
+        "https://www.atgames.us",
+        "https://www.atgames.us/collections/replacement-parts",
+        "https://www.atgames.us/products/trackball-haa310",
+        "https://www.atgames.us/collections/legends-pinball-accessories"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://blamcon.com",
@@ -249,7 +573,27 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Lightguns",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightguns",
+        "Standalone lightguns"
+      ],
+      "sources": [
+        "https://blamcon.com"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Lightguns"
+    },
+    "category": "Lightguns"
   },
   {
     "original_url": "https://www.buystuffarcades.com/",
@@ -260,14 +604,48 @@
     "notes": "",
     "name": "Buy Stuff Arcades",
     "url": "https://www.buystuffarcades.com/",
-    "specialties": "Arcade and virtual pinball mods, cabinets and accessories",
+    "specialties": "Arcade and virtual pinball mods, cabinets, lightgun kits, replacement cables and accessories",
     "shipping": "Canada and USA; shipping cost depends on product and destination.",
     "country": "Belleville, Ontario, Canada",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightguns & kits",
+      "arcadeParts": "Mod parts, cables and controls",
+      "pinballParts": "Pinball LCD, HDMI and USB cables; upgrades",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Virtual pinball",
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY"
+      ],
+      "sources": [
+        "https://www.buystuffarcades.com/",
+        "https://www.buystuffarcades.com/products/surface-mount-ir-modules-sensors",
+        "https://www.buystuffarcades.com/collections/cables",
+        "https://www.buystuffarcades.com/collections/mod-parts",
+        "https://www.buystuffarcades.com/collections/misc-products"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://www.clevelandsoftwaredesign.com",
@@ -285,7 +663,32 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Solenoids, controllers and feedback kits",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": true,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Pinball parts",
+        "DIY parts",
+        "Virtual pinball parts",
+        "Pinball parts / DIY"
+      ],
+      "sources": [
+        "https://www.clevelandsoftwaredesign.com",
+        "https://www.clevelandsoftwaredesign.com/pinball-parts"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball parts / DIY"
+    },
+    "category": "Pinball parts / DIY"
   },
   {
     "original_url": "https://custommulticades.com/",
@@ -296,14 +699,37 @@
     "notes": "",
     "name": "Custom Multicades",
     "url": "https://custommulticades.com/",
-    "specialties": "Custom arcade cabinets and multicades",
+    "specialties": "Custom arcade cabinets, multicades and virtual pinball machines",
     "shipping": "Worldwide cabinet delivery advertised; ask for freight rate.",
     "country": "Louisville, Kentucky, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball"
+      ],
+      "sources": [
+        "https://custommulticades.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://custom-arcades.nl/",
@@ -321,7 +747,32 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed — coverage not published",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://custom-arcades.nl/en/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://customcades.net",
@@ -332,14 +783,41 @@
     "notes": "",
     "name": "CustomCades",
     "url": "https://customcades.net",
-    "specialties": "Custom upright, cocktail and pedestal arcade cabinets; virtual pinball",
+    "specialties": "Custom upright, cocktail and pedestal arcade cabinets; virtual pinball and lightgun cabinets",
     "shipping": "Free pickup; local doorstep delivery and setup within about one hour of Iowa ZIP 50228. Other destinations not published.",
     "country": "Iowa, USA (business ZIP 50228)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://customcades.net",
+        "https://customcades.net/shooter-arcade/",
+        "https://customcades.net/virtual-pinball-cabinets/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.dcarcades.com/",
@@ -350,14 +828,41 @@
     "notes": "Official homepage identifies US manufacturing; precise headquarters address not published.",
     "name": "DC Arcades",
     "url": "https://www.dcarcades.com/",
-    "specialties": "Custom retro arcade cabinets, pedestals and virtual pinball",
+    "specialties": "Custom retro arcade cabinets, lightgun cabinets, pedestals and virtual pinball",
     "shipping": "Free freight within the contiguous USA; Canadian freight quoted before ordering.",
     "country": "United States (manufacturer location)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://www.dcarcades.com/",
+        "https://www.dcarcades.com/category/all-products",
+        "https://www.dcarcades.com/category/arcade-machine"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://digital-pinball.com/",
@@ -368,14 +873,42 @@
     "notes": "",
     "name": "Digital Pinball",
     "url": "https://digital-pinball.com/",
-    "specialties": "Sharpin compact virtual pinball machines and digital content",
+    "specialties": "Sharpin tabletop virtual pinball machines, DIY pinball kits, force-feedback parts and lightgun bundles",
     "shipping": "Hardware shipping priced in cart; digital goods have no shipping charge. Eligible countries not stated in policy.",
     "country": "Austria",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Standalone Sharpin Shooter bundle",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Force-feedback kit and Sharpin pinball kits",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": true,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Virtual pinball",
+        "Lightguns",
+        "Standalone lightguns",
+        "Pinball parts",
+        "DIY parts",
+        "Virtual pinball parts"
+      ],
+      "sources": [
+        "https://digital-pinball.com/",
+        "https://digital-pinball.com/virtual-pinball-store/",
+        "https://digital-pinball.com/product-category/spare-parts/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball"
+    },
+    "category": "Pinball"
   },
   {
     "original_url": "https://www.diyretroarcade.com/",
@@ -386,14 +919,39 @@
     "notes": "",
     "name": "DIY Arcade",
     "url": "https://www.diyretroarcade.com/",
-    "specialties": "DIY arcade controls, wiring and cabinet parts",
+    "specialties": "DIY arcade controls, wiring, cabinet parts and lightguns",
     "shipping": "Worldwide shipping advertised in official help center.",
     "country": "United States (dispatch)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Standalone lightgun catalog",
+      "arcadeParts": "Controls, wiring and cabinet parts",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://www.diyretroarcade.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://www.dreamarcades.com/",
@@ -404,14 +962,39 @@
     "notes": "",
     "name": "Dream Arcades",
     "url": "https://www.dreamarcades.com/",
-    "specialties": "Custom multicades and cocktail arcade tables",
+    "specialties": "Custom multicades and cocktail arcade tables; lightgun options",
     "shipping": "Worldwide cabinet freight advertised; destination and rate depend on order.",
     "country": "Rancho Cordova, California, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Cabinet option",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.dreamarcades.com/",
+        "https://support.dreamarcades.com/knowledgebase.php?category=5",
+        "https://support.dreamarcades.com/knowledgebase.php?category=2"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://electroarcade.com.au/",
@@ -422,14 +1005,41 @@
     "notes": "",
     "name": "Electro Arcade",
     "url": "https://electroarcade.com.au/",
-    "specialties": "Arcade cabinets, controllers and retro gaming gear",
+    "specialties": "Arcade cabinets, controllers, arcade components and lightguns; retro gaming gear",
     "shipping": "Australia; international shipping currently paused.",
     "country": "Australia",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Lightguns (backorder noted)",
+      "arcadeParts": "Arcade components and controls",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://electroarcade.com.au/",
+        "https://electroarcade.com.au/shop/arcade-components-and-accessories",
+        "https://electroarcade.com.au/shop/light-gun"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://www.extremehomearcades.com/home.aspx",
@@ -440,14 +1050,40 @@
     "notes": "Updated to current indexed official URL.",
     "name": "Extreme Home Arcades",
     "url": "https://www.extremehomearcades.com/",
-    "specialties": "Custom arcade cabinets, pedestals and cocktail tables",
+    "specialties": "Custom arcade cabinets, pedestals, cocktail tables and lightgun options",
     "shipping": "Freight shipping priced by cabinet and ZIP code; final quote on order.",
     "country": "Stevens Point, Wisconsin, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Cabinet option",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.extremehomearcades.com/",
+        "https://www.extremehomearcades.com/products/light-guns",
+        "https://www.extremehomearcades.com/products/player-1-2-buttons",
+        "https://www.extremehomearcades.com/our-arcades"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://www.gameroomshop.com/",
@@ -465,7 +1101,35 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Commercial shooting arcade cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Traditional pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://www.gameroomshop.com/",
+        "https://www.gameroomshop.com/collections/pinball-machines-collection",
+        "https://www.gameroomshop.com/products/sega-arcade-lets-go-island-dream-edition-arcade-game"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://gameroomsolutions.com/",
@@ -476,14 +1140,49 @@
     "notes": "",
     "name": "Game Room Solutions",
     "url": "https://gameroomsolutions.com/",
-    "specialties": "Arcade cabinet kits, controls and virtual pinball kits",
+    "specialties": "Arcade and virtual pinball kits, arcade parts and lightgun cabinets",
     "shipping": "Free lower-48 USA delivery on listed models; international shipping quoted with discounted rates.",
     "country": "Oklahoma, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets / kits",
+      "arcadeParts": "Cabinet kits and control panels",
+      "pinballParts": "Virtual pinball cabinet kits",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY"
+      ],
+      "sources": [
+        "https://gameroomsolutions.com/",
+        "https://gameroomsolutions.com/home/",
+        "https://gameroomsolutions.com/shop/order-4p-arcade/",
+        "https://gameroomsolutions.com/pinball-kits/",
+        "https://gameroomsolutions.com/shop/arcade-control-panel-builder/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://www.genxarcade.com/",
@@ -501,7 +1200,33 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightgun cabinets",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://www.genxarcade.com/",
+        "https://genxarcade.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.gijoelgaming.com/",
@@ -519,7 +1244,31 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country not published"
+    "final_outcome": "Country not published",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Risers, replacement joystick shafts, restrictor gates, control panels and cabinet hardware; some items sold out",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://www.gijoelgaming.com/products"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://www.hyperarcadesystems.com/",
@@ -537,7 +1286,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Software / frontends"
+      ],
+      "sources": [
+        "https://www.hyperarcadesystems.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Software / frontends"
+    },
+    "category": "Software / frontends"
   },
   {
     "original_url": "https://www.kriscoolmod.com/",
@@ -548,14 +1316,38 @@
     "notes": "Marketplace profile links the official domain and identifies Canada; city not independently confirmed.",
     "name": "Kris Cool Mod",
     "url": "https://www.kriscoolmod.com/",
-    "specialties": "Configured gaming PCs, emulation drives and arcade electronics",
+    "specialties": "Configured gaming PCs and arcade hardware including encoders and trackball electronics",
     "shipping": "Canada and USA shipping; selected PCs offer international delivery at additional cost.",
     "country": "Canada (seller-declared marketplace location)",
     "location_status": "Country corroborated by public business sources",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Arcade encoders and trackball PCBs",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://www.kriscoolmod.com/",
+        "https://www.kriscoolmod.com/shop"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://mpamusement.com",
@@ -566,14 +1358,42 @@
     "notes": "",
     "name": "M&P Amusement",
     "url": "https://mpamusement.com",
-    "specialties": "New and refurbished commercial arcade and pinball machines",
+    "specialties": "New and refurbished commercial arcade and pinball machines; shooting games",
     "shipping": "LTL freight to USA, Canada and Mexico.",
     "country": "York, Pennsylvania, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Shooting arcade machines",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Traditional pinball",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://mpamusement.com",
+        "https://mpamusement.com/collections/all/video-games",
+        "https://mpamusement.com/pages/arcade-games-and-pinball-repair-service",
+        "https://mpamusement.com/pages/equipment"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.monsterarcades.com/",
@@ -584,14 +1404,48 @@
     "notes": "Official contact: https://www.monsterarcades.com/contact-us .",
     "name": "Monster Arcades",
     "url": "https://www.monsterarcades.com/",
-    "specialties": "Custom upright, slimline and multiplayer arcades",
+    "specialties": "Custom upright, slimline and multiplayer arcades, virtual pinball, lightguns and parts",
     "shipping": "Cabinets ship by freight; destination coverage not published.",
     "country": "Cartersville, Georgia, USA (business listing)",
     "location_status": "Country corroborated by public business sources",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Lightguns / cabinets",
+      "arcadeParts": "DIY arcade kits and parts",
+      "pinballParts": "Virtual pinball DIY kit",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts"
+      ],
+      "sources": [
+        "https://www.monsterarcades.com/",
+        "https://www.monsterarcades.com/light-guns",
+        "https://www.monsterarcades.com/diy-arcade-kits",
+        "https://www.monsterarcades.com/virtual-pinball-cabinet-diy-kits",
+        "https://www.monsterarcades.com/retro-arcade-cabinet-diy-kits"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.n2fun.com",
@@ -602,14 +1456,46 @@
     "notes": "",
     "name": "N2Fun",
     "url": "https://www.n2fun.com",
-    "specialties": "US-built multicades and home arcade equipment",
+    "specialties": "US-built multicades, traditional and virtual pinball listings, lightguns and control accessories",
     "shipping": "Free shipping advertised; eligible destinations not confirmed.",
     "country": "Fairfield Township, Ohio, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Standalone dual recoil lightguns and shooting cabinets",
+      "arcadeParts": "Trackballs, lightgun holsters and controls",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Traditional pinball",
+        "Lightguns",
+        "Standalone lightguns",
+        "Lightgun cabinets",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://www.n2fun.com",
+        "https://www.n2fun.com/",
+        "https://www.n2fun.com/?page=2",
+        "https://www.n2fun.com/arcade-mame-hyperspin-accessories-1"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.northcoastarcades.com/",
@@ -627,7 +1513,27 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Cabinet plans"
+      ],
+      "sources": [
+        "https://northcoastarcades.com/",
+        "https://northcoastarcades.com/productpage"
+      ],
+      "basis": "Official indexed product page confirms downloadable plans; homepage direct retrieval failed",
+      "reviewDate": "2026-12-13",
+      "category": "Cabinet plans"
+    },
+    "category": "Cabinet plans"
   },
   {
     "original_url": "https://www.paradoxarcades.com/",
@@ -638,14 +1544,39 @@
     "notes": "",
     "name": "Paradox Arcades",
     "url": "https://www.paradoxarcades.com/",
-    "specialties": "High-end made-to-order arcade cabinets",
+    "specialties": "High-end made-to-order arcade cabinets and lightgun systems",
     "shipping": "Nationwide freight shipping advertised; shipping extra. International coverage unconfirmed.",
     "country": "Houston, Texas, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Dedicated Precision shooting cabinet listed; stock may be unavailable",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinets"
+      ],
+      "sources": [
+        "https://www.paradoxarcades.com/",
+        "https://www.paradoxarcades.com/lightguns",
+        "https://www.paradoxarcades.com/purchase"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://phantomarcades.com/",
@@ -656,14 +1587,40 @@
     "notes": "",
     "name": "Phantom Arcades",
     "url": "https://phantomarcades.com/",
-    "specialties": "Hand-built custom arcade cabinets and pedestals",
+    "specialties": "Hand-built custom arcade cabinets and pedestals; optional Sinden lightguns",
     "shipping": "49 US states; Alaska by quote; no Hawaii. Regional freight rates apply.",
     "country": "Valrico, Florida, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Cabinet option",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://phantomarcades.com/",
+        "https://phantomarcades.com/games/light-guns",
+        "https://phantomarcades.com/warranty",
+        "https://phantomarcades.com/machines"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://thepinballking.com/",
@@ -681,7 +1638,29 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Virtual pinball"
+      ],
+      "sources": [
+        "https://thepinballking.com/",
+        "https://thepinballking.com/shop-a/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball"
+    },
+    "category": "Pinball"
   },
   {
     "original_url": "https://www.pinballia.com/",
@@ -692,14 +1671,37 @@
     "notes": "Several products currently marked sold out; availability varies.",
     "name": "Pinballia",
     "url": "https://www.pinballia.com/",
-    "specialties": "Custom virtual pinball cabinets",
+    "specialties": "Hand-built virtual pinball and arcade machines; some pinball models listed sold out",
     "shipping": "Mainland UK delivery included on selected machines; international options listed on selected models.",
     "country": "Stoke-on-Trent, United Kingdom",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball"
+      ],
+      "sources": [
+        "https://www.pinballia.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://polycade.com/",
@@ -710,14 +1712,44 @@
     "notes": "",
     "name": "Polycade",
     "url": "https://polycade.com/",
-    "specialties": "Wall-mounted arcade cabinets and gaming controls",
+    "specialties": "Wall-mounted arcades, standalone Sinden lightguns and DIY control electronics",
     "shipping": "USA and Canada; other countries by quote.",
     "country": "Los Angeles, California, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Standalone Sinden lightguns",
+      "arcadeParts": "Controller boards, marquee boards and blank DIY controller modules",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://polycade.com/",
+        "https://polycade.com/products/light-gun-bundle",
+        "https://polycade.com/collections/accessories",
+        "https://polycade.com/collections/parts",
+        "https://polycade.com/products/blank-single-arcade-controller",
+        "https://polycade.com/collections/lightguns"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://www.qualityarcades.com/",
@@ -728,14 +1760,39 @@
     "notes": "",
     "name": "Quality Arcades",
     "url": "https://www.qualityarcades.com/",
-    "specialties": "Multicade cabinets, including upright and cocktail models",
+    "specialties": "Multicade cabinets, including upright and cocktail models; lightgun options",
     "shipping": "Contiguous USA and DC only; no Alaska, Hawaii, territories or international orders.",
     "country": "United States (manufacturing)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Cabinet option",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.qualityarcades.com/",
+        "https://www.qualityarcades.com/products/2-light-guns",
+        "https://www.qualityarcades.com/collections/custom-arcade-cabinets"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://recroommasters.com/",
@@ -746,14 +1803,43 @@
     "notes": "Company profile corroborates earlier trademark record; warehouse not confirmed.",
     "name": "Rec Room Masters",
     "url": "https://recroommasters.com/",
-    "specialties": "Arcade cabinet kits, controller decks and accessories",
+    "specialties": "Arcade cabinet kits, controller decks, accessories and pinball side-button add-ons",
     "shipping": "USA and Canada on reviewed Xtension cabinet listing; UPS Ground.",
     "country": "Jersey City, New Jersey, USA (company headquarters)",
     "location_status": "Country corroborated by public business sources",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Cabinet kits and controller decks",
+      "pinballParts": "Standalone USB pinball button housings and control box for arcade/virtual pinball projects",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY"
+      ],
+      "sources": [
+        "https://recroommasters.com/",
+        "https://recroommasters.com/shop-all-categories/",
+        "https://recroommasters.com/product/stand-alone-pinball-buttons/",
+        "https://recroommasters.com/product-category/accessories/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://www.recroomworld.com/",
@@ -771,7 +1857,30 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball"
+      ],
+      "sources": [
+        "https://www.recroomworld.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.retrogaminghouse.com/",
@@ -789,7 +1898,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Retro consoles / handhelds"
+      ],
+      "sources": [
+        "https://www.retrogaminghouse.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Retro consoles / handhelds"
+    },
+    "category": "Retro consoles / handhelds"
   },
   {
     "original_url": "https://www.retroreplayarcades.com/",
@@ -800,14 +1928,38 @@
     "notes": "",
     "name": "Retro Replay Arcades",
     "url": "https://www.retroreplayarcades.com/",
-    "specialties": "Custom retro arcade cabinets",
+    "specialties": "Custom retro arcade cabinets and lightgun add-ons",
     "shipping": "Regional delivery in Minnesota, Iowa, Wisconsin and the Dakotas; shipping and pickup also offered.",
     "country": "Southern Minnesota, United States",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Lightgun add-ons",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.retroreplayarcades.com/",
+        "https://www.retroreplayarcades.com/about-4"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://retroshooter.com/",
@@ -825,7 +1977,27 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Lightguns",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightguns",
+        "Standalone lightguns"
+      ],
+      "sources": [
+        "https://retroshooter.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Lightguns"
+    },
+    "category": "Lightguns"
   },
   {
     "original_url": "https://www.retro-cade.com/",
@@ -836,14 +2008,38 @@
     "notes": "",
     "name": "Retro-Cade",
     "url": "https://www.retro-cade.com/",
-    "specialties": "Custom arcade cabinets for homes and businesses",
+    "specialties": "Custom arcade cabinets with optional Retro Shooter lightguns",
     "shipping": "Lower 48 USA flat-rate cabinet freight; international shipping by custom quote.",
     "country": "Airville, Pennsylvania, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Dual Retro Shooter lightguns as cabinet add-on",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.retro-cade.com/",
+        "https://www.retro-cade.com/product/2-player-classic-arcades-ready-to-go"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://retrogradosgaming.com/",
@@ -861,7 +2057,26 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Software / frontends"
+      ],
+      "sources": [
+        "https://retrogradosgaming.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Software / frontends"
+    },
+    "category": "Software / frontends"
   },
   {
     "original_url": "https://rpegelectronics.com/",
@@ -879,7 +2094,30 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Lightgun hardware",
+      "arcadeParts": "Arcade electronics",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://rpegelectronics.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://www.rock-ola.com",
@@ -890,14 +2128,34 @@
     "notes": "",
     "name": "RocOla",
     "url": "https://www.rock-ola.com",
-    "specialties": "Jukeboxes, including classic CD and vinyl models",
+    "specialties": "Vinyl and CD jukeboxes; separately sold jukebox spare parts (not arcade or pinball parts)",
     "shipping": "USA freight; international delivery by inquiry.",
     "country": "United States (manufacturing)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Jukeboxes / audio"
+      ],
+      "sources": [
+        "https://www.rock-ola.com",
+        "https://www.rock-ola.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Jukeboxes / audio"
+    },
+    "category": "Jukeboxes / audio"
   },
   {
     "original_url": "https://soundleisure.com",
@@ -908,14 +2166,34 @@
     "notes": "",
     "name": "SoundLeisure",
     "url": "https://soundleisure.com",
-    "specialties": "Jukeboxes, including handmade vinyl, CD and digital models",
+    "specialties": "Vinyl, CD and digital jukeboxes; jukebox spares and accessories",
     "shipping": "Worldwide jukebox delivery through local distributors or direct quotes; parts also ship internationally.",
     "country": "Yorkshire, United Kingdom",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Jukeboxes / audio"
+      ],
+      "sources": [
+        "https://soundleisure.com",
+        "https://soundleisure.com/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Jukeboxes / audio"
+    },
+    "category": "Jukeboxes / audio"
   },
   {
     "original_url": "https://www.suncoastarcade.com/",
@@ -951,7 +2229,28 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Marquees, bezels and cabinet artwork",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade parts",
+        "DIY parts",
+        "Cabinet artwork / trim"
+      ],
+      "sources": [
+        "https://www.szabosarcades.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Cabinet artwork / trim"
+    },
+    "category": "Cabinet artwork / trim"
   },
   {
     "original_url": "https://www.t-molding.com/",
@@ -969,7 +2268,28 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Cabinet edge trim and installation supplies",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade parts",
+        "DIY parts",
+        "Cabinet artwork / trim"
+      ],
+      "sources": [
+        "https://www.t-molding.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Cabinet artwork / trim"
+    },
+    "category": "Cabinet artwork / trim"
   },
   {
     "original_url": "https://thearcadeguys.com/",
@@ -980,14 +2300,44 @@
     "notes": "",
     "name": "The Arcade Guys",
     "url": "https://thearcadeguys.com/",
-    "specialties": "Home arcade cabinets and multicades",
+    "specialties": "Home arcade cabinets, multicades, lightguns and trackball add-ons",
     "shipping": "Freight shipping advertised; destination coverage not confirmed.",
     "country": "Florida, USA (pickup available)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Standalone lightguns / add-ons",
+      "arcadeParts": "Trackball and cabinet upgrade accessories",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Standalone lightguns",
+        "Lightgun cabinet options",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://thearcadeguys.com/",
+        "https://thearcadeguys.com/pages/light-guns",
+        "https://thearcadeguys.com/pages/support",
+        "https://thearcadeguys.com/products/3-solid-white-trackball-add-on",
+        "https://thearcadeguys.com/products/2-light-guns-add"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade cabinets"
+    },
+    "category": "Arcade cabinets"
   },
   {
     "original_url": "https://thehomearcade.ca/",
@@ -998,14 +2348,45 @@
     "notes": "",
     "name": "The Home Arcade",
     "url": "https://thehomearcade.ca/",
-    "specialties": "Custom home arcade cabinets and multicades",
+    "specialties": "Home and commercial arcades, virtual pinball, shooting cabinets and separately priced arcade upgrades",
     "shipping": "Canada: LTL freight for machines; selected DIY kits ship across Canada.",
     "country": "Canada (regional delivery)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Commercial shooting cabinets; AimTrak and Sharp Shooter options",
+      "arcadeParts": "Separately priced Nayax card reader; cabinet add-ons include spinner and trackball",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Virtual pinball",
+        "Lightguns",
+        "Lightgun cabinet options",
+        "Lightgun cabinets",
+        "Arcade parts",
+        "DIY parts"
+      ],
+      "sources": [
+        "https://thehomearcade.ca/terms-conditions/",
+        "https://thehomearcade.ca/tutorial/",
+        "https://thehomearcade.ca/options-upgrades/",
+        "https://thehomearcade.ca/inventory-on-hand/"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball"
+    },
+    "category": "Arcade & pinball"
   },
   {
     "original_url": "https://www.tulsaarcades.com/",
@@ -1016,14 +2397,48 @@
     "notes": "USA offer: https://www.tulsaarcades.com/store/p609/VIPmembership.html",
     "name": "Tulsa Arcades",
     "url": "https://www.tulsaarcades.com/",
-    "specialties": "Arcade cabinet kits, mounting hardware and mods",
+    "specialties": "Custom arcades, lightgun cabinets, aftermarket arcade parts and pinball DIY kits",
     "shipping": "USA shipping on selected products; cabinet freight and third-party carriers available. Other countries unconfirmed.",
     "country": "Tulsa, Oklahoma, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade & pinball",
+      "lightguns": "Custom lightgun cabinet options; T2 PC mod kits exclude guns",
+      "arcadeParts": "Buttons, monitor mounts and aftermarket parts",
+      "pinballParts": "Pinball toppers and virtual pinball upgrade hardware; some products listed as preorder",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "Arcade",
+        "Pinball",
+        "Arcade & pinball",
+        "Arcade cabinets",
+        "Lightguns",
+        "Lightgun cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY",
+        "Lightgun cabinet options"
+      ],
+      "sources": [
+        "https://www.tulsaarcades.com/",
+        "https://www.tulsaarcades.com/arcade-store.html",
+        "https://www.tulsaarcades.com/store/p23/Arcade_Button_Kit_For_PC_or_Arcade1up_Mods.html",
+        "https://www.tulsaarcades.com/customarcadeordering.html"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://www.ultimarc.com/",
@@ -1034,14 +2449,38 @@
     "notes": "",
     "name": "Ultimarc",
     "url": "https://www.ultimarc.com/",
-    "specialties": "Arcade joysticks, button encoders and trackballs",
+    "specialties": "Arcade joysticks, button encoders, trackballs and AimTrak lightguns",
     "shipping": "Worldwide tracked DHL Express; certain special offers use restricted postal delivery.",
     "country": "London, United Kingdom",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Lightguns & kits",
+      "arcadeParts": "Encoders, joysticks, trackballs",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://www.ultimarc.com/",
+        "https://www.ultimarc.com/light-guns/aimtrak-light-gun/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://www.unico-usa.com/",
@@ -1059,7 +2498,31 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "LCD monitors and controls",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://www.unico-usa.com/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://upgradearcade.com/",
@@ -1070,14 +2533,42 @@
     "notes": "",
     "name": "Upgrade Arcade",
     "url": "https://upgradearcade.com/",
-    "specialties": "Arcade1Up mod kits and custom arcade cabinets",
+    "specialties": "Arcade1Up cabinet conversions, arcade controls and lightgun mod kits",
     "shipping": "Free shipping advertised on selected mini PCs; eligible destinations and cabinet freight not published.",
     "country": "Texas, USA",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Arcade only",
+      "lightguns": "Lightgun conversion mod kits",
+      "arcadeParts": "Arcade1Up mod kits",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": true,
+      "hasArcadeParts": true,
+      "hasPinballParts": false,
+      "tags": [
+        "Arcade",
+        "Arcade only",
+        "Arcade cabinets",
+        "Lightguns",
+        "Standalone lightguns",
+        "Arcade parts",
+        "DIY parts",
+        "Arcade parts / upgrades"
+      ],
+      "sources": [
+        "https://upgradearcade.com/",
+        "https://upgradearcade.com/shop/ols/products/arcade1up-light-gun-mod-kit",
+        "https://upgradearcade.com/shop/ols/all"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade parts / upgrades"
+    },
+    "category": "Arcade parts / upgrades"
   },
   {
     "original_url": "https://virtualpinball.com",
@@ -1088,14 +2579,40 @@
     "notes": "Pinside listing connects exact virtualpinball.com domain to same operator: https://pinside.com/pinball/biz/directory/2490-vpcabs .",
     "name": "VirtualPinball",
     "url": "https://virtualpinball.com",
-    "specialties": "Full-size virtual pinball cabinets",
+    "specialties": "Full-size virtual pinball cabinets; spare components sold to existing customers",
     "shipping": "UltraVP: mainland USA and international freight; Vertigo NXT limited to USA and Canada.",
     "country": "Grove City, Ohio, USA (RecRoomWorld / VPcabs warehouse)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Purchasable spare monitors, control boards, buttons, motors and other components — existing customers only",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": true,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Virtual pinball",
+        "Pinball parts",
+        "DIY parts",
+        "Virtual pinball parts",
+        "Existing customers only"
+      ],
+      "sources": [
+        "https://virtualpinball.com",
+        "https://virtualpinball.com/SpareParts.php"
+      ],
+      "basis": "Official catalog rechecked; stock and options may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball"
+    },
+    "category": "Pinball"
   },
   {
     "original_url": "https://virtuapin.net",
@@ -1106,14 +2623,41 @@
     "notes": "Business listing confirms country; current pickup arrangements not verified.",
     "name": "VirtuaPin",
     "url": "https://virtuapin.net",
-    "specialties": "Virtual pinball cabinets, kits and controllers",
+    "specialties": "Virtual pinball cabinets, DIY kits, plungers and cabinet parts",
     "shipping": "Insured carrier shipping charged at cost; eligible destinations not stated.",
     "country": "Holly, Michigan, USA (business listing)",
     "location_status": "Country corroborated by public business sources",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Final pass — sources checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Cabinet parts, plunger kits and DIY kits",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": true,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Virtual pinball",
+        "Pinball parts",
+        "DIY parts",
+        "Virtual pinball parts",
+        "Pinball parts / DIY"
+      ],
+      "sources": [
+        "https://virtuapin.net",
+        "https://virtuapin.net/index.php?cPath=3&main_page=index",
+        "https://virtuapin.net/"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball parts / DIY"
+    },
+    "category": "Pinball parts / DIY"
   },
   {
     "original_url": "https://visualpinball.net/",
@@ -1131,7 +2675,28 @@
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Pinball only",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Not confirmed",
+      "pinballParts": "Not confirmed",
+      "hasLightguns": false,
+      "hasArcadeParts": false,
+      "hasPinballParts": false,
+      "tags": [
+        "Pinball",
+        "Pinball only",
+        "Virtual pinball"
+      ],
+      "sources": [
+        "https://visualpinball.net/"
+      ],
+      "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+      "reviewDate": "2026-12-13",
+      "category": "Pinball"
+    },
+    "category": "Pinball"
   },
   {
     "original_url": "https://www.vpforums.org/",
@@ -1149,7 +2714,8 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Resources"
   },
   {
     "original_url": "https://shop.xgaming.com/",
@@ -1160,14 +2726,40 @@
     "notes": "",
     "name": "X Arcade",
     "url": "https://shop.xgaming.com/",
-    "specialties": "X-Arcade sticks, Tankstick controllers and cabinet hardware",
+    "specialties": "Arcade controllers, DIY hardware and VR pinball haptics upgrades",
     "shipping": "US and international delivery; arcade cabinets may ship to international ports.",
     "country": "Sheridan, Wyoming, USA (contact address)",
     "location_status": "Location source reviewed",
     "date": "2026-12-13",
     "shipping_status": "Source reviewed",
     "followup_status": "Follow-up source checked",
-    "final_outcome": "Country supported by source"
+    "final_outcome": "Country supported by source",
+    "hardware_profile": {
+      "focus": "Other / specialist",
+      "lightguns": "Not confirmed",
+      "arcadeParts": "Arcade controllers and cabinet hardware",
+      "pinballParts": "X-Force VR pinball haptics kit (preorder listing; delivery not verified)",
+      "hasLightguns": false,
+      "hasArcadeParts": true,
+      "hasPinballParts": true,
+      "tags": [
+        "VR pinball",
+        "Arcade parts",
+        "DIY parts",
+        "Pinball parts",
+        "Virtual pinball parts",
+        "Arcade & pinball parts",
+        "Arcade & pinball parts / DIY"
+      ],
+      "sources": [
+        "https://shop.xgaming.com/",
+        "https://shop.xgaming.com/products/x-force-haptics-kit"
+      ],
+      "basis": "Official catalog rechecked; availability may vary",
+      "reviewDate": "2026-12-13",
+      "category": "Arcade & pinball parts / DIY"
+    },
+    "category": "Arcade & pinball parts / DIY"
   },
   {
     "original_url": "https://www.instructables.com/DIY-Jukebox-With-Raspberry-Pi/",
@@ -1176,7 +2768,7 @@
     "shipping_source": "",
     "location_source": "",
     "notes": "Official title returned again; article body not readable in research tool. Kept original link.",
-    "name": "Raspberry Pi Jukebox",
+    "name": "Raspberry Pi Jukebox — DIY button-to-song build",
     "url": "https://www.instructables.com/DIY-Jukebox-With-Raspberry-Pi/",
     "specialties": "DIY Raspberry Pi jukebox electronics and button-to-song setup",
     "shipping": "Online guide",
@@ -1185,7 +2777,8 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Final pass — indexed title confirmed",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Guides"
   },
   {
     "original_url": "https://www.instructables.com/Raspberry-Pi-Jukebox/",
@@ -1194,7 +2787,7 @@
     "shipping_source": "",
     "location_source": "",
     "notes": "Official title returned again; article body not readable in research tool. Kept original link.",
-    "name": "Raspberry Pi Jukebox",
+    "name": "Raspberry Pi Jukebox — three-step tutorial",
     "url": "https://www.instructables.com/Raspberry-Pi-Jukebox/",
     "specialties": "Three-step Raspberry Pi jukebox project tutorial",
     "shipping": "Online guide",
@@ -1203,7 +2796,8 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Final pass — indexed title confirmed",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Guides"
   },
   {
     "original_url": "https://www.xda-developers.com/building-digital-jukebox-raspberry-pi/",
@@ -1212,7 +2806,7 @@
     "shipping_source": "",
     "location_source": "",
     "notes": "User confirmed original XDA article works. Restored original URL and description; research tool access failure was not evidence of a broken link.",
-    "name": "Raspberry Pi Jukebox",
+    "name": "Raspberry Pi Jukebox — XDA digital build",
     "url": "https://www.xda-developers.com/building-digital-jukebox-raspberry-pi/",
     "specialties": "Raspberry Pi digital jukebox build article",
     "shipping": "Online guide",
@@ -1221,7 +2815,8 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Restored per user confirmation",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Guides"
   },
   {
     "original_url": "https://blog.novacare.no/making-an-arcade-cocktail-table-raspberry-pi-3-build/",
@@ -1239,7 +2834,8 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Prior audit retained",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Guides"
   },
   {
     "original_url": "https://www.uvlist.net/",
@@ -1257,6 +2853,7 @@
     "date": "2026-12-13",
     "shipping_status": "Not applicable — online resource",
     "followup_status": "Final pass — access limitation retained",
-    "final_outcome": "Online resource — no shipping or base required"
+    "final_outcome": "Online resource — no shipping or base required",
+    "category": "Resources"
   }
 ]

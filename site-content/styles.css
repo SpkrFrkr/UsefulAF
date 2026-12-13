@@ -692,7 +692,7 @@ body::before,body::after{display:none!important}
  }
 }
 
-/* v2.7.14 — synchronized curator and motto, directory counts, and dividers. */
+/* v2.7.17 — synchronized curator and motto, directory counts, and dividers. */
 .brand .brand-tagline,
 .archive-footer .footer-credit,
 .archive-footer .footer-motto {
@@ -720,3 +720,6 @@ body::before,body::after{display:none!important}
  #sheetNav .nav-item .nav-count,.hb-category .hb-count{color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;}
  .lib-section-label,.lib-resource,.archive-footer,.table-topline,#resourceTable tbody tr td,.hb-table tbody tr td,.hb-table thead th{border-image:none!important;}
 }
+
+/* Arcade shop focus, compact subgroups and hardware availability. */
+.hb-arcade-note{color:#a8a3b8;font-size:10px;margin:5px 0 0;line-height:1.35}.hb-table .hb-shop-group td{color:var(--yellow);font-weight:700;background:#13101b!important;letter-spacing:.025em;padding:6px 8px}.hb-shop-facts{display:flex;flex-wrap:wrap;gap:2px 8px;margin-top:3px;font-size:10px;line-height:1.35}.hb-shop-known{color:#9ee5b2}.hb-shop-unknown{color:#a8a3b8}.hb-table tr.hb-shop-group:hover td{background:#13101b!important;box-shadow:none!important}

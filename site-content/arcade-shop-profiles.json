@@ -1,0 +1,1530 @@
+{
+  "0": {
+    "focus": "Arcade only",
+    "lightguns": "Shooting cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://abvideoarcades.com/",
+      "https://abvideoarcades.com/pages/game-lists"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "1": {
+    "focus": "Arcade only",
+    "lightguns": "Sinden cabinet options",
+    "arcadeParts": "Encoders, unfinished control boxes",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://americangearcompany.com/",
+      "https://americangearcompany.com/collections/arcade-parts",
+      "https://americangearcompany.com/pages/choose-your-americade"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "2": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Historical: Big Buck Hunter shooting cabinet; current collection empty",
+    "arcadeParts": "No current parts listing confirmed; parts collection empty and support referrals excluded",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Historical shooting cabinets"
+    ],
+    "sources": [
+      "https://arcade1up.com/",
+      "https://arcade1up.com/pages/support",
+      "https://arcade1up.com/collections/big-buck-hunter?page=1&pscroll=-608",
+      "https://arcade1up.com/collections/parts"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "3": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Retro consoles / handhelds"
+    ],
+    "sources": [
+      "https://arcadebox-games.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Retro consoles / handhelds"
+  },
+  "4": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Retro consoles / handhelds"
+    ],
+    "sources": [
+      "https://arcadeclassics.myshopify.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Retro consoles / handhelds"
+  },
+  "5": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Virtual pinball cabinet kits",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets",
+      "Pinball parts",
+      "DIY parts",
+      "Virtual pinball parts"
+    ],
+    "sources": [
+      "https://www.arcadeimagination.com/",
+      "https://www.arcadeimagination.com/virtual-pinball",
+      "https://www.arcadeimagination.com/?page=3"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "6": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Joysticks, trackballs, conversion kits",
+    "pinballParts": "Legends Pinball backbox",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY"
+    ],
+    "sources": [
+      "https://arcademodup.com/",
+      "https://arcademodup.com/shop/",
+      "https://arcademodup.com/accessories/",
+      "https://arcademodup.com/product/legends-pinball-back-box/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  },
+  "7": {
+    "focus": "Other / specialist",
+    "lightguns": "Compatibility only — guns not included",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightgun-compatible software",
+      "Software / frontends"
+    ],
+    "sources": [
+      "https://arcade-one.com/",
+      "https://arcade-one.com/shop/light-gun-system/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Software / frontends"
+  },
+  "8": {
+    "focus": "Other / specialist",
+    "lightguns": "Compatibility only — vendor does not supply lightguns",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightgun-compatible software",
+      "Software / frontends"
+    ],
+    "sources": [
+      "https://arcadesystems.co.uk/",
+      "https://arcadesystems.co.uk/light-gun.html",
+      "https://arcadesystems.co.uk/retro-arcade-pc-pre-configured-for-plug-play.html"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Software / frontends"
+  },
+  "9": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Dual wired lightguns with cabinet options",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://arcadesrfun.com/",
+      "https://arcadesrfun.com/about-us/",
+      "https://arcadesrfun.com/product/mean-extreme-machines/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "10": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Replacement arcade monitors documented by resellers; direct store purchase not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Arcade monitor manufacturer"
+    ],
+    "sources": [
+      "https://www.retrocade.store/product/arcooda-entertainer-arcade-machine/",
+      "https://retrorgb.com/arcooda-26-43-2880x2160-4k-lcd-arcade-monitor-tested.html",
+      "https://ddrpad.com/collections/arcade-parts/products/26-inch-4-3-ratio-arcooda-retro-gaming-lcd-monitor",
+      "https://www.arcooda.com/buy/Arcade-Parts/monitors"
+    ],
+    "basis": "Third-party listings confirm manufactured replacement monitors; official direct catalog inaccessible",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "11": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Jukeboxes / audio"
+    ],
+    "sources": [
+      "https://www.arkrocket.com"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Jukeboxes / audio"
+  },
+  "12": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Arcade boards and trackballs",
+    "pinballParts": "Pinball legs and backglass switchboards",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts"
+    ],
+    "sources": [
+      "https://www.atgames.us",
+      "https://www.atgames.us/collections/replacement-parts",
+      "https://www.atgames.us/products/trackball-haa310",
+      "https://www.atgames.us/collections/legends-pinball-accessories"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "13": {
+    "focus": "Other / specialist",
+    "lightguns": "Lightguns",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightguns",
+      "Standalone lightguns"
+    ],
+    "sources": [
+      "https://blamcon.com"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Lightguns"
+  },
+  "14": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightguns & kits",
+    "arcadeParts": "Mod parts, cables and controls",
+    "pinballParts": "Pinball LCD, HDMI and USB cables; upgrades",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Virtual pinball",
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY"
+    ],
+    "sources": [
+      "https://www.buystuffarcades.com/",
+      "https://www.buystuffarcades.com/products/surface-mount-ir-modules-sensors",
+      "https://www.buystuffarcades.com/collections/cables",
+      "https://www.buystuffarcades.com/collections/mod-parts",
+      "https://www.buystuffarcades.com/collections/misc-products"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  },
+  "15": {
+    "focus": "Pinball only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Solenoids, controllers and feedback kits",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": true,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Pinball parts",
+      "DIY parts",
+      "Virtual pinball parts",
+      "Pinball parts / DIY"
+    ],
+    "sources": [
+      "https://www.clevelandsoftwaredesign.com",
+      "https://www.clevelandsoftwaredesign.com/pinball-parts"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball parts / DIY"
+  },
+  "16": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball"
+    ],
+    "sources": [
+      "https://custommulticades.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "17": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://custom-arcades.nl/en/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "18": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://customcades.net",
+      "https://customcades.net/shooter-arcade/",
+      "https://customcades.net/virtual-pinball-cabinets/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "19": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://www.dcarcades.com/",
+      "https://www.dcarcades.com/category/all-products",
+      "https://www.dcarcades.com/category/arcade-machine"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "20": {
+    "focus": "Pinball only",
+    "lightguns": "Standalone Sharpin Shooter bundle",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Force-feedback kit and Sharpin pinball kits",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": true,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Virtual pinball",
+      "Lightguns",
+      "Standalone lightguns",
+      "Pinball parts",
+      "DIY parts",
+      "Virtual pinball parts"
+    ],
+    "sources": [
+      "https://digital-pinball.com/",
+      "https://digital-pinball.com/virtual-pinball-store/",
+      "https://digital-pinball.com/product-category/spare-parts/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball"
+  },
+  "21": {
+    "focus": "Arcade only",
+    "lightguns": "Standalone lightgun catalog",
+    "arcadeParts": "Controls, wiring and cabinet parts",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://www.diyretroarcade.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "22": {
+    "focus": "Arcade only",
+    "lightguns": "Cabinet option",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.dreamarcades.com/",
+      "https://support.dreamarcades.com/knowledgebase.php?category=5",
+      "https://support.dreamarcades.com/knowledgebase.php?category=2"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "23": {
+    "focus": "Arcade only",
+    "lightguns": "Lightguns (backorder noted)",
+    "arcadeParts": "Arcade components and controls",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://electroarcade.com.au/",
+      "https://electroarcade.com.au/shop/arcade-components-and-accessories",
+      "https://electroarcade.com.au/shop/light-gun"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "24": {
+    "focus": "Arcade only",
+    "lightguns": "Cabinet option",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.extremehomearcades.com/",
+      "https://www.extremehomearcades.com/products/light-guns",
+      "https://www.extremehomearcades.com/products/player-1-2-buttons",
+      "https://www.extremehomearcades.com/our-arcades"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "25": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Commercial shooting arcade cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Traditional pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://www.gameroomshop.com/",
+      "https://www.gameroomshop.com/collections/pinball-machines-collection",
+      "https://www.gameroomshop.com/products/sega-arcade-lets-go-island-dream-edition-arcade-game"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "26": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets / kits",
+    "arcadeParts": "Cabinet kits and control panels",
+    "pinballParts": "Virtual pinball cabinet kits",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY"
+    ],
+    "sources": [
+      "https://gameroomsolutions.com/",
+      "https://gameroomsolutions.com/home/",
+      "https://gameroomsolutions.com/shop/order-4p-arcade/",
+      "https://gameroomsolutions.com/pinball-kits/",
+      "https://gameroomsolutions.com/shop/arcade-control-panel-builder/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  },
+  "27": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightgun cabinets",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://www.genxarcade.com/",
+      "https://genxarcade.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "28": {
+    "focus": "Arcade only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Risers, replacement joystick shafts, restrictor gates, control panels and cabinet hardware; some items sold out",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://www.gijoelgaming.com/products"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "29": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Software / frontends"
+    ],
+    "sources": [
+      "https://www.hyperarcadesystems.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Software / frontends"
+  },
+  "30": {
+    "focus": "Arcade only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Arcade encoders and trackball PCBs",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://www.kriscoolmod.com/",
+      "https://www.kriscoolmod.com/shop"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "31": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Shooting arcade machines",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Traditional pinball",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://mpamusement.com",
+      "https://mpamusement.com/collections/all/video-games",
+      "https://mpamusement.com/pages/arcade-games-and-pinball-repair-service",
+      "https://mpamusement.com/pages/equipment"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "32": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Lightguns / cabinets",
+    "arcadeParts": "DIY arcade kits and parts",
+    "pinballParts": "Virtual pinball DIY kit",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts"
+    ],
+    "sources": [
+      "https://www.monsterarcades.com/",
+      "https://www.monsterarcades.com/light-guns",
+      "https://www.monsterarcades.com/diy-arcade-kits",
+      "https://www.monsterarcades.com/virtual-pinball-cabinet-diy-kits",
+      "https://www.monsterarcades.com/retro-arcade-cabinet-diy-kits"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "33": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Standalone dual recoil lightguns and shooting cabinets",
+    "arcadeParts": "Trackballs, lightgun holsters and controls",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Traditional pinball",
+      "Lightguns",
+      "Standalone lightguns",
+      "Lightgun cabinets",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://www.n2fun.com",
+      "https://www.n2fun.com/",
+      "https://www.n2fun.com/?page=2",
+      "https://www.n2fun.com/arcade-mame-hyperspin-accessories-1"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "34": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Cabinet plans"
+    ],
+    "sources": [
+      "https://northcoastarcades.com/",
+      "https://northcoastarcades.com/productpage"
+    ],
+    "basis": "Official indexed product page confirms downloadable plans; homepage direct retrieval failed",
+    "reviewDate": "2026-12-13",
+    "category": "Cabinet plans"
+  },
+  "35": {
+    "focus": "Arcade only",
+    "lightguns": "Dedicated Precision shooting cabinet listed; stock may be unavailable",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinets"
+    ],
+    "sources": [
+      "https://www.paradoxarcades.com/",
+      "https://www.paradoxarcades.com/lightguns",
+      "https://www.paradoxarcades.com/purchase"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "36": {
+    "focus": "Arcade only",
+    "lightguns": "Cabinet option",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://phantomarcades.com/",
+      "https://phantomarcades.com/games/light-guns",
+      "https://phantomarcades.com/warranty",
+      "https://phantomarcades.com/machines"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "37": {
+    "focus": "Pinball only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Virtual pinball"
+    ],
+    "sources": [
+      "https://thepinballking.com/",
+      "https://thepinballking.com/shop-a/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball"
+  },
+  "38": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball"
+    ],
+    "sources": [
+      "https://www.pinballia.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "39": {
+    "focus": "Arcade only",
+    "lightguns": "Standalone Sinden lightguns",
+    "arcadeParts": "Controller boards, marquee boards and blank DIY controller modules",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://polycade.com/",
+      "https://polycade.com/products/light-gun-bundle",
+      "https://polycade.com/collections/accessories",
+      "https://polycade.com/collections/parts",
+      "https://polycade.com/products/blank-single-arcade-controller",
+      "https://polycade.com/collections/lightguns"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "40": {
+    "focus": "Arcade only",
+    "lightguns": "Cabinet option",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.qualityarcades.com/",
+      "https://www.qualityarcades.com/products/2-light-guns",
+      "https://www.qualityarcades.com/collections/custom-arcade-cabinets"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "41": {
+    "focus": "Arcade only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Cabinet kits and controller decks",
+    "pinballParts": "Standalone USB pinball button housings and control box for arcade/virtual pinball projects",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY"
+    ],
+    "sources": [
+      "https://recroommasters.com/",
+      "https://recroommasters.com/shop-all-categories/",
+      "https://recroommasters.com/product/stand-alone-pinball-buttons/",
+      "https://recroommasters.com/product-category/accessories/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  },
+  "42": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball"
+    ],
+    "sources": [
+      "https://www.recroomworld.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "43": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Retro consoles / handhelds"
+    ],
+    "sources": [
+      "https://www.retrogaminghouse.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Retro consoles / handhelds"
+  },
+  "44": {
+    "focus": "Arcade only",
+    "lightguns": "Lightgun add-ons",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.retroreplayarcades.com/",
+      "https://www.retroreplayarcades.com/about-4"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "45": {
+    "focus": "Other / specialist",
+    "lightguns": "Lightguns",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightguns",
+      "Standalone lightguns"
+    ],
+    "sources": [
+      "https://retroshooter.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Lightguns"
+  },
+  "46": {
+    "focus": "Arcade only",
+    "lightguns": "Dual Retro Shooter lightguns as cabinet add-on",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.retro-cade.com/",
+      "https://www.retro-cade.com/product/2-player-classic-arcades-ready-to-go"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "47": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Software / frontends"
+    ],
+    "sources": [
+      "https://retrogradosgaming.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Software / frontends"
+  },
+  "48": {
+    "focus": "Other / specialist",
+    "lightguns": "Lightgun hardware",
+    "arcadeParts": "Arcade electronics",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://rpegelectronics.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "49": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Jukeboxes / audio"
+    ],
+    "sources": [
+      "https://www.rock-ola.com",
+      "https://www.rock-ola.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Jukeboxes / audio"
+  },
+  "50": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Jukeboxes / audio"
+    ],
+    "sources": [
+      "https://soundleisure.com",
+      "https://soundleisure.com/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Jukeboxes / audio"
+  },
+  "52": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Marquees, bezels and cabinet artwork",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade parts",
+      "DIY parts",
+      "Cabinet artwork / trim"
+    ],
+    "sources": [
+      "https://www.szabosarcades.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Cabinet artwork / trim"
+  },
+  "53": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Cabinet edge trim and installation supplies",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade parts",
+      "DIY parts",
+      "Cabinet artwork / trim"
+    ],
+    "sources": [
+      "https://www.t-molding.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Cabinet artwork / trim"
+  },
+  "54": {
+    "focus": "Arcade only",
+    "lightguns": "Standalone lightguns / add-ons",
+    "arcadeParts": "Trackball and cabinet upgrade accessories",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Standalone lightguns",
+      "Lightgun cabinet options",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://thearcadeguys.com/",
+      "https://thearcadeguys.com/pages/light-guns",
+      "https://thearcadeguys.com/pages/support",
+      "https://thearcadeguys.com/products/3-solid-white-trackball-add-on",
+      "https://thearcadeguys.com/products/2-light-guns-add"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade cabinets"
+  },
+  "55": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Commercial shooting cabinets; AimTrak and Sharp Shooter options",
+    "arcadeParts": "Separately priced Nayax card reader; cabinet add-ons include spinner and trackball",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Virtual pinball",
+      "Lightguns",
+      "Lightgun cabinet options",
+      "Lightgun cabinets",
+      "Arcade parts",
+      "DIY parts"
+    ],
+    "sources": [
+      "https://thehomearcade.ca/terms-conditions/",
+      "https://thehomearcade.ca/tutorial/",
+      "https://thehomearcade.ca/options-upgrades/",
+      "https://thehomearcade.ca/inventory-on-hand/"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball"
+  },
+  "56": {
+    "focus": "Arcade & pinball",
+    "lightguns": "Custom lightgun cabinet options; T2 PC mod kits exclude guns",
+    "arcadeParts": "Buttons, monitor mounts and aftermarket parts",
+    "pinballParts": "Pinball toppers and virtual pinball upgrade hardware; some products listed as preorder",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "Arcade",
+      "Pinball",
+      "Arcade & pinball",
+      "Arcade cabinets",
+      "Lightguns",
+      "Lightgun cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY",
+      "Lightgun cabinet options"
+    ],
+    "sources": [
+      "https://www.tulsaarcades.com/",
+      "https://www.tulsaarcades.com/arcade-store.html",
+      "https://www.tulsaarcades.com/store/p23/Arcade_Button_Kit_For_PC_or_Arcade1up_Mods.html",
+      "https://www.tulsaarcades.com/customarcadeordering.html"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  },
+  "57": {
+    "focus": "Other / specialist",
+    "lightguns": "Lightguns & kits",
+    "arcadeParts": "Encoders, joysticks, trackballs",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://www.ultimarc.com/",
+      "https://www.ultimarc.com/light-guns/aimtrak-light-gun/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "58": {
+    "focus": "Arcade only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "LCD monitors and controls",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://www.unico-usa.com/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "59": {
+    "focus": "Arcade only",
+    "lightguns": "Lightgun conversion mod kits",
+    "arcadeParts": "Arcade1Up mod kits",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": true,
+    "hasArcadeParts": true,
+    "hasPinballParts": false,
+    "tags": [
+      "Arcade",
+      "Arcade only",
+      "Arcade cabinets",
+      "Lightguns",
+      "Standalone lightguns",
+      "Arcade parts",
+      "DIY parts",
+      "Arcade parts / upgrades"
+    ],
+    "sources": [
+      "https://upgradearcade.com/",
+      "https://upgradearcade.com/shop/ols/products/arcade1up-light-gun-mod-kit",
+      "https://upgradearcade.com/shop/ols/all"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade parts / upgrades"
+  },
+  "60": {
+    "focus": "Pinball only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Purchasable spare monitors, control boards, buttons, motors and other components — existing customers only",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": true,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Virtual pinball",
+      "Pinball parts",
+      "DIY parts",
+      "Virtual pinball parts",
+      "Existing customers only"
+    ],
+    "sources": [
+      "https://virtualpinball.com",
+      "https://virtualpinball.com/SpareParts.php"
+    ],
+    "basis": "Official catalog rechecked; stock and options may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball"
+  },
+  "61": {
+    "focus": "Pinball only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Cabinet parts, plunger kits and DIY kits",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": true,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Virtual pinball",
+      "Pinball parts",
+      "DIY parts",
+      "Virtual pinball parts",
+      "Pinball parts / DIY"
+    ],
+    "sources": [
+      "https://virtuapin.net",
+      "https://virtuapin.net/index.php?cPath=3&main_page=index",
+      "https://virtuapin.net/"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball parts / DIY"
+  },
+  "62": {
+    "focus": "Pinball only",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Not confirmed",
+    "pinballParts": "Not confirmed",
+    "hasLightguns": false,
+    "hasArcadeParts": false,
+    "hasPinballParts": false,
+    "tags": [
+      "Pinball",
+      "Pinball only",
+      "Virtual pinball"
+    ],
+    "sources": [
+      "https://visualpinball.net/"
+    ],
+    "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
+    "reviewDate": "2026-12-13",
+    "category": "Pinball"
+  },
+  "64": {
+    "focus": "Other / specialist",
+    "lightguns": "Not confirmed",
+    "arcadeParts": "Arcade controllers and cabinet hardware",
+    "pinballParts": "X-Force VR pinball haptics kit (preorder listing; delivery not verified)",
+    "hasLightguns": false,
+    "hasArcadeParts": true,
+    "hasPinballParts": true,
+    "tags": [
+      "VR pinball",
+      "Arcade parts",
+      "DIY parts",
+      "Pinball parts",
+      "Virtual pinball parts",
+      "Arcade & pinball parts",
+      "Arcade & pinball parts / DIY"
+    ],
+    "sources": [
+      "https://shop.xgaming.com/",
+      "https://shop.xgaming.com/products/x-force-haptics-kit"
+    ],
+    "basis": "Official catalog rechecked; availability may vary",
+    "reviewDate": "2026-12-13",
+    "category": "Arcade & pinball parts / DIY"
+  }
+}
