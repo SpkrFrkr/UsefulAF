@@ -594,7 +594,7 @@ body::before,body::after{display:none!important}
 /* v2.6.95 — rolling neon wave across individual letters and Konami symbols. */
 @property --ua-header-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-header-wave{from{--ua-header-hue:190}to{--ua-header-hue:550}}
-.topbar .konami-header{--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
+.topbar .konami-header{animation:none;}
 .topbar .konami-caption>span,.topbar .konami-shortcut>span{
  color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%);
  text-shadow:0 0 6px currentColor;
@@ -633,7 +633,7 @@ body::before,body::after{display:none!important}
  background-clip:border-box!important;
 }
 
-.brand-af{display:inline-flex;gap:0;align-items:baseline;--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
+.brand-af{display:inline-flex;gap:0;align-items:baseline;}
 .brand-af>span{display:inline-block;color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%)!important;text-shadow:0 0 6px currentColor,0 0 12px currentColor;}
 @media(prefers-reduced-motion:reduce){.brand-af{animation:none!important;--ua-header-hue:190;}}
 
@@ -659,4 +659,35 @@ body::before,body::after{display:none!important}
  border:2px solid transparent!important;
  background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
  box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+}
+
+/* v2.7.10 — use the actual outer-frame spectrum and shared root clock on the header lettering.
+   Preserve per-character markup, spacing, the hidden shortcut, and reduced-motion behavior. */
+.brand-name .brand-af,
+.topbar .konami-header .konami-caption,
+.topbar .konami-header .konami-shortcut,
+.topbar .konami-header .konami-shortcut:hover,
+.topbar .konami-header .konami-shortcut:active,
+.topbar .konami-header .konami-shortcut:focus-visible {
+ animation:none!important;
+ background:var(--ua-outer-gradient) !important;
+ -webkit-background-clip:text!important;
+ background-clip:text!important;
+ color:transparent!important;
+ -webkit-text-fill-color:transparent;
+ text-shadow:none!important;
+ filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) 90% 58% / .35));
+}
+.brand-name .brand-af>span,
+.topbar .konami-header .konami-caption>span,
+.topbar .konami-header .konami-shortcut>span {
+ color:transparent!important;
+ -webkit-text-fill-color:transparent;
+ text-shadow:none!important;
+}
+@media(forced-colors:active){
+ .brand-name .brand-af,.topbar .konami-header .konami-caption,.topbar .konami-header .konami-shortcut,
+ .brand-name .brand-af>span,.topbar .konami-header .konami-caption>span,.topbar .konami-header .konami-shortcut>span{
+ color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;filter:none;
+ }
 }

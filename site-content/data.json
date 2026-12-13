@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.9",
+  "version": "2.7.11",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2012,
+  "contentRows": 2097,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -451,10 +451,10 @@
           ""
         ],
         [
-          "Szabo\u2019s Arcades",
+          "Szabo’s Arcades",
           "https://www.szabosarcades.com/",
           "Arcade artwork, marquees, bezels, overlays and cabinet graphics",
-          "Made-to-order artwork typically dispatches in 5\u20137 weeks; cabinet freight by quote. Destination list not published."
+          "Made-to-order artwork typically dispatches in 5–7 weeks; cabinet freight by quote. Destination list not published."
         ],
         [
           "T-molding",
@@ -892,7 +892,7 @@
           "PC"
         ],
         [
-          "Transform Any PC into a Retro Gaming Console (Batocera\u00a0Guide)",
+          "Transform Any PC into a Retro Gaming Console (Batocera Guide)",
           "https://retrogamecorps.com/2023/05/26/transform-any-pc-into-a-retro-gaming-console-batocera-guide/"
         ],
         [
@@ -1650,7 +1650,7 @@
         [
           "GenLauncher",
           "https://www.moddb.com/mods/genlauncher",
-          "Command & Conquer \u2013 Generals: Zero Hour"
+          "Command & Conquer – Generals: Zero Hour"
         ],
         [
           "Irony",
@@ -1663,7 +1663,7 @@
           "Kenshi"
         ],
         [
-          "LaughingLeader\u2019s Baldur\u2019s Gate 3 Mod Manager",
+          "LaughingLeader’s Baldur’s Gate 3 Mod Manager",
           "https://github.com/LaughingLeader/BG3ModManager",
           "Baldurs Gate 3"
         ],
@@ -1841,7 +1841,7 @@
           "https://steamcommunity.com/workshop/filedetails/?id=769440155"
         ],
         [
-          "Imperial Conquest \u2013 Warhammer 40k",
+          "Imperial Conquest – Warhammer 40k",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2161719492"
         ],
         [
@@ -1895,7 +1895,7 @@
           "Bloodborne"
         ],
         [
-          "Magnum Opus \u2013 Project Beast Update",
+          "Magnum Opus – Project Beast Update",
           "https://www.nexusmods.com/bloodborne/mods/16"
         ],
         [
@@ -1914,7 +1914,7 @@
           "https://steamcommunity.com/workshop/filedetails/?id=2625618622"
         ],
         [
-          "Call to Arms \u2013 Gates of Hell: Osfront"
+          "Call to Arms – Gates of Hell: Osfront"
         ],
         [
           "Indomitus ( Warhammer )",
@@ -1958,15 +1958,15 @@
           "Civilization V"
         ],
         [
-          "Tryhard Trevor & Bismuth\u2019s Pokemon Civilizations",
+          "Tryhard Trevor & Bismuth’s Pokemon Civilizations",
           "https://steamcommunity.com/workshop/filedetails/?id=684753475"
         ],
         [
-          "Pokemon Civilizations \u2013 Spooky Halloween",
+          "Pokemon Civilizations – Spooky Halloween",
           "https://forums.civfanatics.com/resources/pokemon-civilizations-spooky-halloween.31984/"
         ],
         [
-          "Pokemon Unit Modpack \u2013 Ultra Beasts",
+          "Pokemon Unit Modpack – Ultra Beasts",
           "https://forums.civfanatics.com/resources/pokemon-unit-modpack-ultra-beasts.31986/"
         ],
         [
@@ -1993,7 +1993,7 @@
           "Civilization VI"
         ],
         [
-          "Zolaar\u2019s StarWars",
+          "Zolaar’s StarWars",
           "https://steamcommunity.com/workshop/filedetails/?id=3145974414"
         ],
         [
@@ -2004,7 +2004,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3840493848"
         ],
         [
-          "Command & Conquer \u2013 Generals: Zero Hour"
+          "Command & Conquer – Generals: Zero Hour"
         ],
         [
           "Evolution",
@@ -2027,7 +2027,7 @@
           "https://www.moddb.com/mods/command-conquer-tiberian-dawn-redux"
         ],
         [
-          "Command & Conquer \u2013 Tiberian Sun"
+          "Command & Conquer – Tiberian Sun"
         ],
         [
           "Tiberium Resurrection",
@@ -2038,28 +2038,28 @@
           "https://www.moddb.com/mods/tiberium-essence"
         ],
         [
-          "Command & Conquer \u2013 Renegade"
+          "Command & Conquer – Renegade"
         ],
         [
           "RenHD",
           "https://www.moddb.com/mods/renhd"
         ],
         [
-          "Command & Conquer \u2013 Red Alert 2"
+          "Command & Conquer – Red Alert 2"
         ],
         [
           "Warhammer 40k: Red Alert",
           "https://www.moddb.com/mods/warhammer-40k-red-alert"
         ],
         [
-          "Command & Conquer \u2013 Red Alert 3"
+          "Command & Conquer – Red Alert 3"
         ],
         [
           "Remix",
           "https://www.nexusmods.com/commandandconquerredalert3/mods/2"
         ],
         [
-          "Command & Conquer \u2013 Tiberium Wars"
+          "Command & Conquer – Tiberium Wars"
         ],
         [
           "Tiberium Wars: Firestorm",
@@ -2090,7 +2090,7 @@
           "https://www.moddb.com/mods/cc-3-the-forgotten"
         ],
         [
-          "Command & Conquer \u2013 Tiberium Wars: Kane\u2019s Wraith"
+          "Command & Conquer – Tiberium Wars: Kane’s Wraith"
         ],
         [
           "One Vision",
@@ -2104,7 +2104,7 @@
           "Company of Heroes"
         ],
         [
-          "Star Wars Frontlines \u2013 The Galactic Civil War",
+          "Star Wars Frontlines – The Galactic Civil War",
           "https://www.moddb.com/mods/starwars-frontlinesthe-galactic-civil-war"
         ],
         [
@@ -2137,11 +2137,11 @@
           "https://www.moddb.com/mods/the-witcher-kings"
         ],
         [
-          "Warhammer: Geheimnisnact \u2013 Legacy",
+          "Warhammer: Geheimnisnact – Legacy",
           "https://www.moddb.com/mods/warhammer-geheimnisnact-legacy"
         ],
         [
-          "Avatar \u2013 Four Nations Restored",
+          "Avatar – Four Nations Restored",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2113039890"
         ],
         [
@@ -2196,7 +2196,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2453915294"
         ],
         [
-          "The Witcher\u2019s Realms",
+          "The Witcher’s Realms",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2882431747"
         ],
         [
@@ -2291,7 +2291,7 @@
           "Dead Island Definitive Edition"
         ],
         [
-          "I Am Legion \u2013 Dead Island Definitive Edition",
+          "I Am Legion – Dead Island Definitive Edition",
           "https://www.nexusmods.com/deadisland/mods/52"
         ],
         [
@@ -2364,14 +2364,14 @@
           "Dying Light"
         ],
         [
-          "I Am Legion \u2013 Return to Harran",
+          "I Am Legion – Return to Harran",
           "https://www.nexusmods.com/dyinglight/mods/128"
         ],
         [
           "Dying Light 2"
         ],
         [
-          "I Am Legion Reborn \u2013 DL2 Overhaul",
+          "I Am Legion Reborn – DL2 Overhaul",
           "https://www.nexusmods.com/dyinglight2/mods/46"
         ],
         [
@@ -2459,11 +2459,11 @@
           "https://www.morroblivion.com/"
         ],
         [
-          "Nehrim: At Fate\u2019s Edge",
+          "Nehrim: At Fate’s Edge",
           "https://store.steampowered.com/app/1014940/Nehrim_At_Fates_Edge/"
         ],
         [
-          "The Elder Scrolls: Oblivion \u2013 Remastered"
+          "The Elder Scrolls: Oblivion – Remastered"
         ],
         [
           "A Painted World",
@@ -2533,7 +2533,7 @@
           "https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Journals-of-Jyggalag-ReadMe"
         ],
         [
-          "Licentia \u2013 Next ( NSFW )",
+          "Licentia – Next ( NSFW )",
           "https://github.com/akzar-dev/licentia"
         ],
         [
@@ -2569,7 +2569,7 @@
           "https://github.com/ConsolidatedSky/NEFARAM"
         ],
         [
-          "NGVO \u2013 Next Generation Visual Overhaul",
+          "NGVO – Next Generation Visual Overhaul",
           "https://github.com/biggie-boss/NGVO/blob/main/README.md"
         ],
         [
@@ -2747,7 +2747,7 @@
           "https://github.com/FirebirdGaming/Wasteland-Genesis\nhttps://www.nexusmods.com/fallout4/mods/90429"
         ],
         [
-          "Nexar\u2019s FO4 Curated Modlist 2025",
+          "Nexar’s FO4 Curated Modlist 2025",
           "https://nexarplays.co.za/fallout4/"
         ],
         [
@@ -2778,7 +2778,7 @@
           "Fallout 4 VR"
         ],
         [
-          "Florine\u2019s Fallout 4 VR",
+          "Florine’s Fallout 4 VR",
           "https://github.com/FWDekker/fo4vr-modlist"
         ],
         [
@@ -2855,7 +2855,7 @@
           "https://forum.worldofplayers.de/forum/threads/1500856-PUBLICATION-Yet-Another-Unofficial-Patch-%28for-Gothic-II-NotR-Gold%29"
         ],
         [
-          "L\u2019Hiver",
+          "L’Hiver",
           "https://forum.worldofplayers.de/forum/threads/1524640-Release-Gothic-2-L-Hiver-1-1-English-Edition-2"
         ],
         [
@@ -3002,7 +3002,7 @@
           "Half Life 2: Episode Two"
         ],
         [
-          "Thunder\u2019s Leaves",
+          "Thunder’s Leaves",
           "https://www.moddb.com/mods/thunders-leaves"
         ],
         [
@@ -3076,11 +3076,11 @@
           "https://steamcommunity.com/workshop/filedetails/?id=2897256851"
         ],
         [
-          "Gunman Contracts \u2013 Chapter 1 \u2013 The Extraction",
+          "Gunman Contracts – Chapter 1 – The Extraction",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2600534901"
         ],
         [
-          "Gunman Contracts \u2013 Chapter 2 \u2013 Art of War",
+          "Gunman Contracts – Chapter 2 – Art of War",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2730771410"
         ],
         [
@@ -3091,7 +3091,7 @@
           "https://steamcommunity.com/workshop/filedetails/?id=3137174576"
         ],
         [
-          "Gashnor\u2019s Cursed Halo",
+          "Gashnor’s Cursed Halo",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2898916793&searchtext="
         ],
         [
@@ -3258,11 +3258,11 @@
           "https://www.moddb.com/mods/hw2-remastered-mobile-suit-gundam-0079-0083\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=880838239&searchtext="
         ],
         [
-          "Battlestar Galactica \u2013 Fleet Commander Remastered",
+          "Battlestar Galactica – Fleet Commander Remastered",
           "https://www.moddb.com/mods/battlestargalactica-fleetcommander"
         ],
         [
-          "FX:Galaxy \u2013 Last Stand",
+          "FX:Galaxy – Last Stand",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=423694988\nhttps://www.moddb.com/mods/fxgalaxy-hw3"
         ],
         [
@@ -3364,7 +3364,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=569264526&searchtext="
         ],
         [
-          "Star Wars \u2013 Galaxy At War",
+          "Star Wars – Galaxy At War",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1942215746&searchtext=\nhttps://www.moddb.com/mods/star-wars-gaw-mow"
         ],
         [
@@ -3391,7 +3391,7 @@
           "https://www.curseforge.com/minecraft/modpacks/bcg\nhttps://modrinth.com/modpack/bcg"
         ],
         [
-          "Cisco\u2019s Fantasy Medieval RPG",
+          "Cisco’s Fantasy Medieval RPG",
           "https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate"
         ],
         [
@@ -3407,7 +3407,7 @@
           "https://modrinth.com/modpack/conquest-reforged-modpack-(forge)\nhttps://conquestreforged.com/"
         ],
         [
-          "Cursed Walking \u2013 A Modern Zombie Apocalypse",
+          "Cursed Walking – A Modern Zombie Apocalypse",
           "https://www.curseforge.com/minecraft/modpacks/cursed-walking-a-modern-zombie-apocalypse"
         ],
         [
@@ -3439,7 +3439,7 @@
           "https://www.curseforge.com/minecraft/modpacks/rlcraft"
         ],
         [
-          "Solo Leveling \u2013 Reawakening",
+          "Solo Leveling – Reawakening",
           "https://www.curseforge.com/minecraft/modpacks/solo-leveling-reawakening"
         ],
         [
@@ -3494,7 +3494,7 @@
           "https://www.moddb.com/mods/honour-glory"
         ],
         [
-          "Extended Native : Calradia\u2019s Borderlands",
+          "Extended Native : Calradia’s Borderlands",
           "https://www.moddb.com/mods/extended-native-calradias-borderlands"
         ],
         [
@@ -3502,7 +3502,7 @@
           "https://www.moddb.com/mods/phantasy-calradia"
         ],
         [
-          "The Triple Alliance \u2013 Paraguayan War",
+          "The Triple Alliance – Paraguayan War",
           "https://www.moddb.com/mods/the-triple-alliance-paraguayan-war"
         ],
         [
@@ -3534,7 +3534,7 @@
           "https://www.moddb.com/mods/tld-overhaul"
         ],
         [
-          "Dark Horizons \u2013 A TLD Overhaul",
+          "Dark Horizons – A TLD Overhaul",
           "https://www.moddb.com/mods/dark-horizons-a-tld-overhaul"
         ],
         [
@@ -3561,7 +3561,7 @@
           "https://www.moddb.com/mods/crpg"
         ],
         [
-          "Eagle Rising \u2013 Dawn of an Empire ( Calradic Antiquity )",
+          "Eagle Rising – Dawn of an Empire ( Calradic Antiquity )",
           "https://www.nexusmods.com/mountandblade2bannerlord/mods/2428"
         ],
         [
@@ -3621,7 +3621,7 @@
           "https://www.moddb.com/mods/victorian-era-1870"
         ],
         [
-          "War For The Iron Throne \u2013 A Dance of Dragons (Game of Thrones )",
+          "War For The Iron Throne – A Dance of Dragons (Game of Thrones )",
           "https://www.nexusmods.com/mountandblade2bannerlord/mods/6483"
         ],
         [
@@ -3797,7 +3797,7 @@
           "https://www.moddb.com/mods/arcane-dimensions"
         ],
         [
-          "Slayer\u2019s Testaments",
+          "Slayer’s Testaments",
           "https://www.moddb.com/mods/slayers-testament"
         ],
         [
@@ -3943,7 +3943,7 @@
           "Starbound"
         ],
         [
-          "Frackin\u2019 Universe",
+          "Frackin’ Universe",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=729480149"
         ],
         [
@@ -3994,7 +3994,7 @@
           "https://www.moddb.com/mods/star-wars-a-new-frontier"
         ],
         [
-          "Battlefront II \u2013 Expanded \u2013 The Post Endor Era",
+          "Battlefront II – Expanded – The Post Endor Era",
           "https://www.moddb.com/mods/battlefront-ii-expanded-the-post-endor-era"
         ],
         [
@@ -4018,7 +4018,7 @@
           "https://www.moddb.com/mods/star-wars-homefront"
         ],
         [
-          "Mike\u2019s Battlefront 2 Mods & Maps Collection",
+          "Mike’s Battlefront 2 Mods & Maps Collection",
           "https://www.moddb.com/mods/mikes-battlefront-2-mods-maps-collection"
         ],
         [
@@ -4065,11 +4065,11 @@
           "https://kyber.gg/"
         ],
         [
-          "Battlefront Expanded \u2013 Kyber",
+          "Battlefront Expanded – Kyber",
           "https://www.nexusmods.com/starwarsbattlefront22017/mods/9291"
         ],
         [
-          "Battlefront Expanded \u2013  Instant Action",
+          "Battlefront Expanded –  Instant Action",
           "https://www.nexusmods.com/starwarsbattlefront22017/mods/11537"
         ],
         [
@@ -4088,7 +4088,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1397421866\nhttps://www.moddb.com/mods/awakening-of-the-rebellion-2"
         ],
         [
-          "Stargate \u2013 Pegasus Chronicles",
+          "Stargate – Pegasus Chronicles",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1126880602&searchtext="
         ],
         [
@@ -4104,7 +4104,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1780988753&searchtext="
         ],
         [
-          "Humanity\u2019s Retaliation ( Halo )( WIP keeping an eye on it)",
+          "Humanity’s Retaliation ( Halo )( WIP keeping an eye on it)",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1886416517&searchtext="
         ],
         [
@@ -4124,11 +4124,11 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1976399102\nhttps://www.moddb.com/mods/star-wars-thrawns-revenge-iii"
         ],
         [
-          "EaWX: Thrawn\u2019s Revenge",
+          "EaWX: Thrawn’s Revenge",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1125571106\nhttps://www.moddb.com/mods/thrawns-revenge"
         ],
         [
-          "Submod \u2013 EaWX: Shield Penetration Submod for Thrawn\u2019s Revenge & Fall of the Republic",
+          "Submod – EaWX: Shield Penetration Submod for Thrawn’s Revenge & Fall of the Republic",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2083545253"
         ],
         [
@@ -4136,7 +4136,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3417277973"
         ],
         [
-          "Empire at War \u2013 Browser Edition",
+          "Empire at War – Browser Edition",
           "https://playeaw.com/\nhttps://github.com/Glenn332/Empire-At-War-Browser-Edition",
           "Browser game, downloadable app with many benefits even for vanilla gameplay but also support modding"
         ],
@@ -4237,7 +4237,7 @@
           "https://www.nexusmods.com/games/starfield/collections/npk3lv"
         ],
         [
-          "Odyssey \u2013 A True RPG",
+          "Odyssey – A True RPG",
           "https://www.nexusmods.com/games/starfield/collections/49slmk"
         ],
         [
@@ -4381,7 +4381,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2861542679&searchtext="
         ],
         [
-          "The Legend of Zelda \u2013 A Link to Terraria",
+          "The Legend of Zelda – A Link to Terraria",
           "https://www.nexusmods.com/terraria/mods/22"
         ],
         [
@@ -4393,7 +4393,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2838015851&searchtext="
         ],
         [
-          "Terminator: Dark Fate \u2013 Defiance"
+          "Terminator: Dark Fate – Defiance"
         ],
         [
           "Terminator Overhaul",
@@ -4461,10 +4461,10 @@
           "https://divideetimperamod.com/"
         ],
         [
-          "Total War: Rome II \u2013 Emperor Edition"
+          "Total War: Rome II – Emperor Edition"
         ],
         [
-          "1207 AD \u2013 The Latinokratia",
+          "1207 AD – The Latinokratia",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3387932647"
         ],
         [
@@ -4534,7 +4534,7 @@
           "https://www.moddb.com/mods/imperial-splendour"
         ],
         [
-          "Pirates \u00dcber Alles",
+          "Pirates Über Alles",
           "https://www.moddb.com/mods/flaviuss"
         ],
         [
@@ -4708,7 +4708,7 @@
           "https://www.moddb.com/mods/meta-ball"
         ],
         [
-          "Philip Muwanga\u2019s Squad Commander",
+          "Philip Muwanga’s Squad Commander",
           "https://www.moddb.com/mods/philip-muwangas-squad-commander"
         ],
         [
@@ -4871,11 +4871,11 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=844674609"
         ],
         [
-          "Captain Katarn\u2019s Star Wars",
+          "Captain Katarn’s Star Wars",
           "https://steamcommunity.com/sharedfiles/filedetails?id=3191093841"
         ],
         [
-          "ZoranTheBear\u2019s Warhammer 40k Mod Collection",
+          "ZoranTheBear’s Warhammer 40k Mod Collection",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=971281210"
         ],
         [
@@ -4883,7 +4883,7 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3103531446"
         ],
         [
-          "WonkyGuy21\u2019s Star Wars collection",
+          "WonkyGuy21’s Star Wars collection",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3459329527"
         ],
         [
@@ -5238,7 +5238,7 @@
           "BricksAndMinifigs",
           "https://bricksandminifigs.com",
           "New and used LEGO sets, bricks and minifigures",
-          "Unverified \u2014 Varies by franchise location or selected online seller"
+          "Unverified — Varies by franchise location or selected online seller"
         ],
         [
           "BrickVault",
@@ -5310,7 +5310,7 @@
           "Rebrickable",
           "https://rebrickable.com/",
           "Custom LEGO instructions, parts inventories and build tracking",
-          "Unverified \u2014 Digital instructions; brick sellers set shipping"
+          "Unverified — Digital instructions; brick sellers set shipping"
         ],
         [
           "RepublicBricks",
@@ -5471,8 +5471,8 @@
         [
           "AliExpress (for whichever country you reside in)",
           "https://www.aliexpress.us/",
-          "( Search \u201cFlaming Snow or EVO Decal\u201d + the model + waterslide for some great options)( Great for models too just make sure to read reviews, make sure they have past sales, be vigilant, there is also some crappy sellers, if looking for a specific model i recommend combining the AliExpress app with AliHelper, AliHelper lets you quickly compare sellers, reviews and history of stores/items by just clicking the \u201cmore\u201d option under \u201cshare\u201d and sharing with with AliHelper which will open the sister app automaically ) Marketplace listings for model kits and aftermarket decals",
-          "Unverified \u2014 Seller, listing and destination determine delivery"
+          "( Search “Flaming Snow or EVO Decal” + the model + waterslide for some great options)( Great for models too just make sure to read reviews, make sure they have past sales, be vigilant, there is also some crappy sellers, if looking for a specific model i recommend combining the AliExpress app with AliHelper, AliHelper lets you quickly compare sellers, reviews and history of stores/items by just clicking the “more” option under “share” and sharing with with AliHelper which will open the sister app automaically ) Marketplace listings for model kits and aftermarket decals",
+          "Unverified — Seller, listing and destination determine delivery"
         ],
         [
           "DelphiDecal",
@@ -5862,7 +5862,7 @@
           "AliExpress (for whichever country you reside in)",
           "https://www.aliexpress.us/",
           "( search 107 toys or 107 model and you will find some that companies replacement parts ) Marketplace listings for mecha spares and upgrades",
-          "Unverified \u2014 Seller, listing and destination determine delivery"
+          "Unverified — Seller, listing and destination determine delivery"
         ],
         [
           "MuseigenHobby",
@@ -6240,7 +6240,7 @@
           "Amazon",
           "https://www.amazon.com/",
           "marketplace for models, RC, collectibles & supplies",
-          "Unverified \u2014 Varies by seller and item"
+          "Unverified — Varies by seller and item"
         ],
         [
           "AmiAmi",
@@ -6558,7 +6558,7 @@
           "P Bandai",
           "https://p-bandai.com",
           "Exclusive Bandai action figures, model kits, trading cards and toys",
-          "Unverified \u2014 Varies by regional storefront"
+          "Unverified — Varies by regional storefront"
         ],
         [
           "P-Rex Hobby",
@@ -6983,7 +6983,7 @@
         ],
         [
           "Lycanthorn 1 & 2",
-          "https://scumhead.itch.io/lycanthorn\u00a0and\u00a0https://scumhead.itch.io/lycanthorn2"
+          "https://scumhead.itch.io/lycanthorn and https://scumhead.itch.io/lycanthorn2"
         ],
         [
           "No Guys Sky (No Mans Sky)",
@@ -7046,7 +7046,7 @@
           "https://www.moddb.com/mods/whatdafuckwad"
         ],
         [
-          "Wolfenstein \u2013 Blade of Agony",
+          "Wolfenstein – Blade of Agony",
           "https://www.moddb.com/mods/wolfendoom-blade-of-agony"
         ],
         [
@@ -7065,7 +7065,7 @@
           "https://dhewm3.org/mods.html"
         ],
         [
-          "Grimm: Quest for the Gatherer\u2019s Key",
+          "Grimm: Quest for the Gatherer’s Key",
           "https://www.moddb.com/mods/grimm-quest-for-the-gatherers-key"
         ],
         [
@@ -7200,7 +7200,7 @@
           "https://www.andersonkenya1.net/files/file/8957-mugen-100-hardcorefull-roster-rare-mugen/"
         ],
         [
-          "Mugen Anime | Otanix Battle \u2013 Ultimate Edition",
+          "Mugen Anime | Otanix Battle – Ultimate Edition",
           "https://www.andersonkenya1.net/files/file/5283-mugen-anime-otanix-battle-ultimate-edition-300-chars/"
         ],
         [
@@ -7294,14 +7294,14 @@
           "https://github.com/opentyrian/opentyrian"
         ],
         [
-          "Pok\u00e9mon Red / Blue / Yellow Version"
+          "Pokémon Red / Blue / Yellow Version"
         ],
         [
           "Brown",
           "https://rainbowdevs.com/title/brown/"
         ],
         [
-          "Pok\u00e9mon Crystal Version"
+          "Pokémon Crystal Version"
         ],
         [
           "Black and White 3: Genesis",
@@ -7316,14 +7316,14 @@
           "https://rainbowdevs.com/title/prism/"
         ],
         [
-          "Pok\u00e9mon Pinball (GBC)"
+          "Pokémon Pinball (GBC)"
         ],
         [
-          "Pinball \u2013 Generations",
+          "Pinball – Generations",
           "https://rainbowdevs.com/title/pinball/"
         ],
         [
-          "Pok\u00e9mon FireRed / LeafGreen Version"
+          "Pokémon FireRed / LeafGreen Version"
         ],
         [
           "Digimon Nova Red",
@@ -7370,7 +7370,7 @@
           "https://www.pokecommunity.com/threads/yu-gi-oh-pokeduel.445345/"
         ],
         [
-          "Pok\u00e9mon Emerald Version"
+          "Pokémon Emerald Version"
         ],
         [
           "Emerald Rogue",
@@ -7405,21 +7405,21 @@
           "https://www.pokecommunity.com/threads/pok%C3%A9mon-team-rocket-edition-dragonsden-version-complete-kanto-and-sevii-included-johto-release-in-april.527368/"
         ],
         [
-          "Pok\u00e9mon Black Version 2 / White Version 2"
+          "Pokémon Black Version 2 / White Version 2"
         ],
         [
           "Blaze Black 2 & Volt White 2 Redux",
           "https://smilingzero.github.io/BlazeBlack2ReduxWiki/"
         ],
         [
-          "Pok\u00e9mon Brilliant Diamond / Shining Pearl"
+          "Pokémon Brilliant Diamond / Shining Pearl"
         ],
         [
           "Luminescent",
           "https://www.nexusmods.com/pokemonbdsp/mods/1\nhttps://luminescent.team/"
         ],
         [
-          "Pok\u00e9mon Standalone Fan Games & Multiplayer"
+          "Pokémon Standalone Fan Games & Multiplayer"
         ],
         [
           "Epsilon ( TLD )",
@@ -7482,7 +7482,7 @@
           "https://zo.p-insurgence.com/index.php\nhttps://www.reddit.com/r/pokemonzetaomicron/comments/60yzji/pokemon_zetaomicron_1552/"
         ],
         [
-          "Pok\u00e9mon Resources"
+          "Pokémon Resources"
         ],
         [
           "PokeCommunity",
@@ -7587,15 +7587,15 @@
           "https://www.romhacking.net/hacks/6422/"
         ],
         [
-          "SM64 Lug\u2019s Delightful Dioramas",
+          "SM64 Lug’s Delightful Dioramas",
           "https://www.romhacking.net/hacks/6419/"
         ],
         [
-          "Luigi\u2019s Meme Mayhem",
+          "Luigi’s Meme Mayhem",
           "https://www.romhacking.net/hacks/5306/"
         ],
         [
-          "Super Mario 64 \u2013 Play as a Dragon!",
+          "Super Mario 64 – Play as a Dragon!",
           "https://www.romhacking.net/hacks/6801/"
         ],
         [
@@ -7619,27 +7619,27 @@
           "https://www.romhacking.net/hacks/2096/"
         ],
         [
-          "StarRevenge 0.5 \u2013 Unused Levels",
+          "StarRevenge 0.5 – Unused Levels",
           "https://www.romhacking.net/hacks/2355/"
         ],
         [
-          "Super Mario & Planet Stardust\u2019s Rampage",
+          "Super Mario & Planet Stardust’s Rampage",
           "https://www.romhacking.net/hacks/1625/"
         ],
         [
-          "Super Mario 64 \u2013 The Green Stars",
+          "Super Mario 64 – The Green Stars",
           "https://www.romhacking.net/hacks/1507/"
         ],
         [
-          "Mario\u2019s Nightmare 64",
+          "Mario’s Nightmare 64",
           "https://www.romhacking.net/hacks/1504/"
         ],
         [
-          "Super Mario \u2013 The Power Star Journey",
+          "Super Mario – The Power Star Journey",
           "https://www.romhacking.net/hacks/1506/"
         ],
         [
-          "Super Mario 64 \u2013 Twisted Adventures",
+          "Super Mario 64 – Twisted Adventures",
           "https://www.romhacking.net/hacks/1510/"
         ],
         [
@@ -7685,7 +7685,7 @@
           "https://www.moddb.com/mods/battle-for-middle-earth-patch-222/downloads/patch-222"
         ],
         [
-          "The Battle for Middle Earth \u2013 Reforged ( Fan project in development )",
+          "The Battle for Middle Earth – Reforged ( Fan project in development )",
           "https://bfmereforged.org/"
         ],
         [
@@ -8459,7 +8459,7 @@
         [
           "Amazon",
           "https://www.amazon.com/",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Online marketplace for PCs and components"
         ],
         [
@@ -8471,13 +8471,13 @@
         [
           "AvaDirect",
           "https://www.avadirect.com/",
-          "PC\u2019s",
+          "PC’s",
           "Custom desktops, workstations and servers"
         ],
         [
           "Asus",
           "https://www.asus.com/",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Gaming PCs, laptops and PC components"
         ],
         [
@@ -8489,109 +8489,109 @@
         [
           "BestBuy",
           "https://www.bestbuy.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Electronics, computers and PC components"
         ],
         [
           "BuildRedux",
           "https://www.buildredux.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom and prebuilt gaming PCs"
         ],
         [
           "CLX",
           "https://beta.clxgaming.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs and workstations"
         ],
         [
           "Corsair",
           "https://www.corsair.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "PC components, peripherals and gaming desktops"
         ],
         [
           "CyberPower",
           "https://www.cyberpowerpc.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming desktops and laptops"
         ],
         [
           "Dell",
           "https://www.dell.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Desktops, laptops, workstations and accessories"
         ],
         [
           "DigitalStorm",
           "https://www.digitalstorm.com",
-          "PC\u2019s",
+          "PC’s",
           "High-end custom gaming PCs and workstations"
         ],
         [
           "EmpoweredPC",
           "https://empoweredpc.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming computers and workstations"
         ],
         [
           "FalconNW",
           "https://www.falcon-nw.com",
-          "PC\u2019s",
+          "PC’s",
           "High-end custom gaming PCs and workstations"
         ],
         [
           "HP ( Hewlett Packard )",
           "https://www.hp.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Desktops, laptops and computing accessories"
         ],
         [
           "Hyte",
           "https://hyte.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "PC cases, cooling and components"
         ],
         [
           "IbuyPower",
           "https://www.ibuypower.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom and prebuilt gaming desktops"
         ],
         [
           "Ironside",
           "https://www.ironsidecomputers.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs"
         ],
         [
           "Jawa.GG",
           "https://www.jawa.gg",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Marketplace for gaming PCs and components"
         ],
         [
           "Lenovo",
           "https://www.lenovo.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Desktops, laptops and gaming PCs"
         ],
         [
           "MainGear",
           "https://maingear.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs and workstations"
         ],
         [
           "MetaPCs",
           "https://www.metapcs.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs"
         ],
         [
           "MicroCenter",
           "https://www.microcenter.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "PC parts, computers and electronics retail"
         ],
         [
@@ -8603,25 +8603,25 @@
         [
           "MSI",
           "https://us.msi.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Gaming laptops, desktops and PC components"
         ],
         [
           "MyCherryTree",
           "https://mycherrytree.com",
-          "PC\u2019s ( Star Trek themed )",
+          "PC’s ( Star Trek themed )",
           "Custom and themed computers"
         ],
         [
           "NeweEgg",
           "https://www.newegg.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Online PC hardware and electronics retailer"
         ],
         [
           "NZXT",
           "https://nzxt.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "PC cases, components and gaming PCs"
         ],
         [
@@ -8633,7 +8633,7 @@
         [
           "OriginPC",
           "https://www.originpc.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs and workstations"
         ],
         [
@@ -8645,7 +8645,7 @@
         [
           "Razer",
           "https://www.razer.com",
-          "PC\u2019s & Parts",
+          "PC’s & Parts",
           "Gaming laptops, peripherals and accessories"
         ],
         [
@@ -8657,7 +8657,7 @@
         [
           "ServerPartDeals",
           "https://serverpartdeals.com",
-          "Parts ( Recertified HDD\u2019s )",
+          "Parts ( Recertified HDD’s )",
           "Enterprise storage and recertified hard drives"
         ],
         [
@@ -8669,19 +8669,19 @@
         [
           "SkyTechGaming",
           "https://skytechgaming.com/",
-          "PC\u2019s",
+          "PC’s",
           "Prebuilt and custom gaming PCs"
         ],
         [
           "StarForgeSystems",
           "https://starforgesystems.com",
-          "PC\u2019s",
+          "PC’s",
           "Prebuilt gaming desktops"
         ],
         [
           "Steam",
           "https://store.steampowered.com/sale/hardware",
-          "PC\u2019s",
+          "PC’s",
           "Steam Deck and Steam hardware"
         ],
         [
@@ -8693,19 +8693,19 @@
         [
           "Xidax",
           "https://www.xidax.com",
-          "PC\u2019s",
+          "PC’s",
           "Custom gaming PCs and workstations"
         ],
         [
           "XoticPC",
           "https://xoticpc.com",
-          "PC\u2019s",
+          "PC’s",
           "Gaming laptops and custom desktop PCs"
         ],
         [
           "HighPoint",
           "https://www.highpoint-tech.com",
-          "PC\u2019s & Parts ( Server focused )",
+          "PC’s & Parts ( Server focused )",
           "RAID controllers, storage and server components"
         ],
         [
@@ -9218,6 +9218,422 @@
         [
           "WWII Online",
           "https://www.wwiionline.com/"
+        ]
+      ]
+    },
+    {
+      "name": "EMULATION",
+      "headers": [
+        "Resource",
+        "Link",
+        "Specialties"
+      ],
+      "rows": [
+        [
+          "VIRTUAL PINBALL"
+        ],
+        [
+          "PinUP Pinball",
+          "https://www.nailbuster.com/wikipinup/doku.php?id=start",
+          "Virtual pinball frontend and setup tools"
+        ],
+        [
+          "VPUniverse",
+          "https://vpuniverse.com/",
+          "Virtual pinball community and table resources"
+        ],
+        [
+          "EMULATORS"
+        ],
+        [
+          "86Box",
+          "https://86box.net/",
+          "Vintage PC hardware and older operating systems"
+        ],
+        [
+          "ares",
+          "https://ares-emu.net/",
+          "Accuracy-focused multisystem console emulator"
+        ],
+        [
+          "Azahar",
+          "https://azahar-emu.org/",
+          "Nintendo 3DS"
+        ],
+        [
+          "BizHawk",
+          "https://github.com/TASEmulators/BizHawk",
+          "Multisystem emulation, tool-assisted speedruns and debugging"
+        ],
+        [
+          "BlastEm",
+          "https://github.com/kodi-game/game.libretro.blastem",
+          "Genesis"
+        ],
+        [
+          "Cemu",
+          "https://cemu.info/\nhttps://github.com/cemu-project/Cemu/releases/tag/v2.6",
+          "Wii U"
+        ],
+        [
+          "CxBx Reloaded",
+          "https://cxbx-reloaded.co.uk/\nhttps://github.com/Cxbx-Reloaded/Cxbx-Reloaded",
+          "Xbox"
+        ],
+        [
+          "Demul",
+          "http://demul.emulation64.com/",
+          "Dreamcast"
+        ],
+        [
+          "DeSmuME",
+          "http://desmume.org/",
+          "DS"
+        ],
+        [
+          "Dolphin",
+          "https://dolphin-emu.org/",
+          "GC, Wii"
+        ],
+        [
+          "DOSBox",
+          "https://www.dosbox.com/?ref=retrododo.com",
+          "MS DOS"
+        ],
+        [
+          "DOSBox Staging",
+          "https://www.dosbox-staging.org/",
+          "DOS gaming — modern DOSBox variant"
+        ],
+        [
+          "DuckStation",
+          "https://github.com/stenzek/duckstation",
+          "PlayStation (PS1)"
+        ],
+        [
+          "Eden",
+          "https://git.eden-emu.dev/eden-emu/eden/",
+          "Nintendo Switch — compatibility varies by game"
+        ],
+        [
+          "FCEUX",
+          "https://github.com/TASEmulators/fceux",
+          "NES"
+        ],
+        [
+          "Final Burn Alpha",
+          "https://www.emulator-zone.com/doc.php/arcade/finalburnalpha.html",
+          "Arcade"
+        ],
+        [
+          "FinalBurn Neo",
+          "https://github.com/finalburnneo/FBNeo",
+          "Arcade and select retro consoles"
+        ],
+        [
+          "Flycast",
+          "https://github.com/flyinghead/flycast",
+          "Dreamcast, Naomi, Naomi 2, Atomiswave"
+        ],
+        [
+          "Higan",
+          "https://bsnes.org/higan/",
+          "FC, FDS, SGB, GB, GBP, MS, GG, PCE, SGFX, MD, MCD, MSX, MSX2, CV, NGP, NGPC, WS, WSC, SC, PCV2"
+        ],
+        [
+          "Kega Fusion",
+          "https://kega-fusion.com/",
+          "Genesis"
+        ],
+        [
+          "Mame",
+          "https://www.mamedev.org/",
+          "Arcade"
+        ],
+        [
+          "Mednafen",
+          "https://mednafen.github.io/",
+          "Multisystem: Sega Saturn, PlayStation, PC-FX and other retro systems"
+        ],
+        [
+          "melonDS",
+          "https://github.com/melonDS-emu/melonDS",
+          "Nintendo DS / DSi"
+        ],
+        [
+          "Mesen",
+          "https://www.mesen.ca/\nhttps://github.com/SourMesen/Mesen2/",
+          "NES, SNES, GB, GBA, PCE, SMS/GG, WS"
+        ],
+        [
+          "mGBA",
+          "https://mgba.io/",
+          "GB"
+        ],
+        [
+          "Mupen 64 Plus",
+          "https://mupen64plus.org/",
+          "N64"
+        ],
+        [
+          "Nemulator",
+          "https://github.com/jslepicka/nemulator",
+          "NES, SMS/GG, Genesis, GB, GBC, Arcade"
+        ],
+        [
+          "Nestopia",
+          "https://nestopia.sourceforge.net/",
+          "NES"
+        ],
+        [
+          "Nintendulator",
+          "https://www.qmtpro.com/~nes/nintendulator/",
+          "NES"
+        ],
+        [
+          "PCSX",
+          "https://www.emulator-zone.com/doc.php/psx/pcsx.html",
+          "PS1"
+        ],
+        [
+          "PCSX2",
+          "https://pcsx2.net/",
+          "PS2"
+        ],
+        [
+          "PCSXR",
+          "https://ps1emulator.com/",
+          "PS1"
+        ],
+        [
+          "PPSSPP",
+          "https://www.ppsspp.org/",
+          "PSP"
+        ],
+        [
+          "Project 64",
+          "https://www.pj64-emu.com/?ref=retrododo.com",
+          "N64"
+        ],
+        [
+          "ReDream",
+          "https://redream.io/?ref=retrododo.com/",
+          "Dreamcast"
+        ],
+        [
+          "Rosalie’s Mupen",
+          "https://github.com/Rosalie241/RMG",
+          "N64"
+        ],
+        [
+          "RPCS3",
+          "https://rpcs3.net/",
+          "PS3"
+        ],
+        [
+          "SameBoy",
+          "https://sameboy.github.io/",
+          "Game Boy / Game Boy Color"
+        ],
+        [
+          "ScummVM",
+          "https://www.scummvm.org/",
+          "Classic adventure game engines and supported game interpreters"
+        ],
+        [
+          "shadPS4",
+          "https://github.com/shadps4-emu/shadPS4",
+          "PlayStation 4 — developing, compatibility varies"
+        ],
+        [
+          "Snes9x",
+          "https://www.snes9x.com/?ref=retrododo.com",
+          "SNES"
+        ],
+        [
+          "Stella",
+          "https://stella-emu.github.io/",
+          "Atari 2600"
+        ],
+        [
+          "Supermodel",
+          "https://github.com/trzy/Supermodel",
+          "Sega Model 3 arcade emulator"
+        ],
+        [
+          "Visual Boy Advance",
+          "https://visualboyadvance.org/",
+          "GB, GBC, GBA"
+        ],
+        [
+          "Vita3K",
+          "https://github.com/Vita3K/Vita3K",
+          "PlayStation Vita — experimental"
+        ],
+        [
+          "xemu",
+          "https://xemu.app/",
+          "Original Xbox"
+        ],
+        [
+          "Xenia",
+          "https://xenia.jp/\nhttps://xenia-manager.github.io/\nhttps://github.com/xenia-canary/xenia-canary",
+          "Xbox 360"
+        ],
+        [
+          "ZSNES",
+          "https://www.zsnes.com/",
+          "SNES"
+        ],
+        [
+          "FRONTENDS & ALL-IN-ONE SYSTEMS"
+        ],
+        [
+          "Batocera",
+          "https://batocera.org/",
+          "Bootable retro gaming operating system with integrated emulators and frontend"
+        ],
+        [
+          "Emulation Station",
+          "https://emulationstation.org/",
+          "Frontend"
+        ],
+        [
+          "ES-DE",
+          "https://es-de.org/",
+          "Customizable EmulationStation-based game library frontend"
+        ],
+        [
+          "HyperSpin",
+          "https://hyperspin-fe.com/",
+          "Frontend"
+        ],
+        [
+          "Launchbox / Bigbox",
+          "https://launchbox-app.com/",
+          "Frontend"
+        ],
+        [
+          "OpenEmu",
+          "https://openemu.org/",
+          "Frontend"
+        ],
+        [
+          "Pegasus",
+          "https://pegasus-frontend.org/",
+          "Frontend"
+        ],
+        [
+          "Playnite",
+          "https://playnite.link/",
+          "Unified PC and emulated game library frontend"
+        ],
+        [
+          "RecalBox",
+          "https://www.recalbox.com/",
+          "All in one"
+        ],
+        [
+          "RetroArch",
+          "https://www.retroarch.com/",
+          "Frontend"
+        ],
+        [
+          "Retrobat",
+          "https://www.retrobat.org/",
+          "Frontend"
+        ],
+        [
+          "ARCADE LOADERS"
+        ],
+        [
+          "TechnoParrot",
+          "https://teknoparrot.com/en/\nhttps://github.com/teknogods",
+          "Arcade game loader (PC-based arcade systems)"
+        ],
+        [
+          "ROM MANAGEMENT TOOLS"
+        ],
+        [
+          "ClrMamePro / clrmame",
+          "https://mamedev.emulab.it/clrmamepro/",
+          "DAT-based ROM set scanning, auditing and rebuilding"
+        ],
+        [
+          "Igir",
+          "https://igir.io/",
+          "Command-line ROM collection sorting, verification, filtering and rebuilding"
+        ],
+        [
+          "ROMVault",
+          "https://www.romvault.com/",
+          "DAT-driven ROM library auditing, organizing and repair"
+        ],
+        [
+          "SabreTools",
+          "https://github.com/SabreTools/SabreTools",
+          "DAT management, editing, hashing and collection sorting"
+        ],
+        [
+          "EMULATOR DIRECTORIES"
+        ],
+        [
+          "Emulation King",
+          "https://emulationking.com/",
+          "Emulator directory"
+        ],
+        [
+          "Emulator Zone",
+          "https://www.emulator-zone.com/",
+          "Emulator directory"
+        ],
+        [
+          "ROM PATCHERS"
+        ],
+        [
+          "Delta Patcher",
+          "https://github.com/marco-calautti/DeltaPatcher",
+          "Desktop GUI; create and apply xdelta patches (Windows, macOS, Linux)"
+        ],
+        [
+          "Floating IPS (Flips)",
+          "https://github.com/Alcaro/Flips",
+          "Create and apply IPS and BPS patches; desktop GUI / command line"
+        ],
+        [
+          "Lunar IPS",
+          "https://fusoya.eludevisibility.org/lips/",
+          "Windows; create and apply IPS patches"
+        ],
+        [
+          "Marcrobledo",
+          "https://www.marcrobledo.com/RomPatcher.js/",
+          "Rom Patcher JS — browser-based IPS, UPS, APS, BPS, RUP, PPF and xdelta patching"
+        ],
+        [
+          "MultiPatch",
+          "https://projects.sappharad.com/multipatch/",
+          "macOS; applies IPS, BPS, UPS, PPF, xdelta, BSDiff and RUP patches"
+        ],
+        [
+          "Sigkill",
+          "https://inject.sigkill.tech/patch/cc",
+          "ROM patching tool"
+        ],
+        [
+          "UniPatcher",
+          "https://github.com/btimofeev/UniPatcher",
+          "Android; IPS, IPS32, UPS, BPS, APS, PPF, DPS, EBP and xdelta"
+        ],
+        [
+          "Wedarobi",
+          "https://patch.wedarobi.com/",
+          "Browser-based ROM patcher"
+        ],
+        [
+          "xdelta3",
+          "https://github.com/jmacd/xdelta",
+          "Command-line binary delta creation and application; xdelta / VCDIFF"
         ]
       ]
     }
