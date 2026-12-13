@@ -1,4 +1,4 @@
-// Game collection grid and optional 3D shelf-style game-box view.
+// Game collection grid and optional true 3D shelf-style game-case view.
 const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS']);
 const carouselPages=new Set([...libraryPages].filter(name=>name!=='CONSOLE MODDING').concat('PREMIUM GAMES'));
 let carouselMode=false;
@@ -277,6 +277,13 @@ function syncGameLibrary(global){
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
   else if(!sideways&&sheet.name==='MODLISTS & TOTAL CONVERSION MODS')frame.classList.add('lib-portrait-fit');
   for(const {slot} of covers)frame.append(slot);
+  if(sideways){
+   card.classList.add('shelf-case-card');
+   const spine=libEl('span','lib-case-spine',vrProject?.name||group.title);spine.setAttribute('aria-hidden','true');
+   const edge=libEl('span','lib-case-edge');edge.setAttribute('aria-hidden','true');
+   const topEdge=libEl('span','lib-case-top-edge');topEdge.setAttribute('aria-hidden','true');
+   frame.append(spine,edge,topEdge);
+  }
   if(vrProject){card.classList.add('vr-project-card');frame.style.setProperty('--vr-case-color',vrProject.color);frame.dataset.spine=vrProject.name;}
   card.libraryArtwork=covers;card.libraryGroup=group;card.librarySheet=sheet;if(sideways&&group.section)card.append(libEl('span','lib-carousel-section',group.section));card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));
   card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>{if(sideways)setShelfActive(card,{scroll:false,preview:true,group,sheet});else libPreview(group,sheet,true)},140)});
