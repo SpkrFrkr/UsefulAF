@@ -197,7 +197,10 @@ const GAME_BANNERS = {
     "Metro 2033": 286690,
     "Metro Exodus": 412020,
     "Helldivers 2": 553850,
-    "Black Mesa": 362890
+    "Black Mesa": 362890,
+    "Big Walk": 1478500,
+    "Mirror's Edge": 17410,
+    "Gears of War: E-Day": 3010850
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -712,6 +715,12 @@ const GAME_BANNERS = {
     "Dragon Age: Origins": [
       "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/17450/header.jpg",
       "https://m.media-amazon.com/images/M/MV5BZDIyYTI0YTUtYWU5MC00YjZhLWE4NzItNDk2NWZhOGQwYTUxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    ],
+    "Big Walk": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg"
+    ],
+    "Gears of War: E-Day": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg"
     ]
   },
   "libraryIcons": {

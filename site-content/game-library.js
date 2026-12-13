@@ -117,6 +117,27 @@ const vrProjectCovers={
     "images": [],
     "credit": "UsefulAF project title card (not official artwork)",
     "fit": "contain"
+  },
+  "VorpX": {
+    "cover": "./site-content/assets/library/vr/vorpx.svg",
+    "name": "VorpX",
+    "source": "https://www.vorpx.com/",
+    "color": "#38e4ff",
+    "images": [
+      "https://www.vorpx.com/wp-content/uploads/2023/08/slider2023-2-1024x380.jpg"
+    ],
+    "credit": "Official vorpX promotional banner",
+    "fit": "contain",
+    "artSource": "https://www.vorpx.com/"
+  },
+  "PCVR": {
+    "cover": "./site-content/assets/library/vr/pcvr.svg",
+    "name": "PCVR",
+    "source": "https://github.com/Mr-Nlce/PCVR-Mods-Installer-Hub",
+    "color": "#a586ff",
+    "images": [],
+    "credit": "UsefulAF project title card (not official artwork)",
+    "fit": "contain"
   }
 };
 function vrCoverSlot(title){const project=vrProjectCovers[title];const result=libCoverSlot(title);result.slot.classList.add('vr-project-cover');result.image.src=project.cover;result.image.dataset.ready='true';result.image.dataset.source=project.cover;result.image.alt=project.name+' project cover';return result;}
@@ -130,7 +151,9 @@ function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!pro
   img.title=project.credit;img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
-const vrGameTitles=new Set(["Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved"]);
+const vrGameTitles=new Set(["Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day"]);
+const vrDualTitles=['Big Walk','Titanfall 2'];
+function vrDualCover(frame){frame.classList.add('lib-multi-cover','vr-dual-cover');frame.style.setProperty('--cover-count',2);return vrDualTitles.map(title=>{const cover=libCoverSlot(title,pcArtworkUrls(title,false));cover.slot.querySelector('.lib-cover-placeholder').textContent=title;cover.slot.append(libEl('span','vr-dual-name',title));frame.append(cover.slot);return cover;});}
 const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
 let libraryEpoch=0, previewEpoch=0, previewTimer, videoTimer, chosenGame=null;
 const libraryGalleryCache=new Map();
@@ -181,6 +204,7 @@ function libSource(label,url){libMediaLabel.replaceChildren(document.createTextN
 function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;const frame=libEl('iframe','lib-video');frame.title=name+' video preview';frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay='+(auto?'1':'0')+'&mute=1&playsinline=1&rel=0';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';libMedia.replaceChildren(frame);libSource('Linked video: '+name,url)}
 async function libPreview(group,sheet,auto){libStop();const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
  libTitle.textContent=group.title;libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);
+ if(sheet.name==='VR MODS'&&group.title==='CircuitLordVR'){const frame=libEl('div','lib-cover-frame vr-preview-cover');const covers=vrDualCover(frame);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);for(const {image,title,explicit} of covers)libPicture(image,title,false,valid,false,explicit);return;}
  if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);libSource('Artwork / project: '+project.name,project.artSource||project.source);return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
  const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null).then(()=>{const c=GAME_BANNERS.hardwareCredits?.[group.title];if(valid()&&c&&picture.dataset.source?.startsWith('https://')){const a=libEl('a','',c.author+' · '+c.license);a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';libCredit.replaceChildren(document.createTextNode('Console photo: '),a);}});
@@ -236,7 +260,7 @@ function syncGameLibrary(global){
   const frame=libEl('div','lib-cover-frame');
   const strip=rom?GAME_BANNERS.coverStrips?.[group.title]:null;
   const vrProject=sheet.name==='VR MODS'?vrProjectCovers[group.title]:null;const slotMaker=vrProject?vrCoverSlot:libCoverSlot;
-  const covers=strip?.length?strip.map(url=>slotMaker(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>slotMaker(t));
+  const covers=sheet.name==='VR MODS'&&group.title==='CircuitLordVR'?vrDualCover(frame):strip?.length?strip.map(url=>slotMaker(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>slotMaker(t));
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
   else if(sheet.name==='MODLISTS & TOTAL CONVERSION MODS'||(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)))frame.classList.add('lib-portrait-fit');
   for(const {slot} of covers)frame.append(slot);

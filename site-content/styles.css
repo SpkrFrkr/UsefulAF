@@ -538,3 +538,7 @@ body::before,body::after{display:none!important}
 .vr-project-cover.vr-sourced-art::after{content:attr(data-project-name);position:absolute;bottom:6%;left:5%;right:5%;z-index:2;color:#fff;font:700 clamp(9px,1.05vw,15px)/1.2 Arial,sans-serif;text-align:center;text-shadow:0 2px 5px #000;pointer-events:none;overflow-wrap:anywhere}
 .vr-project-cover.vr-native-portrait .lib-cover{padding:0;object-fit:cover!important;object-position:center!important}
 .vr-project-cover.vr-native-portrait::before,.vr-project-cover.vr-native-portrait::after{display:none}
+
+/* v2.6.64: combined game art for CircuitLordVR, no changes to the normal grid. */
+.vr-dual-cover .lib-cover-slot .lib-cover{object-fit:contain!important;object-position:center!important;padding:0 0 18px;background:#08090c}
+.vr-dual-cover .vr-dual-name{position:absolute;left:0;right:0;bottom:0;z-index:2;text-align:center;background:#000;color:var(--yellow);padding:3px 1px;font:700 10px/1.1 Arial,sans-serif;pointer-events:none}
