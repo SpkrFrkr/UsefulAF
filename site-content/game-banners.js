@@ -1029,6 +1029,10 @@ const GAME_BANNERS = {
     ],
     "Bioshock Remastered Trilogy": [
       "https://cdn.2kgames.com/bioshock/BioShock_Collection-fob.jpg"
+    ],
+    "Resident Evil 9: Requiem": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule_2x.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule.jpg"
     ]
   },
   "vrGameFallbacks": {
@@ -1040,7 +1044,7 @@ const GAME_BANNERS = {
     "Star Wars: Episode 1 Racer": "./site-content/assets/library/vr/game-star-wars-episode-1-racer.svg",
     "S.T.A.L.K.E.R. Anomaly": "./site-content/assets/library/vr/game-s-t-a-l-k-e-r-anomaly.svg",
     "Sons of the Forest": "./site-content/assets/library/vr/game-sons-of-the-forest.svg",
-    "Resident Evil 9: Requiem": "./site-content/assets/library/vr/game-resident-evil-9-requiem.svg",
+    "Resident Evil 9: Requiem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule.jpg",
     "Resident Evil 4": "./site-content/assets/library/vr/game-resident-evil-4.svg",
     "Resident Evil 3": "./site-content/assets/library/vr/game-resident-evil-3.svg",
     "Resident Evil 2": "./site-content/assets/library/vr/game-resident-evil-2.svg",

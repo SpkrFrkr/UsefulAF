@@ -185,7 +185,7 @@ body{background-color:#09090f;background-image:linear-gradient(#b66bff08 1px,tra
 
 /* Blacklight 2.2.1: additive artwork and animated circuit framing */
 body{background:#09090f url('blacklight-background.svg') center top/cover fixed no-repeat!important}
-.brand-name{color:#e5f0f8!important;text-shadow:0 0 12px #00d9ff55!important;font-family:Arial Black,Arial,sans-serif!important}.brand-af{color:#00d9ff!important;text-shadow:0 0 12px #00d9ff88,2px 2px #ff2daa77}.brand-tagline{color:var(--yellow)!important}
+.brand-name{color:#e5f0f8!important;text-shadow:0 0 12px #00d9ff55!important;font-family:Arial Black,Arial,sans-serif!important}.brand-af{color:inherit!important;text-shadow:none}.brand-tagline{color:var(--yellow)!important}
 .shell{padding-left:clamp(14px,3vw,48px);padding-right:clamp(14px,3vw,48px);gap:24px}.sidebar,.table-shell{position:relative;border:1px solid #8655a4!important;box-shadow:0 0 16px #b66bff35,inset 0 0 12px #b66bff12!important;background:#100e19!important}.sidebar:before,.table-shell:before,.topbar:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:25;border:0!important;border-radius:inherit;background:linear-gradient(90deg,#00d9ff,#b66bff,#ff2daa,#39ff88,#f5f500,#00d9ff) 0 0/300% 2px no-repeat,linear-gradient(90deg,#ff2daa,#00d9ff,#39ff88,#ff2daa) 100% 100%/300% 2px no-repeat;animation:rgb-circuit 14s linear infinite;box-shadow:none!important}.table-shell:after,.sidebar:after{content:"";position:absolute;inset:5px;width:auto;height:auto;pointer-events:none;z-index:24;background:linear-gradient(#00d9ff,#00d9ff) left top/18px 2px no-repeat,linear-gradient(#00d9ff,#00d9ff) left top/2px 18px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/18px 2px no-repeat,linear-gradient(#ff2daa,#ff2daa) right bottom/2px 18px no-repeat;animation:rgb-hue 18s linear infinite}.topbar{position:sticky;top:0}.topbar:after{inset:auto 0 0;height:2px}.workspace{min-width:0}.category-glyph svg{width:16px;height:16px;vertical-align:middle;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.archive-footer{background:#100e19e8;padding:14px}.hero-line,.breadcrumbs{ text-shadow:0 1px 4px #000,0 1px 8px #000}.search-row .searchbox{box-shadow:0 0 12px #00d9ff22}.nav-item:hover,.nav-item.active{border-left-color:var(--pink)!important} @keyframes rgb-circuit{to{background-position:300% 0,-200% 100%}}@keyframes rgb-hue{to{filter:hue-rotate(360deg)}}@media(prefers-reduced-motion:reduce){.sidebar:before,.sidebar:after,.table-shell:before,.table-shell:after,.topbar:after{animation:none!important}}@media(max-width:600px){.shell{padding:12px;gap:12px}.topbar{position:relative}}
 
 /* Matrix RGB edition */
@@ -631,4 +631,32 @@ body::before,body::after{display:none!important}
  background:var(--ua-outer-gradient) top center / 100% 2px no-repeat!important;
  background-origin:border-box!important;
  background-clip:border-box!important;
+}
+
+.brand-af{display:inline-flex;gap:0;align-items:baseline;--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
+.brand-af>span{display:inline-block;color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%)!important;text-shadow:0 0 6px currentColor,0 0 12px currentColor;}
+@media(prefers-reduced-motion:reduce){.brand-af{animation:none!important;--ua-header-hue:190;}}
+
+/* v2.7.5 — release date in the same rolling RGB wave as the header. */
+.topbar .update-date{font-size:10px;letter-spacing:.02em;line-height:1.4;cursor:default;}
+
+/* v2.7.8 — consistent uppercase yellow category and collection titles. */
+.hb-category > span:first-child,
+.lib-card-title,
+.lib-section-label,
+.lib-title,
+.lib-resources h4,
+.section-heading .section-title-text,
+.game-banner .game-banner-name {
+ color:var(--yellow)!important;
+ text-transform:uppercase;
+}
+.hb-category > span:first-child {overflow-wrap:anywhere;}
+
+/* v2.7.8 — search frames use the exact shared outer RGB gradient. */
+.topbar .search-row .searchbox,
+.hb-toolbar .hb-search {
+ border:2px solid transparent!important;
+ background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
 }
