@@ -599,11 +599,10 @@ body::before,body::after{display:none!important}
  color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%);
  text-shadow:0 0 6px currentColor;
 }
-/* The lower row follows slightly behind the caption, with the same left-to-right flow. */
-.topbar .konami-shortcut>span{color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28 - 42) 96% 66%);}
+/* Both header rows use the same color phase and character spacing. */
 @media(prefers-reduced-motion:reduce){.topbar .konami-header{animation:none!important;--ua-header-hue:190;}}
 
-/* v2.6.97 — stronger directory and category lettering; counts unchanged. */
+/* v2.6.99 — stronger directory and category lettering; counts unchanged. */
 #sheetNav .nav-item > span:first-child,
 .hb-category > span:first-child { font-weight: 700; }
 .section-row td,
@@ -611,3 +610,25 @@ body::before,body::after{display:none!important}
 .lib-section-label,
 .hb-top h2,
 .hero-line h1 { font-weight: 900; }
+
+/* Extended resource browsers share the RC panel layout and typography. */
+.hobby-browser[data-geo=false] .hb-table th:first-child{width:35%}.hobby-browser[data-geo=false] .hb-table th:nth-child(2){width:auto}
+
+/* Shared rolling RGB phase for the caption, Konami code and community links. */
+.social-links{--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
+.social-link .social-rgb-label>span,.social-link:has(.social-rgb-label) .social-logo,.social-link:has(.social-rgb-label) .social-arrow{color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%)!important;text-shadow:0 0 6px currentColor;}
+.social-link:has(.social-rgb-label) .social-logo{--step:-1;}
+@media(prefers-reduced-motion:reduce){.social-links{animation:none!important;--ua-header-hue:190;}}
+
+/* v2.7.0 — match the outer RGB frames on community links and their divider. */
+.social-link,.social-link:hover,.social-link:focus-visible{
+ border:2px solid transparent!important;
+ background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+}
+.social-links{
+ border-top:2px solid transparent!important;
+ background:var(--ua-outer-gradient) top center / 100% 2px no-repeat!important;
+ background-origin:border-box!important;
+ background-clip:border-box!important;
+}
