@@ -76,7 +76,7 @@ start();
   const glyphs=Array.from(new Set('ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜﾝ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ光電雨漢字한글ΩΣЖЯאבمرحअकไทย字∞+-<>'));
   const pick=()=>glyphs[Math.floor(Math.random()*glyphs.length)];
   // Original UsefulAF neon accent palette; each glyph changes independently.
-  const neon=['#00D9FF','#FF2DAA','#B66BFF','#39FF88','#F5F500'];
+  const neon=[190,318,275,145,60];
   const makeGlyph=()=>({char:pick(),colorIndex:Math.floor(Math.random()*neon.length),next:null,phase:Math.random()*1000});
   function switchGlyph(g,t){
     if(g.next===null)g.next=t+g.phase;
@@ -111,9 +111,9 @@ start();
       }
       for(let j=a.n-1;j>=0;j--){
         const g=a.g[j];
-        if(!reduced)switchGlyph(g,t);
+        if(!reduced)switchGlyph(g,window.UAFRGB?.elapsed() ?? t);
         const y=a.y-j*21;if(y<0||y>h+20)continue;
-        const fade=Math.pow(1-j/a.n,1.7),color=neon[g.colorIndex];
+        const fade=Math.pow(1-j/a.n,1.7),color=window.UAFRGB?.matrixColor(neon[g.colorIndex]) || "#fff";
         ctx.globalAlpha=j===0?.95:fade*.72;
         ctx.fillStyle=color;
         ctx.shadowColor=color;
@@ -124,5 +124,6 @@ start();
     if(!reduced)requestAnimationFrame(draw);
   }
   requestAnimationFrame(draw);
+  if(reduced)window.addEventListener("uaf:rgb-change",()=>requestAnimationFrame(draw));
 })();
 

@@ -157,7 +157,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY"
+      "Arcade & pinball parts"
     ],
     "sources": [
       "https://arcademodup.com/",
@@ -167,7 +167,7 @@
     ],
     "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   },
   "7": {
     "focus": "Other / specialist",
@@ -349,7 +349,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY"
+      "Arcade & pinball parts"
     ],
     "sources": [
       "https://www.buystuffarcades.com/",
@@ -360,7 +360,7 @@
     ],
     "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   },
   "15": {
     "focus": "Pinball only",
@@ -376,7 +376,7 @@
       "Pinball parts",
       "DIY parts",
       "Virtual pinball parts",
-      "Pinball parts / DIY"
+      "Pinball parts"
     ],
     "sources": [
       "https://www.clevelandsoftwaredesign.com",
@@ -384,7 +384,7 @@
     ],
     "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
     "reviewDate": "2026-12-13",
-    "category": "Pinball parts / DIY"
+    "category": "Pinball parts"
   },
   "16": {
     "focus": "Arcade & pinball",
@@ -658,7 +658,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY"
+      "Arcade & pinball parts"
     ],
     "sources": [
       "https://gameroomsolutions.com/",
@@ -669,7 +669,7 @@
     ],
     "basis": "Official home/catalog reviewed; existing product-specific evidence retained; unconfirmed offerings not asserted",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   },
   "27": {
     "focus": "Arcade & pinball",
@@ -1031,7 +1031,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY"
+      "Arcade & pinball parts"
     ],
     "sources": [
       "https://recroommasters.com/",
@@ -1041,7 +1041,7 @@
     ],
     "basis": "Official catalog rechecked; availability may vary",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   },
   "42": {
     "focus": "Arcade & pinball",
@@ -1345,7 +1345,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY",
+      "Arcade & pinball parts",
       "Lightgun cabinet options"
     ],
     "sources": [
@@ -1356,7 +1356,7 @@
     ],
     "basis": "Official catalog rechecked; stock and options may vary",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   },
   "57": {
     "focus": "Other / specialist",
@@ -1471,7 +1471,7 @@
       "Pinball parts",
       "DIY parts",
       "Virtual pinball parts",
-      "Pinball parts / DIY"
+      "Pinball parts"
     ],
     "sources": [
       "https://virtuapin.net",
@@ -1480,7 +1480,7 @@
     ],
     "basis": "Official catalog rechecked; availability may vary",
     "reviewDate": "2026-12-13",
-    "category": "Pinball parts / DIY"
+    "category": "Pinball parts"
   },
   "62": {
     "focus": "Pinball only",
@@ -1517,7 +1517,7 @@
       "Pinball parts",
       "Virtual pinball parts",
       "Arcade & pinball parts",
-      "Arcade & pinball parts / DIY"
+      "Arcade & pinball parts"
     ],
     "sources": [
       "https://shop.xgaming.com/",
@@ -1525,6 +1525,6 @@
     ],
     "basis": "Official catalog rechecked; availability may vary",
     "reviewDate": "2026-12-13",
-    "category": "Arcade & pinball parts / DIY"
+    "category": "Arcade & pinball parts"
   }
 }

@@ -387,19 +387,19 @@ input[type="range"]{accent-color:var(--yellow)}
 @media(max-width:900px){.topbar .konami-header{flex-direction:row;justify-content:flex-end;justify-self:end}.konami-shortcut{min-height:32px}}
 
 /* v2.6.38 — classic Konami warm-color sequential glow. */
-.konami-shortcut{gap:.34em;color:hsl(var(--ua-frame-hue) 96% 63%)!important;text-shadow:0 0 6px hsl(var(--ua-frame-hue) 95% 55% / .24)}
+.konami-shortcut{gap:.34em;color:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))!important;text-shadow:0 0 6px hsl(var(--ua-frame-hue) calc(95% * var(--ua-rgb-saturation,1)) calc(55% + (100% - 55%) * var(--ua-rgb-white,0)) / .24)}
 .konami-shortcut span{display:inline-block;animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}
 /* Character colors are defined by the rolling header wave below. */
 
-.konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:0 0 8px hsl(var(--ua-frame-hue) 95% 60% / .34);outline:1px solid hsl(var(--ua-frame-hue) 96% 63% / .5);outline-offset:2px}
+.konami-shortcut:hover,.konami-shortcut:focus-visible{text-shadow:0 0 8px hsl(var(--ua-frame-hue) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0)) / .34);outline:1px solid hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)) / .5);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.konami-shortcut span{animation:none!important;transform:none!important;text-shadow:0 0 6px currentColor}}
 
 /* v2.6.41 — caption above the animated shortcut; no separate background. */
 .topbar .konami-header{flex-direction:column;align-items:center!important;justify-content:center;justify-self:end;gap:2px;background:transparent!important;box-shadow:none!important;border:0!important}
-.konami-caption{display:block;color:hsl(calc(var(--ua-frame-hue) + 40) 92% 68%);text-shadow:0 0 8px hsl(var(--ua-frame-hue) 95% 55% / .24);font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
+.konami-caption{display:block;color:hsl(calc(var(--ua-frame-hue) + 40) calc(92% * var(--ua-rgb-saturation,1)) calc(68% + (100% - 68%) * var(--ua-rgb-white,0)));text-shadow:0 0 8px hsl(var(--ua-frame-hue) calc(95% * var(--ua-rgb-saturation,1)) calc(55% + (100% - 55%) * var(--ua-rgb-white,0)) / .24);font:700 11px/1.4 Consolas,monospace;letter-spacing:.06em;white-space:nowrap;text-align:center}
 .topbar .konami-shortcut,.topbar .konami-shortcut:hover,.topbar .konami-shortcut:active,.topbar .konami-shortcut:focus-visible{background:transparent!important;background-image:none!important;box-shadow:none!important;border:0!important;padding:0;margin:0;border-radius:0;min-height:22px}
 .topbar .konami-shortcut:hover{outline:none}
-.topbar .konami-shortcut:focus-visible{outline:1px solid hsl(var(--ua-frame-hue) 96% 63%);outline-offset:3px}
+.topbar .konami-shortcut:focus-visible{outline:1px solid hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)));outline-offset:3px}
 @media(max-width:900px){.topbar .konami-header{flex-direction:column;align-items:center!important;justify-self:end;gap:2px}.topbar .konami-shortcut{min-height:28px}}
 
 /* v2.6.42: full hover details and library group labels. */
@@ -410,12 +410,12 @@ input[type="range"]{accent-color:var(--yellow)}
 /* v2.6.44: animated RGB selection highlights; retain readable text and static page background. */
 @property --ua-highlight-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-highlight-rgb{from{--ua-highlight-hue:190}to{--ua-highlight-hue:550}}
-.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:var(--ua-frame-hue);animation:none!important;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) 75% 24% / .48),hsl(calc(var(--ua-frame-hue) + 75) 65% 20% / .23) 65%,#000)!important}
-.nav-item:hover,.nav-item.active{border-left:8px solid hsl(var(--ua-frame-hue) 96% 63%)!important;box-shadow:none!important}
-#resourceTable tbody tr:not(.section-row):hover td:first-child{box-shadow:inset 6px 0 hsl(var(--ua-frame-hue) 96% 63%)!important}
-#resourceTable tbody tr:not(.section-row):hover td{border-bottom-color:hsl(var(--ua-frame-hue) 45% 32%)!important}
-.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border-color:hsl(var(--ua-frame-hue) 96% 63%)!important;box-shadow:0 0 12px hsl(var(--ua-frame-hue) 95% 60% / .28)!important}
-.nav-item.active .category-glyph{color:hsl(var(--ua-frame-hue) 96% 63%)}
+.nav-item:hover,.nav-item.active,#resourceTable tbody tr:not(.section-row):hover,.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{--ua-highlight-hue:var(--ua-frame-hue);animation:none!important;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) calc(75% * var(--ua-rgb-saturation,1)) 24% / .48),hsl(calc(var(--ua-frame-hue) + 75) calc(65% * var(--ua-rgb-saturation,1)) 20% / .23) 65%,#000)!important}
+.nav-item:hover,.nav-item.active{border-left:8px solid hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))!important;box-shadow:none!important}
+#resourceTable tbody tr:not(.section-row):hover td:first-child{box-shadow:inset 6px 0 hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))!important}
+#resourceTable tbody tr:not(.section-row):hover td{border-bottom-color:hsl(var(--ua-frame-hue) calc(45% * var(--ua-rgb-saturation,1)) calc(32% + (100% - 32%) * var(--ua-rgb-white,0)))!important}
+.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border-color:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))!important;box-shadow:0 0 12px hsl(var(--ua-frame-hue) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0)) / .28)!important}
+.nav-item.active .category-glyph{color:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))}
 .lib-cover-slot.lib-normalized-portrait .lib-cover{object-fit:cover;object-position:center}
 .lib-cover-slot.lib-hardware-cover .lib-cover{object-fit:contain;padding:6px;background:#11101b}
 .lib-art-credit{font-size:10px;color:#a49ab9;margin:6px 0}.lib-art-credit:empty{display:none}.lib-art-credit a{color:var(--cyan)}
@@ -469,10 +469,10 @@ body::before,body::after{display:none!important}
 .topbar .search-row .searchbox input{font-size:14px}
 /* Keep the heading yellow; animate only the line underneath. */
 .side-title{border-bottom:0!important;position:relative}
-.side-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) 96% 61%),hsl(calc(var(--ua-frame-hue) + 75) 95% 67%),hsl(calc(var(--ua-frame-hue) + 135) 96% 61%),hsl(calc(var(--ua-frame-hue) + 225) 95% 60%),hsl(calc(var(--ua-frame-hue) + 290) 95% 60%),hsl(var(--ua-frame-hue) 96% 61%));pointer-events:none}
+.side-title::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 75) calc(95% * var(--ua-rgb-saturation,1)) calc(67% + (100% - 67%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 135) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 225) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 290) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))));pointer-events:none}
 @keyframes ua-directory-rgb{to{background-position:200% 0}}
-.social-link,.social-link:hover,.social-link:focus-visible{background:#000!important;border:1px solid hsl(var(--ua-frame-hue) 96% 63%)!important;animation:none!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) 90% 60% / .22)}
-.social-link:hover,.social-link:focus-visible{box-shadow:0 0 12px hsl(var(--ua-highlight-hue) 90% 60% / .55)}
+.social-link,.social-link:hover,.social-link:focus-visible{background:#000!important;border:1px solid hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)))!important;animation:none!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0)) / .22)}
+.social-link:hover,.social-link:focus-visible{box-shadow:0 0 12px hsl(var(--ua-highlight-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0)) / .55)}
 @media(max-width:950px){.topbar .search-row{width:min(100%,300px);max-width:300px}.topbar .search-row .searchbox{height:40px}}
 @media(max-width:600px){.topbar .search-row .searchbox input{font-size:16px!important}}
 @media(prefers-reduced-motion:reduce){.side-title::after,.social-link{animation:none!important}}
@@ -481,10 +481,10 @@ body::before,body::after{display:none!important}
    One shared hue keeps idle frames synchronized without animating text or backgrounds. */
 @property --ua-frame-hue{syntax:'<number>';inherits:true;initial-value:190}
 @keyframes ua-frame-rgb{from{--ua-frame-hue:190}to{--ua-frame-hue:550}}
-:root{--ua-frame-hue:190;animation:ua-frame-rgb 12s linear infinite;--line:hsl(var(--ua-frame-hue) 72% 42%);--ua-frame:hsl(var(--ua-frame-hue) 96% 61%);--ua-frame-soft:hsl(var(--ua-frame-hue) 76% 43%);--ua-frame-divider:hsl(var(--ua-frame-hue) 55% 27%)}
+:root{--ua-frame-hue:190;animation:ua-frame-rgb 12s linear infinite;--line:hsl(var(--ua-frame-hue) calc(72% * var(--ua-rgb-saturation,1)) calc(42% + (100% - 42%) * var(--ua-rgb-white,0)));--ua-frame:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0)));--ua-frame-soft:hsl(var(--ua-frame-hue) calc(76% * var(--ua-rgb-saturation,1)) calc(43% + (100% - 43%) * var(--ua-rgb-white,0)));--ua-frame-divider:hsl(var(--ua-frame-hue) calc(55% * var(--ua-rgb-saturation,1)) calc(27% + (100% - 27%) * var(--ua-rgb-white,0)))}
 /* Major frames, including the adjoining directory/content panels. */
-.topbar,.sidebar,.table-shell{animation:none!important;border-color:var(--ua-frame)!important;box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important}
-.topbar .search-row .searchbox,.lib-grid,.lib-detail,.mobile-directory-toggle{border-color:var(--ua-frame)!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) 90% 58% / .18)}
+.topbar,.sidebar,.table-shell{animation:none!important;border-color:var(--ua-frame)!important;box-shadow:0 0 9px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .36)!important}
+.topbar .search-row .searchbox,.lib-grid,.lib-detail,.mobile-directory-toggle{border-color:var(--ua-frame)!important;box-shadow:0 0 7px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .18)}
 /* Individual game cards and smaller interactive controls. Active highlights retain their own RGB animation. */
 .lib-card:not(:hover):not(:focus-visible):not([aria-pressed=true]),.game-controls button,.lib-play,.game-banner:not(:hover):not([aria-expanded=true]){border-color:var(--ua-frame-soft)!important}
 .game-banner:not(:hover):not([aria-expanded=true]){box-shadow:inset 4px 0 var(--ua-frame-soft)}
@@ -497,11 +497,11 @@ body::before,body::after{display:none!important}
 @media(prefers-reduced-motion:reduce){:root{animation:none!important;--ua-frame-hue:190}}
 
 /* v2.6.50 — one synchronized outer frame style; clean, unoutlined artwork cards. */
-:root{--ua-outer-gradient:linear-gradient(120deg,hsl(var(--ua-frame-hue) 96% 61%),hsl(calc(var(--ua-frame-hue) + 75) 95% 67%),hsl(calc(var(--ua-frame-hue) + 135) 96% 61%),hsl(calc(var(--ua-frame-hue) + 225) 95% 60%),hsl(calc(var(--ua-frame-hue) + 290) 95% 60%),hsl(var(--ua-frame-hue) 96% 61%))}
+:root{--ua-outer-gradient:linear-gradient(120deg,hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 75) calc(95% * var(--ua-rgb-saturation,1)) calc(67% + (100% - 67%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 135) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 225) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 290) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))))}
 .topbar,.sidebar,.table-shell,.lib-grid,.lib-detail,.hb-top,.hb-scroll,.hb-preview{
  border:2px solid transparent!important;
  background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
- box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .36)!important;
 }
 /* Remove old overlay frames so the grid and preview match exactly. */
 .sidebar::before,.table-shell::before,.topbar::after{display:none!important;animation:none!important}
@@ -512,7 +512,7 @@ body::before,body::after{display:none!important}
 /* v2.6.53: synchronized footer motto, no redundant branding or top link. */
 .archive-footer{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
 .archive-footer .footer-credit{grid-column:1;justify-self:start}
-.archive-footer .footer-motto{grid-column:2;justify-self:center;color:hsl(var(--ua-frame-hue) 96% 63%);text-shadow:0 0 6px hsl(var(--ua-frame-hue) 90% 60% / .28)}
+.archive-footer .footer-motto{grid-column:2;justify-self:center;color:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(63% + (100% - 63%) * var(--ua-rgb-white,0)));text-shadow:0 0 6px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0)) / .28)}
 @media(max-width:600px){.archive-footer{grid-template-columns:minmax(0,1fr) auto}.archive-footer .footer-motto{justify-self:end}}
 
 /* v2.6.54: compact, readable alternative website lists. */
@@ -567,15 +567,15 @@ body::before,body::after{display:none!important}
  .workspace .lib-resources{max-height:none;overflow:visible;}
 }
 /* Compact hobby catalog: isolated from all other pages. */
-.hobby-browser[hidden]{display:none!important}.hobby-browser{min-width:0;display:flex;flex-direction:column;gap:9px;color:#e5e2ed;font-size:12px}.hb-top,.hb-scroll,.hb-preview{background:#000;border:1px solid var(--ua-frame,#684c83);border-radius:8px;min-width:0;box-shadow:0 0 7px hsl(var(--ua-frame-hue,275) 90% 58% / .18)}.hb-top{padding:9px}.hb-top h2{font-size:16px;color:var(--yellow);margin:0 0 8px;letter-spacing:.035em}.hb-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:3px;margin-bottom:8px}.hb-category,.hb-reset,.hb-tags button{color:var(--yellow);background:#111019;border:1px solid #40324b;border-radius:4px;cursor:pointer;font:inherit}.hb-category{display:flex;justify-content:space-between;align-items:center;gap:4px;text-align:left;min-width:0;padding:5px 6px;line-height:1.15}.hb-count{color:#d8d5e0;font:10px Consolas,monospace;flex:none}.hb-category:hover,.hb-category[aria-pressed=true],.hb-tags button:hover{border-color:var(--pink);background:#341429;color:var(--pink)}.hb-toolbar{display:flex;flex-wrap:wrap;gap:5px}.hb-toolbar input,.hb-toolbar select{min-width:0;background:#101019;color:#e5e2ed;border:1px solid #4b3c5d;border-radius:4px;font:inherit;padding:6px}.hb-search{flex:2 1 175px}.hb-toolbar select{flex:1 1 105px}.hb-reset{padding:5px 9px}.hb-split{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(205px,1fr);gap:9px;min-height:0;flex:1}.hb-scroll{overflow:auto;min-height:250px}.hb-table{width:100%;min-width:0!important;table-layout:fixed;border-collapse:separate;border-spacing:0;font:inherit}.hb-table th,.hb-table td{padding:5px 6px;font-size:11px;line-height:1.3;vertical-align:middle;text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #282333;background:#000}.hb-table th{position:sticky;top:0;z-index:2;background:#11101a!important;color:var(--yellow);font-weight:700}.hb-table th:first-child{width:30%}.hb-table th:nth-child(2){width:39%}.hb-table th:nth-child(3){width:31%}.hb-table tr:hover td,.hb-table tr.hb-selected td{background:#311426!important}.hb-store-button{border:0;background:transparent;color:var(--cyan);padding:0;text-align:left;display:flex;align-items:center;gap:5px;width:100%;font-family:inherit;font-size:11px;font-weight:600;line-height:1.25;cursor:pointer;overflow-wrap:anywhere}.hb-store-button span:last-child{min-width:0;overflow-wrap:anywhere}.hb-logo{position:relative;width:23px;height:23px;flex:0 0 23px;background:#191622;border:1px solid #41344f;border-radius:4px;display:grid;place-items:center;color:var(--yellow);font:700 10px Consolas,monospace;overflow:hidden}.hb-logo img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.hb-cell-text{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hb-shipping{color:#9ee5b2}.hb-preview{padding:12px;overflow:auto;min-height:0;overflow-wrap:anywhere}.hb-preview h2{color:var(--yellow);font-size:19px;line-height:1.15;margin:0}.hb-preview-brand{display:flex;align-items:center;gap:8px}.hb-preview-brand .hb-logo{width:48px;height:48px;flex-basis:48px;font-size:18px}.hb-field h3{font:700 11px Consolas,monospace;text-transform:uppercase;color:#b58cff;margin:14px 0 5px}.hb-field p{margin:0;line-height:1.5}.hb-tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}.hb-tags button{font-size:10px;padding:3px 5px;color:#d6bbff}.hb-muted{font-size:11px;line-height:1.5;color:#a8a3b8;margin:9px 0}.hb-link{display:block;margin:9px 0;color:var(--cyan);font-weight:600}.hb-category:focus-visible,.hb-store-button:focus-visible,.hb-tags button:focus-visible,.hb-link:focus-visible{outline:2px solid var(--pink);outline-offset:2px}@media(min-width:951px){.workspace>.hobby-browser:not([hidden]){flex:1 1 0;min-height:0}.hb-scroll{min-height:0}.hb-split{grid-template-rows:minmax(0,1fr)}}@media(max-width:950px){.hb-split{grid-template-columns:1fr}.hb-scroll{max-height:55vh}.hb-preview{max-height:none}.hb-categories{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}}@media(max-width:480px){.hb-table th,.hb-table td{font-size:10px;padding:5px 3px}.hb-store-button{font-size:10px}.hb-store-button .hb-logo{display:none}.hb-top h2{font-size:14px}}
+.hobby-browser[hidden]{display:none!important}.hobby-browser{min-width:0;display:flex;flex-direction:column;gap:9px;color:#e5e2ed;font-size:12px}.hb-top,.hb-scroll,.hb-preview{background:#000;border:1px solid var(--ua-frame,#684c83);border-radius:8px;min-width:0;box-shadow:0 0 7px hsl(var(--ua-frame-hue,275) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .18)}.hb-top{padding:9px}.hb-top h2{font-size:16px;color:var(--yellow);margin:0 0 8px;letter-spacing:.035em}.hb-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:3px;margin-bottom:8px}.hb-category,.hb-reset,.hb-tags button{color:var(--yellow);background:#111019;border:1px solid #40324b;border-radius:4px;cursor:pointer;font:inherit}.hb-category{display:flex;justify-content:space-between;align-items:center;gap:4px;text-align:left;min-width:0;padding:5px 6px;line-height:1.15}.hb-count{color:#d8d5e0;font:10px Consolas,monospace;flex:none}.hb-category:hover,.hb-category[aria-pressed=true],.hb-tags button:hover{border-color:var(--pink);background:#341429;color:var(--pink)}.hb-toolbar{display:flex;flex-wrap:wrap;gap:5px}.hb-toolbar input,.hb-toolbar select{min-width:0;background:#101019;color:#e5e2ed;border:1px solid #4b3c5d;border-radius:4px;font:inherit;padding:6px}.hb-search{flex:2 1 175px}.hb-toolbar select{flex:1 1 105px}.hb-reset{padding:5px 9px}.hb-split{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(205px,1fr);gap:9px;min-height:0;flex:1}.hb-scroll{overflow:auto;min-height:250px}.hb-table{width:100%;min-width:0!important;table-layout:fixed;border-collapse:separate;border-spacing:0;font:inherit}.hb-table th,.hb-table td{padding:5px 6px;font-size:11px;line-height:1.3;vertical-align:middle;text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #282333;background:#000}.hb-table th{position:sticky;top:0;z-index:2;background:#11101a!important;color:var(--yellow);font-weight:700}.hb-table th:first-child{width:30%}.hb-table th:nth-child(2){width:39%}.hb-table th:nth-child(3){width:31%}.hb-table tr:hover td,.hb-table tr.hb-selected td{background:#311426!important}.hb-store-button{border:0;background:transparent;color:var(--cyan);padding:0;text-align:left;display:flex;align-items:center;gap:5px;width:100%;font-family:inherit;font-size:11px;font-weight:600;line-height:1.25;cursor:pointer;overflow-wrap:anywhere}.hb-store-button span:last-child{min-width:0;overflow-wrap:anywhere}.hb-logo{position:relative;width:23px;height:23px;flex:0 0 23px;background:#191622;border:1px solid #41344f;border-radius:4px;display:grid;place-items:center;color:var(--yellow);font:700 10px Consolas,monospace;overflow:hidden}.hb-logo img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.hb-cell-text{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hb-shipping{color:#9ee5b2}.hb-preview{padding:12px;overflow:auto;min-height:0;overflow-wrap:anywhere}.hb-preview h2{color:var(--yellow);font-size:19px;line-height:1.15;margin:0}.hb-preview-brand{display:flex;align-items:center;gap:8px}.hb-preview-brand .hb-logo{width:48px;height:48px;flex-basis:48px;font-size:18px}.hb-field h3{font:700 11px Consolas,monospace;text-transform:uppercase;color:#b58cff;margin:14px 0 5px}.hb-field p{margin:0;line-height:1.5}.hb-tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}.hb-tags button{font-size:10px;padding:3px 5px;color:#d6bbff}.hb-muted{font-size:11px;line-height:1.5;color:#a8a3b8;margin:9px 0}.hb-link{display:block;margin:9px 0;color:var(--cyan);font-weight:600}.hb-category:focus-visible,.hb-store-button:focus-visible,.hb-tags button:focus-visible,.hb-link:focus-visible{outline:2px solid var(--pink);outline-offset:2px}@media(min-width:951px){.workspace>.hobby-browser:not([hidden]){flex:1 1 0;min-height:0}.hb-scroll{min-height:0}.hb-split{grid-template-rows:minmax(0,1fr)}}@media(max-width:950px){.hb-split{grid-template-columns:1fr}.hb-scroll{max-height:55vh}.hb-preview{max-height:none}.hb-categories{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}}@media(max-width:480px){.hb-table th,.hb-table td{font-size:10px;padding:5px 3px}.hb-store-button{font-size:10px}.hb-store-button .hb-logo{display:none}.hb-top h2{font-size:14px}}
 
 /* RC store country flags; local assets, not dependent on platform emoji support. */
 .hb-table th:first-child{width:32%}.hb-table th:nth-child(2){width:auto}.hb-table th:nth-child(3){width:82px}.hb-country-cell{white-space:nowrap;overflow-wrap:normal!important}.hb-country{display:inline-flex;align-items:center;gap:5px;vertical-align:middle;color:#e5e2ed}.hb-flag{width:24px;height:17px;object-fit:contain;flex:none;filter:drop-shadow(0 0 2px #000)}.hb-country-code{font:10px Consolas,monospace;color:#c6bcd4}.hb-country-provisional{font:700 10px Consolas,monospace;color:var(--yellow)}.hb-country-unknown{color:#888;font-size:14px}.hb-preview .hb-flag{width:30px;height:22px}.hb-preview .hb-country{white-space:normal}.hb-preview .hb-field .hb-muted{margin-top:5px}.hb-table th:nth-child(3){white-space:nowrap}@media(max-width:480px){.hb-table th:nth-child(3){width:60px}.hb-flag{width:20px;height:14px}.hb-country{gap:3px}.hb-country-code{font-size:9px}}
 
 /* RC selectors: share the directory's animated RGB highlight. */
 .hb-category,.hb-reset,.hb-tags button,.hb-toolbar input,.hb-toolbar select{border-color:var(--ua-frame-soft,#40324b)}
-.hb-category:hover,.hb-category[aria-pressed=true],.hb-tags button:hover,.hb-reset:hover{border-color:var(--ua-frame)!important;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) 75% 24% / .48),hsl(calc(var(--ua-frame-hue) + 75) 65% 20% / .23) 65%,#000)!important;color:var(--yellow)!important;box-shadow:inset 3px 0 var(--ua-frame)}
-.hb-table tr:hover td,.hb-table tr.hb-selected td{background:hsl(var(--ua-frame-hue) 65% 12%)!important;border-bottom-color:var(--ua-frame-divider)!important}
+.hb-category:hover,.hb-category[aria-pressed=true],.hb-tags button:hover,.hb-reset:hover{border-color:var(--ua-frame)!important;background:linear-gradient(90deg,hsl(var(--ua-frame-hue) calc(75% * var(--ua-rgb-saturation,1)) 24% / .48),hsl(calc(var(--ua-frame-hue) + 75) calc(65% * var(--ua-rgb-saturation,1)) 20% / .23) 65%,#000)!important;color:var(--yellow)!important;box-shadow:inset 3px 0 var(--ua-frame)}
+.hb-table tr:hover td,.hb-table tr.hb-selected td{background:hsl(var(--ua-frame-hue) calc(65% * var(--ua-rgb-saturation,1)) 12%)!important;border-bottom-color:var(--ua-frame-divider)!important}
 .hb-table tr:hover td:first-child,.hb-table tr.hb-selected td:first-child{box-shadow:inset 3px 0 var(--ua-frame)}
 .hb-category:focus-visible,.hb-store-button:focus-visible,.hb-tags button:focus-visible,.hb-link:focus-visible,.hb-toolbar :focus-visible{outline:2px solid var(--ua-frame);outline-offset:2px}
 
@@ -596,7 +596,7 @@ body::before,body::after{display:none!important}
 @keyframes ua-header-wave{from{--ua-header-hue:190}to{--ua-header-hue:550}}
 .topbar .konami-header{animation:none;}
 .topbar .konami-caption>span,.topbar .konami-shortcut>span{
- color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%);
+ color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) calc(96% * var(--ua-rgb-saturation,1)) calc(66% + (100% - 66%) * var(--ua-rgb-white,0)));
  text-shadow:0 0 6px currentColor;
 }
 /* Both header rows use the same color phase and character spacing. */
@@ -616,7 +616,7 @@ body::before,body::after{display:none!important}
 
 /* Shared rolling RGB phase for the caption, Konami code and community links. */
 .social-links{--ua-header-hue:190;animation:ua-header-wave 5s linear infinite;}
-.social-link .social-rgb-label>span,.social-link:has(.social-rgb-label) .social-logo,.social-link:has(.social-rgb-label) .social-arrow{color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%)!important;text-shadow:0 0 6px currentColor;}
+.social-link .social-rgb-label>span,.social-link:has(.social-rgb-label) .social-logo,.social-link:has(.social-rgb-label) .social-arrow{color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) calc(96% * var(--ua-rgb-saturation,1)) calc(66% + (100% - 66%) * var(--ua-rgb-white,0)))!important;text-shadow:0 0 6px currentColor;}
 .social-link:has(.social-rgb-label) .social-logo{--step:-1;}
 @media(prefers-reduced-motion:reduce){.social-links{animation:none!important;--ua-header-hue:190;}}
 
@@ -624,7 +624,7 @@ body::before,body::after{display:none!important}
 .social-link,.social-link:hover,.social-link:focus-visible{
  border:2px solid transparent!important;
  background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
- box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .36)!important;
 }
 .social-links{
  border-top:2px solid transparent!important;
@@ -634,7 +634,7 @@ body::before,body::after{display:none!important}
 }
 
 .brand-af{display:inline-flex;gap:0;align-items:baseline;}
-.brand-af>span{display:inline-block;color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) 96% 66%)!important;text-shadow:0 0 6px currentColor,0 0 12px currentColor;}
+.brand-af>span{display:inline-block;color:hsl(calc(var(--ua-header-hue) - var(--step,0)*28) calc(96% * var(--ua-rgb-saturation,1)) calc(66% + (100% - 66%) * var(--ua-rgb-white,0)))!important;text-shadow:0 0 6px currentColor,0 0 12px currentColor;}
 @media(prefers-reduced-motion:reduce){.brand-af{animation:none!important;--ua-header-hue:190;}}
 
 /* v2.7.5 — release date in the same rolling RGB wave as the header. */
@@ -658,7 +658,7 @@ body::before,body::after{display:none!important}
 .hb-toolbar .hb-search {
  border:2px solid transparent!important;
  background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box!important;
- box-shadow:0 0 9px hsl(var(--ua-frame-hue) 90% 58% / .36)!important;
+ box-shadow:0 0 9px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .36)!important;
 }
 
 /* v2.7.10 — use the actual outer-frame spectrum and shared root clock on the header lettering.
@@ -676,7 +676,7 @@ body::before,body::after{display:none!important}
  color:transparent!important;
  -webkit-text-fill-color:transparent;
  text-shadow:none!important;
- filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) 90% 58% / .35));
+ filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .35));
 }
 .brand-name .brand-af>span,
 .topbar .konami-header .konami-caption>span,
@@ -703,7 +703,7 @@ body::before,body::after{display:none!important}
  color:transparent!important;
  -webkit-text-fill-color:transparent;
  text-shadow:none!important;
- filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) 90% 58% / .35));
+ filter:drop-shadow(0 0 3px hsl(var(--ua-frame-hue) calc(90% * var(--ua-rgb-saturation,1)) calc(58% + (100% - 58%) * var(--ua-rgb-white,0)) / .35));
 }
 .brand .brand-tagline{align-self:flex-start;}
 #sheetNav .nav-item .nav-count,
@@ -723,3 +723,72 @@ body::before,body::after{display:none!important}
 
 /* Arcade shop focus, compact subgroups and hardware availability. */
 .hb-arcade-note{color:#a8a3b8;font-size:10px;margin:5px 0 0;line-height:1.35}.hb-table .hb-shop-group td{color:var(--yellow);font-weight:700;background:#13101b!important;letter-spacing:.025em;padding:6px 8px}.hb-shop-facts{display:flex;flex-wrap:wrap;gap:2px 8px;margin-top:3px;font-size:10px;line-height:1.35}.hb-shop-known{color:#9ee5b2}.hb-shop-unknown{color:#a8a3b8}.hb-table tr.hb-shop-group:hover td{background:#13101b!important;box-shadow:none!important}
+
+/* v2.7.23 — formerly yellow lettering uses the very same root-clock gradient
+   as the existing outer frames and header. Text-only spans preserve all panel,
+   button, sticky-header and artwork backgrounds. No new animation. */
+.uaf-rgb-text {
+  animation:none!important;
+  background:var(--ua-outer-gradient)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+  text-shadow:none!important;
+}
+/* Community lettering also shares the existing outer-frame clock, rather
+   than retaining its old independently timed character wave. */
+.social-links{animation:none!important;}
+.social-link .social-rgb-label {
+  background:var(--ua-outer-gradient)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+  text-shadow:none!important;
+}
+.social-link .social-rgb-label>span{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;}
+.social-link:has(.social-rgb-label) :is(.social-logo,.social-arrow){color:var(--ua-frame)!important;text-shadow:none!important;}
+@media(forced-colors:active){
+  .uaf-rgb-text,.social-link .social-rgb-label,.social-link .social-rgb-label>span{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;}
+  .social-link:has(.social-rgb-label) :is(.social-logo,.social-arrow){color:CanvasText!important;}
+}
+
+/* v2.7.24: one clock, all animated accents, shared appearance controls. */
+:root{animation:none!important;--ua-frame-hue:190;--ua-header-hue:var(--ua-frame-hue);--ua-rgb-saturation:1;--ua-rgb-white:0;--ua-settings-height:36px;}
+:root[data-ua-rgb="off"]{--ua-rgb-saturation:0;--ua-rgb-white:1;--ua-outer-gradient:linear-gradient(120deg,#fff,#fff);--ua-frame:#fff;--ua-frame-soft:#fff;--ua-frame-divider:#fff;--line:#fff;}
+/* Static artwork, flags and semantic colors are not filtered. */
+:root[data-ua-rgb="off"] :is(.uaf-rgb-text,.brand-name .brand-af,.brand .brand-tagline,.archive-footer .footer-credit,.archive-footer .footer-motto,.topbar .konami-header .konami-caption,.topbar .konami-header .konami-shortcut,.social-link .social-rgb-label){filter:none!important;text-shadow:none!important;}
+.topbar{overflow:visible!important;}
+.topbar .search-row{display:flex;align-items:center;gap:7px;position:relative;width:min(100%,387px);max-width:387px;}
+.topbar .search-row .searchbox{min-width:0;flex:1 1 0!important;max-width:340px;}
+.ua-settings-wrap{position:relative;flex:0 0 auto;align-self:center;z-index:200;}
+.ua-settings-button{display:grid;place-items:center;width:var(--ua-settings-height);height:var(--ua-settings-height);padding:0;border:2px solid transparent;border-radius:6px;background:linear-gradient(#000,#000) padding-box,var(--ua-outer-gradient) border-box;color:var(--ua-frame);cursor:pointer;box-shadow:0 0 7px color-mix(in srgb,var(--ua-frame) 25%,transparent);}
+.ua-settings-button:hover,.ua-settings-button[aria-expanded="true"]{background:linear-gradient(#171717,#171717) padding-box,var(--ua-outer-gradient) border-box;}
+.ua-settings-button:focus-visible,.ua-settings-panel :focus-visible{outline:2px solid var(--ua-frame);outline-offset:3px;}
+.ua-settings-panel[hidden]{display:none!important;}
+.ua-settings-panel{position:absolute;top:calc(100% + 9px);right:0;width:min(300px,calc(100vw - 24px));padding:14px;z-index:200;background:linear-gradient(#080808,#080808) padding-box,var(--ua-outer-gradient) border-box;border:2px solid transparent;border-radius:8px;box-shadow:0 12px 30px #000c;color:#eee;font:12px/1.5 Arial,sans-serif;text-align:left;}
+.ua-settings-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--ua-frame-divider);}
+.ua-settings-heading strong{font:700 13px Consolas,monospace;letter-spacing:.08em;background:var(--ua-outer-gradient);background-clip:text;-webkit-background-clip:text;color:transparent;}
+.ua-settings-heading button{border:0;background:none;color:#eee;font:20px/1 Arial;cursor:pointer;padding:0 3px;}
+.ua-setting-toggle,.ua-setting-range>span:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.ua-setting-toggle{margin:4px 0 14px;cursor:pointer;}
+.ua-switch{display:inline-flex;position:relative;width:40px;height:22px;flex:none;}
+.ua-switch input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0;z-index:1;width:100%;height:100%;}
+.ua-switch-track{width:40px;height:22px;border:1px solid var(--ua-frame);border-radius:20px;background:#292929;position:relative;}
+.ua-switch-track::after{content:'';position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s;}
+.ua-switch input:checked+.ua-switch-track{background:var(--ua-outer-gradient);}
+.ua-switch input:checked+.ua-switch-track::after{transform:translateX(18px);background:#111;box-shadow:0 0 0 1px #fff;}
+.ua-switch input:focus-visible+.ua-switch-track{outline:2px solid var(--ua-frame);outline-offset:3px;}
+.ua-setting-range{display:block;margin:13px 0;}
+.ua-setting-range output{font:700 12px Consolas,monospace;color:var(--ua-frame);}
+.ua-setting-range input{width:100%;height:18px;margin:7px 0 1px;accent-color:var(--ua-frame);cursor:pointer;}
+.ua-setting-range input:disabled{opacity:.45;cursor:not-allowed;}
+.ua-range-labels{display:flex;justify-content:space-between;font-size:10px;color:#aaa;}
+.ua-settings-reset{width:100%;padding:7px;border:1px solid var(--ua-frame-soft);border-radius:4px;background:#111;color:#eee;cursor:pointer;font:inherit;}
+@media(max-width:950px){.topbar .search-row{width:min(100%,340px);max-width:340px;}:root{--ua-settings-height:40px;}}
+@media(max-width:600px){.ua-settings-panel{right:0;}.topbar .search-row .searchbox{flex:1 1 0!important;}}
+@media(forced-colors:active){.ua-settings-heading strong{background:none;color:CanvasText}.ua-settings-button,.ua-settings-panel{border-color:ButtonText}.ua-switch-track{border-color:ButtonText;}}
+
+/* v2.7.25 — all legacy yellow lettering and existing RGB accents use the same spectrum. */
+:root{--ua-highlight-hue:var(--ua-frame-hue);}
