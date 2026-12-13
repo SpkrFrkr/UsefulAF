@@ -129,9 +129,28 @@ const vrProjectCovers={
     "fit": "contain"
   }
 };
+// LaunchBox community media, kept separate from the publisher cover list.
+const shelfMedia = {
+  "Cyberpunk 2077": {
+    "spine": "https://images.launchbox-app.com/00b6cebc-b841-473c-bd65-babb2eb369c2.jpg",
+    "render": "https://images.launchbox-app.com/14885213-9818-4386-9bbf-f9c29b64b107.png",
+    "source": "https://gamesdb.launchbox-app.com/games/images/14037-cyberpunk-2077"
+  },
+  "Dragon Age: Origins": {
+    "front": "https://images.launchbox-app.com/939585e9-480f-4b20-a4e8-f0d355b904c1.png",
+    "render": "https://images.launchbox-app.com/28109b2b-cc39-41fe-a79e-2aab54f1067a.png",
+    "source": "https://gamesdb.launchbox-app.com/games/images/843-dragon-age-origins"
+  },
+  "The Elder Scrolls: Skyrim": {
+    "spine": "https://images.launchbox-app.com/r2_5aecf2c2-f61b-465b-86d7-422f7b679626.png",
+    "front": "https://images.launchbox-app.com/58116330-d0fb-4165-8e92-29dc2a9d9465.jpg",
+    "render": "https://images.launchbox-app.com/8e4f94a5-2b7a-45fe-96ca-1e87196e7e14.png",
+    "source": "https://gamesdb.launchbox-app.com/games/images/2382-the-elder-scrolls-v-skyrim"
+  }
+};
 const officialCoverCache=new Map();
 async function officialPicture(img,title,valid,explicit=null){
- const urls=explicit||officialCoverUrls(title);const key=urls.join('|');
+ const urls=explicit||[...officialCoverUrls(title),...(shelfMedia[title]?.front?[shelfMedia[title].front]:[])];const key=urls.join('|');
  if(!urls.length){if(valid())img.dataset.ready='false';return}
  let promise=officialCoverCache.get(key);
  if(!promise){promise=(async()=>{let square=null;for(let i=0;i<urls.length;i+=3){const found=(await Promise.all(urls.slice(i,i+3).map(artworkImage))).filter(Boolean);const tall=found.find(a=>a.naturalWidth/a.naturalHeight<=.9);if(tall)return tall.src;if(!square)square=found.find(a=>a.naturalWidth/a.naturalHeight<=1.13)?.src||null;}return square})();officialCoverCache.set(key,promise)}
@@ -196,18 +215,37 @@ const carouselControls=libEl('div','lib-carousel-controls');carouselControls.hid
 const previousCover=libEl('button','lib-carousel-arrow','‹');previousCover.type='button';previousCover.setAttribute('aria-label','Scroll covers left');previousCover.setAttribute('aria-controls','gameCoverTrack');
 const nextCover=libEl('button','lib-carousel-arrow','›');nextCover.type='button';nextCover.setAttribute('aria-label','Scroll covers right');nextCover.setAttribute('aria-controls','gameCoverTrack');
 const carouselStatus=libEl('span','lib-carousel-status');carouselControls.append(previousCover,carouselStatus,nextCover);libView.prepend(carouselControls);
-function updateCarouselArrows(){updateShelfLayout()}
-function moveShelf(direction){const cards=shelfCards();if(!cards.length)return;const current=shelfActiveIndex();const next=Math.max(0,Math.min(cards.length-1,current+direction));const card=cards[next];const group=card?.libraryGroup;const sheet=card?.librarySheet;if(card)setShelfActive(card,{scroll:true,focus:true,preview:!!(group&&sheet),group,sheet});}
-previousCover.onclick=()=>moveShelf(-1);nextCover.onclick=()=>moveShelf(1);libGrid.addEventListener('scroll',()=>{if(libView.classList.contains('is-carousel'))requestAnimationFrame(updateShelfLayout)},{passive:true});window.addEventListener('resize',updateCarouselArrows);
-libGrid.addEventListener('keydown',e=>{if(!libView.classList.contains('is-carousel')||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const cards=shelfCards();const i=cards.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?cards.length-1:Math.max(0,Math.min(cards.length-1,i+(e.key==='ArrowRight'?1:-1)));const card=cards[next];if(card)setShelfActive(card,{scroll:true,focus:true,preview:!!(card.libraryGroup&&card.librarySheet),group:card.libraryGroup,sheet:card.librarySheet});});
+function shelfCards(){return [...libGrid.querySelectorAll('.lib-card')]}
+function shelfActiveIndex(){return Math.max(0,shelfCards().findIndex(card=>card.classList.contains('is-shelf-active')))}
+function shelfEnabled(){return libView.classList.contains('is-carousel')&&!libView.hidden}
+let shelfRAF=0,shelfSettle=0;
+function updateShelfLayout(){
+ if(!shelfEnabled())return;
+ const cards=shelfCards();if(!cards.length)return;
+ const middle=libGrid.scrollLeft+libGrid.clientWidth/2;
+ let closest=0,best=Infinity;
+ for(let i=0;i<cards.length;i++){const card=cards[i],d=card.offsetLeft+card.offsetWidth/2-middle;if(Math.abs(d)<best){closest=i;best=Math.abs(d)}
+  const r=d/Math.max(1,card.offsetWidth),abs=Math.abs(r);
+  card.style.setProperty('--shelf-angle',Math.max(-72,Math.min(72,-r*62-10))+'deg');
+  card.style.setProperty('--shelf-z',Math.max(-70,26-abs*29)+'px');
+  card.style.zIndex=String(500-Math.round(abs*10));
+ }
+ for(let i=0;i<cards.length;i++){cards[i].classList.toggle('is-shelf-active',i===closest);cards[i].setAttribute('aria-pressed',String(i===closest))}
+ previousCover.disabled=closest===0;nextCover.disabled=closest===cards.length-1;
+ carouselStatus.textContent=(closest+1)+' / '+cards.length+' · '+cards[closest].libraryGroup.title;
+ return cards[closest];
+}
+function shelfPreview(){const card=updateShelfLayout();if(card&&chosenGame!==card.libraryGroup.title){chosenGame=card.libraryGroup.title;libPreview(card.libraryGroup,card.librarySheet,false)}}
+function queueShelfLayout(){if(!shelfEnabled())return;cancelAnimationFrame(shelfRAF);shelfRAF=requestAnimationFrame(updateShelfLayout);clearTimeout(shelfSettle);shelfSettle=setTimeout(shelfPreview,130)}
+function centerShelfCard(card,{behavior='smooth'}={}){if(!card||!shelfEnabled())return;const target=card.offsetLeft+card.offsetWidth/2-libGrid.clientWidth/2;libGrid.scrollTo({left:Math.max(0,target),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':behavior});queueShelfLayout()}
+function setShelfActive(card,{scroll=true,focus=false,preview=false,group=null,sheet=null}={}){if(!card)return;if(scroll)centerShelfCard(card);if(focus)card.focus({preventScroll:true});if(preview&&group&&sheet){chosenGame=group.title;libPreview(group,sheet,false)}}
+function moveShelf(direction){const cards=shelfCards();const i=Math.max(0,Math.min(cards.length-1,shelfActiveIndex()+direction));const card=cards[i];if(card)setShelfActive(card,{scroll:true,preview:true,group:card.libraryGroup,sheet:card.librarySheet})}
+previousCover.onclick=()=>moveShelf(-1);nextCover.onclick=()=>moveShelf(1);
+libGrid.addEventListener('scroll',queueShelfLayout,{passive:true});window.addEventListener('resize',queueShelfLayout);
+libGrid.addEventListener('wheel',e=>{if(!shelfEnabled()||e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;if((e.deltaY<0&&libGrid.scrollLeft<=0)||(e.deltaY>0&&libGrid.scrollLeft+libGrid.clientWidth>=libGrid.scrollWidth-2))return;e.preventDefault();libGrid.scrollLeft+=e.deltaY*(e.deltaMode===1?24:1)},{passive:false});
+libGrid.addEventListener('keydown',e=>{if(!shelfEnabled()||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const cards=shelfCards();if(!cards.length)return;e.preventDefault();const i=e.key==='Home'?0:e.key==='End'?cards.length-1:Math.max(0,Math.min(cards.length-1,shelfActiveIndex()+(e.key==='ArrowRight'?1:-1)));const card=cards[i];setShelfActive(card,{scroll:true,focus:true,preview:true,group:card.libraryGroup,sheet:card.librarySheet})});
 const viewToggle=document.getElementById('coverViewToggle');
 viewToggle.onclick=()=>{carouselMode=!carouselMode;try{localStorage.setItem('usefulaf-box-shelf-view',carouselMode?'1':'0')}catch{}renderAtTop()};
-
-function shelfCards(){return [...libGrid.querySelectorAll('.lib-card')]}
-function shelfActiveIndex(){const cards=shelfCards();let i=cards.findIndex(card=>card.classList.contains('is-shelf-active'));if(i<0)i=Math.max(0,cards.findIndex(card=>card.getAttribute('aria-pressed')==='true'));return i<0?0:i}
-function updateShelfLayout(){if(!libView.classList.contains('is-carousel'))return;const cards=shelfCards();if(!cards.length)return;let active=shelfActiveIndex();active=Math.max(0,Math.min(cards.length-1,active));cards.forEach((card,i)=>{const delta=i-active,abs=Math.abs(delta),sign=Math.sign(delta)||0;const angle=delta===0?0:(delta<0?58:-58);const shift=delta===0?0:(-sign*(46+Math.max(0,3-abs)*6));const scale=delta===0?1:Math.max(.56,1-abs*.12);const depth=delta===0?84:Math.max(0,56-abs*12);const fade=delta===0?1:Math.max(.36,1-abs*.12);card.classList.toggle('is-shelf-active',i===active);card.style.setProperty('--shelf-angle',angle+'deg');card.style.setProperty('--shelf-shift',shift+'px');card.style.setProperty('--shelf-scale',scale.toFixed(3));card.style.setProperty('--shelf-depth',depth+'px');card.style.setProperty('--shelf-opacity',fade.toFixed(3));card.style.zIndex=String(200-abs)});previousCover.disabled=active<=0;nextCover.disabled=active>=cards.length-1;}
-function centerShelfCard(card,{behavior='smooth'}={}){if(!card||!libView.classList.contains('is-carousel'))return;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const target=card.offsetLeft-(libGrid.clientWidth-card.offsetWidth)/2;libGrid.scrollTo({left:Math.max(0,target),behavior:reduce?'instant':behavior});}
-function setShelfActive(card,{scroll=true,focus=false,preview=false,group=null,sheet=null}={}){if(!card)return;for(const other of shelfCards())other.classList.toggle('is-shelf-active',other===card);updateShelfLayout();if(scroll)centerShelfCard(card);if(focus)card.focus({preventScroll:true});if(preview&&group&&sheet)libPreview(group,sheet,false);}
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
 const controls=document.getElementById('gameControls');
 function libStop(){libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';libCredit.replaceChildren();}
@@ -217,7 +255,7 @@ function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;
 async function libPreview(group,sheet,auto){libStop();const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
  libTitle.textContent=group.title;libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);
  if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);libSource('Artwork / project: '+project.name,project.artSource||project.source);return;}
- if(carouselMode&&carouselPages.has(sheet.name)){const frame=libEl('div','lib-official-preview');const titles=group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title];const direct=group.title==='Pokémon Brilliant Diamond / Shining Pearl'?officialDirect[group.title]:null;const covers=direct?direct.map(url=>officialCoverSlot(group.title,[url])):titles.map(t=>officialCoverSlot(t));for(const {slot,image,title,explicit} of covers){frame.append(slot);officialPicture(image,title,valid,explicit)}libMedia.replaceChildren(frame);return;}
+ if(carouselMode&&carouselPages.has(sheet.name)){const frame=libEl('div','lib-official-preview');const titles=group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title];const direct=group.title==='Pokémon Brilliant Diamond / Shining Pearl'?officialDirect[group.title]:null;const covers=direct?direct.map(url=>officialCoverSlot(group.title,[url])):titles.map(t=>officialCoverSlot(t));for(const {slot,image,title,explicit} of covers){frame.append(slot);officialPicture(image,title,valid,explicit)}libMedia.replaceChildren(frame);const media=shelfMedia[group.title];if(media){const render=libEl('img','lib-launchbox-render');render.alt=group.title+' — LaunchBox 3D box';render.referrerPolicy='no-referrer';artworkImage(media.render).then(loaded=>{if(loaded&&valid()){render.src=loaded.src;libMedia.replaceChildren(render)}});const a=libEl('a','','LaunchBox 3D box artwork ↗');a.href=media.render;a.target='_blank';a.rel='noopener noreferrer';libCredit.append(a);libCredit.append(document.createTextNode(' · '));const source=libEl('a','','Artwork database');source.href=media.source;source.target='_blank';source.rel='noopener noreferrer';libCredit.append(source)}return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
  const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null).then(()=>{const c=GAME_BANNERS.hardwareCredits?.[group.title];if(valid()&&c&&picture.dataset.source?.startsWith('https://')){const a=libEl('a','',c.author+' · '+c.license);a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';libCredit.replaceChildren(document.createTextNode('Console photo: '),a);}});
  // Actual media from existing project URLs, not scraped from arbitrary third-party HTML.
@@ -260,12 +298,12 @@ function syncGameLibrary(global){
  libView.hidden=!on;tableShell.hidden=on;if(on)controls.hidden=true;
  const buildKey=sheet.name+':'+sideways;if(on&&libBuilt===buildKey)return;
  // A category change must cancel previous media requests and rebuild the grid.
- libStop();libraryEpoch++;libObserver?.disconnect();libObserver=null;libBuilt=null;libGrid.replaceChildren();libResources.replaceChildren();
+ clearTimeout(shelfSettle);cancelAnimationFrame(shelfRAF);libStop();libraryEpoch++;libObserver?.disconnect();libObserver=null;libBuilt=null;libGrid.replaceChildren();libResources.replaceChildren();
  if(!on)return;
  libBuilt=buildKey;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const groups=sideways?carouselGroups(sheet):[...gameGroups(sheet).values()];carouselStatus.textContent=groups.length+' collections · Swipe or use arrows';
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent=sideways?'Choose a game box':'Choose a collection';libInfo.textContent=sideways?groups.length+' collections · Hover for details, click to center and select':groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
- const load=card=>{for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else if(sideways)officialPicture(image,title,()=>valid(card),explicit);else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',explicit)}};
+ const load=card=>{if(sideways&&card.shelfSpine){const src=shelfMedia[card.libraryGroup.title]?.spine;if(src){artworkImage(src).then(img=>{if(img&&valid(card)){const spine=card.shelfSpine;const art=libEl('img','case-spine-art');art.src=img.src;art.alt='';spine.replaceChildren(art)}})}}for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else if(sideways)officialPicture(image,title,()=>valid(card),explicit);else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',explicit)}};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
  for(const group of groups){
@@ -277,22 +315,28 @@ function syncGameLibrary(global){
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
   else if(!sideways&&sheet.name==='MODLISTS & TOTAL CONVERSION MODS')frame.classList.add('lib-portrait-fit');
   for(const {slot} of covers)frame.append(slot);
+  let displayFrame=frame;
   if(sideways){
    card.classList.add('shelf-case-card');
-   const spine=libEl('span','lib-case-spine',vrProject?.name||group.title);spine.setAttribute('aria-hidden','true');
-   const edge=libEl('span','lib-case-edge');edge.setAttribute('aria-hidden','true');
-   const topEdge=libEl('span','lib-case-top-edge');topEdge.setAttribute('aria-hidden','true');
-   frame.append(spine,edge,topEdge);
+   const scene=libEl('div','shelf-scene');const cube=libEl('div','shelf-cube');
+   frame.classList.add('case-front');cube.append(frame);
+   const name=vrProject?.name||group.title;
+   const makeFace=(cls,label='')=>{const f=libEl('div','case-face '+cls);f.setAttribute('aria-hidden','true');if(label)f.append(libEl('span','case-face-title',label));cube.append(f);return f};
+   const spine=makeFace('case-left',name);card.shelfSpine=spine;
+   makeFace('case-right',name);makeFace('case-back',name);makeFace('case-top');makeFace('case-bottom');
+   scene.append(cube);displayFrame=scene;
+   card.style.setProperty('--case-color',vrProject?.color||'#30343c');
+   card.setAttribute('aria-label',group.title+' — '+group.count+' resources');
   }
   if(vrProject){card.classList.add('vr-project-card');frame.style.setProperty('--vr-case-color',vrProject.color);frame.dataset.spine=vrProject.name;}
-  card.libraryArtwork=covers;card.libraryGroup=group;card.librarySheet=sheet;if(sideways&&group.section)card.append(libEl('span','lib-carousel-section',group.section));card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));
-  card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>{if(sideways)setShelfActive(card,{scroll:false,preview:true,group,sheet});else libPreview(group,sheet,true)},140)});
+  card.libraryArtwork=covers;card.libraryGroup=group;card.librarySheet=sheet;if(sideways&&group.section)card.append(libEl('span','lib-carousel-section',group.section));card.append(displayFrame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.count+' '+(group.count===1?'resource':'resources')));
+  card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);previewTimer=setTimeout(()=>{if(!sideways)libPreview(group,sheet,true)},140)});
   card.addEventListener('pointerleave',()=>{clearTimeout(previewTimer);clearTimeout(videoTimer)});
-  card.addEventListener('focus',()=>{clearTimeout(previewTimer);previewTimer=setTimeout(()=>{if(sideways)setShelfActive(card,{scroll:true,preview:true,group,sheet});else libPreview(group,sheet,false)},160)});
-  card.addEventListener('blur',()=>clearTimeout(previewTimer));card.onclick=()=>{clearTimeout(previewTimer);if(sideways)setShelfActive(card,{scroll:true,focus:false,preview:false,group,sheet});libSelect(group,sheet,card)};
+  card.addEventListener('focus',()=>{clearTimeout(previewTimer);previewTimer=setTimeout(()=>{if(!sideways)libPreview(group,sheet,false)},160)});
+  card.addEventListener('blur',()=>clearTimeout(previewTimer));card.onclick=()=>{clearTimeout(previewTimer);if(sideways)setShelfActive(card,{scroll:true,preview:true,group,sheet});else libSelect(group,sheet,card)};
   libGrid.append(card);if(io)io.observe(card);else load(card);
  }
- if(sideways){const initial=shelfCards().find(card=>card.libraryGroup?.title===chosenGame)||shelfCards()[0];if(initial){initial.setAttribute('aria-pressed','true');setShelfActive(initial,{scroll:false,preview:true,group:initial.libraryGroup,sheet});}requestAnimationFrame(updateCarouselArrows);}
+ if(sideways){const initial=shelfCards().find(card=>card.libraryGroup?.title===chosenGame)||shelfCards()[0];if(initial){initial.setAttribute('aria-pressed','true');setShelfActive(initial,{scroll:false,preview:true,group:initial.libraryGroup,sheet});}requestAnimationFrame(shelfPreview);}
 }
 // app.js initializes before this module.
 syncGameLibrary(!!$('searchInput').value.trim());
