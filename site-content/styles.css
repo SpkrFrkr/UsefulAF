@@ -921,3 +921,27 @@ body::before,body::after{display:none!important}
 
 /* v2.7.77: single-platform console previews use the shared resource style. */
 .hb-platform-heading{color:var(--yellow);font-size:13px;margin:12px 0 4px}.hb-platform-resource{margin:0 0 8px}.hb-platform-resource .lib-resource-detail{margin:4px 0 0}.hb-platform-resource .resource-link-list{overflow-wrap:anywhere}
+
+/* v2.7.78 — the shared RGB spectrum flows along scroll thumbs and range tracks. */
+:root{
+ --ua-scroll-stops:hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 75) calc(95% * var(--ua-rgb-saturation,1)) calc(67% + (100% - 67%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 135) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 225) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(calc(var(--ua-frame-hue) + 290) calc(95% * var(--ua-rgb-saturation,1)) calc(60% + (100% - 60%) * var(--ua-rgb-white,0))),hsl(var(--ua-frame-hue) calc(96% * var(--ua-rgb-saturation,1)) calc(61% + (100% - 61%) * var(--ua-rgb-white,0)));
+}
+:root[data-ua-rgb="off"]{--ua-scroll-stops:var(--ua-static-color,#fff),var(--ua-static-color,#fff);}
+/* Chromium/WebKit: non-auto standard scrollbar properties suppress custom pseudo-elements. */
+@supports selector(::-webkit-scrollbar){
+ *{scrollbar-color:auto;scrollbar-width:auto;}
+ ::-webkit-scrollbar-thumb,::-webkit-scrollbar-thumb:hover{background:linear-gradient(var(--ua-scroll-angle,180deg),var(--ua-scroll-stops));background-clip:padding-box;border:2px solid var(--scroll-track);border-radius:8px;}
+ ::-webkit-scrollbar-thumb:horizontal{--ua-scroll-angle:90deg;}
+}
+/* Native range controls retain their keyboard, pointer and touch behavior. The static
+   hue picker keeps its fixed color scale so that positions continue to select the right hue. */
+.ua-setting-range input[type=range]:not(#uaStaticColor){appearance:none;-webkit-appearance:none;background:transparent;}
+.ua-setting-range input[type=range]:not(#uaStaticColor)::-webkit-slider-runnable-track{height:8px;border-radius:5px;background:var(--ua-outer-gradient);}
+.ua-setting-range input[type=range]:not(#uaStaticColor)::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:16px;height:16px;margin-top:-4px;border:2px solid #fff;border-radius:50%;background:var(--ua-frame);box-shadow:0 0 0 1px #222;}
+.ua-setting-range input[type=range]:not(#uaStaticColor)::-moz-range-track{height:8px;border-radius:5px;background:var(--ua-outer-gradient);}
+.ua-setting-range input[type=range]:not(#uaStaticColor)::-moz-range-thumb{width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:var(--ua-frame);box-shadow:0 0 0 1px #222;}
+@media(forced-colors:active){
+ *{scrollbar-color:auto!important;}
+ ::-webkit-scrollbar-thumb,::-webkit-scrollbar-thumb:hover{background:ButtonText!important;border-color:Canvas!important;}
+ .ua-setting-range input[type=range]:not(#uaStaticColor){appearance:auto;-webkit-appearance:auto;accent-color:auto;}
+}
