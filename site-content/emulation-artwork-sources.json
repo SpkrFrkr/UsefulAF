@@ -1,0 +1,2548 @@
+{
+  "source": "https://github.com/libretro/retroarch-assets/tree/master/xmb/systematic",
+  "notes": "Hardware illustrations from Systematic; remote sources, existing local silhouettes as fallback. Unmatched systems remain labeled. Existing compatibility labels, including experimental support, are preserved. Broad platform families are not exhaustive lists.",
+  "emulators": {
+    "86Box": [
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      }
+    ],
+    "Altirra": [
+      {
+        "label": "Atari 8-bit computers",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%208-bit%20Family.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-8-bit-computers.svg"
+      },
+      {
+        "label": "Atari 5200",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%205200.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-5200.svg"
+      }
+    ],
+    "AppleWin": [
+      {
+        "label": "Apple II",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20II.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/apple-ii.svg"
+      }
+    ],
+    "ares": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Satellaview",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Satellaview.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/satellaview.svg"
+      },
+      {
+        "label": "SuFami Turbo",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Sufami%20Turbo.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sufami-turbo.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo 64DD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064DD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64dd.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "Pocket Challenge V2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Benesse%20-%20Pocket%20Challenge%20V2.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pocket-challenge-v2.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "My Vision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nichibutsu%20-%20My%20Vision.png"
+      },
+      {
+        "label": "Arcade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/MAME.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/arcade.svg"
+      },
+      {
+        "label": "Atari 2600 (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png"
+      },
+      {
+        "label": "MSX (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png"
+      },
+      {
+        "label": "MSX2 (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX2.png"
+      },
+      {
+        "label": "PC Engine CD (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png"
+      },
+      {
+        "label": "Neo Geo AES (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo.png"
+      },
+      {
+        "label": "PlayStation (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png"
+      },
+      {
+        "label": "ZX Spectrum (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sinclair%20-%20ZX%20Spectrum.png"
+      },
+      {
+        "label": "LaserActive (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Pioneer%20-%20LaserActive.png"
+      }
+    ],
+    "Atari800": [
+      {
+        "label": "Atari 8-bit computers",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%208-bit%20Family.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-8-bit-computers.svg"
+      },
+      {
+        "label": "Atari 5200",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%205200.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-5200.svg"
+      }
+    ],
+    "Azahar": [
+      {
+        "label": "Nintendo 3DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%203DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-3ds.svg"
+      }
+    ],
+    "Basilisk II": [
+      {
+        "label": "Macintosh 68K",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20Macintosh.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/macintosh-68k.svg"
+      }
+    ],
+    "BGB": [
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      }
+    ],
+    "BigPEmu": [
+      {
+        "label": "Atari Jaguar",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-jaguar.svg"
+      },
+      {
+        "label": "Jaguar CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/jaguar-cd.svg"
+      }
+    ],
+    "BizHawk": [
+      {
+        "label": "3DO",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/The%203DO%20Company%20-%203DO.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/3do.svg"
+      },
+      {
+        "label": "Apple II",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20II.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/apple-ii.svg"
+      },
+      {
+        "label": "Arcade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/MAME.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/arcade.svg"
+      },
+      {
+        "label": "Atari 2600",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-2600.svg"
+      },
+      {
+        "label": "Atari 7800",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%207800.png"
+      },
+      {
+        "label": "Atari Jaguar",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-jaguar.svg"
+      },
+      {
+        "label": "Jaguar CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/jaguar-cd.svg"
+      },
+      {
+        "label": "Atari Lynx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Lynx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-lynx.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "Amiga",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Amiga.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga.svg"
+      },
+      {
+        "label": "Commodore 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/commodore-64.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "Doom engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOOM.png"
+      },
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      },
+      {
+        "label": "Fairchild Channel F",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Fairchild%20-%20Channel%20F.png"
+      },
+      {
+        "label": "Vectrex",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/GCE%20-%20Vectrex.png"
+      },
+      {
+        "label": "Odyssey 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Magnavox%20-%20Odyssey2.png"
+      },
+      {
+        "label": "Intellivision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Mattel%20-%20Intellivision.png"
+      },
+      {
+        "label": "MSX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "PC-FX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC-FX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-fx.svg"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "Nintendo 3DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%203DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-3ds.svg"
+      },
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      },
+      {
+        "label": "Nintendo DSi",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DSi.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-dsi.svg"
+      },
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo 64DD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064DD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64dd.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      },
+      {
+        "label": "Satellaview",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Satellaview.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/satellaview.svg"
+      },
+      {
+        "label": "Virtual Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Virtual%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/virtual-boy.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "ZX Spectrum",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sinclair%20-%20ZX%20Spectrum.png"
+      },
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      },
+      {
+        "label": "TI-83",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Texas%20Instruments%20-%20TI-83.png"
+      },
+      {
+        "label": "TIC-80",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/TIC-80.png"
+      },
+      {
+        "label": "Uzebox",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Uzebox.png"
+      }
+    ],
+    "BlastEm": [
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "SC-3000",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sc-3000.svg"
+      },
+      {
+        "label": "Sega Pico",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20PICO.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-pico.svg"
+      },
+      {
+        "label": "Sega Copera",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-copera.svg",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Yamaha%20-%20Copera.png"
+      }
+    ],
+    "bsnes": [
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      }
+    ],
+    "Cemu": [
+      {
+        "label": "Wii U",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Wii%20U%20WUP-001%20WT.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wii-u.svg"
+      }
+    ],
+    "CxBx Reloaded": [
+      {
+        "label": "Xbox",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20Xbox.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/xbox.svg"
+      },
+      {
+        "label": "Sega Chihiro (experimental)",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-chihiro-experimental.svg"
+      }
+    ],
+    "Delta": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive (beta)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive-beta.svg"
+      }
+    ],
+    "Demul": [
+      {
+        "label": "Dreamcast",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Dreamcast.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dreamcast.svg"
+      },
+      {
+        "label": "NAOMI",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Naomi.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/naomi.svg"
+      },
+      {
+        "label": "NAOMI 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Naomi%202.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/naomi-2.svg"
+      },
+      {
+        "label": "Hikaru",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/hikaru.svg"
+      },
+      {
+        "label": "Sega System SP",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-system-sp.svg"
+      },
+      {
+        "label": "Atomiswave",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atomiswave.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atomiswave.svg"
+      },
+      {
+        "label": "Gaelco PowerVR",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/gaelco-powervr.svg"
+      },
+      {
+        "label": "Cave CV1000",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cave-cv1000.svg"
+      }
+    ],
+    "DeSmuME": [
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      }
+    ],
+    "Dolphin": [
+      {
+        "label": "GameCube",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20GameCube.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/gamecube.svg"
+      },
+      {
+        "label": "Wii",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Wii%20RVL-001%20WT.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wii.svg"
+      },
+      {
+        "label": "Triforce (arcade)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Namco%2C%20Sega%2C%20Nintendo%20-%20TriForce%20%28Cartridges%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/triforce-arcade.svg"
+      }
+    ],
+    "DOSBox Staging": [
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      }
+    ],
+    "DOSBox-X": [
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      },
+      {
+        "label": "PC-98",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC-98.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-98.svg"
+      }
+    ],
+    "DOSBox": [
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      }
+    ],
+    "DraStic": [
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      }
+    ],
+    "DuckStation": [
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      }
+    ],
+    "Eden": [
+      {
+        "label": "Nintendo Switch",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Switch.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-switch.svg"
+      }
+    ],
+    "FCEUX": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "Dendy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dendy.svg"
+      }
+    ],
+    "Final Burn Alpha": [
+      {
+        "label": "Capcom CPS-1 / CPS-2 / CPS-3",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/capcom-cps-1-cps-2-cps-3.svg"
+      },
+      {
+        "label": "Neo Geo MVS / AES",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-mvs-aes.svg"
+      },
+      {
+        "label": "IGS PGM",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/igs-pgm.svg"
+      },
+      {
+        "label": "Cave",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cave.svg"
+      },
+      {
+        "label": "Konami",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/konami.svg"
+      },
+      {
+        "label": "Sega System boards",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-system-boards.svg"
+      },
+      {
+        "label": "Taito",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/taito.svg"
+      },
+      {
+        "label": "Toaplan",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/toaplan.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "MSX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "Neo Geo CD (experimental)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-cd-experimental.svg"
+      }
+    ],
+    "FinalBurn Neo": [
+      {
+        "label": "Capcom CPS-1 / CPS-2 / CPS-3",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/capcom-cps-1-cps-2-cps-3.svg"
+      },
+      {
+        "label": "Neo Geo MVS"
+      },
+      {
+        "label": "IGS PGM / PGM2"
+      },
+      {
+        "label": "Cave",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cave.svg"
+      },
+      {
+        "label": "Sega System 1–32"
+      },
+      {
+        "label": "Namco"
+      },
+      {
+        "label": "Konami",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/konami.svg"
+      },
+      {
+        "label": "Data East"
+      },
+      {
+        "label": "Midway"
+      },
+      {
+        "label": "Psikyo"
+      },
+      {
+        "label": "Taito",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/taito.svg"
+      },
+      {
+        "label": "Toaplan",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/toaplan.svg"
+      },
+      {
+        "label": "Atari 2600",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-2600.svg"
+      },
+      {
+        "label": "Bally Astrocade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bally%20-%20Astrocade.png"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "Fairchild Channel F",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Fairchild%20-%20Channel%20F.png"
+      },
+      {
+        "label": "MSX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "Neo Geo AES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo.png"
+      },
+      {
+        "label": "Neo Geo CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20CD.png"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "ZX Spectrum",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sinclair%20-%20ZX%20Spectrum.png"
+      }
+    ],
+    "Flycast": [
+      {
+        "label": "Dreamcast",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Dreamcast.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dreamcast.svg"
+      },
+      {
+        "label": "NAOMI",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Naomi.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/naomi.svg"
+      },
+      {
+        "label": "NAOMI 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Naomi%202.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/naomi-2.svg"
+      },
+      {
+        "label": "Sega System SP",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-system-sp.svg"
+      },
+      {
+        "label": "Atomiswave",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atomiswave.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atomiswave.svg"
+      }
+    ],
+    "FS-UAE": [
+      {
+        "label": "Amiga",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Amiga.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga.svg"
+      },
+      {
+        "label": "Amiga CD32",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20CD32.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga-cd32.svg"
+      },
+      {
+        "label": "CDTV",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20CDTV.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cdtv.svg"
+      }
+    ],
+    "Gearboy": [
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      }
+    ],
+    "Gearcoleco": [
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "Coleco ADAM",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision%20ADAM.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/coleco-adam.svg"
+      }
+    ],
+    "Gearsystem": [
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      }
+    ],
+    "Genesis Plus GX": [
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      }
+    ],
+    "Hatari": [
+      {
+        "label": "Atari ST / STE",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20ST.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-st-ste.svg"
+      },
+      {
+        "label": "Atari TT",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-tt.svg"
+      },
+      {
+        "label": "Atari Falcon",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-falcon.svg"
+      }
+    ],
+    "Higan": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Game Boy Player"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "SC-3000",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sc-3000.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "MSX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx.svg"
+      },
+      {
+        "label": "MSX2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX2.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx2.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "SwanCrystal",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color%20SCT-001%20R.png"
+      },
+      {
+        "label": "Pocket Challenge V2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Benesse%20-%20Pocket%20Challenge%20V2.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pocket-challenge-v2.svg"
+      }
+    ],
+    "Hypseus Singe": [
+      {
+        "label": "LaserDisc arcade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Dragons%20Lair.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/laserdisc-arcade.svg"
+      }
+    ],
+    "Kega Fusion": [
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "SC-3000",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sc-3000.svg"
+      },
+      {
+        "label": "SF-7000",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sf-7000.svg"
+      },
+      {
+        "label": "Sega Pico",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20PICO.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-pico.svg"
+      }
+    ],
+    "Kenji-NX": [
+      {
+        "label": "Nintendo Switch",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Switch.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-switch.svg"
+      }
+    ],
+    "KytyPS5": [
+      {
+        "label": "PlayStation 5",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%205.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-5.svg"
+      }
+    ],
+    "Lemuroid": [
+      {
+        "label": "Atari 2600",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-2600.svg"
+      },
+      {
+        "label": "Atari 7800",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%207800.png"
+      },
+      {
+        "label": "Atari Lynx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Lynx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-lynx.svg"
+      },
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      },
+      {
+        "label": "Nintendo 3DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%203DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-3ds.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      },
+      {
+        "label": "PlayStation Portable",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%20Portable.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-portable.svg"
+      },
+      {
+        "label": "Arcade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/MAME.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/arcade.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      }
+    ],
+    "Mame": [
+      {
+        "label": "Arcade (many boards)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/MAME.png"
+      },
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Virtual Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Virtual%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/virtual-boy.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      },
+      {
+        "label": "Dreamcast",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Dreamcast.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dreamcast.svg"
+      },
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "Neo Geo AES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo.png"
+      },
+      {
+        "label": "Neo Geo CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20CD.png"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "Atari 2600",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-2600.svg"
+      },
+      {
+        "label": "Atari 5200",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%205200.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-5200.svg"
+      },
+      {
+        "label": "Atari 7800",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%207800.png"
+      },
+      {
+        "label": "Atari Jaguar",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-jaguar.svg"
+      },
+      {
+        "label": "Atari Lynx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Lynx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-lynx.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "Intellivision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Mattel%20-%20Intellivision.png"
+      },
+      {
+        "label": "Vectrex",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/GCE%20-%20Vectrex.png"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "Commodore 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/commodore-64.svg"
+      },
+      {
+        "label": "Amiga",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Amiga.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga.svg"
+      },
+      {
+        "label": "Apple II",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20II.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/apple-ii.svg"
+      },
+      {
+        "label": "MSX / MSX2"
+      },
+      {
+        "label": "ZX Spectrum",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sinclair%20-%20ZX%20Spectrum.png"
+      },
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      }
+    ],
+    "Mednafen": [
+      {
+        "label": "Apple II",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20II.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/apple-ii.svg"
+      },
+      {
+        "label": "Atari Lynx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Lynx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-lynx.svg"
+      },
+      {
+        "label": "Neo Geo Pocket",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket.svg"
+      },
+      {
+        "label": "Neo Geo Pocket Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/SNK%20-%20Neo%20Geo%20Pocket%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/neo-geo-pocket-color.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Virtual Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Virtual%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/virtual-boy.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "PC-FX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC-FX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-fx.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      },
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      }
+    ],
+    "melonDS": [
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      },
+      {
+        "label": "Nintendo DSi",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DSi.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-dsi.svg"
+      }
+    ],
+    "Mesen": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      },
+      {
+        "label": "Satellaview",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Satellaview.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/satellaview.svg"
+      },
+      {
+        "label": "SuFami Turbo",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Sufami%20Turbo.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sufami-turbo.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "PC Engine CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20CD%20-%20TurboGrafx-CD%20HES-CDR-01%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine-cd.svg"
+      },
+      {
+        "label": "SuperGrafx",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20SuperGrafx.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/supergrafx.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "ColecoVision",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Coleco%20-%20ColecoVision.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/colecovision.svg"
+      },
+      {
+        "label": "WonderSwan",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan.svg"
+      },
+      {
+        "label": "WonderSwan Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Bandai%20-%20WonderSwan%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wonderswan-color.svg"
+      },
+      {
+        "label": "Pocket Challenge V2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Benesse%20-%20Pocket%20Challenge%20V2.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pocket-challenge-v2.svg"
+      }
+    ],
+    "mGBA": [
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      }
+    ],
+    "Mupen 64 Plus": [
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo 64DD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064DD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64dd.svg"
+      }
+    ],
+    "Nemulator": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "PC Engine",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC%20Engine%20-%20TurboGrafx%2016.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-engine.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Arcade",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/MAME.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/arcade.svg"
+      }
+    ],
+    "Nestopia": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "Dendy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dendy.svg"
+      }
+    ],
+    "NetherSX2": [
+      {
+        "label": "PlayStation 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%202.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-2.svg"
+      }
+    ],
+    "Nintendulator": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      }
+    ],
+    "openMSX": [
+      {
+        "label": "MSX",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx.svg"
+      },
+      {
+        "label": "MSX2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20MSX2.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx2.svg"
+      },
+      {
+        "label": "MSX2+",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx2.svg"
+      },
+      {
+        "label": "MSX turbo R",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/msx-turbo-r.svg"
+      }
+    ],
+    "Opera": [
+      {
+        "label": "3DO",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/The%203DO%20Company%20-%203DO.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/3do.svg"
+      }
+    ],
+    "PCem": [
+      {
+        "label": "IBM PC compatibles",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
+      }
+    ],
+    "PCSX": [
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      }
+    ],
+    "PCSX2": [
+      {
+        "label": "PlayStation 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%202.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-2.svg"
+      }
+    ],
+    "PCSXR": [
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      }
+    ],
+    "PicoDrive": [
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Sega Pico",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20PICO.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-pico.svg"
+      }
+    ],
+    "Play!": [
+      {
+        "label": "PlayStation 2",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%202.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-2.svg"
+      },
+      {
+        "label": "Namco System 2x6 (experimental)",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/namco-system-2x6-experimental.svg"
+      }
+    ],
+    "PPSSPP": [
+      {
+        "label": "PlayStation Portable",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%20Portable.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-portable.svg"
+      }
+    ],
+    "Project 64": [
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo 64DD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064DD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64dd.svg"
+      }
+    ],
+    "Provenance": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      },
+      {
+        "label": "Nintendo DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-ds.svg"
+      },
+      {
+        "label": "Nintendo DSi",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20DSi.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-dsi.svg"
+      },
+      {
+        "label": "Nintendo 3DS",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%203DS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-3ds.svg"
+      },
+      {
+        "label": "GameCube",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20GameCube.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/gamecube.svg"
+      },
+      {
+        "label": "Wii",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Wii%20RVL-001%20WT.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/wii.svg"
+      },
+      {
+        "label": "Virtual Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Virtual%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/virtual-boy.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      },
+      {
+        "label": "Genesis / Mega Drive",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega%20Drive%20-%20Genesis.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/genesis-mega-drive.svg"
+      },
+      {
+        "label": "Sega CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Mega-CD%20-%20Sega%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-cd.svg"
+      },
+      {
+        "label": "Master System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Master%20System%20-%20Mark%20III.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/master-system.svg"
+      },
+      {
+        "label": "Game Gear",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Game%20Gear.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-gear.svg"
+      },
+      {
+        "label": "SG-1000",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20SG-1000.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sg-1000.svg"
+      },
+      {
+        "label": "32X",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%2032X%20MK-1601-84000%20%28U%29.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/32x.svg"
+      },
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      },
+      {
+        "label": "Dreamcast",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Dreamcast.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dreamcast.svg"
+      },
+      {
+        "label": "PlayStation",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation.svg"
+      },
+      {
+        "label": "PlayStation Portable",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%20Portable.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-portable.svg"
+      },
+      {
+        "label": "Atari systems"
+      },
+      {
+        "label": "Bandai systems"
+      },
+      {
+        "label": "NEC systems"
+      },
+      {
+        "label": "SNK systems"
+      }
+    ],
+    "puNES": [
+      {
+        "label": "NES / Famicom",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nes-famicom.svg"
+      },
+      {
+        "label": "Famicom Disk System",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Family%20Computer%20Disk%20System%20HVC-101.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/famicom-disk-system.svg"
+      }
+    ],
+    "ReDream": [
+      {
+        "label": "Dreamcast",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Dreamcast.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dreamcast.svg"
+      }
+    ],
+    "Rosalie’s Mupen": [
+      {
+        "label": "Nintendo 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64.svg"
+      },
+      {
+        "label": "Nintendo 64DD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Nintendo%2064DD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-64dd.svg"
+      }
+    ],
+    "RPCS3": [
+      {
+        "label": "PlayStation 3",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20Playstation%203.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-3.svg"
+      }
+    ],
+    "RPCSX": [
+      {
+        "label": "PlayStation 4",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%204.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-4.svg"
+      },
+      {
+        "label": "PlayStation 5",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%205.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-5.svg"
+      }
+    ],
+    "Ryubing": [
+      {
+        "label": "Nintendo Switch",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Switch.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/nintendo-switch.svg"
+      }
+    ],
+    "SameBoy": [
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      },
+      {
+        "label": "Super Game Boy 2",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy-2.svg"
+      }
+    ],
+    "ScummVM": [
+      {
+        "label": "DOS / Windows",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/dos-windows.svg"
+      },
+      {
+        "label": "Macintosh",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Apple%20-%20Macintosh.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/macintosh.svg"
+      },
+      {
+        "label": "Amiga",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Amiga.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga.svg"
+      },
+      {
+        "label": "Atari ST",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20ST.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-st.svg"
+      },
+      {
+        "label": "FM Towns",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Fujitsu%20-%20FM%20Towns.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/fm-towns.svg"
+      },
+      {
+        "label": "PC-98",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/NEC%20-%20PC-98.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pc-98.svg"
+      },
+      {
+        "label": "Commodore 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/commodore-64.svg"
+      }
+    ],
+    "shadPS4": [
+      {
+        "label": "PlayStation 4",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%204.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-4.svg"
+      }
+    ],
+    "SharpEmu": [
+      {
+        "label": "PlayStation 5",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%205.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-5.svg"
+      },
+      {
+        "label": "PlayStation 4 (in development)",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%204.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-4-in-development.svg"
+      }
+    ],
+    "SheepShaver": [
+      {
+        "label": "Macintosh PowerPC",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/macintosh-powerpc.svg"
+      }
+    ],
+    "Snes9x": [
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Super Game Boy",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/super-game-boy.svg"
+      },
+      {
+        "label": "Satellaview",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Satellaview.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/satellaview.svg"
+      },
+      {
+        "label": "SuFami Turbo",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Sufami%20Turbo.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sufami-turbo.svg"
+      }
+    ],
+    "Stella": [
+      {
+        "label": "Atari 2600",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%202600.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-2600.svg"
+      }
+    ],
+    "Supermodel": [
+      {
+        "label": "Sega Model 3",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-model-3.svg"
+      }
+    ],
+    "TeknoParrot": [
+      {
+        "label": "Sega ALLS"
+      },
+      {
+        "label": "Europa-R"
+      },
+      {
+        "label": "Lindbergh"
+      },
+      {
+        "label": "Nu"
+      },
+      {
+        "label": "RingEdge"
+      },
+      {
+        "label": "RingEdge 2"
+      },
+      {
+        "label": "RingWide"
+      },
+      {
+        "label": "Chihiro"
+      },
+      {
+        "label": "System 32 / Multi 32"
+      },
+      {
+        "label": "Namco BNA1"
+      },
+      {
+        "label": "ES1"
+      },
+      {
+        "label": "ES3"
+      },
+      {
+        "label": "ES4"
+      },
+      {
+        "label": "N2"
+      },
+      {
+        "label": "Super System 22"
+      },
+      {
+        "label": "Taito Type X / X2 / X3 / X4 / Zero"
+      },
+      {
+        "label": "NESiCAxLive"
+      },
+      {
+        "label": "Capcom CPS-1",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Capcom%20-%20CP%20System%20I.png"
+      },
+      {
+        "label": "Konami PC"
+      },
+      {
+        "label": "Raw Thrills"
+      },
+      {
+        "label": "Global VR"
+      },
+      {
+        "label": "Examu eX-Board"
+      },
+      {
+        "label": "Gaelco PC"
+      }
+    ],
+    "VICE": [
+      {
+        "label": "Commodore 64",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%2064.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/commodore-64.svg"
+      },
+      {
+        "label": "Commodore 128",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20128.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/commodore-128.svg"
+      },
+      {
+        "label": "VIC-20",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20VIC-20.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/vic-20.svg"
+      },
+      {
+        "label": "PET",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20PET.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/pet.svg"
+      },
+      {
+        "label": "Plus/4",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Plus-4.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/plus-4.svg"
+      },
+      {
+        "label": "CBM-II",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cbm-ii.svg"
+      }
+    ],
+    "Virtual Jaguar": [
+      {
+        "label": "Atari Jaguar",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/atari-jaguar.svg"
+      },
+      {
+        "label": "Jaguar CD",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Atari%20-%20Jaguar%20CD.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/jaguar-cd.svg"
+      }
+    ],
+    "Visual Boy Advance": [
+      {
+        "label": "Game Boy",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy.svg"
+      },
+      {
+        "label": "Game Boy Color",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Color.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-color.svg"
+      },
+      {
+        "label": "Game Boy Advance",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Game%20Boy%20Advance.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/game-boy-advance.svg"
+      }
+    ],
+    "Vita3K": [
+      {
+        "label": "PlayStation Vita",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%20Vita.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/playstation-vita.svg"
+      }
+    ],
+    "WinUAE": [
+      {
+        "label": "Amiga",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20Amiga.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga.svg"
+      },
+      {
+        "label": "Amiga CD32",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20CD32.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/amiga-cd32.svg"
+      },
+      {
+        "label": "CDTV",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Commodore%20-%20CDTV.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/cdtv.svg"
+      }
+    ],
+    "xemu": [
+      {
+        "label": "Xbox",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20Xbox.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/xbox.svg"
+      }
+    ],
+    "Xenia": [
+      {
+        "label": "Xbox 360",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20Xbox%20360.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/xbox-360.svg"
+      }
+    ],
+    "Yaba Sanshiro": [
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      }
+    ],
+    "Ymir": [
+      {
+        "label": "Sega Saturn",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sega%20-%20Saturn.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-saturn.svg"
+      }
+    ],
+    "ZSNES": [
+      {
+        "label": "SNES",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/snes.svg"
+      },
+      {
+        "label": "Satellaview",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Satellaview.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/satellaview.svg"
+      },
+      {
+        "label": "SuFami Turbo",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Sufami%20Turbo.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sufami-turbo.svg"
+      }
+    ]
+  }
+}
