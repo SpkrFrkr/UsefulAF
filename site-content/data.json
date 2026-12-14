@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.78",
+  "version": "2.7.79",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2349,
+  "contentRows": 2350,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -5270,6 +5270,11 @@
           "MTG ARENA",
           "https://store.steampowered.com/app/2141910/Magic_The_Gathering_Arena/",
           "https://magic.wizards.com/en/mtgarena"
+        ],
+        [
+          "MTG Forge",
+          "https://github.com/Card-Forge/forge",
+          "Free, open-source digital play; automated Magic rules engine; AI opponents, deck building, Commander / EDH and Adventure mode"
         ],
         [
           "MTG Online",
