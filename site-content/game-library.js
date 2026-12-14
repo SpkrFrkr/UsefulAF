@@ -292,14 +292,14 @@ function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slo
 const libView=libEl('section','game-library');libView.hidden=true;libView.setAttribute('aria-label','Game box library');
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
 const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
-const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('p','lib-media-label');const libResources=libEl('div','lib-resources');
+const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('div','lib-media-label');const libResources=libEl('div','lib-resources');
 libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);libView.append(libGrid,libDetail);
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
 const controls=document.getElementById('gameControls');
 libDetail.addEventListener('pointerenter',e=>{if(e.pointerType==='touch'||libView.hidden)return;const sheet=db.sheets[activeSheet];if(sheet?.name===libBuilt)libRestoreSelection(sheet,libGrid.querySelectorAll('.lib-card').length)});
 function libStop(){libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';}
 function libProject(slug){if(!libraryGalleryCache.has(slug))libraryGalleryCache.set(slug,fetch('https://api.modrinth.com/v2/project/'+encodeURIComponent(slug),{credentials:'omit',signal:AbortSignal.timeout(7000)}).then(r=>r.ok?r.json():null).catch(()=>null));return libraryGalleryCache.get(slug)}
-function libSource(label,url){libMediaLabel.replaceChildren(document.createTextNode(label+' · '));const a=libEl('a','',url);a.href=url;a.target='_blank';a.rel='noopener noreferrer';libMediaLabel.append(a)}
+function libSource(label,url){libMediaLabel.replaceChildren(libEl('span','',label));appendWebsiteLinks(libMediaLabel,[url],true)}
 function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;const frame=libEl('iframe','lib-video');frame.title=name+' video preview';frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay='+(auto?'1':'0')+'&mute=1&playsinline=1&rel=0';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';libMedia.replaceChildren(frame);libSource('Linked video: '+name,url)}
 async function libPreview(group,sheet,auto){libStop();displayedGame=group;const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
  libTitle.textContent=group.title;libInfo.classList.add('is-resource-count');libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);

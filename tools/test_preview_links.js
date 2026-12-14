@@ -27,3 +27,23 @@ assert.equal(art.peak.length,3);
 assert.ok(art.peak.every(url=>url.includes('/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg')));
 assert.ok(fs.existsSync(path.resolve(root,art.fallback)));
 console.log('PASS: PEAK portrait sources and local artwork fallback configured.');
+// The second preview system (store, software, emulation, Magic, etc.) must
+// use the exact same list renderer, including one-link and catalog cases.
+const hobby=read('hobby-browser.js');
+vm.runInContext(app.match(/^function safeUrl\(.*$/m)[0],ctx);
+ctx.URL=URL;
+vm.runInContext(hobby.match(/^function hbPreviewSources\(.*$/m)[0],ctx);
+for(const [entry,expected] of [
+ [{url:urls[0],urls:[urls[0]]},[urls[0]]],
+ [{url:urls[0],urls:[urls[0],urls[1]],research:{catalogSource:urls[1]}},urls],
+ [{url:urls[0],urls:[urls[0]],research:{catalogSource:urls[1]}},urls],
+ [{url:'javascript:alert(1)',urls:[],research:{catalogSource:'invalid'}},[]]
+]){
+ const parent=element('aside');ctx.hbPreviewSources(parent,entry);
+ if(!expected.length){assert.equal(parent.children.length,0);continue;}
+ const list=parent.children[0];assert.equal(parent.children.length,1);assert.equal(list.tag,'ul');
+ assert.equal(list.className,'resource-link-list');assert.deepEqual(list.children.map(li=>{assert.equal(li.tag,'li');return li.children[0].href}),expected);
+}
+assert.match(hobby,/hbPreviewSources\(preview,e\)/);
+assert.match(library,/function libSource\([^\n]*appendWebsiteLinks\(libMediaLabel,\[url\],true\)/);
+console.log('PASS: hobby previews and game video source captions share the Modlists bullet renderer.');
