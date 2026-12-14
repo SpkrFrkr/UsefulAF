@@ -855,3 +855,9 @@ body::before,body::after{display:none!important}
 
 /* Full URL display without overflowing compact preview panels. */
 .hb-preview a,.lib-resources a,.lib-media-label a{overflow-wrap:anywhere;word-break:break-word;white-space:normal;max-width:100%;}
+
+/* Emulator cover grid, same portrait card components as Modlists. */
+.hb-emu-covers[hidden],.hb-table[hidden]{display:none!important}.hb-emu-covers{max-height:none;overflow:visible;border:0;box-shadow:none;border-radius:0;background:transparent;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));align-content:start}.hb-emu-preview-cover{display:block;width:min(100%,220px);aspect-ratio:2/3;object-fit:contain;margin:8px auto 12px;border-radius:5px}.hb-emu-covers .lib-cover{object-fit:contain!important}
+
+/* 2.7.47 — VR category navigation matches Emulation browser. */
+.vr-library-top[hidden]{display:none!important}.vr-category-library{grid-template-columns:minmax(0,2.15fr) minmax(205px,1fr);gap:9px}.vr-library-top{grid-column:1/-1;font-size:12px}.vr-category-library .lib-grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));align-content:start}.vr-category-library .vr-resource-list{display:block;padding:0;overflow:auto}.vr-resource-list .hb-table{width:100%;table-layout:auto}.vr-category-library .lib-media:empty{display:none}.vr-resource-list .hb-table td{white-space:normal;overflow-wrap:anywhere}.vr-resource-list .hb-store-button{text-align:left}.vr-category-library .lib-grid>.hb-muted{grid-column:1/-1}.vr-category-library .lib-detail{min-width:0}@media(max-width:900px){.vr-category-library{grid-template-columns:1fr}.vr-category-library .lib-grid{grid-template-columns:repeat(auto-fill,minmax(90px,1fr));}}
