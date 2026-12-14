@@ -903,3 +903,7 @@ body::before,body::after{display:none!important}
 .bridge-blended[data-games="3"] .bridge-game-name{font-size:clamp(8px,.68vw,12px);}
 .bridge-preview-cover.bridge-blended .bridge-game-name{font-size:17px;}
 .bridge-preview-cover.bridge-blended[data-games="3"] .bridge-game-name{font-size:14px;}
+
+/* Restrict back-to-top navigation to the wordmark, not its grid column or caption. */
+.topbar .brand-logo-link{display:inline-block;flex:0 0 auto;text-decoration:none!important;cursor:pointer;}
+.topbar .brand-logo-link:focus-visible{outline:1px solid currentColor;outline-offset:3px;}

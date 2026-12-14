@@ -203,7 +203,7 @@ start();
 document.getElementById('konamiShortcut')?.addEventListener('click', function(){try{sessionStorage.setItem('ua-secret','1');}catch{}});
 
 // Clicking the logo returns the current view to the top without changing its selection or search.
-document.querySelector('.topbar .brand')?.addEventListener('click', event => {
+document.querySelector('.topbar .brand-logo-link')?.addEventListener('click', event => {
  if(event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
  event.preventDefault();
  resetNavigationScroll();

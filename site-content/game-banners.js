@@ -1,6 +1,10 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Cloudpunk": 746850,
+    "Dragon Ball: Sparking! ZERO": 1790600,
+    "Ghost of Tsushima": 2215430,
+    "Star Wars: Republic Commando": 6000,
     "Kingdom Come: Deliverance II": 1771300,
     "Kingdom Come: Deliverance": 379430,
     "Project Zomboid": 108600,
@@ -1377,6 +1381,11 @@ const GAME_BANNERS = {
     ]
   },
   "vrGameFallbacks": {
+    "Cloudpunk": "./site-content/assets/library/vr/game-cloudpunk.svg",
+    "Dead Space Remake (2023)": "./site-content/assets/library/vr/game-dead-space-remake-2023.svg",
+    "Dragon Ball: Sparking! ZERO": "./site-content/assets/library/vr/game-dragon-ball-sparking-zero.svg",
+    "Ghost of Tsushima": "./site-content/assets/library/vr/game-ghost-of-tsushima.svg",
+    "Star Wars: Republic Commando": "./site-content/assets/library/vr/game-star-wars-republic-commando.svg",
     "Kingdom Come: Deliverance II": "./site-content/assets/library/vr/game-kingdom-come-deliverance-ii.svg",
     "Kingdom Come: Deliverance": "./site-content/assets/library/vr/game-kingdom-come-deliverance.svg",
     "Elden Ring": "./site-content/assets/library/vr/game-elden-ring.svg",
