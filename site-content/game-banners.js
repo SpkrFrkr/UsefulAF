@@ -1,6 +1,19 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Ghost Recon: Breakpoint": 2231380,
+    "Baldur's Gate 3": 1086940,
+    "Resident Evil 4 (2023)": 2050650,
+    "The Last of Us: Part 1": 1888930,
+    "The Last of Us: Part 2 Remastered": 2531310,
+    "Marvel's Spider-Man 2": 2651280,
+    "Marvel's Spider-Man Remastered": 1817070,
+    "Mortal Kombat 1": 1971870,
+    "Mortal Kombat 11": 976310,
+    "Dead Space Remake (2023)": 1693980,
+    "Days Gone": 1259420,
+    "Watch Dogs 2": 447040,
+    "Batman: Arkham Knight": 208650,
     "SOMA": 282140,
     "Metal Gear Solid 3: Snake Eater": 2131650,
     "Spider-Man Remastered": 1817070,
