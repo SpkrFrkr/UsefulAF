@@ -1,6 +1,8 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Manhunt": 12130,
+    "Grand Theft Auto IV": 12210,
     "Cloudpunk": 746850,
     "Dragon Ball: Sparking! ZERO": 1790600,
     "Ghost of Tsushima": 2215430,
@@ -698,6 +700,7 @@ const GAME_BANNERS = {
     "Pokémon Resources": "./site-content/assets/banners/pokemon-resources-group.png"
   },
   "pcKeyArt": {
+    "Manhunt 2": ["https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"],
     "Age of Empires III: The Asian Dynasties": [
       "https://images.gamegator.net/ar7rn"
     ],
@@ -1153,6 +1156,7 @@ const GAME_BANNERS = {
     }
   },
   "portraitArtwork": {
+    "Manhunt 2": ["https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"],
     "Bloodborne": [
       "https://www.creativeuncut.com/gallery-29/art/bb-box-art.jpg",
       "https://i1.sndcdn.com/artworks-000108712229-piojvl-t500x500.jpg"

@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.63",
+  "version": "2.7.65",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2318,
+  "contentRows": 2334,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -67,12 +67,76 @@
           "https://www.nexusmods.com/ghostreconwildlands/mods/98"
         ],
         [
+          "Grand Theft Auto III",
+          "https://www.nexusmods.com/gta3/mods/235"
+        ],
+        [
+          "",
+          "https://www.gtainside.com/gta3/mods/modifications/135316-the-first-person-view-for-iii"
+        ],
+        [
+          "Grand Theft Auto IV",
+          "https://www.nexusmods.com/gta4/mods/1565"
+        ],
+        [
+          "",
+          "https://github.com/Thomaxius/gta-iv-first-person-mod"
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/gta4/mods/1500"
+        ],
+        [
+          "Grand Theft Auto: San Andreas",
+          "https://www.nexusmods.com/gtasanandreas/mods/3048"
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/gtasanandreas/mods/2802"
+        ],
+        [
+          "",
+          "https://www.gtainside.com/sanandreas/mods/modifications/117753-first-person-v3-0-fixed"
+        ],
+        [
+          "Grand Theft Auto: Vice City",
+          "https://www.nexusmods.com/grandtheftautovicecity/mods/619"
+        ],
+        [
+          "",
+          "https://www.gtainside.com/vicecity/mods/modifications/110284-first-person-view-mod"
+        ],
+        [
+          "Hatred",
+          "https://steamcommunity.com/sharedfiles/filedetails/?id=2872983524"
+        ],
+        [
+          "Helldivers 2",
+          "https://www.nexusmods.com/helldivers2/mods/16816"
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/helldivers2/mods/19283"
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/helldivers2/mods/16813"
+        ],
+        [
           "Hogwarts Legacy",
           "https://www.nexusmods.com/hogwartslegacy/mods/2626"
         ],
         [
           "",
           "https://www.nexusmods.com/hogwartslegacy/mods/869"
+        ],
+        [
+          "Manhunt",
+          "https://github.com/ermaccer/Manhunt.PluginMH"
+        ],
+        [
+          "Manhunt 2",
+          "https://github.com/ermaccer/Manhunt2.PluginMH2"
         ],
         [
           "Marvel's Spider-Man 2",
