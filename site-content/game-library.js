@@ -348,7 +348,7 @@ function libRenderResources(group,sheet){
   if(urls.length!==existing.length){
    const oldList=entry.querySelector('.resource-link-list');
    if(oldList)oldList.remove();else existing.forEach(a=>a.remove());
-   const links=libEl('div','lib-link-group');appendWebsiteLinks(links,urls);
+   const links=libEl('div','lib-link-group');appendWebsiteLinks(links,urls,true);
    const previousGroup=entry.querySelector('.lib-link-group');if(previousGroup)previousGroup.replaceWith(links);else entry.querySelector('strong').after(links);
   }
   for(let i=1;i<row.length;i++){

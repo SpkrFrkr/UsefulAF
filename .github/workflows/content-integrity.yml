@@ -20,6 +20,7 @@ jobs:
           python tools/test_content_guard.py
           node tools/test_archive_runtime.js
           node tools/test_preview_order.js
+          node tools/test_preview_links.js
   deploy:
     # Opt-in: set repository variable UAF_GUARDED_PAGES=true and switch Pages source to GitHub Actions.
     # Until then this workflow checks content but does not change existing deployment behavior.

@@ -907,3 +907,6 @@ body::before,body::after{display:none!important}
 /* Restrict back-to-top navigation to the wordmark, not its grid column or caption. */
 .topbar .brand-logo-link{display:inline-block;flex:0 0 auto;text-decoration:none!important;cursor:pointer;}
 .topbar .brand-logo-link:focus-visible{outline:1px solid currentColor;outline-offset:3px;}
+
+/* PEAK: keep the complete official landscape banner visible until the portrait loads. */
+.lib-portrait-fit .lib-cover[data-source="./site-content/assets/banners/peak.png"]{object-fit:contain;}

@@ -1335,6 +1335,11 @@ const GAME_BANNERS = {
     "Mother 4": "50% 65%"
   },
   "vrGameArt": {
+    "PEAK": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg"
+    ],
     "Call of Duty: Modern Warfare 2": [
       "https://gmedia.playstation.com/is/image/SIEPDC/call-of-duty-modern-warfare-2-campaign-remastered-huge-hero-desktop-tablet-01-ps4-en-26mar20?$1600px$"
     ],
@@ -1457,7 +1462,7 @@ const GAME_BANNERS = {
     "ULTRAKILL": "./site-content/assets/library/vr/game-ultrakill.svg",
     "GTFO": "./site-content/assets/library/vr/game-gtfo.svg",
     "Garry's Mod": "./site-content/assets/library/vr/game-garry-s-mod.svg",
-    "PEAK": "./site-content/assets/library/vr/game-peak.svg",
+    "PEAK": "./site-content/assets/banners/peak.png",
     "Content Warning": "./site-content/assets/library/vr/game-content-warning.svg",
     "Scrap Mechanic": "./site-content/assets/library/vr/game-scrap-mechanic.svg",
     "Slime Rancher": "./site-content/assets/library/vr/game-slime-rancher.svg",
