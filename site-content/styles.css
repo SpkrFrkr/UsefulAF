@@ -852,3 +852,6 @@ body::before,body::after{display:none!important}
 :root[data-ua-rgb="off"] .archive-footer .konami-shortcut {filter:none!important;text-shadow:none!important;}
 @media(max-width:600px){.archive-footer .konami-shortcut{min-height:44px;}}
 @media(forced-colors:active){.archive-footer .konami-shortcut,.archive-footer .konami-shortcut>span{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important;filter:none;}}
+
+/* Full URL display without overflowing compact preview panels. */
+.hb-preview a,.lib-resources a,.lib-media-label a{overflow-wrap:anywhere;word-break:break-word;white-space:normal;max-width:100%;}

@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.35",
+  "version": "2.7.43",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2098,
+  "contentRows": 2158,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -576,7 +576,8 @@
       "name": "CO-OP & MULTIPLAYER MODS",
       "headers": [
         "Resource",
-        "Link"
+        "Link",
+        "Details"
       ],
       "rows": [
         [
@@ -628,6 +629,21 @@
         [
           "",
           "https://github.com/MikeCrossley/Crysis-Co-op"
+        ],
+        [
+          "Cyberpunk 2077",
+          "https://www.nexusmods.com/cyberpunk2077/mods/35338",
+          "ChoomLink — campaign co-op for up to 8 players; free roam and PvP modes (early alpha)."
+        ],
+        [
+          "",
+          "https://nightcoop.net/",
+          "NightCoop — shared campaign co-op for up to 8 players (beta)."
+        ],
+        [
+          "",
+          "https://cyber.mp/",
+          "CyberMP — dedicated multiplayer servers, custom game modes and roleplay."
         ],
         [
           "Dark Messiah of Might and Magic",
@@ -778,6 +794,11 @@
           "https://github.com/nhoral/KenshiCoop"
         ],
         [
+          "Metal Gear Solid 3: Snake Eater",
+          "https://www.nexusmods.com/metalgearsolid3mc/mods/208",
+          "Two Snakes — two-player local story co-op for the Master Collection PC version."
+        ],
+        [
           "Mount & Blade II: Bannerlord",
           "https://www.moddb.com/mods/bannerlord-online"
         ],
@@ -792,6 +813,11 @@
         [
           "Read Dead Redemption 2",
           "https://redm.net/"
+        ],
+        [
+          "Resident Evil 4",
+          "https://www.nexusmods.com/residentevil42023/mods/6539",
+          "Resident Evil 4 Remake — two-player online co-op (beta/test version)."
         ],
         [
           "Stalker: Call of Pripyat",
@@ -840,6 +866,19 @@
         [
           "Return To Castle Wolfenstein",
           "https://www.rtcwcoop.com/"
+        ],
+        [
+          "RESOURCES"
+        ],
+        [
+          "Co-Op Anything",
+          "https://coopanything.app/",
+          "Searchable directory of co-op mods, supported features and connectivity."
+        ],
+        [
+          "MegaList",
+          "https://megalist.neocities.org/mpm",
+          "Community multiplayer mod directory with player-count and specialty filters."
         ],
         [
           "MULTIPLAYER MOD MEGALIST"
@@ -1956,18 +1995,6 @@
         ],
         [
           "Civilization V"
-        ],
-        [
-          "Tryhard Trevor & Bismuth’s Pokemon Civilizations",
-          "https://steamcommunity.com/workshop/filedetails/?id=684753475"
-        ],
-        [
-          "Pokemon Civilizations – Spooky Halloween",
-          "https://forums.civfanatics.com/resources/pokemon-civilizations-spooky-halloween.31984/"
-        ],
-        [
-          "Pokemon Unit Modpack – Ultra Beasts",
-          "https://forums.civfanatics.com/resources/pokemon-unit-modpack-ultra-beasts.31986/"
         ],
         [
           "Civilizations of Warcraft",
@@ -5023,6 +5050,11 @@
         [
           "Spell Table",
           "https://spelltable.wizards.com/"
+        ],
+        [
+          "SpellBent",
+          "https://spellbent.gg/",
+          "Digital play; deck building and playtesting; Commander / EDH and Standard; play online against friends or AI opponents; free browser-based tool"
         ],
         [
           "Xmage",
@@ -8860,6 +8892,11 @@
           "https://beastsaber.notion.site/Flat2VR-Modding-Group-8eb9ae0535144eac843f428abb104de9"
         ],
         [
+          "GZDoomVR",
+          "https://github.com/hh79/gzdoomvr",
+          "Classic Doom, Doom II, Heretic, Hexen; GZDoom-based stereo 3D and VR source port."
+        ],
+        [
           "PCVR",
           "https://github.com/Mr-Nlce/PCVR-Mods-Installer-Hub",
           "VR mod & conversion library"
@@ -8873,6 +8910,11 @@
           "R.E.A.L. VR",
           "https://www.patreon.com/c/realvr/home",
           "Patreon project"
+        ],
+        [
+          "REFramework",
+          "https://github.com/praydog/REFramework",
+          "Framework for Resident Evil VR mods"
         ],
         [
           "Team Beef VR",
@@ -8914,6 +8956,11 @@
           "https://www.nexusmods.com/7daystodie/mods/3011"
         ],
         [
+          "Alien: Isolation",
+          "https://www.alienisolationvr.com/",
+          "GRAND-MotherVR — PCVR conversion with motion controls; based on MotherVR."
+        ],
+        [
           "Bioshock Remastered",
           "https://github.com/BioVRDev/Bioshock-Remastered-VR"
         ],
@@ -8938,8 +8985,28 @@
           "https://github.com/dariulone/cyberpunk-vr-port"
         ],
         [
+          "",
+          "https://www.nexusmods.com/cyberpunk2077/mods/30093",
+          "Nexus download for the existing cyberpunk-vr-port (6DoF OpenXR, stereo rendering, physics hands)."
+        ],
+        [
           "Dishonored",
           "https://github.com/VR-Stereo-Hub/Dishonored-VR"
+        ],
+        [
+          "Doom (2016)",
+          "https://github.com/CactusVRStudios/KHARVOX",
+          "KHARVOX — total VR conversion for DOOM (2016)."
+        ],
+        [
+          "Doom Eternal",
+          "https://github.com/ArcadaLabs-Jason/EternalVR",
+          "EternalVR — free OpenXR VR conversion with stereo rendering, 6DoF and motion controls."
+        ],
+        [
+          "",
+          "https://github.com/CactusVRStudios/KHARVOX-ARGENT",
+          "KHARVOX-ARGENT — alternative DOOM Eternal VR conversion."
         ],
         [
           "Dying Light",
@@ -9107,6 +9174,11 @@
           "https://talemann-vr.com/RE4/"
         ],
         [
+          "Resident Evil 7: Biohazard",
+          "https://www.nexusmods.com/residentevil7/mods/309",
+          "RE7 VR Reloaded — physical VR interactions and gameplay overhaul built on REFramework; PC ray-tracing version."
+        ],
+        [
           "Resident Evil 9: Requiem",
           "https://www.nexusmods.com/residentevilrequiem/mods/1017"
         ],
@@ -9115,8 +9187,18 @@
           "https://ap-pro.ru/forums/topic/14575-anomaly-vr/"
         ],
         [
+          "SOMA",
+          "https://github.com/Bateau01/SOMA-VR",
+          "Native VR conversion with stereo rendering, 6DoF motion controls and physical interactions."
+        ],
+        [
           "Sons of the Forest",
           "https://github.com/iPowerTech/SonsVR_Mod"
+        ],
+        [
+          "Spider-Man Remastered",
+          "https://github.com/IlyaMez/SpidyVR",
+          "SpidyVR — Free OpenXR PCVR conversion; native stereo, 6DoF head and hands, physical web swinging and motion-controlled combat. In development; requires a supported game build."
         ],
         [
           "Star Wars: Episode 1 Racer",
@@ -9139,7 +9221,17 @@
           "https://www.vivecraft.org/"
         ],
         [
+          "Zelda: Breath of the Wild",
+          "https://github.com/Crementif/BotW-BetterVR",
+          "BetterVR — PCVR via Cemu (Wii U version 1.5.0); OpenXR, stereoscopic 6DoF room-scale VR, motion-controlled combat and interactions; first- and third-person modes."
+        ],
+        [
           "RESOURCES"
+        ],
+        [
+          "MegaList",
+          "https://megalist.neocities.org/vrm",
+          "Searchable community directory of VR mods and conversions."
         ],
         [
           "Neural-VR",
@@ -9231,9 +9323,24 @@
           "VIRTUAL PINBALL"
         ],
         [
+          "Future Pinball",
+          "https://www.futurepinball.com/",
+          "Virtual pinball; 3D pinball simulation and table creation"
+        ],
+        [
+          "PinMAME",
+          "https://github.com/vpinball/pinmame",
+          "Virtual pinball; original pinball machine electronics and ROM emulation"
+        ],
+        [
           "PinUP Pinball",
           "https://www.nailbuster.com/wikipinup/doku.php?id=start",
           "Virtual pinball frontend and setup tools"
+        ],
+        [
+          "Visual Pinball X",
+          "https://github.com/vpinball/vpinball",
+          "Virtual pinball; real-time 3D pinball simulation; table creation and editing"
         ],
         [
           "VPUniverse",
@@ -9249,14 +9356,44 @@
           "IBM PC compatibles (x86); IBM PC / XT / AT / PS/2, PCjr, Tandy 1000; MS-DOS (DOS); Windows 3.x / 95 / 98 / ME and other compatible retro PC operating systems"
         ],
         [
+          "Altirra",
+          "https://www.virtualdub.org/altirra",
+          "Atari 400 / 800 / XL / XE; Atari 5200; Atari 8-bit computers; vintage computers"
+        ],
+        [
+          "AppleWin",
+          "https://github.com/AppleWin/AppleWin",
+          "Apple II / II+ / IIe; vintage computers"
+        ],
+        [
           "ares",
           "https://ares-emu.net/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo; Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo 64DD (N64DD); Sega SG-1000; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega 32X; NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC SuperGrafx; SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); Benesse Pocket Challenge V2; ColecoVision; Nichibutsu My Vision; Arcade; Experimental: Atari 2600 (VCS); MSX; MSX2; NEC PC Engine CD (PCE CD / TurboGrafx-CD); SNK Neo Geo AES; Sony PlayStation (PS1 / PSX); Sinclair ZX Spectrum; Pioneer LaserActive"
         ],
         [
+          "Atari800",
+          "https://atari800.github.io/",
+          "Atari 400 / 800 / XL / XE; Atari 5200; Atari 8-bit computers; vintage computers"
+        ],
+        [
           "Azahar",
           "https://azahar-emu.org/",
           "Nintendo 3DS (N3DS)"
+        ],
+        [
+          "Basilisk II",
+          "https://basilisk.cebix.net/",
+          "Apple Macintosh (68K); classic Mac OS; vintage computers"
+        ],
+        [
+          "BGB",
+          "https://bgb.bircd.org/",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB)"
+        ],
+        [
+          "BigPEmu",
+          "https://www.richwhitehouse.com/jaguar/",
+          "Atari Jaguar; Atari Jaguar CD; standalone emulator; commercial"
         ],
         [
           "BizHawk",
@@ -9269,6 +9406,11 @@
           "Sega Genesis (Mega Drive / MD); Additional upstream/libretro builds: Sega CD (Mega CD); Sega 32X; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; Sega SC-3000; Sega Pico; Sega Copera (build-dependent)"
         ],
         [
+          "bsnes",
+          "https://github.com/bsnes-emu/bsnes",
+          "Super Nintendo Entertainment System (SNES / Super Famicom); accuracy-focused emulator"
+        ],
+        [
           "Cemu",
           "https://cemu.info/\nhttps://github.com/cemu-project/Cemu/releases/tag/v2.6",
           "Nintendo Wii U"
@@ -9277,6 +9419,11 @@
           "CxBx Reloaded",
           "https://cxbx-reloaded.co.uk/\nhttps://github.com/Cxbx-Reloaded/Cxbx-Reloaded",
           "Microsoft Xbox (Original Xbox / Xbox 1); Sega Chihiro (Arcade, experimental / incomplete)"
+        ],
+        [
+          "Delta",
+          "https://github.com/rileytestut/Delta",
+          "Multisystem; iOS / iPadOS; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo 64 (N64); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo DS (NDS); Sega Genesis (Mega Drive / MD; beta in upstream documentation)"
         ],
         [
           "Demul",
@@ -9302,6 +9449,16 @@
           "DOSBox Staging",
           "https://www.dosbox-staging.org/",
           "IBM PC compatibles (x86); MS-DOS (DOS); Windows 3.1 (Windows 3.x)"
+        ],
+        [
+          "DOSBox-X",
+          "https://dosbox-x.com/",
+          "IBM PC compatibles (x86); MS-DOS (DOS); Windows 3.x / 95 / 98 / ME; NEC PC-98; vintage computers"
+        ],
+        [
+          "DraStic",
+          "https://www.androidauthority.com/drastic-ds-emulator-removed-3526330/",
+          "Nintendo DS (NDS); Android; legacy emulator; removed from Google Play; reference article, not a download"
         ],
         [
           "DuckStation",
@@ -9334,9 +9491,44 @@
           "Sega Dreamcast (DC); Arcade; Sega NAOMI; Sega NAOMI 2; Sega System SP; Sammy Atomiswave"
         ],
         [
+          "FS-UAE",
+          "https://fs-uae.net/",
+          "Commodore Amiga; Amiga CD32; CDTV; vintage computers"
+        ],
+        [
+          "Gearboy",
+          "https://github.com/drhelius/Gearboy",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB); standalone and Libretro core"
+        ],
+        [
+          "Gearcoleco",
+          "https://github.com/drhelius/Gearcoleco",
+          "ColecoVision; Coleco ADAM; standalone and Libretro core"
+        ],
+        [
+          "Gearsystem",
+          "https://github.com/drhelius/Gearsystem",
+          "Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; standalone and Libretro core"
+        ],
+        [
+          "Genesis Plus GX",
+          "https://github.com/ekeeke/Genesis-Plus-GX",
+          "Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; Libretro core and console ports"
+        ],
+        [
+          "Hatari",
+          "https://www.hatari-emu.org/",
+          "Atari ST / STE / TT / Falcon; vintage computers"
+        ],
+        [
           "Higan",
           "https://bsnes.org/higan/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo Game Boy Player; Sega SG-1000; Sega SC-3000; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC PC Engine CD (PCE CD / TurboGrafx-CD); NEC SuperGrafx; MSX; MSX2; ColecoVision; SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); Bandai SwanCrystal; Benesse Pocket Challenge V2"
+        ],
+        [
+          "Hypseus Singe",
+          "https://github.com/DirtBagXon/hypseus-singe",
+          "Arcade; LaserDisc arcade games; Daphne / Singe game engines"
         ],
         [
           "Kega Fusion",
@@ -9344,9 +9536,19 @@
           "Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega 32X; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; Sega SC-3000; Sega SF-7000; Sega Pico"
         ],
         [
+          "Kenji-NX",
+          "https://github.com/Kenji-NX/",
+          "Nintendo Switch (NSW); Ryujinx derivative; community fork"
+        ],
+        [
           "KytyPS5",
           "https://github.com/KytyPS5/KytyPS5",
           "Sony PlayStation 5 (PS5) (open-source translation layer; compatibility varies); Windows and Linux; experimental macOS support"
+        ],
+        [
+          "Lemuroid",
+          "https://github.com/swordfish90/lemuroid",
+          "Multisystem; Android / Android TV; Libretro cores; Atari 2600 (VCS); Atari 7800; Atari Lynx; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo DS (NDS); Nintendo 3DS (N3DS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Arcade (FinalBurn Neo); NEC PC Engine (PCE / TurboGrafx-16 / TG16); SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC)"
         ],
         [
           "Mame",
@@ -9389,9 +9591,29 @@
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
         ],
         [
+          "NetherSX2",
+          "https://github.com/Trixarian/NetherSX2-patch",
+          "Sony PlayStation 2 (PS2); Android; AetherSX2 community patch project (not an independent emulator)"
+        ],
+        [
           "Nintendulator",
           "https://www.qmtpro.com/~nes/nintendulator/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS)"
+        ],
+        [
+          "openMSX",
+          "https://openmsx.org/",
+          "MSX; MSX2; MSX2+; MSX turbo R; vintage computers"
+        ],
+        [
+          "Opera",
+          "https://github.com/libretro/opera-libretro",
+          "3DO Interactive Multiplayer; Libretro core (RetroArch)"
+        ],
+        [
+          "PCem",
+          "https://pcem-emulator.co.uk/",
+          "IBM PC compatibles (x86); MS-DOS (DOS); classic Windows; vintage computers"
         ],
         [
           "PCSX",
@@ -9409,6 +9631,16 @@
           "Sony PlayStation (PS1 / PSX)"
         ],
         [
+          "PicoDrive",
+          "https://github.com/notaz/picodrive",
+          "Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega 32X; Sega Master System (SMS); Sega Pico; standalone and Libretro core"
+        ],
+        [
+          "Play!",
+          "https://github.com/jpd002/Play-",
+          "Sony PlayStation 2 (PS2); Namco System 2x6 (Arcade, experimental)"
+        ],
+        [
           "PPSSPP",
           "https://www.ppsspp.org/",
           "Sony PlayStation Portable (PSP)"
@@ -9417,6 +9649,16 @@
           "Project 64",
           "https://www.pj64-emu.com/?ref=retrododo.com",
           "Nintendo 64 (N64); Nintendo 64DD (N64DD)"
+        ],
+        [
+          "Provenance",
+          "https://github.com/Provenance-Emu/Provenance",
+          "Multisystem; iOS / iPadOS / tvOS / macOS; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo 64 (N64); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo DS (NDS); Nintendo DSi; Nintendo 3DS (N3DS); Nintendo GameCube (GC / GCN); Nintendo Wii; Nintendo Virtual Boy; Nintendo Famicom Disk System (FDS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sega SG-1000; Sega 32X; Sega Saturn; Sega Dreamcast (DC); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Atari, Bandai, NEC and SNK systems; system and core availability varies by build and device"
+        ],
+        [
+          "puNES",
+          "https://github.com/punesemu/puNES",
+          "Nintendo Entertainment System (NES / Famicom); Famicom Disk System (FDS)"
         ],
         [
           "ReDream",
@@ -9432,6 +9674,16 @@
           "RPCS3",
           "https://rpcs3.net/",
           "Sony PlayStation 3 (PS3)"
+        ],
+        [
+          "RPCSX",
+          "https://github.com/RPCSX/rpcsx",
+          "Sony PlayStation 4 (PS4); Sony PlayStation 5 (PS5); experimental emulator; Linux"
+        ],
+        [
+          "Ryubing",
+          "https://docs.ryujinx.app/",
+          "Nintendo Switch (NSW); Ryujinx continuation; community fork"
         ],
         [
           "SameBoy",
@@ -9454,6 +9706,11 @@
           "Sony PlayStation 5 (PS5) (experimental; compatibility varies); Sony PlayStation 4 (PS4) (in development); Windows, Linux, macOS"
         ],
         [
+          "SheepShaver",
+          "https://sheepshaver.cebix.net/",
+          "Apple Macintosh (PowerPC); classic Mac OS; vintage computers"
+        ],
+        [
           "Snes9x",
           "https://www.snes9x.com/?ref=retrododo.com",
           "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo"
@@ -9474,6 +9731,16 @@
           "Arcade (selected games; native PC game loader and emulation); Sega ALLS, Europa-R, Lindbergh, Nu, RingEdge, RingEdge 2, RingWide, Chihiro, System 32 / Multi 32; Namco BNA1, ES1, ES3, ES4, N2, Super System 22; Taito Type X / X2 / X3 / X4 / Zero, NESiCAxLive; Capcom CPS-1; Konami PC-based, Raw Thrills, Global VR, Examu eX-Board, Gaelco PC-based; additional boards in official compatibility list"
         ],
         [
+          "VICE",
+          "https://vice-emu.sourceforge.io/",
+          "Commodore 64 (C64); Commodore 128 (C128); VIC-20; PET; Plus/4; CBM-II; vintage computers"
+        ],
+        [
+          "Virtual Jaguar",
+          "https://github.com/libretro/virtualjaguar-libretro",
+          "Atari Jaguar; Atari Jaguar CD; Libretro core and standalone app"
+        ],
+        [
           "Visual Boy Advance",
           "https://visualboyadvance.org/",
           "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA)"
@@ -9484,6 +9751,11 @@
           "Sony PlayStation Vita (PS Vita / PSV) (experimental; compatibility varies)"
         ],
         [
+          "WinUAE",
+          "https://www.winuae.net/",
+          "Commodore Amiga; Amiga CD32; CDTV; vintage computers"
+        ],
+        [
           "xemu",
           "https://xemu.app/",
           "Microsoft Xbox (Original Xbox / Xbox 1)"
@@ -9492,6 +9764,16 @@
           "Xenia",
           "https://xenia.jp/\nhttps://xenia-manager.github.io/\nhttps://github.com/xenia-canary/xenia-canary",
           "Microsoft Xbox 360"
+        ],
+        [
+          "Yaba Sanshiro",
+          "https://www.yabasanshiro.com/",
+          "Sega Saturn; Android / iOS; standalone emulator"
+        ],
+        [
+          "Ymir",
+          "https://github.com/ymir-emu/Ymir",
+          "Sega Saturn; standalone emulator; work in progress"
         ],
         [
           "ZSNES",
@@ -9583,6 +9865,16 @@
           "EMULATOR RESOURCES"
         ],
         [
+          "EmuDeck",
+          "https://www.emudeck.com/",
+          "Emulator installation and configuration; frontend integration; Steam Deck, Linux, Windows and supported handhelds"
+        ],
+        [
+          "Emulation General Wiki",
+          "https://emulation.gametechwiki.com/",
+          "Emulator directory; multisystem compatibility reference and setup guides"
+        ],
+        [
           "Emulation King",
           "https://emulationking.com/",
           "Emulator directory"
@@ -9591,6 +9883,21 @@
           "Emulator Zone",
           "https://www.emulator-zone.com/",
           "Emulator directory"
+        ],
+        [
+          "EmulatorJS",
+          "https://github.com/EmulatorJS/EmulatorJS",
+          "Browser-based emulation framework; multisystem; Libretro cores; web integration"
+        ],
+        [
+          "Libretro Documentation",
+          "https://docs.libretro.com/",
+          "Libretro core documentation; RetroArch; compatibility and setup guides"
+        ],
+        [
+          "RetroAchievements",
+          "https://retroachievements.org/",
+          "Multisystem achievement tracking; compatible emulator integrations"
         ],
         [
           "ROM PATCHERS"

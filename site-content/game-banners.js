@@ -1,6 +1,9 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "SOMA": 282140,
+    "Metal Gear Solid 3: Snake Eater": 2131650,
+    "Spider-Man Remastered": 1817070,
     "Forza Horizon 5": 1551360,
     "Forza Horizon 6": 2483190,
     "F.E.A.R.": 21090,
@@ -227,7 +230,10 @@ const GAME_BANNERS = {
     "Escape From Tarkov": 3932890,
     "Call of Duty: World at War": 10090,
     "Call of Duty 4: Modern Warfare": 7940,
-    "7 Days to Die": 251570
+    "7 Days to Die": 251570,
+    "Alien: Isolation": 214490,
+    "Doom (2016)": 379720,
+    "Resident Evil 7: Biohazard": 418370
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -761,6 +767,8 @@ const GAME_BANNERS = {
     ]
   },
   "libraryIcons": {
+    "Co-Op Anything": ["./site-content/assets/library/coop-anything.svg"],
+    "MegaList": ["./site-content/assets/library/megalist-directory.svg"],
     "Nucleus CoOp": [
       "./site-content/assets/library/nucleus-coop.svg"
     ],
@@ -775,7 +783,11 @@ const GAME_BANNERS = {
     ]
   },
   "hardwareArtwork": {
-    "SONY PLAYSTATION PSP": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sony-PSP-1000-Body.png/960px-Sony-PSP-1000-Body.png", "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony-PSP-1000-Body.png", "./site-content/assets/library/psp.svg"],
+    "SONY PLAYSTATION PSP": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sony-PSP-1000-Body.png/960px-Sony-PSP-1000-Body.png",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony-PSP-1000-Body.png",
+      "./site-content/assets/library/psp.svg"
+    ],
     "NINTENDO SNES MINI": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
@@ -808,7 +820,11 @@ const GAME_BANNERS = {
     ]
   },
   "hardwareCredits": {
-    "SONY PLAYSTATION PSP": {"url": "https://commons.wikimedia.org/wiki/File:Sony-PSP-1000-Body.png", "author": "Evan-Amos", "license": "Public domain"},
+    "SONY PLAYSTATION PSP": {
+      "url": "https://commons.wikimedia.org/wiki/File:Sony-PSP-1000-Body.png",
+      "author": "Evan-Amos",
+      "license": "Public domain"
+    },
     "NINTENDO SNES MINI": {
       "url": "https://commons.wikimedia.org/wiki/File:Super_NES_Classic_Edition_console_FL.jpg",
       "author": "FreeMediaKid!",
@@ -1018,6 +1034,7 @@ const GAME_BANNERS = {
     "Mother 4": "50% 65%"
   },
   "vrGameArt": {
+    "Zelda: Breath of the Wild": ["https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/5a/BotW_NA_Wii_U_Box_Art.png/420px-BotW_NA_Wii_U_Box_Art.png"],
     "Virtua Cop 2": [
       "https://images.launchbox-app.com/7d5a0fed-ac2c-4f1d-b65b-5fe7fcdddd08.png"
     ],
@@ -1033,9 +1050,39 @@ const GAME_BANNERS = {
     "Resident Evil 9: Requiem": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule_2x.jpg",
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule.jpg"
+    ],
+    "Alien: Isolation": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214490/library_600x900.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/214490/library_600x900.jpg",
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/214490/library_600x900.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg"
+    ],
+    "Doom (2016)": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900.jpg",
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/379720/library_600x900.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379720/header.jpg"
+    ],
+    "Resident Evil 7: Biohazard": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900.jpg",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/418370/library_600x900.jpg",
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/418370/library_600x900.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg"
+    ],
+    "Escape From Tarkov": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule.jpg",
+      "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg"
     ]
   },
   "vrGameFallbacks": {
+    "Zelda: Breath of the Wild": "./site-content/assets/library/vr/game-zelda-breath-of-the-wild.svg",
+    "Doom Eternal": "./site-content/assets/library/vr/game-doom-eternal.svg",
+    "SOMA": "./site-content/assets/library/vr/game-soma.svg",
     "Dishonored": "./site-content/assets/library/vr/game-dishonored.svg",
     "Metal Gear Solid V: The Phantom Pain": "./site-content/assets/library/vr/game-metal-gear-solid-v-the-phantom-pain.svg",
     "Bioshock Remastered": "./site-content/assets/library/vr/game-bioshock-remastered.svg",
@@ -1081,6 +1128,9 @@ const GAME_BANNERS = {
     "Outer Wilds": "./site-content/assets/library/vr/game-outer-wilds.svg",
     "Portal 2": "./site-content/assets/library/vr/game-portal-2.svg",
     "Subnautica": "./site-content/assets/library/vr/game-subnautica.svg",
-    "The Witcher 3": "./site-content/assets/library/vr/game-the-witcher-3.svg"
+    "The Witcher 3": "./site-content/assets/library/vr/game-the-witcher-3.svg",
+    "Alien: Isolation": "./site-content/assets/library/vr/game-alien-isolation.svg",
+    "Doom (2016)": "./site-content/assets/library/vr/game-doom-2016.svg",
+    "Resident Evil 7: Biohazard": "./site-content/assets/library/vr/game-resident-evil-7.svg"
   }
 };
