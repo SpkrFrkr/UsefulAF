@@ -295,7 +295,6 @@ async function libPreview(group,sheet,auto){libStop();displayedGame=group;const 
  if(sheet.name==='VR MODS'&&Object.hasOwn(vrDualCollections,group.title)){const frame=libEl('div','lib-cover-frame vr-preview-cover');const covers=vrDualCover(frame,group.title);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);for(const {image,title,explicit} of covers)libPicture(image,title,false,valid,false,explicit);return;}
  if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);return;}
  if(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)){const frame=libEl('div','lib-cover-frame lib-portrait-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);libPicture(cover.image,group.title,true,valid,false,vrGameArtwork(group.title));return;}
- if(sheet.name==='VR MODS'&&group.section==='RESOURCES'){return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
  if(sheet.name===romLibrary&&romTitledCovers.has(group.title)){const frame=libEl('div','lib-cover-frame rom-cover-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);loadRomImage(cover.image,group.title,valid);return;}
  const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);if(sheet.name===romLibrary){loadRomImage(picture,group.title,valid,GAME_BANNERS.coverStrips?.[group.title]||null).then(ok=>{if(!ok&&valid()&&GAME_BANNERS.localFallbacks?.[group.title])picture.src=GAME_BANNERS.localFallbacks[group.title]});}else libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
@@ -341,50 +340,28 @@ function libRestoreSelection(sheet,groupCount){
 }
 function libSelect(group,sheet,card){chosenGame=group;for(const b of libGrid.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===card));libPreview(group,sheet,false);if(matchMedia('(max-width: 900px)').matches)libDetail.scrollIntoView({block:'start',behavior:'auto'});}
 let libBuilt=null, libObserver=null;
-const vrTop=libEl('div','hb-top vr-library-top');vrTop.hidden=true;libView.prepend(vrTop);
-let vrCategory='MULTI-GAME',vrQuery='',vrSort='name',vrSpecialty='';
-const vrTags=[['Motion controls',/motion.control|6dof|hand.track|tracked controller/i],['OpenXR',/openxr/i],['Frameworks / injectors',/framework|injector|conversion library/i],['Standalone VR',/standalone|natively|headset/i],['Directories / guides',/directory|database|guides|mod manager|library/i]];
-function vrGroupText(group,sheet){return [group.title, ...group.rows.flatMap(i=>sheet.rows[i])].join(' ');}
-
+const vrNav=libEl('div','hb-categories vr-section-nav');vrNav.hidden=true;libView.prepend(vrNav);
+let vrSection='ALL';
 function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);
  libView.hidden=!on;tableShell.hidden=on;if(on)controls.hidden=true;
+ vrNav.hidden=!on||sheet.name!=='VR MODS';if(vrNav.hidden)vrSection='ALL';
  if(on&&libBuilt===sheet.name)return;
- if(sheet?.name!=='VR MODS'||!on){vrTop.hidden=true;libView.classList.remove('vr-category-library');libGrid.classList.remove('vr-resource-list');vrCategory='MULTI-GAME';vrQuery=vrSpecialty='';vrSort='name';}
  // A category change must cancel previous media requests and rebuild the grid.
  libStop();libraryEpoch++;libObserver?.disconnect();libObserver=null;libBuilt=null;chosenGame=null;displayedGame=null;libGrid.replaceChildren();libResources.replaceChildren();
  if(!on)return;
  libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const allGroups=[...gameGroups(sheet).values()];let groups=allGroups;
  if(sheet.name==='VR MODS'){
-  vrTop.hidden=false;libView.classList.add('vr-category-library');
-  vrTop.replaceChildren(libEl('h2','','VR MODS'));const cats=libEl('div','hb-categories');cats.setAttribute('aria-label','Resource categories');
-  const toolbar=libEl('div','hb-toolbar');const search=libEl('input','hb-search');search.type='search';search.placeholder='Search selected category…';search.setAttribute('aria-label','Search selected category');search.value=vrQuery;
-  const tags=libEl('select');tags.setAttribute('aria-label','Filter by specialty');tags.append(new Option('All specialties',''));for(const [label] of vrTags)tags.append(new Option(label,label));tags.value=vrSpecialty;
-  const sort=libEl('select');sort.setAttribute('aria-label','Sort resources');sort.append(new Option('Name A–Z','name'),new Option('Name Z–A','reverse'));sort.value=vrSort;
-  const reset=libEl('button','hb-reset','Reset');reset.type='button';
-  const redraw=()=>{libBuilt=null;syncGameLibrary(false)};
-  for(const category of ['MULTI-GAME','GAME SPECIFIC','RESOURCES']){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(category===vrCategory));btn.append(libEl('span','',category),libEl('span','hb-count',String(allGroups.filter(g=>g.section===category).length)));btn.onclick=()=>{vrCategory=category;vrQuery=vrSpecialty='';redraw()};cats.append(btn);}
-  // Keep focus and caret when the grid is rebuilt during typing.
-  search.oninput=()=>{vrQuery=search.value;const pos=search.selectionStart;redraw();const input=vrTop.querySelector('input');input.focus();input.setSelectionRange(pos,pos);};
-  tags.onchange=()=>{vrSpecialty=tags.value;redraw()};sort.onchange=()=>{vrSort=sort.value;redraw()};reset.onclick=()=>{vrCategory='MULTI-GAME';vrQuery=vrSpecialty='';vrSort='name';redraw()};
-  toolbar.append(search,tags,sort,reset);vrTop.append(cats,toolbar);
-  const pattern=vrTags.find(([label])=>label===vrSpecialty)?.[1];groups=allGroups.filter(g=>g.section===vrCategory&&vrGroupText(g,sheet).toLowerCase().includes(vrQuery.trim().toLowerCase())&&(!pattern||pattern.test(vrGroupText(g,sheet))));groups.sort((a,b)=>(vrSort==='reverse'?-1:1)*a.title.localeCompare(b.title,'en',{numeric:true,sensitivity:'base'}));
-  libGrid.classList.toggle('vr-resource-list',vrCategory==='RESOURCES');
+  vrNav.replaceChildren();for(const section of ['ALL','MULTI-GAME','GAME SPECIFIC','RESOURCES']){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(vrSection===section));btn.append(libEl('span','',section),libEl('span','hb-count',String(section==='ALL'?allGroups.length:allGroups.filter(g=>g.section===section).length)));btn.onclick=()=>{vrSection=section;libBuilt=null;syncGameLibrary(false)};vrNav.append(btn);}
+  if(vrSection!=='ALL')groups=allGroups.filter(g=>g.section===vrSection);
  }
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.classList.remove('is-resource-count');libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
  const load=card=>{if(sheet.name===romLibrary){loadRomCollection(card.querySelector('.lib-cover-frame'),card.libraryArtwork,card.querySelector('.lib-card-title').textContent,()=>valid(card));return;}for(const {image,title,explicit} of card.libraryArtwork){if(sheet.name==='VR MODS'&&vrProjectCovers[title])vrPicture(image,title,()=>valid(card));else libPicture(image,title,true,()=>valid(card),rom||title==='Super Mario 64',sheet.name==='VR MODS'&&vrGameTitles.has(title)?vrGameArtwork(title):explicit)}};
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
- if(sheet.name==='VR MODS'&&vrCategory==='RESOURCES'){
-  const table=libEl('table','hb-table');const head=libEl('thead');const hr=libEl('tr');hr.append(libEl('th','','Resource'),libEl('th','','Details'));head.append(hr);const body=libEl('tbody');table.append(head,body);libGrid.append(table);
-  for(const group of groups){const tr=libEl('tr');const td=libEl('td','hb-store');const btn=libEl('button','hb-store-button',group.title);btn.type='button';btn.setAttribute('aria-pressed','false');td.append(btn);const detail=group.rows.map(i=>sheet.rows[i].slice(2).join(' ')).filter(Boolean).join(' · ');tr.append(td,libEl('td','hb-specialty',detail));body.append(tr);
-   const choose=()=>{clearTimeout(previewTimer);chosenGame=group;for(const b of body.querySelectorAll('button')){b.setAttribute('aria-pressed',String(b===btn));b.closest('tr').classList.toggle('hb-selected',b===btn)}libPreview(group,sheet,false);};btn.onclick=choose;tr.onpointerenter=e=>{if(e.pointerType!=='touch'){clearTimeout(previewTimer);previewTimer=setTimeout(()=>libPreview(group,sheet,false),150)}};tr.onpointerleave=()=>libRestoreSelection(sheet,groups.length);btn.onfocus=()=>{if(btn.matches(':focus-visible'))libPreview(group,sheet,false)};btn.onblur=()=>libRestoreSelection(sheet,groups.length);if(group===groups[0])choose();
-  }if(!groups.length)libGrid.append(libEl('p','hb-muted','No matching resources. Try a different filter.'));return;
- }
- if(!groups.length)libGrid.append(libEl('p','hb-muted','No matching resources. Try a different filter.'));
  for(const group of groups){
-  if(sheet.name!=='VR MODS'&&group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
+  if(group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
   const card=libEl('button','lib-card');card.type='button';card.setAttribute('aria-pressed','false');
   const frame=libEl('div','lib-cover-frame');
   if(sheet.name===romLibrary)frame.classList.add('rom-cover-fit');
@@ -400,7 +377,7 @@ function syncGameLibrary(global){
   card.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')libRestoreSelection(sheet,groups.length)});
   card.addEventListener('focus',()=>{if(!card.matches(':focus-visible'))return;clearTimeout(previewTimer);if(displayedGame!==group)previewTimer=setTimeout(()=>{if(valid(card)&&document.activeElement===card)libPreview(group,sheet,false)},180)});
   card.addEventListener('blur',()=>{if(!card.matches(':hover'))libRestoreSelection(sheet,groups.length)});card.onclick=()=>{clearTimeout(previewTimer);libSelect(group,sheet,card)};
-  libGrid.append(card);if(io)io.observe(card);else load(card);if(sheet.name==='VR MODS'&&group===groups[0]){chosenGame=group;card.setAttribute('aria-pressed','true');libPreview(group,sheet,false)}
+  libGrid.append(card);if(io)io.observe(card);else load(card);
  }
 }
 // app.js initializes before this module.
