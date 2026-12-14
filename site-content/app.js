@@ -23,11 +23,11 @@ window.addEventListener('pageshow',resetNavigationScroll);
 
 let prefs=loadPrefs();
 const expandedGames=new Set();
-const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS']);
+const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
 const isAccordionSheet=s=>ACCORDION_SHEETS.has(s.name.toUpperCase());
 const isGameHeading=(row)=>isSection(row)&&!GAME_BANNERS.inlineHeadings.includes(clean(row[0]));
 function gameGroups(sheet){
- const mode=sheet.name==='CONSOLE MODDING'?'headings':['1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','VR MODS'].includes(sheet.name)?'named':'original';
+ const mode=sheet.name==='CONSOLE MODDING'?'headings':['1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','VR MODS','PASSTHROUGH / BRIDGE MODS'].includes(sheet.name)?'named':'original';
  if(mode==='named'){
   const groups=new Map();let group=null,section='';
   for(const [ri,row] of sheet.rows.entries()){
@@ -111,7 +111,7 @@ function keyFor(sheetIndex,rowIndex,row){return `${sheetIndex}:${rowIndex}:${cle
 function domainIcon(url){try{return `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(url)}&sz=128`}catch{return ''}}
 function escapeText(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function allRows(){const out=[];db.sheets.forEach((s,si)=>s.rows.forEach((r,ri)=>out.push({sheet:s,si,ri,row:r})));return out}
-function renderNav(){const nav=$('sheetNav');nav.replaceChildren();db.sheets.map((s,i)=>({s,i})).sort((a,b)=>directoryTitle(a.s.name).localeCompare(directoryTitle(b.s.name),'en',{sensitivity:'base',numeric:true})).forEach(({s,i})=>{const b=document.createElement('button');b.className='nav-item'+(i===activeSheet?' active':'');b.style.setProperty('--category-color',palette[i%palette.length]);const name=document.createElement('span');name.textContent=directoryTitle(s.name);name.style.color=palette[i%palette.length];const n=document.createElement('span');n.className='nav-count';n.textContent=s.rows.length;b.append(name,n);b.addEventListener('click',()=>{clearTimeout(searchTimer);activeSheet=i;$('searchInput').value='';renderAtTop()});nav.append(b)})}
+function renderNav(){const nav=$('sheetNav');nav.replaceChildren();db.sheets.map((s,i)=>({s,i})).sort((a,b)=>directoryTitle(a.s.name).localeCompare(directoryTitle(b.s.name),'en',{sensitivity:'base',numeric:true})).forEach(({s,i})=>{const b=document.createElement('button');b.className='nav-item'+(i===activeSheet?' active':'');b.style.setProperty('--category-color',palette[i%palette.length]);const name=document.createElement('span');name.textContent=directoryTitle(s.name);name.style.color=palette[i%palette.length];const n=document.createElement('span');n.className='nav-count';n.textContent=s.name==='PASSTHROUGH / BRIDGE MODS'?s.rows.filter(r=>!isSection(r)).length:s.rows.length;b.append(name,n);b.addEventListener('click',()=>{clearTimeout(searchTimer);activeSheet=i;$('searchInput').value='';renderAtTop()});nav.append(b)})}
 function createLogoCell(row,sheetIndex,rowIndex,url){const wrap=document.createElement('div');wrap.className='resource-name';const title=clean(row[0]);if(url){const img=document.createElement('img');img.className='resource-logo';img.alt='';img.loading='lazy';img.src=domainIcon(url);img.onerror=()=>img.remove();wrap.append(img)}const label=document.createElement('span');label.textContent=title;wrap.append(label);return wrap}
 function getDisplayCells(row){const cells=row.map(clean);const urls=[...new Set(cells.flatMap(websiteLinks))];const rest=cells.map(v=>isUrl(v)?'':v);return {title:rest[0]||'',url:urls[0]||'',urls,rest}}
 function makeTextCell(value){const td=document.createElement('td');td.textContent=value;return td}

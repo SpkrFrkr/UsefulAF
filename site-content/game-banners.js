@@ -1,6 +1,9 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Kingdom Come: Deliverance II": 1771300,
+    "Kingdom Come: Deliverance": 379430,
+    "Project Zomboid": 108600,
     "Ghost Recon: Breakpoint": 2231380,
     "Baldur's Gate 3": 1086940,
     "Resident Evil 4 (2023)": 2050650,
@@ -246,7 +249,26 @@ const GAME_BANNERS = {
     "7 Days to Die": 251570,
     "Alien: Isolation": 214490,
     "Doom (2016)": 379720,
-    "Resident Evil 7: Biohazard": 418370
+    "Resident Evil 7: Biohazard": 418370,
+    "Ghost Recon: Wildlands": 460930,
+    "Crysis (2007)": 17300,
+    "Lethal Company": 1966720,
+    "Deep Rock Galactic": 548430,
+    "Risk of Rain 2": 632360,
+    "ULTRAKILL": 1229490,
+    "Garry's Mod": 4000,
+    "PEAK": 3527290,
+    "Scrap Mechanic": 387990,
+    "Slime Rancher": 433340,
+    "Gunfire Reborn": 1217060,
+    "Alan Wake": 108710,
+    "Amnesia: The Dark Descent": 57300,
+    "Detroit: Become Human": 1222140,
+    "Outlast": 238320,
+    "Penumbra: Overture": 22180,
+    "Dark Souls III": 374320,
+    "Doom 3: BFG Edition": 208200,
+    "The Elder Scrolls III: Morrowind": 22320
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -780,94 +802,270 @@ const GAME_BANNERS = {
     ]
   },
   "libraryIcons": {
-    "86Box": ["./site-content/assets/library/emulation/86box.svg"],
-    "Altirra": ["./site-content/assets/library/emulation/altirra.svg"],
-    "AppleWin": ["./site-content/assets/library/emulation/applewin.svg"],
-    "ares": ["./site-content/assets/library/emulation/ares.svg"],
-    "Atari800": ["./site-content/assets/library/emulation/atari800.svg"],
-    "Azahar": ["./site-content/assets/library/emulation/azahar.svg"],
-    "Basilisk II": ["./site-content/assets/library/emulation/basilisk-ii.svg"],
-    "BGB": ["./site-content/assets/library/emulation/bgb.svg"],
-    "BigPEmu": ["./site-content/assets/library/emulation/bigpemu.svg"],
-    "BizHawk": ["./site-content/assets/library/emulation/bizhawk.svg"],
-    "BlastEm": ["./site-content/assets/library/emulation/blastem.svg"],
-    "bsnes": ["./site-content/assets/library/emulation/bsnes.svg"],
-    "Cemu": ["./site-content/assets/library/emulation/cemu.svg"],
-    "CxBx Reloaded": ["./site-content/assets/library/emulation/cxbx-reloaded.svg"],
-    "Delta": ["./site-content/assets/library/emulation/delta.svg"],
-    "Demul": ["./site-content/assets/library/emulation/demul.svg"],
-    "DeSmuME": ["./site-content/assets/library/emulation/desmume.svg"],
-    "Dolphin": ["./site-content/assets/library/emulation/dolphin.svg"],
-    "DOSBox": ["./site-content/assets/library/emulation/dosbox.svg"],
-    "DOSBox Staging": ["./site-content/assets/library/emulation/dosbox-staging.svg"],
-    "DOSBox-X": ["./site-content/assets/library/emulation/dosbox-x.svg"],
-    "DraStic": ["./site-content/assets/library/emulation/drastic.svg"],
-    "DuckStation": ["./site-content/assets/library/emulation/duckstation.svg"],
-    "Eden": ["./site-content/assets/library/emulation/eden.svg"],
-    "FCEUX": ["./site-content/assets/library/emulation/fceux.svg"],
-    "Final Burn Alpha": ["./site-content/assets/library/emulation/final-burn-alpha.svg"],
-    "FinalBurn Neo": ["./site-content/assets/library/emulation/finalburn-neo.svg"],
-    "Flycast": ["./site-content/assets/library/emulation/flycast.svg"],
-    "FS-UAE": ["./site-content/assets/library/emulation/fs-uae.svg"],
-    "Gearboy": ["./site-content/assets/library/emulation/gearboy.svg"],
-    "Gearcoleco": ["./site-content/assets/library/emulation/gearcoleco.svg"],
-    "Gearsystem": ["./site-content/assets/library/emulation/gearsystem.svg"],
-    "Genesis Plus GX": ["./site-content/assets/library/emulation/genesis-plus-gx.svg"],
-    "Hatari": ["./site-content/assets/library/emulation/hatari.svg"],
-    "Higan": ["./site-content/assets/library/emulation/higan.svg"],
-    "Hypseus Singe": ["./site-content/assets/library/emulation/hypseus-singe.svg"],
-    "Kega Fusion": ["./site-content/assets/library/emulation/kega-fusion.svg"],
-    "Kenji-NX": ["./site-content/assets/library/emulation/kenji-nx.svg"],
-    "KytyPS5": ["./site-content/assets/library/emulation/kytyps5.svg"],
-    "Lemuroid": ["./site-content/assets/library/emulation/lemuroid.svg"],
-    "Mame": ["./site-content/assets/library/emulation/mame.svg"],
-    "Mednafen": ["./site-content/assets/library/emulation/mednafen.svg"],
-    "melonDS": ["./site-content/assets/library/emulation/melonds.svg"],
-    "Mesen": ["./site-content/assets/library/emulation/mesen.svg"],
-    "mGBA": ["./site-content/assets/library/emulation/mgba.svg"],
-    "Mupen 64 Plus": ["./site-content/assets/library/emulation/mupen-64-plus.svg"],
-    "Nemulator": ["./site-content/assets/library/emulation/nemulator.svg"],
-    "Nestopia": ["./site-content/assets/library/emulation/nestopia.svg"],
-    "NetherSX2": ["./site-content/assets/library/emulation/nethersx2.svg"],
-    "Nintendulator": ["./site-content/assets/library/emulation/nintendulator.svg"],
-    "openMSX": ["./site-content/assets/library/emulation/openmsx.svg"],
-    "Opera": ["./site-content/assets/library/emulation/opera.svg"],
-    "PCem": ["./site-content/assets/library/emulation/pcem.svg"],
-    "PCSX": ["./site-content/assets/library/emulation/pcsx.svg"],
-    "PCSX2": ["./site-content/assets/library/emulation/pcsx2.svg"],
-    "PCSXR": ["./site-content/assets/library/emulation/pcsxr.svg"],
-    "PicoDrive": ["./site-content/assets/library/emulation/picodrive.svg"],
-    "Play!": ["./site-content/assets/library/emulation/play.svg"],
-    "PPSSPP": ["./site-content/assets/library/emulation/ppsspp.svg"],
-    "Project 64": ["./site-content/assets/library/emulation/project-64.svg"],
-    "Provenance": ["./site-content/assets/library/emulation/provenance.svg"],
-    "puNES": ["./site-content/assets/library/emulation/punes.svg"],
-    "ReDream": ["./site-content/assets/library/emulation/redream.svg"],
-    "Rosalie\u2019s Mupen": ["./site-content/assets/library/emulation/rosalies-mupen.svg"],
-    "RPCS3": ["./site-content/assets/library/emulation/rpcs3.svg"],
-    "RPCSX": ["./site-content/assets/library/emulation/rpcsx.svg"],
-    "Ryubing": ["./site-content/assets/library/emulation/ryubing.svg"],
-    "SameBoy": ["./site-content/assets/library/emulation/sameboy.svg"],
-    "ScummVM": ["./site-content/assets/library/emulation/scummvm.svg"],
-    "shadPS4": ["./site-content/assets/library/emulation/shadps4.svg"],
-    "SharpEmu": ["./site-content/assets/library/emulation/sharpemu.svg"],
-    "SheepShaver": ["./site-content/assets/library/emulation/sheepshaver.svg"],
-    "Snes9x": ["./site-content/assets/library/emulation/snes9x.svg"],
-    "Stella": ["./site-content/assets/library/emulation/stella.svg"],
-    "Supermodel": ["./site-content/assets/library/emulation/supermodel.svg"],
-    "TeknoParrot": ["./site-content/assets/library/emulation/teknoparrot.svg"],
-    "VICE": ["./site-content/assets/library/emulation/vice.svg"],
-    "Virtual Jaguar": ["./site-content/assets/library/emulation/virtual-jaguar.svg"],
-    "Visual Boy Advance": ["./site-content/assets/library/emulation/visual-boy-advance.svg"],
-    "Vita3K": ["./site-content/assets/library/emulation/vita3k.svg"],
-    "WinUAE": ["./site-content/assets/library/emulation/winuae.svg"],
-    "xemu": ["./site-content/assets/library/emulation/xemu.svg"],
-    "Xenia": ["./site-content/assets/library/emulation/xenia.svg"],
-    "Yaba Sanshiro": ["./site-content/assets/library/emulation/yaba-sanshiro.svg"],
-    "Ymir": ["./site-content/assets/library/emulation/ymir.svg"],
-    "ZSNES": ["./site-content/assets/library/emulation/zsnes.svg"],
-    "Co-Op Anything": ["./site-content/assets/library/coop-anything.svg"],
-    "MegaList": ["./site-content/assets/library/megalist-directory.svg"],
+    "86Box": [
+      "./site-content/assets/library/emulation/86box.svg"
+    ],
+    "Altirra": [
+      "./site-content/assets/library/emulation/altirra.svg"
+    ],
+    "AppleWin": [
+      "./site-content/assets/library/emulation/applewin.svg"
+    ],
+    "ares": [
+      "./site-content/assets/library/emulation/ares.svg"
+    ],
+    "Atari800": [
+      "./site-content/assets/library/emulation/atari800.svg"
+    ],
+    "Azahar": [
+      "./site-content/assets/library/emulation/azahar.svg"
+    ],
+    "Basilisk II": [
+      "./site-content/assets/library/emulation/basilisk-ii.svg"
+    ],
+    "BGB": [
+      "./site-content/assets/library/emulation/bgb.svg"
+    ],
+    "BigPEmu": [
+      "./site-content/assets/library/emulation/bigpemu.svg"
+    ],
+    "BizHawk": [
+      "./site-content/assets/library/emulation/bizhawk.svg"
+    ],
+    "BlastEm": [
+      "./site-content/assets/library/emulation/blastem.svg"
+    ],
+    "bsnes": [
+      "./site-content/assets/library/emulation/bsnes.svg"
+    ],
+    "Cemu": [
+      "./site-content/assets/library/emulation/cemu.svg"
+    ],
+    "CxBx Reloaded": [
+      "./site-content/assets/library/emulation/cxbx-reloaded.svg"
+    ],
+    "Delta": [
+      "./site-content/assets/library/emulation/delta.svg"
+    ],
+    "Demul": [
+      "./site-content/assets/library/emulation/demul.svg"
+    ],
+    "DeSmuME": [
+      "./site-content/assets/library/emulation/desmume.svg"
+    ],
+    "Dolphin": [
+      "./site-content/assets/library/emulation/dolphin.svg"
+    ],
+    "DOSBox": [
+      "./site-content/assets/library/emulation/dosbox.svg"
+    ],
+    "DOSBox Staging": [
+      "./site-content/assets/library/emulation/dosbox-staging.svg"
+    ],
+    "DOSBox-X": [
+      "./site-content/assets/library/emulation/dosbox-x.svg"
+    ],
+    "DraStic": [
+      "./site-content/assets/library/emulation/drastic.svg"
+    ],
+    "DuckStation": [
+      "./site-content/assets/library/emulation/duckstation.svg"
+    ],
+    "Eden": [
+      "./site-content/assets/library/emulation/eden.svg"
+    ],
+    "FCEUX": [
+      "./site-content/assets/library/emulation/fceux.svg"
+    ],
+    "Final Burn Alpha": [
+      "./site-content/assets/library/emulation/final-burn-alpha.svg"
+    ],
+    "FinalBurn Neo": [
+      "./site-content/assets/library/emulation/finalburn-neo.svg"
+    ],
+    "Flycast": [
+      "./site-content/assets/library/emulation/flycast.svg"
+    ],
+    "FS-UAE": [
+      "./site-content/assets/library/emulation/fs-uae.svg"
+    ],
+    "Gearboy": [
+      "./site-content/assets/library/emulation/gearboy.svg"
+    ],
+    "Gearcoleco": [
+      "./site-content/assets/library/emulation/gearcoleco.svg"
+    ],
+    "Gearsystem": [
+      "./site-content/assets/library/emulation/gearsystem.svg"
+    ],
+    "Genesis Plus GX": [
+      "./site-content/assets/library/emulation/genesis-plus-gx.svg"
+    ],
+    "Hatari": [
+      "./site-content/assets/library/emulation/hatari.svg"
+    ],
+    "Higan": [
+      "./site-content/assets/library/emulation/higan.svg"
+    ],
+    "Hypseus Singe": [
+      "./site-content/assets/library/emulation/hypseus-singe.svg"
+    ],
+    "Kega Fusion": [
+      "./site-content/assets/library/emulation/kega-fusion.svg"
+    ],
+    "Kenji-NX": [
+      "./site-content/assets/library/emulation/kenji-nx.svg"
+    ],
+    "KytyPS5": [
+      "./site-content/assets/library/emulation/kytyps5.svg"
+    ],
+    "Lemuroid": [
+      "./site-content/assets/library/emulation/lemuroid.svg"
+    ],
+    "Mame": [
+      "./site-content/assets/library/emulation/mame.svg"
+    ],
+    "Mednafen": [
+      "./site-content/assets/library/emulation/mednafen.svg"
+    ],
+    "melonDS": [
+      "./site-content/assets/library/emulation/melonds.svg"
+    ],
+    "Mesen": [
+      "./site-content/assets/library/emulation/mesen.svg"
+    ],
+    "mGBA": [
+      "./site-content/assets/library/emulation/mgba.svg"
+    ],
+    "Mupen 64 Plus": [
+      "./site-content/assets/library/emulation/mupen-64-plus.svg"
+    ],
+    "Nemulator": [
+      "./site-content/assets/library/emulation/nemulator.svg"
+    ],
+    "Nestopia": [
+      "./site-content/assets/library/emulation/nestopia.svg"
+    ],
+    "NetherSX2": [
+      "./site-content/assets/library/emulation/nethersx2.svg"
+    ],
+    "Nintendulator": [
+      "./site-content/assets/library/emulation/nintendulator.svg"
+    ],
+    "openMSX": [
+      "./site-content/assets/library/emulation/openmsx.svg"
+    ],
+    "Opera": [
+      "./site-content/assets/library/emulation/opera.svg"
+    ],
+    "PCem": [
+      "./site-content/assets/library/emulation/pcem.svg"
+    ],
+    "PCSX": [
+      "./site-content/assets/library/emulation/pcsx.svg"
+    ],
+    "PCSX2": [
+      "./site-content/assets/library/emulation/pcsx2.svg"
+    ],
+    "PCSXR": [
+      "./site-content/assets/library/emulation/pcsxr.svg"
+    ],
+    "PicoDrive": [
+      "./site-content/assets/library/emulation/picodrive.svg"
+    ],
+    "Play!": [
+      "./site-content/assets/library/emulation/play.svg"
+    ],
+    "PPSSPP": [
+      "./site-content/assets/library/emulation/ppsspp.svg"
+    ],
+    "Project 64": [
+      "./site-content/assets/library/emulation/project-64.svg"
+    ],
+    "Provenance": [
+      "./site-content/assets/library/emulation/provenance.svg"
+    ],
+    "puNES": [
+      "./site-content/assets/library/emulation/punes.svg"
+    ],
+    "ReDream": [
+      "./site-content/assets/library/emulation/redream.svg"
+    ],
+    "Rosalie’s Mupen": [
+      "./site-content/assets/library/emulation/rosalies-mupen.svg"
+    ],
+    "RPCS3": [
+      "./site-content/assets/library/emulation/rpcs3.svg"
+    ],
+    "RPCSX": [
+      "./site-content/assets/library/emulation/rpcsx.svg"
+    ],
+    "Ryubing": [
+      "./site-content/assets/library/emulation/ryubing.svg"
+    ],
+    "SameBoy": [
+      "./site-content/assets/library/emulation/sameboy.svg"
+    ],
+    "ScummVM": [
+      "./site-content/assets/library/emulation/scummvm.svg"
+    ],
+    "shadPS4": [
+      "./site-content/assets/library/emulation/shadps4.svg"
+    ],
+    "SharpEmu": [
+      "./site-content/assets/library/emulation/sharpemu.svg"
+    ],
+    "SheepShaver": [
+      "./site-content/assets/library/emulation/sheepshaver.svg"
+    ],
+    "Snes9x": [
+      "./site-content/assets/library/emulation/snes9x.svg"
+    ],
+    "Stella": [
+      "./site-content/assets/library/emulation/stella.svg"
+    ],
+    "Supermodel": [
+      "./site-content/assets/library/emulation/supermodel.svg"
+    ],
+    "TeknoParrot": [
+      "./site-content/assets/library/emulation/teknoparrot.svg"
+    ],
+    "VICE": [
+      "./site-content/assets/library/emulation/vice.svg"
+    ],
+    "Virtual Jaguar": [
+      "./site-content/assets/library/emulation/virtual-jaguar.svg"
+    ],
+    "Visual Boy Advance": [
+      "./site-content/assets/library/emulation/visual-boy-advance.svg"
+    ],
+    "Vita3K": [
+      "./site-content/assets/library/emulation/vita3k.svg"
+    ],
+    "WinUAE": [
+      "./site-content/assets/library/emulation/winuae.svg"
+    ],
+    "xemu": [
+      "./site-content/assets/library/emulation/xemu.svg"
+    ],
+    "Xenia": [
+      "./site-content/assets/library/emulation/xenia.svg"
+    ],
+    "Yaba Sanshiro": [
+      "./site-content/assets/library/emulation/yaba-sanshiro.svg"
+    ],
+    "Ymir": [
+      "./site-content/assets/library/emulation/ymir.svg"
+    ],
+    "ZSNES": [
+      "./site-content/assets/library/emulation/zsnes.svg"
+    ],
+    "Co-Op Anything": [
+      "./site-content/assets/library/coop-anything.svg"
+    ],
+    "MegaList": [
+      "./site-content/assets/library/megalist-directory.svg"
+    ],
     "Nucleus CoOp": [
       "./site-content/assets/library/nucleus-coop.svg"
     ],
@@ -883,13 +1081,11 @@ const GAME_BANNERS = {
   },
   "hardwareArtwork": {
     "SONY PLAYSTATION PSP": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Sony-PSP-1000-Body.png/960px-Sony-PSP-1000-Body.png",
-      "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony-PSP-1000-Body.png",
-      "./site-content/assets/library/psp.svg"
+      "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation%20Portable.png",
+      "./site-content/assets/library/emulation/hardware-fallback/playstation-portable.svg"
     ],
     "NINTENDO SNES MINI": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Super_NES_Classic_Edition_console_FL.jpg/960px-Super_NES_Classic_Edition_console_FL.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/6/68/Super_NES_Classic_Edition_console_FL.jpg",
+      "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.png",
       "./site-content/assets/library/snes-mini.svg"
     ],
     "NINTENDO SWITCH": [
@@ -898,9 +1094,8 @@ const GAME_BANNERS = {
       "./site-content/assets/library/switch.svg"
     ],
     "NINTENDO GAMECUBE": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GameCube-Set.jpg/960px-GameCube-Set.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/d1/GameCube-Set.jpg",
-      "./site-content/assets/library/gamecube.svg"
+      "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20GameCube.png",
+      "./site-content/assets/library/emulation/hardware-fallback/gamecube.svg"
     ],
     "NINTENDO WII": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wii-console.jpg/960px-Wii-console.jpg",
@@ -908,13 +1103,11 @@ const GAME_BANNERS = {
       "./site-content/assets/library/wii.svg"
     ],
     "PC": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg/960px-RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/7/75/RGB_desktop_computer_setup_with_keyboard_and_monitor.jpg",
-      "./site-content/assets/library/pc.svg"
+      "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/DOS.png",
+      "./site-content/assets/library/emulation/hardware-fallback/ibm-pc-compatibles.svg"
     ],
     "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png/960px-PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
-      "https://upload.wikimedia.org/wikipedia/commons/b/b2/PlayStation_Classic_Konsole_%2B_Controller_%28transparenter_Hintergrund%29.png",
+      "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Sony%20-%20PlayStation.png",
       "./site-content/assets/library/ps-classic.svg"
     ]
   },
@@ -1133,8 +1326,12 @@ const GAME_BANNERS = {
     "Mother 4": "50% 65%"
   },
   "vrGameArt": {
-    "Call of Duty: Modern Warfare 2": ["https://gmedia.playstation.com/is/image/SIEPDC/call-of-duty-modern-warfare-2-campaign-remastered-huge-hero-desktop-tablet-01-ps4-en-26mar20?$1600px$"],
-    "Zelda: Breath of the Wild": ["https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/5a/BotW_NA_Wii_U_Box_Art.png/420px-BotW_NA_Wii_U_Box_Art.png"],
+    "Call of Duty: Modern Warfare 2": [
+      "https://gmedia.playstation.com/is/image/SIEPDC/call-of-duty-modern-warfare-2-campaign-remastered-huge-hero-desktop-tablet-01-ps4-en-26mar20?$1600px$"
+    ],
+    "Zelda: Breath of the Wild": [
+      "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/5a/BotW_NA_Wii_U_Box_Art.png/420px-BotW_NA_Wii_U_Box_Art.png"
+    ],
     "Virtua Cop 2": [
       "https://images.launchbox-app.com/7d5a0fed-ac2c-4f1d-b65b-5fe7fcdddd08.png"
     ],
@@ -1180,6 +1377,8 @@ const GAME_BANNERS = {
     ]
   },
   "vrGameFallbacks": {
+    "Kingdom Come: Deliverance II": "./site-content/assets/library/vr/game-kingdom-come-deliverance-ii.svg",
+    "Kingdom Come: Deliverance": "./site-content/assets/library/vr/game-kingdom-come-deliverance.svg",
     "Elden Ring": "./site-content/assets/library/vr/game-elden-ring.svg",
     "Call of Duty: Modern Warfare 2": "./site-content/assets/library/vr/game-call-of-duty-modern-warfare-2.svg",
     "Zelda: Breath of the Wild": "./site-content/assets/library/vr/game-zelda-breath-of-the-wild.svg",
@@ -1233,6 +1432,31 @@ const GAME_BANNERS = {
     "The Witcher 3": "./site-content/assets/library/vr/game-the-witcher-3.svg",
     "Alien: Isolation": "./site-content/assets/library/vr/game-alien-isolation.svg",
     "Doom (2016)": "./site-content/assets/library/vr/game-doom-2016.svg",
-    "Resident Evil 7: Biohazard": "./site-content/assets/library/vr/game-resident-evil-7.svg"
+    "Resident Evil 7: Biohazard": "./site-content/assets/library/vr/game-resident-evil-7.svg",
+    "Valheim": "./site-content/assets/library/vr/game-valheim.svg",
+    "Crysis (2007)": "./site-content/assets/library/vr/game-crysis-2007.svg",
+    "Ghost Recon: Wildlands": "./site-content/assets/library/vr/game-ghost-recon-wildlands.svg",
+    "Mount & Blade II: Bannerlord": "./site-content/assets/library/vr/game-mount-blade-ii-bannerlord.svg",
+    "Lethal Company": "./site-content/assets/library/vr/game-lethal-company.svg",
+    "Deep Rock Galactic": "./site-content/assets/library/vr/game-deep-rock-galactic.svg",
+    "Risk of Rain 2": "./site-content/assets/library/vr/game-risk-of-rain-2.svg",
+    "ULTRAKILL": "./site-content/assets/library/vr/game-ultrakill.svg",
+    "GTFO": "./site-content/assets/library/vr/game-gtfo.svg",
+    "Garry's Mod": "./site-content/assets/library/vr/game-garry-s-mod.svg",
+    "PEAK": "./site-content/assets/library/vr/game-peak.svg",
+    "Content Warning": "./site-content/assets/library/vr/game-content-warning.svg",
+    "Scrap Mechanic": "./site-content/assets/library/vr/game-scrap-mechanic.svg",
+    "Slime Rancher": "./site-content/assets/library/vr/game-slime-rancher.svg",
+    "Gunfire Reborn": "./site-content/assets/library/vr/game-gunfire-reborn.svg",
+    "Alan Wake": "./site-content/assets/library/vr/game-alan-wake.svg",
+    "Amnesia: The Dark Descent": "./site-content/assets/library/vr/game-amnesia-the-dark-descent.svg",
+    "Detroit: Become Human": "./site-content/assets/library/vr/game-detroit-become-human.svg",
+    "Outlast": "./site-content/assets/library/vr/game-outlast.svg",
+    "Penumbra: Overture": "./site-content/assets/library/vr/game-penumbra-overture.svg",
+    "Dark Souls III": "./site-content/assets/library/vr/game-dark-souls-iii.svg",
+    "Doom 3: BFG Edition": "./site-content/assets/library/vr/game-doom-3-bfg-edition.svg",
+    "The Elder Scrolls III: Morrowind": "./site-content/assets/library/vr/game-the-elder-scrolls-iii-morrowind.svg",
+    "Quake": "./site-content/assets/library/vr/game-quake.svg",
+    "Fallout: New Vegas": "./site-content/assets/library/vr/game-fallout-new-vegas.svg"
   }
 };

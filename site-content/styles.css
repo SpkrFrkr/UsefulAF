@@ -867,3 +867,39 @@ body::before,body::after{display:none!important}
 .hb-hardware-art{box-sizing:border-box;min-width:0;min-height:0;height:100%;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:6px;background:linear-gradient(155deg,#252036,#0b0b14);border:1px solid var(--rgb-sync-color,#9863e3);border-radius:4px;overflow:hidden;container-type:inline-size}
 .hb-hardware-heading{font:700 clamp(6px,6cqw,10px)/1.05 Consolas,monospace;color:#c9b4ef;text-align:center;letter-spacing:.025em}.hb-hardware-name{color:#f6edff;text-align:center;font-size:clamp(9px,10cqw,15px);font-weight:800;line-height:1.05;overflow-wrap:anywhere}
 .hb-hardware-grid{display:grid;grid-template-columns:repeat(var(--hardware-cols),minmax(0,1fr));grid-auto-rows:minmax(0,1fr);align-content:center;gap:3px;flex:1;min-height:0}.hb-hardware-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:0;padding:2px;background:#100f1b;border-radius:3px;gap:2px}.hb-hardware-image{display:grid;place-items:center;flex:1;min-height:0;min-width:0;width:100%;position:relative}.hb-hardware-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.hb-hardware-image.no-art{display:none}.hb-hardware-label{color:#e9e1f6;font-size:clamp(6px,5.6cqw,10px);font-weight:650;text-align:center;line-height:1.05;overflow-wrap:anywhere;max-width:100%}.hb-hardware-more{font-size:clamp(6px,5cqw,9px);color:#bcb4cf;text-align:center}.hb-hardware-single .hb-hardware-label{font-size:clamp(9px,9cqw,15px);padding:6px 0}.hb-hardware-full{height:auto;min-height:0;margin:8px 0 12px;padding:8px;max-width:100%;border-color:#443453}.hb-hardware-full .hb-hardware-grid{grid-auto-rows:auto;gap:6px}.hb-hardware-full .hb-hardware-tile{padding:5px;min-height:50px;gap:4px}.hb-hardware-full .hb-hardware-image{flex:none;height:65px}.hb-hardware-full .hb-hardware-label{font-size:11px;line-height:1.2}.hb-hardware-full.hb-hardware-single .hb-hardware-image{height:180px}.hb-hardware-full.hb-hardware-single .hb-hardware-label{font-size:14px}.hb-hardware-full .hb-hardware-tile:has(.no-art){min-height:34px}
+
+/* v2.7.52 — consistent bold entry names and counts; preserve existing color and layout. */
+:root :is(#sheetNav .nav-item > span,.nav-count,.hb-category > span,.hb-count,.lib-card-count,.game-banner-count,.lib-info.is-resource-count,.hb-hardware-more,#categoryTotal,#totalCount,.hero-stats strong,.mobile-directory-current){font-weight:700!important;}
+:root :is(.resource-name,.resource-name > span,.resource-name > a,.hb-store-button,.hb-store-button > span:last-child,.hb-preview-brand h2,.lib-title,.lib-resource > strong,.lib-resources h3,.lib-resources h4){font-weight:700!important;}
+:root :is(.lib-card-title,.hb-hardware-name,.hb-hardware-label){font-weight:800!important;}
+
+/* Bridge covers: two independently sourced game images, one portrait card. */
+.lib-cover-frame.bridge-cover{position:relative;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:3px;isolation:isolate;background:#080811!important;}
+.bridge-panel{position:relative;min-width:0;min-height:0;overflow:hidden;background:#101321;}
+.bridge-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
+.bridge-panel:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.94),rgba(0,0,0,.18) 60%,transparent);pointer-events:none;}
+.bridge-game-name{position:absolute;z-index:2;bottom:8%;left:5%;right:5%;color:#fff;font-size:clamp(10px,1vw,15px);font-weight:900;line-height:1.08;text-align:center;overflow-wrap:anywhere;text-shadow:0 1px 4px #000,0 0 10px #000;}
+.bridge-join{position:absolute;z-index:4;top:50%;left:50%;transform:translate(-50%,-50%);background:#080811;border:1px solid #ff5dce;color:#ffdc59;font-weight:900;border-radius:50%;width:23px;height:23px;display:grid;place-items:center;line-height:1;box-shadow:0 0 10px #ff5dce66;}
+.bridge-preview-cover{max-width:240px;margin:auto;}.bridge-preview-cover .bridge-game-name{font-size:17px;}
+
+/* Bridge cover artwork: overlapping, feathered layers, readable paired title lockup. */
+.lib-cover-frame.bridge-blended{display:block;position:relative;overflow:hidden;isolation:isolate;background:#0a0a12!important;}
+.bridge-blended .bridge-panel{position:absolute;left:0;right:0;width:100%;height:64%;background:#101321;overflow:hidden;}
+.bridge-blended .bridge-panel[data-layer="0"]{top:0;z-index:1;}
+.bridge-blended .bridge-panel[data-layer="1"]{bottom:0;z-index:2;mask-image:linear-gradient(to bottom,transparent 0%,#000 40%);}
+.bridge-blended .bridge-panel:after{display:none;}
+.bridge-blended .bridge-image{object-fit:cover;object-position:center 40%;filter:saturate(1.08);}
+.bridge-blended[data-games="3"] .bridge-panel{height:46%;}
+.bridge-blended[data-games="3"] .bridge-panel[data-layer="1"]{top:27%;bottom:auto;mask-image:linear-gradient(to bottom,transparent,#000 31%,#000 76%,transparent);}
+.bridge-blended[data-games="3"] .bridge-panel[data-layer="2"]{bottom:0;z-index:3;mask-image:linear-gradient(to bottom,transparent,#000 34%);}
+.bridge-blended:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 30%,rgba(4,5,12,.22) 52%,rgba(4,5,12,.9) 100%);z-index:4;pointer-events:none;}
+.bridge-titles{position:absolute;left:5%;right:5%;bottom:6%;z-index:5;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;}
+.bridge-blended .bridge-game-name{position:static;font-size:clamp(10px,1.05vw,15px);font-weight:900;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;color:#fff;text-shadow:0 2px 3px #000,0 0 8px #000,0 0 12px #000;overflow-wrap:anywhere;}
+.bridge-title-join{color:#ff70df;font-weight:900;line-height:1;font-size:14px;text-shadow:0 1px 5px #000;}
+.bridge-preview-cover.bridge-blended .bridge-game-name{font-size:17px;}
+.bridge-blended[data-games="3"] .bridge-game-name{font-size:clamp(9px,.92vw,13px);}
+
+.bridge-blended .bridge-game-name{font-size:clamp(9px,.76vw,13px);overflow-wrap:normal;hyphens:auto;max-width:100%;}
+.bridge-blended[data-games="3"] .bridge-game-name{font-size:clamp(8px,.68vw,12px);}
+.bridge-preview-cover.bridge-blended .bridge-game-name{font-size:17px;}
+.bridge-preview-cover.bridge-blended[data-games="3"] .bridge-game-name{font-size:14px;}
