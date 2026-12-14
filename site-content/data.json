@@ -1,6 +1,6 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.75",
+  "version": "2.7.77",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
   "contentRows": 2349,
@@ -10855,5 +10855,6 @@
         ]
       ]
     }
-  ]
+  ],
+  "updatedOn": "2026-12-14"
 }

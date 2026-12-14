@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'), fs=require('node:fs'), path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..');const read=n=>fs.readFileSync(path.join(root,'site-content',n),'utf8');
+const data=JSON.parse(read('data.json'));const hb=read('hobby-browser.js'), app=read('app.js'),lib=read('game-library.js');
+const ctx=vm.createContext({data,URL});const extract=(s,name)=>s.match(new RegExp('^function '+name+'\\(.*?(?=^function |^const |^let |^async function )','ms'))[0];
+vm.runInContext(hb.match(/^const HB_EMU_ART = .*;$/m)[0]+'\n'+hb.match(/^const HB_PLATFORM_NAMES=.*;$/m)[0]+'\n'+extract(hb,'hbSinglePlatformGroups')+'\n'+['clean','safeUrl','websiteLinks','isUrl','isSection','gameGroups'].map(n=>extract(app,n)).join('\n')+'\n'+extract(lib,'libSectionNames'),ctx);
+const result=vm.runInContext(`(()=>{const sheet=data.sheets.find(s=>s.name==='EMULATION');let category='';const entries=[];for(const r of sheet.rows){if(r.length===1){category=r[0];continue;}entries.push({category,name:r[0],urls:websiteLinks(r[1])});}const groups=hbSinglePlatformGroups(entries);const coop=gameGroups(data.sheets.find(s=>s.name==='CO-OP & MULTIPLAYER MODS'));return JSON.stringify({groups,original:entries.filter(e=>e.category==='SINGLE-PLATFORM EMULATORS'),sections:libSectionNames([...coop.values()]),coopCount:coop.size});})()`,ctx);
+const {groups,original,sections,coopCount}=JSON.parse(result);
+assert.deepEqual(groups.flatMap(g=>g.members).sort((a,b)=>a.name.localeCompare(b.name)),original.slice().sort((a,b)=>a.name.localeCompare(b.name)));
+assert.deepEqual(groups.find(g=>g.name==='Nintendo Switch').members.map(m=>m.name),['Eden','Kenji-NX','Ryubing']);
+assert.deepEqual(groups.find(g=>g.name==='PlayStation (PS1)').members.map(m=>m.name),['DuckStation','PCSX','PCSXR']);
+assert.deepEqual(sections,['MULTI-GAME','GAME SPECIFIC','RESOURCES']);
+console.log(`PASS: ${original.length} single-platform emulators grouped in ${groups.length} console cards; ${coopCount} co-op collections in ${sections.length} sections.`);

@@ -11,7 +11,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check public and secret content independently
-        run: python tools/verify_content.py
+        run: |
+          python tools/verify_content.py
+          python tools/stamp_release.py --check
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -21,6 +23,7 @@ jobs:
           node tools/test_archive_runtime.js
           node tools/test_preview_order.js
           node tools/test_preview_links.js
+          node tools/test_platform_groups.js
   deploy:
     # Opt-in: set repository variable UAF_GUARDED_PAGES=true and switch Pages source to GitHub Actions.
     # Until then this workflow checks content but does not change existing deployment behavior.
@@ -43,7 +46,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Recheck the exact release
-        run: python tools/verify_content.py
+        run: |
+          python tools/verify_content.py
+          python tools/stamp_release.py --check
       - uses: actions/configure-pages@v5
       - name: Stage only website files
         run: |

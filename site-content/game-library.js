@@ -372,18 +372,21 @@ function libRestoreSelection(sheet,groupCount){
 function libSelect(group,sheet,card){chosenGame=group;for(const b of libGrid.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===card));libPreview(group,sheet,false);if(matchMedia('(max-width: 900px)').matches)libDetail.scrollIntoView({block:'start',behavior:'auto'});}
 let libBuilt=null, libObserver=null;
 const vrNav=libEl('div','hb-categories vr-section-nav');vrNav.hidden=true;libView.prepend(vrNav);
-let vrSection='MULTI-GAME';
+let vrSection='MULTI-GAME', sectionSheet=null;
+const librarySectionPages=new Set(['VR MODS','CO-OP & MULTIPLAYER MODS']);
+function libSectionNames(groups){return [...new Set(groups.map(g=>g.section))].filter(Boolean);}
 function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);
  libView.hidden=!on;tableShell.hidden=on;if(on)controls.hidden=true;
- vrNav.hidden=!on||sheet.name!=='VR MODS';if(vrNav.hidden)vrSection='MULTI-GAME';
+ vrNav.hidden=!on||!librarySectionPages.has(sheet.name);if(vrNav.hidden||sectionSheet!==sheet.name)vrSection='MULTI-GAME';sectionSheet=vrNav.hidden?null:sheet.name;
  if(on&&libBuilt===sheet.name)return;
  // A category change must cancel previous media requests and rebuild the grid.
  libStop();libraryEpoch++;libObserver?.disconnect();libObserver=null;libBuilt=null;chosenGame=null;displayedGame=null;libGrid.replaceChildren();libResources.replaceChildren();
  if(!on)return;
  libBuilt=sheet.name;const epoch=libraryEpoch;const rom=sheet.name===romLibrary||sheet.name==='CONSOLE MODDING';const allGroups=[...gameGroups(sheet).values()];let groups=allGroups;
- if(sheet.name==='VR MODS'){
-  vrNav.replaceChildren();for(const section of ['MULTI-GAME','GAME SPECIFIC','RESOURCES']){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(vrSection===section));btn.append(libEl('span','',section),libEl('span','hb-count',String(allGroups.filter(g=>g.section===section).length)));btn.onclick=()=>{vrSection=section;libBuilt=null;syncGameLibrary(false)};vrNav.append(btn);}
+ if(librarySectionPages.has(sheet.name)){
+  const sections=libSectionNames(allGroups);if(!sections.includes(vrSection))vrSection=sections[0];
+  vrNav.setAttribute('aria-label','Resource categories');vrNav.replaceChildren();for(const section of sections){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(vrSection===section));btn.append(libEl('span','',section),libEl('span','hb-count',String(allGroups.filter(g=>g.section===section).length)));btn.onclick=()=>{vrSection=section;libBuilt=null;syncGameLibrary(false)};vrNav.append(btn);}
   groups=allGroups.filter(g=>g.section===vrSection);
  }
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.classList.remove('is-resource-count');libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;

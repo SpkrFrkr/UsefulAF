@@ -267,12 +267,12 @@ html{background:#020306}body{position:relative;min-height:100vh}canvas.matrix-ra
 @media(max-width:650px){.game-banner{grid-template-columns:minmax(0,1fr) minmax(0,56%) 25px;min-height:112px}.game-banner-content,.game-banner-art-panel{min-height:112px}.game-banner-content{padding:8px}.game-banner-chevron{right:4px}}
 
 /* 2.6.14 — yellow scroll controls and phone/tablet layout. */
-:root{--scroll-thumb:var(--yellow);--scroll-track:#14101d}
+:root{--scroll-thumb:var(--ua-frame,#37e8ff);--scroll-track:#14101d}
 *{scrollbar-color:var(--scroll-thumb) var(--scroll-track);scrollbar-width:thin}
 ::-webkit-scrollbar{width:11px;height:11px}
 ::-webkit-scrollbar-track,::-webkit-scrollbar-corner{background:var(--scroll-track)}
 ::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border:2px solid var(--scroll-track);border-radius:8px}
-::-webkit-scrollbar-thumb:hover{background:#fff29a}
+::-webkit-scrollbar-thumb:hover{background:var(--scroll-thumb)}
 input[type="range"]{accent-color:var(--yellow)}
 .mobile-directory-toggle,.mobile-scroll-hint{display:none}
 .mobile-scroll-hint[hidden]{display:none!important}
@@ -918,3 +918,6 @@ body::before,body::after{display:none!important}
 :is(.lib-resource,.lib-media-label,.hb-preview) .resource-link-list a{display:inline;margin:0;font-size:11px;font-weight:400;color:var(--cyan);overflow-wrap:anywhere;word-break:break-word;white-space:normal}
 :is(.lib-resource,.lib-media-label,.hb-preview) .resource-link-list a:hover{text-decoration:underline}
 :is(.lib-resource,.lib-media-label,.hb-preview) .resource-link-list a:focus-visible{outline:1px solid var(--cyan);outline-offset:2px}
+
+/* v2.7.77: single-platform console previews use the shared resource style. */
+.hb-platform-heading{color:var(--yellow);font-size:13px;margin:12px 0 4px}.hb-platform-resource{margin:0 0 8px}.hb-platform-resource .lib-resource-detail{margin:4px 0 0}.hb-platform-resource .resource-link-list{overflow-wrap:anywhere}
