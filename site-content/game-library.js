@@ -1,5 +1,5 @@
 // Both game collection pages use the permanent game-box library.
-const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
+const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FAN GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
 // VR project names are sourced from their own pages. Local name covers are custom, not official box art.
 const vrProjectCovers={
 "REFramework":{"cover": "./site-content/assets/library/vr/reframework.jpg", "name": "REFramework", "source": "https://github.com/praydog/REFramework", "color": "#ae2935", "images": [], "credit": "UsefulAF custom multi-game illustration (not official artwork)", "fit": "cover"},
@@ -188,7 +188,7 @@ function vrPicture(img,title,valid){const project=vrProjectCovers[title];if(!pro
   img.addEventListener('error',()=>{if(!valid())return;slot.classList.remove('vr-sourced-art','vr-native-portrait');img.src=project.cover;img.dataset.source=project.cover;},{once:true});
  });
 }
-const vrGameTitles=new Set(["Cloudpunk","Dead Space Remake (2023)","Dragon Ball: Sparking! ZERO","Ghost of Tsushima","Star Wars: Republic Commando","Kingdom Come: Deliverance","Kingdom Come: Deliverance II","Call of Duty: Modern Warfare 2", "Elden Ring", "Zelda: Breath of the Wild", "SOMA", "Doom Eternal", "Alien: Isolation", "Doom (2016)", "Resident Evil 7: Biohazard", "Spider-Man Remastered", "F.E.A.R.", "Max Payne 2", "Outer Wilds", "Portal 2", "Subnautica", "Far Cry", "Far Cry 2", "Far Cry 5", "Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day", "Dishonored", "Metal Gear Solid V: The Phantom Pain", "Bioshock Remastered", "Earth Defense Force 6", "Virtua Cop 2", "Star Wars: Episode 1 Racer", "S.T.A.L.K.E.R. Anomaly", "Sons of the Forest", "Resident Evil 9: Requiem", "Resident Evil 4", "Resident Evil 3", "Resident Evil 2", "R.E.P.O.", "Ready or Not", "Raft", "My Friendly Neighborhood", "Mass Effect Legendary Edition Trilogy", "Left 4 Dead 2", "Hytale", "Half Life", "Grand Theft Auto: Vice City", "F.E.A.R. 2: Project Origin", "Escape From Tarkov", "Call of Duty: World at War", "Call of Duty 4: Modern Warfare", "Bioshock Remastered Trilogy", "7 Days to Die", "Valheim", "Crysis (2007)", "Ghost Recon: Wildlands", "Mount & Blade II: Bannerlord", "Lethal Company", "Deep Rock Galactic", "Risk of Rain 2", "ULTRAKILL", "GTFO", "Garry's Mod", "PEAK", "Content Warning", "Scrap Mechanic", "Slime Rancher", "Gunfire Reborn", "Alan Wake", "Amnesia: The Dark Descent", "Detroit: Become Human", "Outlast", "Penumbra: Overture", "Dark Souls III", "Doom 3: BFG Edition", "The Elder Scrolls III: Morrowind", "Quake", "Fallout: New Vegas"]);
+const vrGameTitles=new Set(["Warhammer 40,000: Space Marine 2","Cloudpunk","Dead Space Remake (2023)","Dragon Ball: Sparking! ZERO","Ghost of Tsushima","Star Wars: Republic Commando","Kingdom Come: Deliverance","Kingdom Come: Deliverance II","Call of Duty: Modern Warfare 2", "Elden Ring", "Zelda: Breath of the Wild", "SOMA", "Doom Eternal", "Alien: Isolation", "Doom (2016)", "Resident Evil 7: Biohazard", "Spider-Man Remastered", "F.E.A.R.", "Max Payne 2", "Outer Wilds", "Portal 2", "Subnautica", "Far Cry", "Far Cry 2", "Far Cry 5", "Cyberpunk 2077", "Metro 2033", "Metro Exodus", "Helldivers 2", "Black Mesa", "Dying Light", "Grand Theft Auto V", "Halo: Combat Evolved", "The Witcher 3", "Mirror's Edge", "Gears of War: E-Day", "Dishonored", "Metal Gear Solid V: The Phantom Pain", "Bioshock Remastered", "Earth Defense Force 6", "Virtua Cop 2", "Star Wars: Episode 1 Racer", "S.T.A.L.K.E.R. Anomaly", "Sons of the Forest", "Resident Evil 9: Requiem", "Resident Evil 4", "Resident Evil 3", "Resident Evil 2", "R.E.P.O.", "Ready or Not", "Raft", "My Friendly Neighborhood", "Mass Effect Legendary Edition Trilogy", "Left 4 Dead 2", "Hytale", "Half Life", "Grand Theft Auto: Vice City", "F.E.A.R. 2: Project Origin", "Escape From Tarkov", "Call of Duty: World at War", "Call of Duty 4: Modern Warfare", "Bioshock Remastered Trilogy", "7 Days to Die", "Valheim", "Crysis (2007)", "Ghost Recon: Wildlands", "Mount & Blade II: Bannerlord", "Lethal Company", "Deep Rock Galactic", "Risk of Rain 2", "ULTRAKILL", "GTFO", "Garry's Mod", "PEAK", "Content Warning", "Scrap Mechanic", "Slime Rancher", "Gunfire Reborn", "Alan Wake", "Amnesia: The Dark Descent", "Detroit: Become Human", "Outlast", "Penumbra: Overture", "Dark Souls III", "Doom 3: BFG Edition", "The Elder Scrolls III: Morrowind", "Quake", "Fallout: New Vegas"]);
 function vrGameArtwork(title){if(GAME_BANNERS.vrGameArt?.[title])return GAME_BANNERS.vrGameArt[title];return title==='Halo: Combat Evolved'?GAME_BANNERS.pcKeyArt[title]:[...new Set([...pcArtworkUrls(title,true),...(GAME_BANNERS.portraitArtwork?.[title]||[])])];}
 const vrDualTitles=['Big Walk','Titanfall 2'];
 const vrDualCollections={'CircuitLordVR':vrDualTitles,'VRMod':['Forza Horizon 5','Forza Horizon 6']};
@@ -205,7 +205,7 @@ function bridgeImage(game){if(!bridgeImageCache.has(game)){const urls=bridgeSour
 function bridgeCover(frame,title){frame.classList.add('bridge-cover','bridge-blended');const games=bridgePairs[title]||title.split(' × ');frame.dataset.games=games.length;frame.setAttribute('aria-label',games.join(' × '));const panels=games.map((game,i)=>{const panel=libEl('div','bridge-panel');panel.dataset.layer=i;const img=libEl('img','bridge-image');img.alt='';img.referrerPolicy='no-referrer';img.src=bridgeArtwork[game]?.fallback||makeFallbackBanner(game);panel.append(img);frame.append(panel);return {game,img};});const label=libEl('div','bridge-titles');games.forEach((game,i)=>{if(i)label.append(libEl('span','bridge-title-join','×'));label.append(libEl('span','bridge-game-name',game));});frame.append(label);return panels;}
 function bridgeLoad(panels,valid){for(const {game,img} of panels)bridgeImage(game).then(url=>{if(url&&valid())img.src=url;});}
 
-const romLibrary='ROMHACKS & FREE FAN MADE GAMES';
+const romLibrary='ROMHACKS & FAN GAMES';
 let libraryEpoch=0, previewEpoch=0, previewTimer, videoTimer, chosenGame=null, displayedGame=null;
 const libraryGalleryCache=new Map();
 function libEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
@@ -314,11 +314,30 @@ async function libPreview(group,sheet,auto){libStop();displayedGame=group;const 
  const direct=entries.find(e=>libVideo(e.url));if(direct){const id=libVideo(direct.url);const play=libEl('button','lib-play','▶ Play linked video');play.type='button';play.onclick=()=>libVideoPreview(id,direct.url,direct.name,token,true);libMedia.append(play);libSource('Video available: '+direct.name,direct.url);if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)videoTimer=setTimeout(()=>libVideoPreview(id,direct.url,direct.name,token,true),1200);return}
  for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
 }
+// Sort display-only resource blocks, not source rows. A blank-title row
+// continues the preceding resource; an inline heading starts a new subsection.
+function libSortedResourceRows(group,sheet){
+ const ordered=[];let blocks=[];
+ const collator=new Intl.Collator('en',{sensitivity:'base',numeric:true});
+ function flush(){
+  blocks.sort((a,b)=>collator.compare(a.name,b.name));
+  for(const block of blocks)ordered.push(...block.rows);
+  blocks=[];
+ }
+ for(const ri of group.rows){
+  const row=sheet.rows[ri];
+  if(isSection(row)){flush();ordered.push(ri);continue;}
+  const name=clean(row[0]);
+  if(!name&&blocks.length){blocks[blocks.length-1].rows.push(ri);continue;}
+  blocks.push({name,rows:[ri]});
+ }
+ flush();return ordered;
+}
 function libRenderResources(group,sheet){
  libResources.replaceChildren();libResources.scrollTop=0;
  libResources.append(libEl('h3','','Resources · '+group.count));
  let previous=null;
- for(const ri of group.rows){
+ for(const ri of libSortedResourceRows(group,sheet)){
   const row=sheet.rows[ri];
   if(isSection(row)){libResources.append(libEl('h4','',clean(row[0])));previous=null;continue}
   const name=clean(row[0]);

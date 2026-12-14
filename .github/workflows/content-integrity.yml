@@ -1,0 +1,56 @@
+name: UsefulAF content integrity
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check public and secret content independently
+        run: python tools/verify_content.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Regression tests for archive recovery and content loss
+        run: |
+          python tools/test_content_guard.py
+          node tools/test_archive_runtime.js
+          node tools/test_preview_order.js
+  deploy:
+    # Opt-in: set repository variable UAF_GUARDED_PAGES=true and switch Pages source to GitHub Actions.
+    # Until then this workflow checks content but does not change existing deployment behavior.
+    if: ${{ vars.UAF_GUARDED_PAGES == 'true' && github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch }}
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: usefulaf-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recheck the exact release
+        run: python tools/verify_content.py
+      - uses: actions/configure-pages@v5
+      - name: Stage only website files
+        run: |
+          mkdir -p _site
+          cp index.html 404.html .nojekyll _site/
+          cp -R site-content _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -23,7 +23,7 @@ window.addEventListener('pageshow',resetNavigationScroll);
 
 let prefs=loadPrefs();
 const expandedGames=new Set();
-const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FREE FAN MADE GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
+const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FAN GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
 const isAccordionSheet=s=>ACCORDION_SHEETS.has(s.name.toUpperCase());
 const isGameHeading=(row)=>isSection(row)&&!GAME_BANNERS.inlineHeadings.includes(clean(row[0]));
 function gameGroups(sheet){

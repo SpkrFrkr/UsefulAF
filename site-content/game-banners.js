@@ -1,6 +1,7 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Warhammer 40,000: Space Marine 2": 2183900,
     "Manhunt": 12130,
     "Grand Theft Auto IV": 12210,
     "Cloudpunk": 746850,

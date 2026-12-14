@@ -1,4 +1,3 @@
-const DATA_URL='./data.json';
 const SETTINGS_KEY='usefulaf-secret-display-v4';
 const $=id=>document.getElementById(id);
 let db, activeSheet=0, searchTimer=null;
@@ -52,7 +51,7 @@ function makeContinuationCell(){const td=document.createElement('td');td.classNa
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
 function render(){renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;let records=global?allRows().filter(x=>(x.sheet.name+' '+directoryTitle(x.sheet.name)+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
- $('categoryTotal').textContent=db.sheets.length+' CATEGORIES';document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':directoryTitle(db.sheets[activeSheet].name));$('totalCount').textContent=`${allRows().filter(x=>!isSection(x.row)).length.toLocaleString()} SOURCE ROWS`;$('versionLabel').textContent='2.7.18';
+ $('categoryTotal').textContent=db.sheets.length+' CATEGORIES';document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':directoryTitle(db.sheets[activeSheet].name));$('totalCount').textContent=`${allRows().filter(x=>!isSection(x.row)).length.toLocaleString()} SOURCE ROWS`;$('versionLabel').textContent=db.version;
  const maxCols=global?Math.max(...db.sheets.map(s=>s.headers.length)):db.sheets[activeSheet].headers.length;const headers=global?['Category','Name','Primary source',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>db.sheets[0].headers[i+2]||`Field ${i+3}`)]:['Name','Primary source',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
  const cg=$('tableCols'),head=$('tableHead'),body=$('tableBody');cg.replaceChildren();head.replaceChildren();body.replaceChildren();
@@ -66,8 +65,30 @@ function render(){renderNav();const q=$('searchInput').value.trim().toLowerCase(
  $('emptyState').hidden=records.length!==0;
 }
 function applyPrefs(){document.body.classList.remove('comfortable')}
-$('searchInput').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(renderAtTop,90)});
-async function start(){try{db=JSON.parse(document.getElementById('embeddedData').textContent);applyPrefs();openAtFirstDirectory()}catch(e){console.error(e);$('emptyState').textContent='UNABLE TO LOAD DATABASE // Try refreshing the page.';$('emptyState').hidden=false;}}
+$('searchInput').addEventListener('input',()=>{if(!db)return;clearTimeout(searchTimer);searchTimer=setTimeout(renderAtTop,90)});
+// Secret archive integrity: never load the public directory into this page.
+const SECRET_SHEETS_FINGERPRINT = 1652588575;
+const SECRET_RELEASE = "2.7.73";
+function validSecretArchive(candidate){
+ try{
+  if(candidate?.archiveKind !== 'usefulaf-secret-v1' || candidate.version !== SECRET_RELEASE || !Array.isArray(candidate.sheets)) return false;
+  const serialized=JSON.stringify(candidate.sheets); let hash=2166136261;
+  for(let i=0;i<serialized.length;i++) hash=Math.imul(hash^serialized.charCodeAt(i),16777619)>>>0;
+  return hash===SECRET_SHEETS_FINGERPRINT;
+ }catch{return false;}
+}
+function start(){
+ try{
+  let candidate=window.UAF_SECRET_ARCHIVE;
+  if(!validSecretArchive(candidate)){
+   candidate=JSON.parse(document.getElementById('secretArchiveBackup')?.textContent||'null');
+   if(!validSecretArchive(candidate)) throw new Error('Both secret archive copies failed integrity validation');
+   console.warn('Secret archive recovered from independent embedded backup');
+  }
+  db=candidate; $('searchInput').disabled=false; applyPrefs(); openAtFirstDirectory();
+ }catch(e){db=undefined; $('searchInput').disabled=true; $('sheetNav').replaceChildren(); $('tableBody').replaceChildren(); console.error(e);$('emptyState').textContent='ARCHIVE INTEGRITY CHECK FAILED // Restore a verified UsefulAF release.';$('emptyState').hidden=false;}
+}
+
 start();
 
 ;(()=>{
