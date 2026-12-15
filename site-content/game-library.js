@@ -293,7 +293,7 @@ const libView=libEl('section','game-library');libView.hidden=true;libView.setAtt
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
 const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
 const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('div','lib-media-label');const libResources=libEl('div','lib-resources');
-libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);libView.append(libGrid,libDetail);
+libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);const libListHeading=libEl('div','uaf-panel-heading uaf-list-heading','GAME / COLLECTION');const libPreviewHeading=libEl('div','uaf-panel-heading uaf-preview-heading','RESOURCE PREVIEW');libView.append(libListHeading,libPreviewHeading,libGrid,libDetail);
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
 const controls=document.getElementById('gameControls');
 libDetail.addEventListener('pointerenter',e=>{if(e.pointerType==='touch'||libView.hidden)return;const sheet=db.sheets[activeSheet];if(sheet?.name===libBuilt)libRestoreSelection(sheet,libGrid.querySelectorAll('.lib-card').length)});

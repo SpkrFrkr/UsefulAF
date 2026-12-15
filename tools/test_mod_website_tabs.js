@@ -14,11 +14,14 @@ const popular=Array.from(groups.get(tabs[0]),i=>sheet.rows[i][0]);
 assert.deepEqual(popular,['GameBanana','GameFront','Hexium','Mod.IO','ModDB','NexusMods','Thunderstore']);
 const multi=Array.from(groups.get(tabs[1]),i=>sheet.rows[i][0]);
 const single=Array.from(groups.get(tabs[2]),i=>sheet.rows[i][0]);
-for(const name of ['Curseforge','Frosty','Irony','Mod Organizer 2','ModSync','Sonic Adventure Mod Manager','Vortex','Wabbajack'])assert.ok(multi.includes(name),name);
-for(const name of ['ATLauncher','Modrinth','Prism Launcher','Elden Mod Loader','Primal Mod Installer','SLAM'])assert.ok(single.includes(name),name);
+for(const name of ['Curseforge','Frosty','Irony','Mod Organizer 2','Vortex','Wabbajack'])assert.ok(multi.includes(name),name);
+for(const name of ['ATLauncher','Modrinth','Prism Launcher','Elden Mod Loader','Primal Mod Installer','SLAM','ModSync','Sonic Adventure Mod Manager'])assert.ok(single.includes(name),name);
 assert.equal(multi.filter(n=>n==='OpenModMan').length,sheet.rows.filter(r=>r[0]==='OpenModMan').length);
 for(const names of [multi,single])assert.deepEqual(names,names.slice().sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true})));
 console.log('PASS: Mod website tab membership, preservation and sorting — '+tabs.map(t=>`${t}: ${groups.get(t).length}`).join('; '));
 for(const i of groups.get(tabs[0]))assert.ok(!/\bmulti[- ]game\b/i.test(sheet.rows[i][2]||''),'Popular source must not have redundant multi-game tag: '+sheet.rows[i][0]);
 assert.ok(sheet.rows.some(r=>r[0]==='Vortex'&&/\bmulti[- ]game\b/i.test(r[2]||'')),'Launcher tags remain available');
 console.log('PASS: Popular source tags omitted; launcher tags retained');
+
+assert.ok(sheet.rows.some(r=>r[0]==='Gale'&&/Thunderstore and Hexium without Overwolf, Multi-game/.test(r[2])));assert.ok(multi.includes('Gale'));
+console.log('PASS: game-series managers are game-specific and Gale supports both sources');

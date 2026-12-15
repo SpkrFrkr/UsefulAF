@@ -121,8 +121,8 @@ function headersLength(){return document.getElementById('tableHead').children.le
 // Mod Websites only: display tabs without rewriting or moving any source data.
 const MOD_WEBSITES_SHEET='MOD WEBSITES & MOD MANAGERS';
 const MOD_WEBSITE_TABS=['POPULAR SITES / SOURCES','MULTI-GAME MOD LAUNCHERS / MANAGERS','GAME-SPECIFIC MOD LAUNCHERS / MANAGERS'];
-// Series-wide tools confirmed to support more than one title, plus generic managers.
-const MOD_MULTI_GAME_NAMES=new Set(['Frosty','Irony','ModSync','OpenModMan','Sonic Adventure Mod Manager']);
+// Game-series-specific tools belong with game-specific managers; broad engine/platform managers remain multi-game.
+const MOD_MULTI_GAME_NAMES=new Set(['Frosty','Irony','OpenModMan']);
 let modWebsiteTab=MOD_WEBSITE_TABS[0];
 let modWebsiteNav=null;
 function modWebsiteGroups(sheet){

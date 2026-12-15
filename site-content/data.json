@@ -1,6 +1,6 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.90",
+  "version": "2.7.91",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
   "contentRows": 2360,
@@ -1852,7 +1852,7 @@
         [
           "Gale",
           "https://github.com/Kesomannen/gale/releases",
-          "Thunderstore without Overwolf, Multi-game"
+          "Thunderstore and Hexium without Overwolf, Multi-game"
         ],
         [
           "GDLauncher",
