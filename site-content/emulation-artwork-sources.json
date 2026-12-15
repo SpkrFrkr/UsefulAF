@@ -2543,6 +2543,17 @@
         "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Nintendo%20-%20Sufami%20Turbo.png",
         "fallback": "./site-content/assets/library/emulation/hardware-fallback/sufami-turbo.svg"
       }
+    ],
+    "XBased": [
+      {
+        "label": "Xbox",
+        "image": "https://raw.githubusercontent.com/libretro/retroarch-assets/master/xmb/systematic/png/Microsoft%20-%20Xbox.png",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/xbox.svg"
+      },
+      {
+        "label": "Sega Chihiro",
+        "fallback": "./site-content/assets/library/emulation/hardware-fallback/sega-chihiro-experimental.svg"
+      }
     ]
   }
 }

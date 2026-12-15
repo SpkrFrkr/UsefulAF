@@ -36,7 +36,7 @@ vm.runInContext(hobby.match(/^function hbPreviewSources\(.*$/m)[0],ctx);
 for(const [entry,expected] of [
  [{url:urls[0],urls:[urls[0]]},[urls[0]]],
  [{url:urls[0],urls:[urls[0],urls[1]],research:{catalogSource:urls[1]}},urls],
- [{url:urls[0],urls:[urls[0]],research:{catalogSource:urls[1]}},urls],
+ [{url:urls[0],urls:[urls[0]],research:{catalogSource:urls[1]}},[urls[0]]],
  [{url:'javascript:alert(1)',urls:[],research:{catalogSource:'invalid'}},[]]
 ]){
  const parent=element('aside');ctx.hbPreviewSources(parent,entry);

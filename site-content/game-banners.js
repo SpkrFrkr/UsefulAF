@@ -136,7 +136,7 @@ const GAME_BANNERS = {
     "Star Wars Jedi Knight Dark Forces II": 32380,
     "Star Wars Jedi Knight Mysteries of the Sith": 32390,
     "Star Wars Knights of the Old Republic": 32370,
-    "Star Wars Knights of the Old Republic 2": 208580,
+    "Star Wars Knights of the Old Republic II": 208580,
     "Star Wars X-Wing Alliance": 361670,
     "Starfield": 1716740,
     "Sins of a Solar Empire: Rebellion": 204880,
@@ -275,7 +275,9 @@ const GAME_BANNERS = {
     "Penumbra: Overture": 22180,
     "Dark Souls III": 374320,
     "Doom 3: BFG Edition": 208200,
-    "The Elder Scrolls III: Morrowind": 22320
+    "The Elder Scrolls III: Morrowind": 22320,
+    "Deus Ex: Human Revolution": 238010,
+    "Uncharted 4: Legacy of Thieves Collection": 1659420
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -613,7 +615,7 @@ const GAME_BANNERS = {
     "Star Wars Jedi Knight Dark Forces II": "Star Wars Jedi Knight Dark Forces II",
     "Star Wars Jedi Knight Mysteries of the Sith": "Star Wars Jedi Knight Mysteries of the Sith",
     "Star Wars Knights of the Old Republic": "Star Wars Knights of the Old Republic",
-    "Star Wars Knights of the Old Republic 2": "Star Wars Knights of the Old Republic 2",
+    "Star Wars Knights of the Old Republic II": "Star Wars Knights of the Old Republic II",
     "Star Wars X-Wing Alliance": "Star Wars X-Wing Alliance",
     "Starfield": "Starfield",
     "Sins of a Solar Empire: Rebellion": "Sins of a Solar Empire: Rebellion",
@@ -701,7 +703,9 @@ const GAME_BANNERS = {
     "Pokémon Resources": "./site-content/assets/banners/pokemon-resources-group.png"
   },
   "pcKeyArt": {
-    "Manhunt 2": ["https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"],
+    "Manhunt 2": [
+      "https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"
+    ],
     "Age of Empires III: The Asian Dynasties": [
       "https://images.gamegator.net/ar7rn"
     ],
@@ -1157,7 +1161,9 @@ const GAME_BANNERS = {
     }
   },
   "portraitArtwork": {
-    "Manhunt 2": ["https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"],
+    "Manhunt 2": [
+      "https://cdn.mobygames.com/covers/3639878-manhunt-2-windows-front-cover.jpg"
+    ],
     "Bloodborne": [
       "https://www.creativeuncut.com/gallery-29/art/bb-box-art.jpg",
       "https://i1.sndcdn.com/artworks-000108712229-piojvl-t500x500.jpg"

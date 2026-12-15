@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.79",
+  "version": "2.7.82",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2350,
+  "contentRows": 2360,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -820,6 +820,11 @@
           "",
           "https://cyber.mp/",
           "CyberMP — dedicated multiplayer servers, custom game modes and roleplay."
+        ],
+        [
+          "",
+          "https://open2077.net/",
+          "OPEN//77 — community-hosted dedicated multiplayer servers with co-op, free roam, roleplay and custom game modes."
         ],
         [
           "Dark Messiah of Might and Magic",
@@ -2445,6 +2450,13 @@
         [
           "Warcraft: Guardians of Azeroth Reforged",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2949767945"
+        ],
+        [
+          "Crysis"
+        ],
+        [
+          "Crysis Enhanced",
+          "https://www.moddb.com/mods/crysis-enhanced-edition"
         ],
         [
           "Cyberpunk 2077"
@@ -4455,11 +4467,16 @@
           "https://kotor.neocities.org/modding/mod_builds/k1/full"
         ],
         [
-          "Star Wars Knights of the Old Republic 2"
+          "Star Wars Knights of the Old Republic II"
         ],
         [
           "Community Build",
           "https://kotor.neocities.org/modding/mod_builds/k2/full"
+        ],
+        [
+          "Kotor Academy Expanded Galaxy",
+          "https://www.nexusmods.com/kotor2/mods/1432",
+          "KOTOR I & II in one game with Jedi Academy's real time combat"
         ],
         [
           "Star Wars X-Wing Alliance"
@@ -9182,6 +9199,11 @@
           "https://github.com/praydog/UEVR"
         ],
         [
+          "UUVR",
+          "https://github.com/raicuparta/uuvr",
+          "Universal VR mod for Unity games"
+        ],
+        [
           "VorpX",
           "https://www.vorpx.com/"
         ],
@@ -9287,6 +9309,11 @@
           "Detroit VR — native stereo OpenXR and 6DoF head tracking."
         ],
         [
+          "Deus Ex: Human Revolution",
+          "https://github.com/BuckleBean/DeusExHRVR",
+          "DeusExHRVR — experimental native stereo VR mod for the Director’s Cut."
+        ],
+        [
           "Dishonored",
           "https://github.com/VR-Stereo-Hub/Dishonored-VR"
         ],
@@ -9318,6 +9345,16 @@
         [
           "Dying Light",
           "https://github.com/bymodify-ux/Dying-Light-VR"
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/dyinglight/mods/1732",
+          "DLVR — VR mod for the original Dying Light."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/dyinglight/mods/1802",
+          "Dying Light VR – Definitive Edition — native OpenXR, stereo rendering and motion controls."
         ],
         [
           "Earth Defense Force 6",
@@ -9626,6 +9663,11 @@
           "RCVR — dedicated SteamVR conversion with tracked controls, stereoscopic gameplay and motion-controlled weapons."
         ],
         [
+          "Starfield",
+          "https://www.nexusmods.com/starfield/mods/18949",
+          "Starfield2VR — VR conversion with motion controls and body representation."
+        ],
+        [
           "Subnautica",
           "https://github.com/Okabintaro/SubmersedVR"
         ],
@@ -9647,6 +9689,11 @@
           "",
           "https://github.com/Fuchsium/HuskVR",
           "HuskVR — alternative game-specific VR project."
+        ],
+        [
+          "Uncharted 4: Legacy of Thieves Collection",
+          "https://github.com/CactusVRStudios/KHARVOX-THIEF",
+          "KHARVOX-THIEF — VR conversion for A Thief’s End and The Lost Legacy."
         ],
         [
           "Valheim",
@@ -9697,11 +9744,6 @@
           "PCVR Central",
           "https://pcvrcentral.com/",
           "Searchable PCVR mod database, game compatibility, conversion guides and setup resources."
-        ],
-        [
-          "UUVR",
-          "https://github.com/raicuparta/uuvr",
-          "Universal VR mod for Unity games"
         ]
       ]
     },
@@ -10355,6 +10397,11 @@
           "WinUAE",
           "https://www.winuae.net/",
           "Commodore Amiga; Amiga CD32; CDTV; vintage computers"
+        ],
+        [
+          "XBased",
+          "https://xbased-emu.com/",
+          "Microsoft Xbox (Original Xbox / Xbox 1); Sega Chihiro arcade hardware; Windows, Linux and Xbox Series X|S Developer Mode"
         ],
         [
           "ZSNES",

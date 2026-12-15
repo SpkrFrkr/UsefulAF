@@ -1,1703 +1,1696 @@
 {
-  "176": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "177": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "178": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "183": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "188": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "192": {
-    "code": "US",
-    "location": "USA, New Jersey",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "194": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "195": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "196": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "197": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "198": {
-    "code": "IE",
-    "location": "Ireland",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Ireland"
-  },
-  "199": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "200": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "202": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "203": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "204": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "205": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "206": {
-    "code": "US",
-    "location": "USA, Minnesota",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "207": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "208": {
-    "code": "US",
-    "location": "USA, Minnesota",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "209": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "210": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "211": {
-    "code": "GB",
-    "location": "UK, Manchester",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "212": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "213": {
-    "code": "US",
-    "location": "USA, Minnesota",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "214": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "215": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "217": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "218": {
-    "code": "US",
-    "location": "USA, Michigan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "219": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "221": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "222": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "223": {
-    "code": "US",
-    "location": "USA, Michigan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "224": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "226": {
-    "code": "US",
-    "location": "USA, Illinois",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "227": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "228": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "229": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "230": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "232": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Japan"
-  },
-  "234": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "235": {
-    "code": "US",
-    "location": "USA, Texas",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "236": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "237": {
-    "code": "HK",
-    "location": "Hong Kong",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Hong Kong"
-  },
-  "240": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "241": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "243": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "244": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "245": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "246": {
-    "code": "GB",
-    "location": "UK",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "248": {
-    "code": "SG",
-    "location": "Singapore",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Singapore"
-  },
-  "249": {
-    "code": "US",
-    "location": "USA, Pennsylvania",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "250": {
-    "code": "NL",
-    "location": "Netherlands",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Netherlands"
-  },
-  "180": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "182": {
-    "code": "US",
-    "location": "USA, Michigan",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "187": {
-    "code": "CN",
-    "location": "China",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "China"
-  },
-  "191": {
-    "code": "US",
-    "location": "USA, Georgia",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "193": {
-    "code": "US",
-    "location": "USA, Massachusetts",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "216": {
-    "code": "US",
-    "location": "USA",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "231": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Canada"
-  },
-  "233": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "Canada"
-  },
-  "238": {
-    "code": "US",
-    "location": "USA, Minnesota",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "United States"
-  },
-  "239": {
-    "code": "CN",
-    "location": "China",
-    "status": "Existing directory location",
-    "source": "",
-    "country": "China"
-  },
-  "164": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "166": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "169": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "181": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "242": {
-    "code": "US",
-    "location": "USA, Massachusetts",
-    "status": "Location source reviewed",
-    "source": "https://www.thegundamgalaxy.com/shipping-returns.html",
-    "country": "United States"
-  },
-  "247": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "28": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "29": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "31": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "32": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "33": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "34": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "35": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "36": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "37": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "38": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "40": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "42": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "43": {
-    "code": "US",
-    "location": "USA, New York",
-    "status": "Location source reviewed",
-    "source": "https://www.toyshnip.com/policies/contact-information",
-    "country": "United States"
-  },
-  "44": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "41": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "45": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "53": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "54": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "57": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "58": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "59": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "61": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "62": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "64": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "3": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "4": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "2": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "134": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "137": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "140": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "142": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "143": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "144": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "146": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "149": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "150": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "151": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "152": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "153": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "154": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "155": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "157": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "158": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "69": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "71": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "73": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "74": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "77": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "79": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "122": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "125": {
+  "[\"DiecastAirplaneStore\",\"https://diecastairplanestore.com/\"]": {
     "code": "",
-    "location": "USA registered agent; operational base unclear",
-    "status": "Location unverified",
-    "source": "https://www.mostarle.com/policies/terms-of-service",
-    "country": "Unknown / other"
-  },
-  "120": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "259": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "254": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "255": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "257": {
-    "code": "US",
-    "location": "United States",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "256": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "7": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "8": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "10": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "11": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "12": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "23": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "25": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "95": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "97": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "98": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "99": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "111": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "112": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "84": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "88": {
-    "code": "US",
-    "location": "United States",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United States"
-  },
-  "175": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "179": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "136": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "145": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "93": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "104": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "109": {
-    "code": "GB",
-    "location": "United Kingdom",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "United Kingdom"
-  },
-  "170": {
-    "code": "JP",
-    "location": "Japan",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Japan"
-  },
-  "156": {
-    "code": "JP",
-    "location": "Japan, Chiba",
-    "status": "Location source reviewed",
-    "source": "https://teamreved.com/about-us",
-    "country": "Japan"
-  },
-  "163": {
-    "code": "CN",
-    "location": "China — brand owner",
-    "status": "Location source reviewed",
-    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2379219",
-    "country": "China"
-  },
-  "185": {
-    "code": "CN",
-    "location": "China",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "186": {
-    "code": "CN",
-    "location": "China",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "190": {
-    "code": "CN",
-    "location": "China",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "114": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "49": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "39": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "141": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "147": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "67": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "68": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "72": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "126": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "128": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "130": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "127": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "6": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "15": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "16": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "19": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "26": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "96": {
-    "code": "CN",
-    "location": "China",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "China"
-  },
-  "30": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Canada"
-  },
-  "65": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Canada"
-  },
-  "76": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Canada"
-  },
-  "78": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Canada"
-  },
-  "129": {
-    "code": "CA",
-    "location": "Canada",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Canada"
-  },
-  "148": {
-    "code": "HK",
-    "location": "Hong Kong",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Hong Kong"
-  },
-  "103": {
-    "code": "HK",
-    "location": "Hong Kong",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Hong Kong"
-  },
-  "168": {
-    "code": "TW",
-    "location": "Taiwan",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Taiwan"
-  },
-  "90": {
-    "code": "KR",
-    "location": "South Korea",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "South Korea"
-  },
-  "167": {
-    "code": "KR",
-    "location": "South Korea",
-    "status": "Location source reviewed",
-    "source": "https://www.gunprimer.com/about",
-    "country": "South Korea"
-  },
-  "50": {
-    "code": "KR",
-    "location": "South Korea, Busan",
-    "status": "Location source reviewed",
-    "source": "https://delpidecal.com/shopinfo/company.html",
-    "country": "South Korea"
-  },
-  "115": {
-    "code": "MY",
-    "location": "Malaysia",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Malaysia"
-  },
-  "106": {
-    "code": "MY",
-    "location": "Malaysia",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Malaysia"
-  },
-  "160": {
-    "code": "ES",
-    "location": "Spain",
-    "status": "Location source reviewed",
-    "source": "https://ak-interactive.com/who-we-are/",
-    "country": "Spain"
-  },
-  "173": {
-    "code": "ES",
-    "location": "Spain",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Spain"
-  },
-  "220": {
-    "code": "ES",
-    "location": "Spain",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Spain"
-  },
-  "17": {
-    "code": "ES",
-    "location": "Spain",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Spain"
-  },
-  "260": {
-    "code": "ES",
-    "location": "Spain",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Spain"
-  },
-  "70": {
-    "code": "DE",
-    "location": "Germany",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Germany"
-  },
-  "60": {
-    "code": "AU",
-    "location": "Australia",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Australia"
-  },
-  "258": {
-    "code": "AU",
-    "location": "Australia",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Australia"
-  },
-  "14": {
-    "code": "DK",
-    "location": "Denmark",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Denmark"
-  },
-  "171": {
-    "code": "SK",
-    "location": "Slovakia",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Slovakia"
-  },
-  "131": {
-    "code": "CZ",
-    "location": "Czechia",
-    "status": "Origin indicated in prior shipping audit; business base not independently verified",
-    "source": "",
-    "country": "Czechia"
-  },
-  "91": {
-    "code": "BE",
-    "location": "Belgium",
-    "status": "Likely base — not independently verified",
-    "source": "",
-    "country": "Belgium"
-  },
-  "21": {
-    "code": "NZ",
-    "location": "New Zealand — business operator; stock ships from China",
-    "status": "Location source reviewed",
-    "source": "https://www.mocbrickstore.com/policies/privacy-policy",
-    "country": "New Zealand"
-  },
-  "184": {
-    "code": "US",
-    "location": "USA, Nevada",
-    "status": "Location source reviewed",
-    "source": "https://goblinhobbies.com/policies/privacy-policy",
-    "country": "United States"
-  },
-  "189": {
-    "code": "US",
-    "location": "USA, California — local pickup",
-    "status": "Location source reviewed",
-    "source": "https://gundamaker.com/policies/shipping-policy",
-    "country": "United States"
-  },
-  "201": {
-    "code": "",
-    "location": "Europe — exact country not published",
-    "status": "Region only",
-    "source": "https://hobbyisthaven.com/pages/shipping-information",
-    "country": "Unknown / other"
-  },
-  "161": {
-    "code": "",
-    "location": "UK and USA — production in both",
-    "status": "Multiple locations; storefront base unclear",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "165": {
-    "code": "",
-    "location": "Multiple regional warehouses; base not established",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "252": {
-    "code": "",
-    "location": "Online directory — not a store",
-    "status": "Not applicable",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "162": {
-    "code": "",
+    "country": "Unknown / other",
     "location": "Country not confirmed",
     "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
+    "source": ""
   },
-  "172": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "225": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "116": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "117": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "51": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "55": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "56": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "63": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "1": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "133": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "135": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "138": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "139": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "75": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "124": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "119": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "123": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "121": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "9": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "13": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "18": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "20": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "22": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "24": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "100": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "101": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "102": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "105": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "107": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "108": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "110": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "47": {
-    "code": "",
-    "location": "Country not confirmed",
-    "status": "Location unverified",
-    "source": "",
-    "country": "Unknown / other"
-  },
-  "87": {
+  "[\"FlyingMule\",\"https://www.flyingmule.com/\"]": {
     "code": "US",
     "country": "United States",
     "location": "United States",
-    "status": "Location source reviewed",
-    "source": "https://www.uniquely-geek.com/about/"
+    "status": "Likely base — not independently verified",
+    "source": ""
   },
-  "81": {
+  "[\"GeminiJets\",\"https://geminijets.orderffm.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"JetCollector\",\"https://www.jetcollector.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Barweer\",\"https://www.barweer.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BrickerBuilds\",\"https://brickerbuilds.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BrickLink\",\"https://www.bricklink.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BrickOwl\",\"https://www.brickowl.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"BricksAndMinifigs\",\"https://bricksandminifigs.com\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BrickVault\",\"https://www.brickvault.toys/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BrickVaultToys\",\"https://www.brickvault.toys/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BuildAMoc\",\"https://buildamoc.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"LEGO\",\"https://www.lego.com/\"]": {
+    "code": "DK",
+    "country": "Denmark",
+    "location": "Denmark",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"LetBricks\",\"https://www.letbricks.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Lightailing\",\"https://www.lightailing.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MadeOfBricks\",\"https://madeofbrick.com/\"]": {
+    "code": "ES",
+    "country": "Spain",
+    "location": "Spain",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"MecaBricks\",\"https://www.mecabricks.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"MedievalBrick\",\"https://www.medievalbrick.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MocBoxing\",\"https://mocboxing.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"MocBrickStore\",\"https://www.mocbrickstore.com/\"]": {
+    "code": "NZ",
+    "country": "New Zealand",
+    "location": "New Zealand — business operator; stock ships from China",
+    "status": "Location source reviewed",
+    "source": "https://www.mocbrickstore.com/policies/privacy-policy"
+  },
+  "[\"Rebrickable\",\"https://rebrickable.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"RepublicBricks\",\"https://republicbricks.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TheBrickLand\",\"https://www.thebrickland.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"TheBrickshowShop\",\"https://thebrickshowshop.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"WeBrick\",\"https://www.webrick.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"5KToys\",\"https://5ktoys.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BigBadToyStore\",\"https://www.bigbadtoystore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"CMDStore\",\"https://cmdstore.com/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"EntertainmentEarth\",\"https://www.entertainmentearth.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"GameStop\",\"https://www.gamestop.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Hasbro Pulse\",\"https://www.hasbropulse.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HotTopic\",\"https://www.hottopic.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"McfarlaneToys\",\"https://mcfarlanetoysstore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MezcoToyz\",\"https://www.mezcotoyz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"NotJustToyz\",\"https://www.notjusttoyz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Super7\",\"https://super7.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TFSafari\",\"https://www.tfsafari.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TheChosenPrime\",\"https://www.thechosenprime.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TitanCreations\",\"https://titaniccreations.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"ToyCo\",\"https://www.toyco.store/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"ToysNShip\",\"https://www.toyshnip.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, New York",
+    "status": "Location source reviewed",
+    "source": "https://www.toyshnip.com/policies/contact-information"
+  },
+  "[\"ToyWiz\",\"https://toywiz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"XplusNA\",\"https://xplusna.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"SamoilovART\",\"https://samoilovart.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"AliExpress (for whichever country you reside in)\",\"https://www.aliexpress.us/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"DelphiDecal\",\"https://www.delpidecal.com/\"]": {
+    "code": "KR",
+    "country": "South Korea",
+    "location": "South Korea, Busan",
+    "status": "Location source reviewed",
+    "source": "https://delpidecal.com/shopinfo/company.html"
+  },
+  "[\"Grework\",\"https://www.grework.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"AutoWorldStore\",\"https://www.autoworldstore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AwesomeDiecast\",\"https://www.awesomediecast.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"CollectableDiecast\",\"https://collectablediecast.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"DiecastDepotShop\",\"https://www.diecastdepotshop.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"DiecastDirect\",\"https://www.diecastdirect.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"DiecastWholesale\",\"https://www.diecastmodelswholesale.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"FairfieldCollectibles\",\"https://fairfieldcollectibles.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HotmatchCollectibles\",\"https://www.hotmatchcollectables.com/\"]": {
+    "code": "AU",
+    "country": "Australia",
+    "location": "Australia",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"JcarDiecastt\",\"https://www.jcardiecast.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"LegacyDiecast\",\"https://www.legacydiecast.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"LocoEngineering\",\"https://loco.engineering/blog/hot-wheels-rc-kit/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Mattel\",\"https://shop.mattel.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"PassionDiecast\",\"https://passiondiecast.com/en/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BetaFPV\",\"https://betafpv.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"DJI\",\"https://www.dji.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"FlyFive33\",\"https://flyfive33.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"FPV24\",\"https://www.fpv24.com/en/\"]": {
+    "code": "DE",
+    "country": "Germany",
+    "location": "Germany",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"GetFPV\",\"https://www.getfpv.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Iflight\",\"https://shop.iflight.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"NewBeeDrone\",\"https://newbeedrone.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"PyroDrone\",\"https://pyrodrone.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"QuadPartPicker\",\"https://www.quadpartpicker.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"RotorGeeks\",\"https://rotorgeeks.com/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RotorRiot\",\"https://rotorriot.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RotorVillage\",\"https://rotorvillage.ca/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TinyWhoop\",\"https://www.tinywhoop.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Bandpass\",\"https://bandpassdesign.com/\"]": {
     "code": "US",
     "country": "United States",
     "location": "United States — Washington and Kentucky workshops",
     "status": "Location source reviewed",
     "source": "https://bandpassdesign.com/pages/about-us"
   },
-  "82": {
+  "[\"BoxKing\",\"https://boxkinggaming.com/\"]": {
     "code": "HK",
     "country": "Hong Kong",
     "location": "Hong Kong (registered office); offices in Ireland and Canada",
     "status": "Location source reviewed",
     "source": "https://boxkinggaming.com/pages/contact"
   },
-  "86": {
-    "code": "GR",
-    "country": "Greece",
-    "location": "Greece — Thessaloniki",
+  "[\"Game Toppers\",\"https://gametoppersllc.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States — Minnesota",
     "status": "Location source reviewed",
-    "source": "https://rathskellers.com/get-in-touch"
+    "source": "https://www.crystalcommerce.com/acadp_listings/game-toppers-llc/"
   },
-  "85": {
+  "[\"GameTheory\",\"https://gametheorytables.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Geeknson\",\"https://geeknson.com/\"]": {
     "code": "GB",
     "country": "United Kingdom",
     "location": "United Kingdom — UK showroom; furniture made in EU",
     "status": "Location source reviewed",
     "source": "https://series.geeknson.com/"
   },
-  "83": {
+  "[\"Rathskeller\",\"https://rathskellers.com/\"]": {
+    "code": "GR",
+    "country": "Greece",
+    "location": "Greece — Thessaloniki",
+    "status": "Location source reviewed",
+    "source": "https://rathskellers.com/get-in-touch"
+  },
+  "[\"Uniquely Geek\",\"https://www.uniquely-geek.com/\"]": {
     "code": "US",
     "country": "United States",
-    "location": "United States — Minnesota",
+    "location": "United States",
     "status": "Location source reviewed",
-    "source": "https://www.crystalcommerce.com/acadp_listings/game-toppers-llc/"
+    "source": "https://www.uniquely-geek.com/about/"
+  },
+  "[\"WyrmWood\",\"https://wyrmwoodgaming.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Dalong\",\"https://www.dalong.net/reviews/index_e.htm\"]": {
+    "code": "KR",
+    "country": "South Korea",
+    "location": "South Korea",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Scalemates\",\"https://www.scalemates.com\"]": {
+    "code": "BE",
+    "country": "Belgium",
+    "location": "Belgium",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AgoraModels\",\"https://www.agoramodels.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"CCSabers\",\"https://www.ccsabers.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"DamienSaber\",\"https://www.damiensaber.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"DarkWolfSabers\",\"https://darkwolfsabers.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Korbanth\",\"https://korbanth.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"KyberLight\",\"https://kyberlight.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"NeoSabers\",\"https://neosabers.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"NovaSaber\",\"https://novasaber.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Nsabers\",\"https://nsabers.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Pach\",\"https://www.thepachstore.com/\"]": {
+    "code": "HK",
+    "country": "Hong Kong",
+    "location": "Hong Kong",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"PadawanOutpost\",\"https://padawanoutpost.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"SaberCustoms\",\"https://www.sabercustom.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"SaberTrio\",\"https://sabertrio.com/\"]": {
+    "code": "MY",
+    "country": "Malaysia",
+    "location": "Malaysia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"SuperMeoX\",\"https://superneox.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"TheorySabers\",\"https://www.theorysabers.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"TheSaberArmory\",\"https://thesaberarmory.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TheSaberFactory\",\"https://www.thesaberfactory.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"UltraSabers\",\"https://ultrasabers.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"VadersVaultt\",\"https://vadersvault.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MuseigenHobby\",\"https://www.museigenhobby.com/\"]": {
+    "code": "MY",
+    "country": "Malaysia",
+    "location": "Malaysia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"OdinsMechaParts&Hobbies\",\"https://odinsmechapartsandhobbies.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"PlamoKitBash\",\"https://www.plamokitbash.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"EagleDigi\",\"https://eagledigi.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"InnovaToys\",\"https://www.innovatoys.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MecrobreRemake\",\"https://www.mecrobremake.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"MetalEarth\",\"https://www.metalearth.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MetalKitArts\",\"https://www.metalartkits.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"MetalKitor\",\"https://metalkitor.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Mostarle\",\"https://www.mostarle.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "USA registered agent; operational base unclear",
+    "status": "Location unverified",
+    "source": "https://www.mostarle.com/policies/terms-of-service"
+  },
+  "[\"MoyuStore\",\"https://www.moyustore.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"PieceCool\",\"https://piececool.world/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RokrOnline\",\"https://www.rokronline.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"SpecialtyProducts\",\"https://specialtyproducts.store/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"StirlingKit\",\"https://www.stirlingkit.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"UgearsModels\",\"https://ugearsmodels.com/\"]": {
+    "code": "CZ",
+    "country": "Czechia",
+    "location": "Czechia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"9Hanger\",\"https://9hangar.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"AbsoluteHobbyz\",\"https://www.absolutehobbyz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AdrenalineRCRacing\",\"https://www.adrenalinercracing.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"AlignTrex UK\",\"https://www.align-trex.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AmainHobbbies\",\"https://www.amainhobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"ArmaRC\",\"https://www.arrma-rc.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"AshfordHobby\",\"https://www.ashfordhobby.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"DollarHobbyz\",\"https://www.dollarhobbyz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"FMSHobby\",\"https://www.fmshobby.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HeliDirect\",\"https://www.helidirect.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HobbyZone\",\"https://www.hobbyzone.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HorizonHobby\",\"https://www.horizonhobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HPIRacing\",\"https://www.hpiracing.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"KyoshoAmerica\",\"https://kyoshoamerica.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RadioMasterRC\",\"https://radiomasterrc.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RCMart\",\"https://www.rcmart.com/\"]": {
+    "code": "HK",
+    "country": "Hong Kong",
+    "location": "Hong Kong",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RCSuperStore\",\"https://www.rcsuperstore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RCVisions\",\"https://rcvisions.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"ReadyMadeRC\",\"https://www.readymaderc.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RedCatRacing\",\"https://www.redcatracing.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"RedwingRC\",\"https://www.redwingrc.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"SuperGDrift\",\"https://supergdrift.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TeamJBHobbies\",\"https://teamjbhobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"TeamReved\",\"https://teamreved.com/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan, Chiba",
+    "status": "Location source reviewed",
+    "source": "https://teamreved.com/about-us"
+  },
+  "[\"TowerHobbies\",\"https://www.towerhobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Traxxas\",\"https://traxxas.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AK Interactive\",\"https://ak-interactive.com/\"]": {
+    "code": "ES",
+    "country": "Spain",
+    "location": "Spain",
+    "status": "Location source reviewed",
+    "source": "https://ak-interactive.com/who-we-are/"
+  },
+  "[\"Alclad\",\"https://alclad2.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "UK and USA — production in both",
+    "status": "Multiple locations; storefront base unclear",
+    "source": ""
+  },
+  "[\"Citadel Colour\",\"https://citadelcolour.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Dspiae\",\"https://dspiaestore.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China — brand owner",
+    "status": "Location source reviewed",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2379219"
+  },
+  "[\"Evan Designs\",\"https://evandesigns.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Gaahleeri\",\"https://www.gaahleri.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Multiple regional warehouses; base not established",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Godhand\",\"https://www.godhandusa.store/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"GunPrimer\",\"https://www.gunprimer.com/\"]": {
+    "code": "KR",
+    "country": "South Korea",
+    "location": "South Korea",
+    "status": "Location source reviewed",
+    "source": "https://www.gunprimer.com/about"
+  },
+  "[\"HobbyIsHaven\",\"https://hobbyisthaven.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Europe — exact country not published",
+    "status": "Region only",
+    "source": "https://hobbyisthaven.com/pages/shipping-information"
+  },
+  "[\"Madworks\",\"https://www.madworks.tw/\"]": {
+    "code": "TW",
+    "country": "Taiwan",
+    "location": "Taiwan",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Monument Hobbies\",\"https://monumenthobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Mr Hobby\",\"https://www.mr-hobby.com/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Mr Paint\",\"https://mrpaint.sk/\"]": {
+    "code": "SK",
+    "country": "Slovakia",
+    "location": "Slovakia",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Ray Studio\",\"https://raystudio.shop\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"Vallejo\",\"https://acrylicosvallejo.com/\"]": {
+    "code": "ES",
+    "country": "Spain",
+    "location": "Spain",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"1001Hobbies UK\",\"https://www.1001hobbies.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"1999 HobbySearch\",\"https://www.1999.co.jp/eng/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Amazon\",\"https://www.amazon.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"AmiAmi\",\"https://www.amiami.com/eng/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"AnimeGami\",\"https://animegami.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "United Kingdom",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"AZToyHobby\",\"https://aztoyhobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"DreamersVault\",\"https://www.dreamersvault.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"GalacticToys\",\"https://galactictoys.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GameNerdz\",\"https://www.gamenerdz.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GoblinHobbies\",\"https://goblinhobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Nevada",
+    "status": "Location source reviewed",
+    "source": "https://goblinhobbies.com/policies/privacy-policy"
+  },
+  "[\"GobotStore\",\"https://gobotstore.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"GundamCentralShop\",\"https://gundamcentralshop.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"Gundamit\",\"https://gundamit.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GundamMad UK\",\"https://www.gundammad.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GundamMaker\",\"https://gundamaker.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, California — local pickup",
+    "status": "Location source reviewed",
+    "source": "https://gundamaker.com/policies/shipping-policy"
+  },
+  "[\"GundamModelCenter\",\"https://www.gundammodelcenter.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"GundamPlaceStore\",\"https://gundamplacestore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Georgia",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GundamPlanet\",\"https://www.gundamplanet.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, New Jersey",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GundamPros\",\"https://www.gundampros.shop/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Massachusetts",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GundamShop UK\",\"https://www.gundamshop.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Gunpla UK\",\"https://www.gunpla.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"GunplaSan UK\",\"https://www.gunplasan.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HerrickGames\",\"https://herrickgames.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyFrontline\",\"https://hobbyfrontline.com/\"]": {
+    "code": "IE",
+    "country": "Ireland",
+    "location": "Ireland",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyG UK\",\"https://www.hobby-g.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyHolics\",\"https://hobbyholics.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyLink Japan\",\"https://www.hlj.com/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyLobby\",\"https://www.hobbylobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyTown\",\"https://www.hobbytown.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HobbyZoneUK\",\"https://hobbyzoneuk.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"HubHobby\",\"https://www.hubhobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"IloveGunpla UK\",\"https://www.ilovegunpla.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"InnovativeHobbySupply\",\"https://innovativehobbysupply.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"JapanCool\",\"https://japan-cool.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"KappaHobby\",\"https://www.kappahobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Kidultiverse\",\"https://kidultverse.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK, Manchester",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Kikatek\",\"https://www.kikatek.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"KingKongHobbies\",\"https://kingkonghobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Kotobukiya JPN\",\"https://www.kotobukiya.co.jp/en/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Kotobukiya USA\",\"https://kotobukiya-us.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"LAPlaceHobbyCenter\",\"https://laplacehobbycenter.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"LAScaleModel\",\"https://lascalemodel.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"LeapingPandaHobbies\",\"https://leapingpandahobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"LunarToyStore\",\"https://www.lunartoystore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"MechaUniverse\",\"https://www.mechauniverse.com/\"]": {
+    "code": "ES",
+    "country": "Spain",
+    "location": "Spain",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"MechaWarehouse\",\"https://mechawarehouse.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"MegaHobby\",\"https://www.megahobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"MichToy\",\"https://www.michtoy.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Michigan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"MiniatureMarket\",\"https://www.miniaturemarket.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Mofiho\",\"https://mofiho.com/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Country not confirmed",
+    "status": "Location unverified",
+    "source": ""
+  },
+  "[\"NakamaToys\",\"https://www.nakamatoys.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Illinois",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"NewType US\",\"https://newtype.us/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"NobleKnight\",\"https://www.nobleknight.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"OEShop\",\"https://oeshop.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"P Bandai\",\"https://p-bandai.com\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"P-Rex Hobby\",\"https://www.prexhobby.com/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"PlazaJapan\",\"https://www.plazajapan.com/\"]": {
+    "code": "JP",
+    "country": "Japan",
+    "location": "Japan",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"PrexHobby\",\"https://www.prexhobby.com/\"]": {
+    "code": "CA",
+    "country": "Canada",
+    "location": "Canada",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"R4lus\",\"https://r4lus.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"ReaperMini\",\"https://www.reapermini.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Texas",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"RobotKai\",\"https://robotkai.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"RoboToyBase\",\"https://robotoybase.com/\"]": {
+    "code": "HK",
+    "country": "Hong Kong",
+    "location": "Hong Kong",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"ScaleModelSupplies\",\"https://www.scalemodelsupplies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Minnesota",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"ShowZSttore\",\"https://showzstore.com/\"]": {
+    "code": "CN",
+    "country": "China",
+    "location": "China",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Tamiya USA\",\"https://www.tamiyausa.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"TatsuHobby\",\"https://tatsuhobby.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"TheGundamGalaxy\",\"https://www.thegundamgalaxy.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Massachusetts",
+    "status": "Location source reviewed",
+    "source": "https://www.thegundamgalaxy.com/shipping-returns.html"
+  },
+  "[\"TokuCollectibles\",\"https://tokullectibles.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"ToyArena\",\"https://toyarena.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"TravelingMan\",\"https://travellingman.com/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"UnionGundam UK\",\"https://www.uniongundam.co.uk/\"]": {
+    "code": "GB",
+    "country": "United Kingdom",
+    "location": "UK",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"USAGundamStore\",\"https://www.usagundamstore.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"VCGundam\",\"https://vcagundam.sg/\"]": {
+    "code": "SG",
+    "country": "Singapore",
+    "location": "Singapore",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"WhiteHorseHobbies\",\"https://www.whiterosehobbies.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "USA, Pennsylvania",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"ZeonMarket\",\"https://www.zeonmarket.com/\"]": {
+    "code": "NL",
+    "country": "Netherlands",
+    "location": "Netherlands",
+    "status": "Existing directory location",
+    "source": ""
+  },
+  "[\"Reddit 40k Compendium\",\"https://www.reddit.com/r/Warhammer40k/wiki/retailers/\"]": {
+    "code": "",
+    "country": "Unknown / other",
+    "location": "Online directory — not a store",
+    "status": "Not applicable",
+    "source": ""
+  },
+  "[\"AgeOfSail\",\"https://www.agesofsail.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"BlueJacketInc\",\"https://www.bluejacketinc.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HandCraftedModelShips\",\"https://www.handcraftedmodelships.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"HistoricShips\",\"https://www.historicships.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"ModelersCentral\",\"https://www.modelerscentral.com/\"]": {
+    "code": "AU",
+    "country": "Australia",
+    "location": "Australia",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
+  },
+  "[\"ModelExpo\",\"https://www.modelexpo-online.com/\"]": {
+    "code": "US",
+    "country": "United States",
+    "location": "United States",
+    "status": "Likely base — not independently verified",
+    "source": ""
+  },
+  "[\"Occre\",\"https://occre.com/\"]": {
+    "code": "ES",
+    "country": "Spain",
+    "location": "Spain",
+    "status": "Origin indicated in prior shipping audit; business base not independently verified",
+    "source": ""
   }
 }

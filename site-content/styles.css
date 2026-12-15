@@ -945,3 +945,9 @@ body::before,body::after{display:none!important}
  ::-webkit-scrollbar-thumb,::-webkit-scrollbar-thumb:hover{background:ButtonText!important;border-color:Canvas!important;}
  .ua-setting-range input[type=range]:not(#uaStaticColor){appearance:auto;-webkit-appearance:auto;accent-color:auto;}
 }
+
+/* Preview metadata belongs to its own source bullet, not to a detached stack. */
+:is(.lib-resource,.hb-preview) .resource-link-list > li:has(> .lib-resource-detail, > .hb-field){margin-bottom:9px;}
+:is(.lib-resource,.hb-preview) .resource-link-list > li > .lib-resource-detail{margin:3px 0 3px; padding-left:0;}
+.hb-preview .resource-link-list > li > .hb-field h3{margin:7px 0 3px;}
+.hb-preview .resource-link-list > li > .hb-muted{margin:5px 0;}

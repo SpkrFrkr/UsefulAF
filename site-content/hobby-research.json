@@ -1,1508 +1,5 @@
 {
-  "160": {
-    "source": "https://ak-interactive.com/free-shipping/",
-    "catalogSource": "https://ak-interactive.com/free-shipping/",
-    "shippingSource": "https://ak-interactive.com/free-shipping/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "163": {
-    "source": "https://dspiaestore.com/pages/shipping",
-    "catalogSource": "https://dspiaestore.com/pages/shipping",
-    "shippingSource": "https://dspiaestore.com/pages/shipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "165": {
-    "source": "https://www.gaahleri.com/pages/gaahleri-service-country",
-    "catalogSource": "https://www.gaahleri.com/pages/gaahleri-service-country",
-    "shippingSource": "https://www.gaahleri.com/pages/gaahleri-service-country",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "166": {
-    "source": "https://www.godhandusa.store/",
-    "catalogSource": "https://www.godhandusa.store/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "179": {
-    "source": "https://find-and-update.company-information.service.gov.uk/company/09834669/insolvency",
-    "catalogSource": "",
-    "shippingSource": "https://find-and-update.company-information.service.gov.uk/company/09834669/insolvency",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "181": {
-    "source": "https://www.dreamersvault.com/",
-    "catalogSource": "https://www.dreamersvault.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "220": {
-    "source": "https://www.mechauniverse.com/",
-    "catalogSource": "https://www.mechauniverse.com/",
-    "shippingSource": "https://www.mechauniverse.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "247": {
-    "source": "https://www.usagundamstore.com/pages/policies",
-    "catalogSource": "https://www.usagundamstore.com/pages/policies",
-    "shippingSource": "https://www.usagundamstore.com/pages/policies",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "116": {
-    "source": "https://odinsmechapartsandhobbies.com/policies/shipping-policy",
-    "catalogSource": "https://odinsmechapartsandhobbies.com/policies/shipping-policy",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "50": {
-    "source": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
-    "catalogSource": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
-    "shippingSource": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "28": {
-    "source": "https://5ktoys.com/pages/order-policy",
-    "catalogSource": "https://5ktoys.com/pages/order-policy",
-    "shippingSource": "https://5ktoys.com/pages/order-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "54": {
-    "source": "https://awesomediecast.com/pages/shipping-returns",
-    "catalogSource": "https://awesomediecast.com/pages/shipping-returns",
-    "shippingSource": "https://awesomediecast.com/pages/shipping-returns",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "58": {
-    "source": "https://www.diecastmodelswholesale.com/customer-service/",
-    "catalogSource": "https://www.diecastmodelswholesale.com/customer-service/",
-    "shippingSource": "https://www.diecastmodelswholesale.com/customer-service/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "3": {
-    "source": "https://geminijets.orderffm.com/collections/all",
-    "catalogSource": "https://geminijets.orderffm.com/collections/all",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "150": {
-    "source": "https://rcvisions.com/pages/shipping-policy",
-    "catalogSource": "https://rcvisions.com/pages/shipping-policy",
-    "shippingSource": "https://rcvisions.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "119": {
-    "source": "https://eagledigi.com/pages/shipping-policy",
-    "catalogSource": "https://eagledigi.com/pages/shipping-policy",
-    "shippingSource": "https://eagledigi.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "129": {
-    "source": "https://specialtyproducts.store/shipping-returns/",
-    "catalogSource": "https://specialtyproducts.store/shipping-returns/",
-    "shippingSource": "https://specialtyproducts.store/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "254": {
-    "source": "https://www.agesofsail.com/home/",
-    "catalogSource": "https://www.agesofsail.com/home/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "17": {
-    "source": "https://madeofbrick.com/en/content/6-faq",
-    "catalogSource": "https://madeofbrick.com/en/content/6-faq",
-    "shippingSource": "https://madeofbrick.com/en/content/6-faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "99": {
-    "source": "https://kyberlight.com/pages/txq-shipping-information",
-    "catalogSource": "https://kyberlight.com/pages/txq-shipping-information",
-    "shippingSource": "https://kyberlight.com/pages/txq-shipping-information",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "111": {
-    "source": "https://ultrasabers.com/faq/",
-    "catalogSource": "https://ultrasabers.com/faq/",
-    "shippingSource": "https://ultrasabers.com/faq/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "112": {
-    "source": "https://vadersvault.com/shipping-returns/",
-    "catalogSource": "https://vadersvault.com/shipping-returns/",
-    "shippingSource": "https://vadersvault.com/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "164": {
-    "source": "https://evandesigns.com/pages/shipping",
-    "catalogSource": "https://evandesigns.com/pages/shipping",
-    "shippingSource": "https://evandesigns.com/pages/shipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "167": {
-    "source": "https://www.gunprimer.com/notice",
-    "catalogSource": "https://www.gunprimer.com/notice",
-    "shippingSource": "https://www.gunprimer.com/notice",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "169": {
-    "source": "https://monumenthobbies.com/pages/faq",
-    "catalogSource": "https://monumenthobbies.com/collections/pro-acryl-paints",
-    "shippingSource": "https://monumenthobbies.com/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "172": {
-    "source": "https://raystudio.shop/policies/shipping-policy",
-    "catalogSource": "https://raystudio.shop/zh-hant/pages/shipping-policy",
-    "shippingSource": "https://raystudio.shop/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "47": {
-    "source": "https://samoilovart.com/faq",
-    "catalogSource": "https://samoilovart.com/faq",
-    "shippingSource": "https://samoilovart.com/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "84": {
-    "source": "https://gametheorytables.com/pages/faq",
-    "catalogSource": "https://gametheorytables.com/pages/faq",
-    "shippingSource": "https://gametheorytables.com/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "90": {
-    "source": "https://www.dalong.net/reviews/index_e.htm",
-    "catalogSource": "https://www.dalong.net/reviews/index_e.htm",
-    "shippingSource": "https://www.dalong.net/reviews/index_e.htm",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "161": {
-    "source": "https://alclad2.com/",
-    "catalogSource": "https://alclad2.com/",
-    "shippingSource": "https://alclad2.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "162": {
-    "source": "https://paint.warhammer.com/",
-    "catalogSource": "https://paint.warhammer.com/",
-    "shippingSource": "https://paint.warhammer.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "168": {
-    "source": "https://www.madworks.tw/retailers",
-    "catalogSource": "https://www.madworks.tw/retailers",
-    "shippingSource": "https://www.madworks.tw/retailers",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "173": {
-    "source": "https://vallejocolors.com/",
-    "catalogSource": "https://vallejocolors.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "176": {
-    "source": "https://1999cojpsupporteng.zendesk.com/hc/en-001/articles/51004827632793-Which-countries-does-Hobby-Search-ship-to",
-    "catalogSource": "https://www.1999.co.jp/eng/",
-    "shippingSource": "https://1999cojpsupporteng.zendesk.com/hc/en-001/articles/51004827632793-Which-countries-does-Hobby-Search-ship-to",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "178": {
-    "source": "https://support.amiami.com/hc/en-us/articles/360048840471-Available-Shipping-method-table-by-country",
-    "catalogSource": "https://www.amiami.com/eng/",
-    "shippingSource": "https://support.amiami.com/hc/en-us/articles/360048840471-Available-Shipping-method-table-by-country",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "180": {
-    "source": "https://aztoyhobby.com/policies/shipping-policy",
-    "catalogSource": "https://aztoyhobby.com/policies/shipping-policy",
-    "shippingSource": "https://aztoyhobby.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "182": {
-    "source": "https://galactictoys.com/pages/shipping-policy",
-    "catalogSource": "https://galactictoys.com/policies/shipping-policy",
-    "shippingSource": "https://galactictoys.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "187": {
-    "source": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
-    "catalogSource": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
-    "shippingSource": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "189": {
-    "source": "https://gundamaker.com/policies/shipping-policy",
-    "catalogSource": "https://gundamaker.com/policies/shipping-policy",
-    "shippingSource": "https://gundamaker.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "191": {
-    "source": "https://gundamplacestore.com/pages/shipping-policy",
-    "catalogSource": "https://gundamplacestore.com/pages/shipping-policy",
-    "shippingSource": "https://gundamplacestore.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "192": {
-    "source": "https://www.gundamplanet.com/pages/faq",
-    "catalogSource": "https://www.gundamplanet.com/",
-    "shippingSource": "https://www.gundamplanet.com/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "193": {
-    "source": "https://www.gundampros.shop/gundam/",
-    "catalogSource": "https://www.gundampros.shop/gundam/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "202": {
-    "source": "https://support.hlj.com/hc/en-us/articles/115001813894-Shipping-Methods-by-Country",
-    "catalogSource": "https://www.hlj.com/hobbylink-2026/",
-    "shippingSource": "https://support.hlj.com/hc/en-us/articles/115001813894-Shipping-Methods-by-Country",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "216": {
-    "source": "https://laplacehobbycenter.com/pages/contact",
-    "catalogSource": "https://laplacehobbycenter.com/pages/contact",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "227": {
-    "source": "https://newtype.us/pages/faq",
-    "catalogSource": "https://newtype.us/",
-    "shippingSource": "https://newtype.us/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "231": {
-    "source": "https://www.prexhobby.com/pages/about-us",
-    "catalogSource": "https://www.prexhobby.com/pages/about-us",
-    "shippingSource": "https://www.prexhobby.com/pages/about-us",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "232": {
-    "source": "https://www.plazajapan.com/ordering-information/",
-    "catalogSource": "https://www.plazajapan.com/",
-    "shippingSource": "https://www.plazajapan.com/ordering-information/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "233": {
-    "source": "https://www.prexhobby.com/policies/shipping-policy",
-    "catalogSource": "https://www.prexhobby.com/policies/shipping-policy",
-    "shippingSource": "https://www.prexhobby.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "238": {
-    "source": "https://www.scalemodelsupplies.com/",
-    "catalogSource": "https://www.scalemodelsupplies.com/",
-    "shippingSource": "https://www.scalemodelsupplies.com/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "239": {
-    "source": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
-    "catalogSource": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
-    "shippingSource": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "115": {
-    "source": "https://www.museigenhobby.com/shipping/",
-    "catalogSource": "https://www.museigenhobby.com/shipping/",
-    "shippingSource": "https://www.museigenhobby.com/shipping/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "29": {
-    "source": "https://www.bigbadtoystore.com/Help/InternationalShipping",
-    "catalogSource": "https://www.bigbadtoystore.com/Help/InternationalShipping",
-    "shippingSource": "https://www.bigbadtoystore.com/Help/InternationalShipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "31": {
-    "source": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
-    "catalogSource": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
-    "shippingSource": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "33": {
-    "source": "https://www.hasbropulse.com/pages/shipping-return-policy",
-    "catalogSource": "https://www.hasbropulse.com/",
-    "shippingSource": "https://www.hasbropulse.com/pages/shipping-return-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "38": {
-    "source": "https://super7.com/policies/shipping-policy",
-    "catalogSource": "https://super7.com/policies/shipping-policy",
-    "shippingSource": "https://super7.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "44": {
-    "source": "https://toywiz.com/international-orders/",
-    "catalogSource": "https://toywiz.com/",
-    "shippingSource": "https://toywiz.com/international-orders/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "56": {
-    "source": "https://www.diecastdepotshop.com/",
-    "catalogSource": "https://www.diecastdepotshop.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "57": {
-    "source": "https://www.diecastdirect.com/shipping",
-    "catalogSource": "https://www.diecastdirect.com/shipping",
-    "shippingSource": "https://www.diecastdirect.com/shipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "62": {
-    "source": "https://www.legacydiecast.com/shipping.php",
-    "catalogSource": "https://www.legacydiecast.com/shipping.php",
-    "shippingSource": "https://www.legacydiecast.com/shipping.php",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "140": {
-    "source": "https://www.dollarhobbyz.com/products/receiver-box-1",
-    "catalogSource": "https://www.dollarhobbyz.com/products/receiver-box-1",
-    "shippingSource": "https://www.dollarhobbyz.com/products/receiver-box-1",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "141": {
-    "source": "https://www.fmshobby.com/pages/shipping-policy",
-    "catalogSource": "https://www.fmshobby.com/pages/shipping-policy",
-    "shippingSource": "https://www.fmshobby.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "157": {
-    "source": "https://www.towerhobbies.com/policies-procedures/",
-    "catalogSource": "https://www.towerhobbies.com/policies-procedures/",
-    "shippingSource": "https://www.towerhobbies.com/policies-procedures/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "67": {
-    "source": "https://betafpv.com/pages/shipping-policy",
-    "catalogSource": "https://betafpv.com/",
-    "shippingSource": "https://betafpv.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "71": {
-    "source": "https://www.getfpv.com/shipping.html",
-    "catalogSource": "https://www.getfpv.com/shipping.html",
-    "shippingSource": "https://www.getfpv.com/shipping.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "74": {
-    "source": "https://pyrodrone.com/pages/shipping-policy",
-    "catalogSource": "https://pyrodrone.com/pages/shipping-policy",
-    "shippingSource": "https://pyrodrone.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "77": {
-    "source": "https://rotorriot.com/products/whoop-starter-kit",
-    "catalogSource": "https://rotorriot.com/products/whoop-starter-kit",
-    "shippingSource": "https://rotorriot.com/products/whoop-starter-kit",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "78": {
-    "source": "https://rotorvillage.ca/shipping-returns/",
-    "catalogSource": "https://rotorvillage.ca/shipping-returns/",
-    "shippingSource": "https://rotorvillage.ca/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "126": {
-    "source": "https://www.moyustore.com/pages/shipping-policy",
-    "catalogSource": "https://www.moyustore.com/pages/shipping-policy",
-    "shippingSource": "https://www.moyustore.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "125": {
-    "source": "https://www.mostarle.com/es/policies/shipping-policy",
-    "catalogSource": "https://www.mostarle.com/",
-    "shippingSource": "https://www.mostarle.com/es/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "127": {
-    "source": "https://piececool.world/us/postage-shipping/",
-    "catalogSource": "https://piececool.world/us/postage-shipping/",
-    "shippingSource": "https://piececool.world/us/postage-shipping/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "258": {
-    "source": "https://www.modelerscentral.com/about-us/",
-    "catalogSource": "https://www.modelerscentral.com/about-us/",
-    "shippingSource": "https://www.modelerscentral.com/about-us/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "257": {
-    "source": "https://www.historicships.com/information/warranty/",
-    "catalogSource": "https://www.historicships.com/information/warranty/",
-    "shippingSource": "https://www.historicships.com/information/warranty/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "256": {
-    "source": "https://www.handcraftedmodelships.com/dsfaq.php",
-    "catalogSource": "https://www.handcraftedmodelships.com/dsfaq.php",
-    "shippingSource": "https://www.handcraftedmodelships.com/dsfaq.php",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "183": {
-    "source": "https://www.gamenerdz.com/shipping-returns?aff=85",
-    "catalogSource": "https://www.gamenerdz.com/miniatures",
-    "shippingSource": "https://www.gamenerdz.com/shipping-returns?aff=85",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "184": {
-    "source": "https://goblinhobbies.com/pages/f-a-q",
-    "catalogSource": "https://goblinhobbies.com/pages/f-a-q",
-    "shippingSource": "https://goblinhobbies.com/pages/f-a-q",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "185": {
-    "source": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
-    "catalogSource": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
-    "shippingSource": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "186": {
-    "source": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
-    "catalogSource": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
-    "shippingSource": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "200": {
-    "source": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
-    "catalogSource": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
-    "shippingSource": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "210": {
-    "source": "https://www.kappahobby.com/pages/shipping-policy",
-    "catalogSource": "https://www.kappahobby.com/pages/shipping-policy",
-    "shippingSource": "https://www.kappahobby.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "211": {
-    "source": "https://kidultverse.com/collections/attack-on-titan",
-    "catalogSource": "https://kidultverse.com/collections/attack-on-titan",
-    "shippingSource": "https://kidultverse.com/collections/attack-on-titan",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "222": {
-    "source": "https://megahobby.com/policies/shipping-policy",
-    "catalogSource": "https://megahobby.com/policies/shipping-policy",
-    "shippingSource": "https://megahobby.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "224": {
-    "source": "https://www.miniaturemarket.com/utility/customer-service",
-    "catalogSource": "https://www.miniaturemarket.com/utility/customer-service",
-    "shippingSource": "https://www.miniaturemarket.com/utility/customer-service",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "228": {
-    "source": "https://www.nobleknight.com/ordering-and-shipping",
-    "catalogSource": "https://www.nobleknight.com/ordering-and-shipping",
-    "shippingSource": "https://www.nobleknight.com/ordering-and-shipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "235": {
-    "source": "https://www.reapermini.com/company",
-    "catalogSource": "https://www.reapermini.com/company",
-    "shippingSource": "https://www.reapermini.com/company",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "142": {
-    "source": "https://help.helidirect.com/en-US/shipping-policy-6314764",
-    "catalogSource": "https://help.helidirect.com/en-US/shipping-policy-6314764",
-    "shippingSource": "https://help.helidirect.com/en-US/shipping-policy-6314764",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "144": {
-    "source": "https://www.horizonhobby.com/train-support/",
-    "catalogSource": "https://www.horizonhobby.com/train-support/",
-    "shippingSource": "https://www.horizonhobby.com/train-support/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "146": {
-    "source": "https://kyoshoamerica.com/",
-    "catalogSource": "https://kyoshoamerica.com/",
-    "shippingSource": "https://kyoshoamerica.com/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "147": {
-    "source": "https://radiomasterrc.com/pages/shipping-delivery",
-    "catalogSource": "https://radiomasterrc.com/pages/shipping-delivery",
-    "shippingSource": "https://radiomasterrc.com/pages/shipping-delivery",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "149": {
-    "source": "https://www.rcsuperstore.com/shipping-returns/",
-    "catalogSource": "https://www.rcsuperstore.com/shipping-returns/",
-    "shippingSource": "https://www.rcsuperstore.com/shipping-returns/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "152": {
-    "source": "https://www.redcatracing.com/",
-    "catalogSource": "https://www.redcatracing.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "154": {
-    "source": "https://supergdrift.com/pages/shipping-policy",
-    "catalogSource": "https://supergdrift.com/pages/shipping-policy",
-    "shippingSource": "https://supergdrift.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "6": {
-    "source": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
-    "catalogSource": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
-    "shippingSource": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "7": {
-    "source": "https://brickerbuilds.com/policies/shipping-policy",
-    "catalogSource": "https://brickerbuilds.com/policies/shipping-policy",
-    "shippingSource": "https://brickerbuilds.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "13": {
-    "source": "https://buildamoc.com/pages/faqs",
-    "catalogSource": "https://buildamoc.com/pages/faqs",
-    "shippingSource": "https://buildamoc.com/pages/faqs",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "15": {
-    "source": "https://www.letbricks.com/shipping-policy/",
-    "catalogSource": "https://www.letbricks.com/shipping-policy/",
-    "shippingSource": "https://www.letbricks.com/shipping-policy/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "16": {
-    "source": "https://www.lightailing.com/policies/shipping-policy",
-    "catalogSource": "https://www.lightailing.com/",
-    "shippingSource": "https://www.lightailing.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "91": {
-    "source": "https://ca.linkedin.com/company/scalemates",
-    "catalogSource": "https://ca.linkedin.com/company/scalemates",
-    "shippingSource": "https://ca.linkedin.com/company/scalemates",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "170": {
-    "source": "https://www.mr-hobby.com/en/qa",
-    "catalogSource": "https://www.mr-hobby.com/",
-    "shippingSource": "https://www.mr-hobby.com/en/qa",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "171": {
-    "source": "https://mrpaint.sk/farby",
-    "catalogSource": "https://mrpaint.sk/farby",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "175": {
-    "source": "https://1001maquetteshelp.zendesk.com/hc/en-gb/articles/207268515--Delivery-zones-and-countries",
-    "catalogSource": "https://www.1001hobbies.co.uk/",
-    "shippingSource": "https://1001maquetteshelp.zendesk.com/hc/en-gb/articles/207268515--Delivery-zones-and-countries",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "177": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "188": {
-    "source": "https://www.gundammad.co.uk/Terms",
-    "catalogSource": "https://www.gundammad.co.uk/",
-    "shippingSource": "https://www.gundammad.co.uk/Terms",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "190": {
-    "source": "https://gundamcentralshop.com/products/mg-1-100-rick-dom-evo-ver-model-kit",
-    "catalogSource": "https://gundamcentralshop.com/",
-    "shippingSource": "https://gundamcentralshop.com/products/mg-1-100-rick-dom-evo-ver-model-kit",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "194": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "195": {
-    "source": "https://www.gunpla.co.uk/refund_returns/",
-    "catalogSource": "https://www.gunpla.co.uk/",
-    "shippingSource": "https://www.gunpla.co.uk/refund_returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "196": {
-    "source": "https://www.gunplasan.co.uk/terms-conditions",
-    "catalogSource": "https://www.gunplasan.co.uk/about-us",
-    "shippingSource": "https://www.gunplasan.co.uk/terms-conditions",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "197": {
-    "source": "https://herrickgames.com/pages/shipping-and-fulfillment-commitments",
-    "catalogSource": "https://herrickgames.com/",
-    "shippingSource": "https://herrickgames.com/pages/shipping-and-fulfillment-commitments",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "198": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "199": {
-    "source": "https://www.hobby-g.co.uk/pages/faq",
-    "catalogSource": "https://www.hobby-g.co.uk/",
-    "shippingSource": "https://www.hobby-g.co.uk/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "201": {
-    "source": "https://hobbyisthaven.com/pages/shipping-information",
-    "catalogSource": "https://hobbyisthaven.com/",
-    "shippingSource": "https://hobbyisthaven.com/pages/shipping-information",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "203": {
-    "source": "https://www.hobbylobby.com/customer-service/faq/shipping/delivery-to-alaska-hawaii-us-territories--military-addresses",
-    "catalogSource": "https://www.hobbylobby.com/",
-    "shippingSource": "https://www.hobbylobby.com/customer-service/faq/shipping/delivery-to-alaska-hawaii-us-territories--military-addresses",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "204": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "205": {
-    "source": "https://hobbyzoneuk.co.uk/pages/shipping",
-    "catalogSource": "",
-    "shippingSource": "https://hobbyzoneuk.co.uk/pages/shipping",
-    "catalog": false,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "206": {
-    "source": "https://www.hubhobby.com/service/shipping-returns/",
-    "catalogSource": "https://www.hubhobby.com/",
-    "shippingSource": "https://www.hubhobby.com/service/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "207": {
-    "source": "https://www.ilovegunpla.co.uk/faq",
-    "catalogSource": "https://www.ilovegunpla.co.uk/",
-    "shippingSource": "https://www.ilovegunpla.co.uk/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "208": {
-    "source": "https://help.innovativehobbysupply.com/kb/shipping-questions/can-you-combine-shipping-on-international-orders",
-    "catalogSource": "https://innovativehobbysupply.com/",
-    "shippingSource": "https://help.innovativehobbysupply.com/kb/shipping-questions/can-you-combine-shipping-on-international-orders",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "209": {
-    "source": "https://japan-cool.uk/help-info/",
-    "catalogSource": "https://japan-cool.uk/",
-    "shippingSource": "https://japan-cool.uk/help-info/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "212": {
-    "source": "https://www.kikatek.com/",
-    "catalogSource": "https://www.kikatek.com/",
-    "shippingSource": "https://www.kikatek.com/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "213": {
-    "source": "https://kingkonghobbies.com/shipping-returns/",
-    "catalogSource": "https://kingkonghobbies.com/",
-    "shippingSource": "https://kingkonghobbies.com/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "214": {
-    "source": "https://www.kotobukiya.co.jp/en/",
-    "catalogSource": "https://www.kotobukiya.co.jp/en/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "215": {
-    "source": "https://kotobukiya-us.com/policies/shipping-policy",
-    "catalogSource": "https://kotobukiya-us.com/",
-    "shippingSource": "https://kotobukiya-us.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "217": {
-    "source": "https://lascalemodel.com/",
-    "catalogSource": "https://lascalemodel.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "218": {
-    "source": "https://leapingpandahobbies.com/policies/shipping-policy",
-    "catalogSource": "https://leapingpandahobbies.com/",
-    "shippingSource": "https://leapingpandahobbies.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "219": {
-    "source": "https://support.lunartoystore.com/hc/en-us/sections/360011934653-International-Shipping",
-    "catalogSource": "https://www.lunartoystore.com/",
-    "shippingSource": "https://support.lunartoystore.com/hc/en-us/sections/360011934653-International-Shipping",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "221": {
-    "source": "https://mechawarehouse.com/",
-    "catalogSource": "",
-    "shippingSource": "https://mechawarehouse.com/",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "223": {
-    "source": "https://www.michtoy.com/page-Shipping_Rates_Policies.html",
-    "catalogSource": "https://www.michtoy.com/",
-    "shippingSource": "https://www.michtoy.com/page-Shipping_Rates_Policies.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "225": {
-    "source": "https://mofiho.com/pages/shipping-policy",
-    "catalogSource": "https://mofiho.com/",
-    "shippingSource": "https://mofiho.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "226": {
-    "source": "https://www.nakamatoys.com/pages/faq",
-    "catalogSource": "https://www.nakamatoys.com/",
-    "shippingSource": "https://www.nakamatoys.com/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "229": {
-    "source": "https://oeshop.co.uk/policies/shipping-policy",
-    "catalogSource": "https://oeshop.co.uk/",
-    "shippingSource": "https://oeshop.co.uk/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "230": {
-    "source": "https://p-bandai.com",
-    "catalogSource": "https://p-bandai.com",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "234": {
-    "source": "https://robot4less.com/pages/shipping-return-policy",
-    "catalogSource": "https://robot4less.com/",
-    "shippingSource": "https://robot4less.com/pages/shipping-return-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "236": {
-    "source": "https://robotkai.com/pages/shipping-policy",
-    "catalogSource": "https://robotkai.com/",
-    "shippingSource": "https://robotkai.com/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "237": {
-    "source": "https://robotoybase.com/",
-    "catalogSource": "https://robotoybase.com/",
-    "shippingSource": "https://robotoybase.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "240": {
-    "source": "https://www.tamiyausa.com/faq/store/",
-    "catalogSource": "https://www.tamiyausa.com/faq/store/",
-    "shippingSource": "https://www.tamiyausa.com/faq/store/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "241": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "242": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "243": {
-    "source": "https://tokullectibles.com/pages/frequently-asked-questions",
-    "catalogSource": "https://tokullectibles.com/",
-    "shippingSource": "https://tokullectibles.com/pages/frequently-asked-questions",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "244": {
-    "source": "https://toyarena.com/policies/shipping-policy",
-    "catalogSource": "https://toyarena.com/",
-    "shippingSource": "https://toyarena.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "245": {
-    "source": "https://travellingman.com/pages/returns-policy",
-    "catalogSource": "https://travellingman.com/",
-    "shippingSource": "https://travellingman.com/pages/returns-policy",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "246": {
-    "source": "https://www.uniongundam.co.uk/policies/shipping-policy",
-    "catalogSource": "https://www.uniongundam.co.uk/",
-    "shippingSource": "https://www.uniongundam.co.uk/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "248": {
-    "source": "https://vcagundam.sg/pages/shipping-policy",
-    "catalogSource": "https://vcagundam.sg/",
-    "shippingSource": "https://vcagundam.sg/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "249": {
-    "source": "https://www.whiterosehobbies.com/policies/shipping-policy",
-    "catalogSource": "https://www.whiterosehobbies.com/",
-    "shippingSource": "https://www.whiterosehobbies.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "250": {
-    "source": "https://www.zeonmarket.com/",
-    "catalogSource": "https://www.zeonmarket.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "114": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "117": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "51": {
-    "source": "https://www.grework.com/",
-    "catalogSource": "https://www.grework.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "49": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "30": {
-    "source": "https://cmdstore.com/pages/payment-shipping-and-tax",
-    "catalogSource": "https://cmdstore.com/",
-    "shippingSource": "https://cmdstore.com/pages/payment-shipping-and-tax",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "32": {
-    "source": "https://www.gamestop.com/help/articles/156000190436",
-    "catalogSource": "https://www.gamestop.com/",
-    "shippingSource": "https://www.gamestop.com/help/articles/156000190436",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "34": {
-    "source": "https://www.hottopic.com/customer-service/shipping/",
-    "catalogSource": "https://www.hottopic.com/product/pokemon-meowth-sticker/10430656.html",
-    "shippingSource": "https://www.hottopic.com/customer-service/shipping/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "35": {
-    "source": "https://mcfarlanetoysstore.com/customer-support/?setCurrencyId=8",
-    "catalogSource": "https://mcfarlanetoysstore.com/",
-    "shippingSource": "https://mcfarlanetoysstore.com/customer-support/?setCurrencyId=8",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "36": {
-    "source": "https://www.mezcotoyz.com/cms/help/help-faqs/1.html",
-    "catalogSource": "https://www.mezcotoyz.com/",
-    "shippingSource": "https://www.mezcotoyz.com/cms/help/help-faqs/1.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "37": {
-    "source": "https://www.notjusttoyz.com/shipping-returns/",
-    "catalogSource": "https://www.notjusttoyz.com/",
-    "shippingSource": "https://www.notjusttoyz.com/shipping-returns/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "39": {
-    "source": "https://www.tfsafari.com/",
-    "catalogSource": "https://www.tfsafari.com/",
-    "shippingSource": "https://www.tfsafari.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "40": {
-    "source": "https://www.thechosenprime.com/transformers.html",
-    "catalogSource": "https://www.thechosenprime.com/transformers.html",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "42": {
-    "source": "https://www.toyco.store/policies/shipping-policy",
-    "catalogSource": "https://www.toyco.store/",
-    "shippingSource": "https://www.toyco.store/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "43": {
-    "source": "https://www.toyshnip.com/policies/shipping-policy",
-    "catalogSource": "https://www.toyshnip.com/",
-    "shippingSource": "https://www.toyshnip.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "41": {
-    "source": "https://titaniccreations.com/policies/shipping-policy",
-    "catalogSource": "https://titaniccreations.com/",
-    "shippingSource": "https://titaniccreations.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "45": {
-    "source": "https://xplusna.com/",
-    "catalogSource": "https://xplusna.com/pages/about-us",
-    "shippingSource": "https://xplusna.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "53": {
-    "source": "https://www.autoworldstore.com/pages/orderfinished-asp",
-    "catalogSource": "https://www.autoworldstore.com/",
-    "shippingSource": "https://www.autoworldstore.com/pages/orderfinished-asp",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "55": {
-    "source": "https://collectablediecast.com/",
-    "catalogSource": "https://collectablediecast.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "59": {
-    "source": "https://fairfieldcollectibles.com/faqs/",
-    "catalogSource": "https://fairfieldcollectibles.com/",
-    "shippingSource": "https://fairfieldcollectibles.com/faqs/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "60": {
-    "source": "https://www.hotmatchcollectables.com/policies/shipping-policy",
-    "catalogSource": "https://www.hotmatchcollectables.com/",
-    "shippingSource": "https://www.hotmatchcollectables.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "61": {
-    "source": "https://www.jcardiecast.com/pages/faq",
-    "catalogSource": "https://www.jcardiecast.com/",
-    "shippingSource": "https://www.jcardiecast.com/pages/faq",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "64": {
-    "source": "https://shop.mattel.com/",
-    "catalogSource": "https://shop.mattel.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "65": {
-    "source": "https://passiondiecast.com/",
-    "catalogSource": "https://passiondiecast.com/en/",
-    "shippingSource": "https://passiondiecast.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "63": {
-    "source": "https://loco.engineering/blog/hot-wheels-rc-kit/",
-    "catalogSource": "https://loco.engineering/blog/hot-wheels-rc-kit/",
-    "shippingSource": "https://loco.engineering/blog/hot-wheels-rc-kit/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "1": {
+  "[\"DiecastAirplaneStore\",\"https://diecastairplanestore.com/\"]": {
     "source": "https://diecastairplanestore.com/terms-of-service/",
     "catalogSource": "https://diecastairplanestore.com/",
     "shippingSource": "https://diecastairplanestore.com/terms-of-service/",
@@ -1511,16 +8,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "4": {
-    "source": "https://www.jetcollector.com/shipping-and-return-policy.html",
-    "catalogSource": "https://www.jetcollector.com/",
-    "shippingSource": "https://www.jetcollector.com/shipping-and-return-policy.html",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "2": {
+  "[\"FlyingMule\",\"https://www.flyingmule.com/\"]": {
     "source": "https://www.flyingmule.com/help/shipping/",
     "catalogSource": "https://www.flyingmule.com/",
     "shippingSource": "https://www.flyingmule.com/help/shipping/",
@@ -1529,331 +17,43 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "133": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "134": {
-    "source": "https://www.absolutehobbyz.com/",
-    "catalogSource": "https://www.absolutehobbyz.com/",
+  "[\"GeminiJets\",\"https://geminijets.orderffm.com/\"]": {
+    "source": "https://geminijets.orderffm.com/collections/all",
+    "catalogSource": "https://geminijets.orderffm.com/collections/all",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "135": {
-    "source": "https://www.adrenalinercracing.com/",
-    "catalogSource": "https://www.adrenalinercracing.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "136": {
-    "source": "https://www.align-trex.co.uk/",
-    "catalogSource": "https://www.align-trex.co.uk/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "137": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "138": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "139": {
-    "source": "https://www.ashfordhobby.com/",
-    "catalogSource": "https://www.ashfordhobby.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "143": {
-    "source": "https://www.hobbyzone.com/policies/shipping-policy",
-    "catalogSource": "https://www.hobbyzone.com/",
-    "shippingSource": "https://www.hobbyzone.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "145": {
-    "source": "https://www.hpiracing.com/",
-    "catalogSource": "https://www.hpiracing.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "148": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "151": {
-    "source": "https://www.readymaderc.com/",
-    "catalogSource": "https://www.readymaderc.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "153": {
-    "source": "https://www.redwingrc.com/",
-    "catalogSource": "https://www.redwingrc.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "155": {
-    "source": "https://teamjbhobbies.com/",
-    "catalogSource": "https://teamjbhobbies.com/",
-    "shippingSource": "https://teamjbhobbies.com/",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "156": {
-    "source": "https://teamreved.com/",
-    "catalogSource": "https://teamreved.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "158": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "68": {
-    "source": "https://store.dji.com/uk/pages/help-center-shipping?from=site-nav&set_region=GB&text=sd",
-    "catalogSource": "https://www.dji.com/",
-    "shippingSource": "https://store.dji.com/uk/pages/help-center-shipping?from=site-nav&set_region=GB&text=sd",
+  "[\"JetCollector\",\"https://www.jetcollector.com/\"]": {
+    "source": "https://www.jetcollector.com/shipping-and-return-policy.html",
+    "catalogSource": "https://www.jetcollector.com/",
+    "shippingSource": "https://www.jetcollector.com/shipping-and-return-policy.html",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "69": {
-    "source": "https://flyfive33.com/policies/shipping-policy",
-    "catalogSource": "https://flyfive33.com/",
-    "shippingSource": "https://flyfive33.com/policies/shipping-policy",
+  "[\"Barweer\",\"https://www.barweer.com/\"]": {
+    "source": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
+    "catalogSource": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
+    "shippingSource": "https://www.barweer.com/products/jiqi-jq1123-starship-rocket-technic",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "70": {
-    "source": "https://www.fpv24.com/de/page/versandkosten",
-    "catalogSource": "https://www.fpv24.com/en/",
-    "shippingSource": "https://www.fpv24.com/de/page/versandkosten",
+  "[\"BrickerBuilds\",\"https://brickerbuilds.com/\"]": {
+    "source": "https://brickerbuilds.com/policies/shipping-policy",
+    "catalogSource": "https://brickerbuilds.com/policies/shipping-policy",
+    "shippingSource": "https://brickerbuilds.com/policies/shipping-policy",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "72": {
-    "source": "https://www.iflight.com/where-to-buy",
-    "catalogSource": "https://shop.iflight.com/",
-    "shippingSource": "https://www.iflight.com/where-to-buy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "73": {
-    "source": "https://newbeedrone.com/pages/Shipping-and-Returns",
-    "catalogSource": "https://newbeedrone.com/",
-    "shippingSource": "https://newbeedrone.com/pages/Shipping-and-Returns",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "76": {
-    "source": "https://rotorgeeks.com/shipping-and-taxes",
-    "catalogSource": "",
-    "shippingSource": "https://rotorgeeks.com/shipping-and-taxes",
-    "catalog": false,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "79": {
-    "source": "https://www.tinywhoop.com/",
-    "catalogSource": "https://www.tinywhoop.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "75": {
-    "source": "https://www.quadpartpicker.com/",
-    "catalogSource": "https://www.quadpartpicker.com/",
-    "shippingSource": "https://www.quadpartpicker.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "93": {
-    "source": "https://support.agoramodels.com/hc/en-gb/articles/4410661963025-Does-Agora-Models-offer-international-delivery",
-    "catalogSource": "https://www.agoramodels.com/",
-    "shippingSource": "https://support.agoramodels.com/hc/en-gb/articles/4410661963025-Does-Agora-Models-offer-international-delivery",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "122": {
-    "source": "https://www.metalearth.com/",
-    "catalogSource": "https://www.metalearth.com/",
-    "shippingSource": "https://www.metalearth.com/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "124": {
-    "source": "https://metalkitor.com/",
-    "catalogSource": "https://metalkitor.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "128": {
-    "source": "https://www.rokronline.com/en-global/pages/shipping-policy",
-    "catalogSource": "https://www.rokronline.com/",
-    "shippingSource": "https://www.rokronline.com/en-global/pages/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "130": {
-    "source": "https://www.stirlingkit.com/policies/shipping-policy",
-    "catalogSource": "https://www.stirlingkit.com/",
-    "shippingSource": "https://www.stirlingkit.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "123": {
-    "source": "",
-    "catalogSource": "",
-    "shippingSource": "",
-    "catalog": false,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "120": {
-    "source": "https://www.innovatoys.com/faqs",
-    "catalogSource": "https://www.innovatoys.com/faqs",
-    "shippingSource": "https://www.innovatoys.com/faqs",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "121": {
-    "source": "https://www.mecrobremake.com/",
-    "catalogSource": "https://www.mecrobremake.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "131": {
-    "source": "https://ugearsmodels.com/policies/shipping-policy",
-    "catalogSource": "https://ugearsmodels.com/",
-    "shippingSource": "https://ugearsmodels.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "259": {
-    "source": "https://www.modelexpo-online.com/",
-    "catalogSource": "https://www.modelexpo-online.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "255": {
-    "source": "https://www.bluejacketinc.com/",
-    "catalogSource": "https://www.bluejacketinc.com/",
-    "shippingSource": "",
-    "catalog": true,
-    "shipping": false,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "260": {
-    "source": "https://occre.com/en-ca/pages/tarifas-de-transporte",
-    "catalogSource": "https://occre.com/",
-    "shippingSource": "https://occre.com/en-ca/pages/tarifas-de-transporte",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "252": {
-    "source": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
-    "catalogSource": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
-    "shippingSource": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "8": {
+  "[\"BrickLink\",\"https://www.bricklink.com/\"]": {
     "source": "https://www.bricklink.com/v2/main.page",
     "catalogSource": "https://www.bricklink.com/v2/main.page",
     "shippingSource": "https://www.bricklink.com/v2/main.page",
@@ -1862,7 +62,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "9": {
+  "[\"BrickOwl\",\"https://www.brickowl.com/\"]": {
     "source": "https://www.brickowl.com/",
     "catalogSource": "https://www.brickowl.com/",
     "shippingSource": "https://www.brickowl.com/",
@@ -1871,7 +71,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "10": {
+  "[\"BricksAndMinifigs\",\"https://bricksandminifigs.com\"]": {
     "source": "https://bricksandminifigs.com",
     "catalogSource": "https://bricksandminifigs.com",
     "shippingSource": "",
@@ -1880,7 +80,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "11": {
+  "[\"BrickVault\",\"https://www.brickvault.toys/\"]": {
     "source": "https://www.brickvault.toys/en-ca/pages/faq",
     "catalogSource": "https://www.brickvault.toys/en-nl/pages/how-to-use-xml",
     "shippingSource": "https://www.brickvault.toys/en-ca/pages/faq",
@@ -1889,7 +89,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "12": {
+  "[\"BrickVaultToys\",\"https://www.brickvault.toys/\"]": {
     "source": "https://www.brickvault.toys/en-ca/pages/faq",
     "catalogSource": "https://www.brickvault.toys/en-nl/pages/how-to-use-xml",
     "shippingSource": "https://www.brickvault.toys/en-ca/pages/faq",
@@ -1898,7 +98,16 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "14": {
+  "[\"BuildAMoc\",\"https://buildamoc.com/\"]": {
+    "source": "https://buildamoc.com/pages/faqs",
+    "catalogSource": "https://buildamoc.com/pages/faqs",
+    "shippingSource": "https://buildamoc.com/pages/faqs",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LEGO\",\"https://www.lego.com/\"]": {
     "source": "https://www.lego.com/en-us/service/help-topics/article/how-to-change-the-region-youre-shipping-to-on-the-lego-shop",
     "catalogSource": "https://www.lego.com/en-us/adults-welcome/article/pick-a-brick-tips-and-tricks",
     "shippingSource": "https://www.lego.com/en-us/service/help-topics/article/how-to-change-the-region-youre-shipping-to-on-the-lego-shop",
@@ -1907,7 +116,34 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "18": {
+  "[\"LetBricks\",\"https://www.letbricks.com/\"]": {
+    "source": "https://www.letbricks.com/shipping-policy/",
+    "catalogSource": "https://www.letbricks.com/shipping-policy/",
+    "shippingSource": "https://www.letbricks.com/shipping-policy/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Lightailing\",\"https://www.lightailing.com/\"]": {
+    "source": "https://www.lightailing.com/policies/shipping-policy",
+    "catalogSource": "https://www.lightailing.com/",
+    "shippingSource": "https://www.lightailing.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MadeOfBricks\",\"https://madeofbrick.com/\"]": {
+    "source": "https://madeofbrick.com/en/content/6-faq",
+    "catalogSource": "https://madeofbrick.com/en/content/6-faq",
+    "shippingSource": "https://madeofbrick.com/en/content/6-faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MecaBricks\",\"https://www.mecabricks.com/\"]": {
     "source": "https://www.producthunt.com/products/mecabricks",
     "catalogSource": "https://www.producthunt.com/products/mecabricks",
     "shippingSource": "https://www.producthunt.com/products/mecabricks",
@@ -1916,7 +152,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "19": {
+  "[\"MedievalBrick\",\"https://www.medievalbrick.com/\"]": {
     "source": "https://www.medievalbrick.com/contact-us/",
     "catalogSource": "https://www.medievalbrick.com/",
     "shippingSource": "https://www.medievalbrick.com/contact-us/",
@@ -1925,7 +161,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "20": {
+  "[\"MocBoxing\",\"https://mocboxing.com/\"]": {
     "source": "https://mocboxing.com/",
     "catalogSource": "https://mocboxing.com/",
     "shippingSource": "",
@@ -1934,7 +170,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "21": {
+  "[\"MocBrickStore\",\"https://www.mocbrickstore.com/\"]": {
     "source": "https://www.mocbrickstore.com/",
     "catalogSource": "https://www.mocbrickstore.com/",
     "shippingSource": "https://www.mocbrickstore.com/",
@@ -1943,7 +179,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "22": {
+  "[\"Rebrickable\",\"https://rebrickable.com/\"]": {
     "source": "",
     "catalogSource": "",
     "shippingSource": "",
@@ -1952,7 +188,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "23": {
+  "[\"RepublicBricks\",\"https://republicbricks.com/\"]": {
     "source": "https://republicbricks.com/pages/shipping-and-return-policies",
     "catalogSource": "https://republicbricks.com/",
     "shippingSource": "https://republicbricks.com/pages/shipping-and-return-policies",
@@ -1961,7 +197,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "24": {
+  "[\"TheBrickLand\",\"https://www.thebrickland.com/\"]": {
     "source": "https://www.thebrickland.com/",
     "catalogSource": "https://www.thebrickland.com/",
     "shippingSource": "",
@@ -1970,7 +206,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "25": {
+  "[\"TheBrickshowShop\",\"https://thebrickshowshop.com/\"]": {
     "source": "https://thebrickshowshop.com/policies/shipping-policy",
     "catalogSource": "https://thebrickshowshop.com/",
     "shippingSource": "https://thebrickshowshop.com/policies/shipping-policy",
@@ -1979,7 +215,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "26": {
+  "[\"WeBrick\",\"https://www.webrick.com/\"]": {
     "source": "https://www.webrick.com/shipping-rate-table",
     "catalogSource": "https://www.webrick.com/",
     "shippingSource": "https://www.webrick.com/shipping-rate-table",
@@ -1988,160 +224,439 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "95": {
-    "source": "https://www.ccsabers.com/policies/shipping-policy",
-    "catalogSource": "https://www.ccsabers.com/",
-    "shippingSource": "https://www.ccsabers.com/policies/shipping-policy",
+  "[\"5KToys\",\"https://5ktoys.com/\"]": {
+    "source": "https://5ktoys.com/pages/order-policy",
+    "catalogSource": "https://5ktoys.com/pages/order-policy",
+    "shippingSource": "https://5ktoys.com/pages/order-policy",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "96": {
-    "source": "https://www.damiensaber.com/policies/shipping-policy",
-    "catalogSource": "https://www.damiensaber.com/",
-    "shippingSource": "https://www.damiensaber.com/policies/shipping-policy",
+  "[\"BigBadToyStore\",\"https://www.bigbadtoystore.com/\"]": {
+    "source": "https://www.bigbadtoystore.com/Help/InternationalShipping",
+    "catalogSource": "https://www.bigbadtoystore.com/Help/InternationalShipping",
+    "shippingSource": "https://www.bigbadtoystore.com/Help/InternationalShipping",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "97": {
-    "source": "https://darkwolfsabers.com/",
-    "catalogSource": "https://darkwolfsabers.com/",
-    "shippingSource": "https://darkwolfsabers.com/",
+  "[\"CMDStore\",\"https://cmdstore.com/\"]": {
+    "source": "https://cmdstore.com/pages/payment-shipping-and-tax",
+    "catalogSource": "https://cmdstore.com/",
+    "shippingSource": "https://cmdstore.com/pages/payment-shipping-and-tax",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "98": {
-    "source": "https://korbanth.com/faq/",
-    "catalogSource": "https://korbanth.com/",
-    "shippingSource": "https://korbanth.com/faq/",
+  "[\"EntertainmentEarth\",\"https://www.entertainmentearth.com/\"]": {
+    "source": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
+    "catalogSource": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
+    "shippingSource": "https://www.entertainmentearth.com/help/kb/shipping/do-you-accept-international-orders",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "100": {
-    "source": "https://neosabers.com/pages/faqs",
-    "catalogSource": "https://neosabers.com/",
-    "shippingSource": "https://neosabers.com/pages/faqs",
+  "[\"GameStop\",\"https://www.gamestop.com/\"]": {
+    "source": "https://www.gamestop.com/help/articles/156000190436",
+    "catalogSource": "https://www.gamestop.com/",
+    "shippingSource": "https://www.gamestop.com/help/articles/156000190436",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "101": {
-    "source": "https://novasaber.com/",
-    "catalogSource": "https://novasaber.com/",
+  "[\"Hasbro Pulse\",\"https://www.hasbropulse.com/\"]": {
+    "source": "https://www.hasbropulse.com/pages/shipping-return-policy",
+    "catalogSource": "https://www.hasbropulse.com/",
+    "shippingSource": "https://www.hasbropulse.com/pages/shipping-return-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HotTopic\",\"https://www.hottopic.com/\"]": {
+    "source": "https://www.hottopic.com/customer-service/shipping/",
+    "catalogSource": "https://www.hottopic.com/product/pokemon-meowth-sticker/10430656.html",
+    "shippingSource": "https://www.hottopic.com/customer-service/shipping/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"McfarlaneToys\",\"https://mcfarlanetoysstore.com/\"]": {
+    "source": "https://mcfarlanetoysstore.com/customer-support/?setCurrencyId=8",
+    "catalogSource": "https://mcfarlanetoysstore.com/",
+    "shippingSource": "https://mcfarlanetoysstore.com/customer-support/?setCurrencyId=8",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MezcoToyz\",\"https://www.mezcotoyz.com/\"]": {
+    "source": "https://www.mezcotoyz.com/cms/help/help-faqs/1.html",
+    "catalogSource": "https://www.mezcotoyz.com/",
+    "shippingSource": "https://www.mezcotoyz.com/cms/help/help-faqs/1.html",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NotJustToyz\",\"https://www.notjusttoyz.com/\"]": {
+    "source": "https://www.notjusttoyz.com/shipping-returns/",
+    "catalogSource": "https://www.notjusttoyz.com/",
+    "shippingSource": "https://www.notjusttoyz.com/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Super7\",\"https://super7.com/\"]": {
+    "source": "https://super7.com/policies/shipping-policy",
+    "catalogSource": "https://super7.com/policies/shipping-policy",
+    "shippingSource": "https://super7.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TFSafari\",\"https://www.tfsafari.com/\"]": {
+    "source": "https://www.tfsafari.com/",
+    "catalogSource": "https://www.tfsafari.com/",
+    "shippingSource": "https://www.tfsafari.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TheChosenPrime\",\"https://www.thechosenprime.com/\"]": {
+    "source": "https://www.thechosenprime.com/transformers.html",
+    "catalogSource": "https://www.thechosenprime.com/transformers.html",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "102": {
-    "source": "https://nsabers.com/pages/faqs",
-    "catalogSource": "https://nsabers.com/",
-    "shippingSource": "https://nsabers.com/pages/faqs",
+  "[\"TitanCreations\",\"https://titaniccreations.com/\"]": {
+    "source": "https://titaniccreations.com/policies/shipping-policy",
+    "catalogSource": "https://titaniccreations.com/",
+    "shippingSource": "https://titaniccreations.com/policies/shipping-policy",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "103": {
-    "source": "https://www.thepachstore.com/pages/store-location",
-    "catalogSource": "https://www.thepachstore.com/",
-    "shippingSource": "https://www.thepachstore.com/pages/store-location",
+  "[\"ToyCo\",\"https://www.toyco.store/\"]": {
+    "source": "https://www.toyco.store/policies/shipping-policy",
+    "catalogSource": "https://www.toyco.store/",
+    "shippingSource": "https://www.toyco.store/policies/shipping-policy",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "104": {
-    "source": "https://padawanoutpost.com/policies/shipping-policy",
-    "catalogSource": "https://padawanoutpost.com/",
-    "shippingSource": "https://padawanoutpost.com/policies/shipping-policy",
+  "[\"ToysNShip\",\"https://www.toyshnip.com/\"]": {
+    "source": "https://www.toyshnip.com/policies/shipping-policy",
+    "catalogSource": "https://www.toyshnip.com/",
+    "shippingSource": "https://www.toyshnip.com/policies/shipping-policy",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "105": {
-    "source": "https://www.sabercustom.com/",
-    "catalogSource": "https://www.sabercustom.com/",
+  "[\"ToyWiz\",\"https://toywiz.com/\"]": {
+    "source": "https://toywiz.com/international-orders/",
+    "catalogSource": "https://toywiz.com/",
+    "shippingSource": "https://toywiz.com/international-orders/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"XplusNA\",\"https://xplusna.com/\"]": {
+    "source": "https://xplusna.com/",
+    "catalogSource": "https://xplusna.com/pages/about-us",
+    "shippingSource": "https://xplusna.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SamoilovART\",\"https://samoilovart.com/\"]": {
+    "source": "https://samoilovart.com/faq",
+    "catalogSource": "https://samoilovart.com/faq",
+    "shippingSource": "https://samoilovart.com/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AliExpress (for whichever country you reside in)\",\"https://www.aliexpress.us/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DelphiDecal\",\"https://www.delpidecal.com/\"]": {
+    "source": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
+    "catalogSource": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
+    "shippingSource": "https://delpidecal.com/product/rg-zeta-water-decal/101/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Grework\",\"https://www.grework.com/\"]": {
+    "source": "https://www.grework.com/",
+    "catalogSource": "https://www.grework.com/",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "106": {
-    "source": "https://sabertrio.com/pages/support",
-    "catalogSource": "https://sabertrio.com/",
-    "shippingSource": "https://sabertrio.com/pages/support",
+  "[\"AutoWorldStore\",\"https://www.autoworldstore.com/\"]": {
+    "source": "https://www.autoworldstore.com/pages/orderfinished-asp",
+    "catalogSource": "https://www.autoworldstore.com/",
+    "shippingSource": "https://www.autoworldstore.com/pages/orderfinished-asp",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "107": {
-    "source": "https://superneox.com/pages/lightsaber-faqs",
-    "catalogSource": "https://superneox.com/",
-    "shippingSource": "https://superneox.com/pages/lightsaber-faqs",
+  "[\"AwesomeDiecast\",\"https://www.awesomediecast.com/\"]": {
+    "source": "https://awesomediecast.com/pages/shipping-returns",
+    "catalogSource": "https://awesomediecast.com/pages/shipping-returns",
+    "shippingSource": "https://awesomediecast.com/pages/shipping-returns",
     "catalog": true,
     "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   },
-  "108": {
-    "source": "https://www.theorysabers.com/collections/back-to-school-sale-temp?page=4",
-    "catalogSource": "https://www.theorysabers.com/",
-    "shippingSource": "https://www.theorysabers.com/collections/back-to-school-sale-temp?page=4",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "109": {
-    "source": "https://thesaberarmory.com/pages/shipping-policies",
-    "catalogSource": "https://thesaberarmory.com/",
-    "shippingSource": "https://thesaberarmory.com/pages/shipping-policies",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "110": {
-    "source": "https://www.thesaberfactory.com/policies/shipping-policy",
-    "catalogSource": "https://www.thesaberfactory.com/",
-    "shippingSource": "https://www.thesaberfactory.com/policies/shipping-policy",
-    "catalog": true,
-    "shipping": true,
-    "date": "2026-12-13",
-    "attempted": true
-  },
-  "88": {
-    "source": "https://wyrmwoodgaming.com/",
-    "catalogSource": "https://wyrmwoodgaming.com/",
+  "[\"CollectableDiecast\",\"https://collectablediecast.com/\"]": {
+    "source": "https://collectablediecast.com/",
+    "catalogSource": "https://collectablediecast.com/",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "87": {
-    "source": "https://www.uniquely-geek.com/custom-tables/",
-    "catalogSource": "https://www.uniquely-geek.com/custom-tables/",
+  "[\"DiecastDepotShop\",\"https://www.diecastdepotshop.com/\"]": {
+    "source": "https://www.diecastdepotshop.com/",
+    "catalogSource": "https://www.diecastdepotshop.com/",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "81": {
+  "[\"DiecastDirect\",\"https://www.diecastdirect.com/\"]": {
+    "source": "https://www.diecastdirect.com/shipping",
+    "catalogSource": "https://www.diecastdirect.com/shipping",
+    "shippingSource": "https://www.diecastdirect.com/shipping",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DiecastWholesale\",\"https://www.diecastmodelswholesale.com/\"]": {
+    "source": "https://www.diecastmodelswholesale.com/customer-service/",
+    "catalogSource": "https://www.diecastmodelswholesale.com/customer-service/",
+    "shippingSource": "https://www.diecastmodelswholesale.com/customer-service/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"FairfieldCollectibles\",\"https://fairfieldcollectibles.com/\"]": {
+    "source": "https://fairfieldcollectibles.com/faqs/",
+    "catalogSource": "https://fairfieldcollectibles.com/",
+    "shippingSource": "https://fairfieldcollectibles.com/faqs/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HotmatchCollectibles\",\"https://www.hotmatchcollectables.com/\"]": {
+    "source": "https://www.hotmatchcollectables.com/policies/shipping-policy",
+    "catalogSource": "https://www.hotmatchcollectables.com/",
+    "shippingSource": "https://www.hotmatchcollectables.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"JcarDiecastt\",\"https://www.jcardiecast.com/\"]": {
+    "source": "https://www.jcardiecast.com/pages/faq",
+    "catalogSource": "https://www.jcardiecast.com/",
+    "shippingSource": "https://www.jcardiecast.com/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LegacyDiecast\",\"https://www.legacydiecast.com/\"]": {
+    "source": "https://www.legacydiecast.com/shipping.php",
+    "catalogSource": "https://www.legacydiecast.com/shipping.php",
+    "shippingSource": "https://www.legacydiecast.com/shipping.php",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LocoEngineering\",\"https://loco.engineering/blog/hot-wheels-rc-kit/\"]": {
+    "source": "https://loco.engineering/blog/hot-wheels-rc-kit/",
+    "catalogSource": "https://loco.engineering/blog/hot-wheels-rc-kit/",
+    "shippingSource": "https://loco.engineering/blog/hot-wheels-rc-kit/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Mattel\",\"https://shop.mattel.com/\"]": {
+    "source": "https://shop.mattel.com/",
+    "catalogSource": "https://shop.mattel.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PassionDiecast\",\"https://passiondiecast.com/en/\"]": {
+    "source": "https://passiondiecast.com/",
+    "catalogSource": "https://passiondiecast.com/en/",
+    "shippingSource": "https://passiondiecast.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"BetaFPV\",\"https://betafpv.com/\"]": {
+    "source": "https://betafpv.com/pages/shipping-policy",
+    "catalogSource": "https://betafpv.com/",
+    "shippingSource": "https://betafpv.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DJI\",\"https://www.dji.com/\"]": {
+    "source": "https://store.dji.com/uk/pages/help-center-shipping?from=site-nav&set_region=GB&text=sd",
+    "catalogSource": "https://www.dji.com/",
+    "shippingSource": "https://store.dji.com/uk/pages/help-center-shipping?from=site-nav&set_region=GB&text=sd",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"FlyFive33\",\"https://flyfive33.com/\"]": {
+    "source": "https://flyfive33.com/policies/shipping-policy",
+    "catalogSource": "https://flyfive33.com/",
+    "shippingSource": "https://flyfive33.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"FPV24\",\"https://www.fpv24.com/en/\"]": {
+    "source": "https://www.fpv24.com/de/page/versandkosten",
+    "catalogSource": "https://www.fpv24.com/en/",
+    "shippingSource": "https://www.fpv24.com/de/page/versandkosten",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GetFPV\",\"https://www.getfpv.com/\"]": {
+    "source": "https://www.getfpv.com/shipping.html",
+    "catalogSource": "https://www.getfpv.com/shipping.html",
+    "shippingSource": "https://www.getfpv.com/shipping.html",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Iflight\",\"https://shop.iflight.com/\"]": {
+    "source": "https://www.iflight.com/where-to-buy",
+    "catalogSource": "https://shop.iflight.com/",
+    "shippingSource": "https://www.iflight.com/where-to-buy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NewBeeDrone\",\"https://newbeedrone.com/\"]": {
+    "source": "https://newbeedrone.com/pages/Shipping-and-Returns",
+    "catalogSource": "https://newbeedrone.com/",
+    "shippingSource": "https://newbeedrone.com/pages/Shipping-and-Returns",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PyroDrone\",\"https://pyrodrone.com/\"]": {
+    "source": "https://pyrodrone.com/pages/shipping-policy",
+    "catalogSource": "https://pyrodrone.com/pages/shipping-policy",
+    "shippingSource": "https://pyrodrone.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"QuadPartPicker\",\"https://www.quadpartpicker.com/\"]": {
+    "source": "https://www.quadpartpicker.com/",
+    "catalogSource": "https://www.quadpartpicker.com/",
+    "shippingSource": "https://www.quadpartpicker.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RotorGeeks\",\"https://rotorgeeks.com/\"]": {
+    "source": "https://rotorgeeks.com/shipping-and-taxes",
+    "catalogSource": "",
+    "shippingSource": "https://rotorgeeks.com/shipping-and-taxes",
+    "catalog": false,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RotorRiot\",\"https://rotorriot.com/\"]": {
+    "source": "https://rotorriot.com/products/whoop-starter-kit",
+    "catalogSource": "https://rotorriot.com/products/whoop-starter-kit",
+    "shippingSource": "https://rotorriot.com/products/whoop-starter-kit",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RotorVillage\",\"https://rotorvillage.ca/\"]": {
+    "source": "https://rotorvillage.ca/shipping-returns/",
+    "catalogSource": "https://rotorvillage.ca/shipping-returns/",
+    "shippingSource": "https://rotorvillage.ca/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TinyWhoop\",\"https://www.tinywhoop.com/\"]": {
+    "source": "https://www.tinywhoop.com/",
+    "catalogSource": "https://www.tinywhoop.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Bandpass\",\"https://bandpassdesign.com/\"]": {
     "source": "https://bandpassdesign.com/",
     "catalogSource": "https://bandpassdesign.com/",
     "shippingSource": "",
@@ -2150,7 +665,7 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "82": {
+  "[\"BoxKing\",\"https://boxkinggaming.com/\"]": {
     "source": "https://boxkinggaming.com/",
     "catalogSource": "https://boxkinggaming.com/",
     "shippingSource": "",
@@ -2159,16 +674,25 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "86": {
-    "source": "https://rathskellers.com/",
-    "catalogSource": "https://rathskellers.com/",
+  "[\"Game Toppers\",\"https://gametoppersllc.com/\"]": {
+    "source": "https://gametoppersllc.com/game-toppers/",
+    "catalogSource": "https://gametoppersllc.com/game-toppers/",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
     "date": "2026-12-13",
     "attempted": true
   },
-  "85": {
+  "[\"GameTheory\",\"https://gametheorytables.com/\"]": {
+    "source": "https://gametheorytables.com/pages/faq",
+    "catalogSource": "https://gametheorytables.com/pages/faq",
+    "shippingSource": "https://gametheorytables.com/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Geeknson\",\"https://geeknson.com/\"]": {
     "source": "https://geeknson.com/collections/tables",
     "catalogSource": "https://geeknson.com/collections/tables",
     "shippingSource": "",
@@ -2177,12 +701,1479 @@
     "date": "2026-12-13",
     "attempted": true
   },
-  "83": {
-    "source": "https://gametoppersllc.com/game-toppers/",
-    "catalogSource": "https://gametoppersllc.com/game-toppers/",
+  "[\"Rathskeller\",\"https://rathskellers.com/\"]": {
+    "source": "https://rathskellers.com/",
+    "catalogSource": "https://rathskellers.com/",
     "shippingSource": "",
     "catalog": true,
     "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Uniquely Geek\",\"https://www.uniquely-geek.com/\"]": {
+    "source": "https://www.uniquely-geek.com/custom-tables/",
+    "catalogSource": "https://www.uniquely-geek.com/custom-tables/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"WyrmWood\",\"https://wyrmwoodgaming.com/\"]": {
+    "source": "https://wyrmwoodgaming.com/",
+    "catalogSource": "https://wyrmwoodgaming.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Dalong\",\"https://www.dalong.net/reviews/index_e.htm\"]": {
+    "source": "https://www.dalong.net/reviews/index_e.htm",
+    "catalogSource": "https://www.dalong.net/reviews/index_e.htm",
+    "shippingSource": "https://www.dalong.net/reviews/index_e.htm",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Scalemates\",\"https://www.scalemates.com\"]": {
+    "source": "https://ca.linkedin.com/company/scalemates",
+    "catalogSource": "https://ca.linkedin.com/company/scalemates",
+    "shippingSource": "https://ca.linkedin.com/company/scalemates",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AgoraModels\",\"https://www.agoramodels.com/\"]": {
+    "source": "https://support.agoramodels.com/hc/en-gb/articles/4410661963025-Does-Agora-Models-offer-international-delivery",
+    "catalogSource": "https://www.agoramodels.com/",
+    "shippingSource": "https://support.agoramodels.com/hc/en-gb/articles/4410661963025-Does-Agora-Models-offer-international-delivery",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"CCSabers\",\"https://www.ccsabers.com/\"]": {
+    "source": "https://www.ccsabers.com/policies/shipping-policy",
+    "catalogSource": "https://www.ccsabers.com/",
+    "shippingSource": "https://www.ccsabers.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DamienSaber\",\"https://www.damiensaber.com/\"]": {
+    "source": "https://www.damiensaber.com/policies/shipping-policy",
+    "catalogSource": "https://www.damiensaber.com/",
+    "shippingSource": "https://www.damiensaber.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DarkWolfSabers\",\"https://darkwolfsabers.com/\"]": {
+    "source": "https://darkwolfsabers.com/",
+    "catalogSource": "https://darkwolfsabers.com/",
+    "shippingSource": "https://darkwolfsabers.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Korbanth\",\"https://korbanth.com/\"]": {
+    "source": "https://korbanth.com/faq/",
+    "catalogSource": "https://korbanth.com/",
+    "shippingSource": "https://korbanth.com/faq/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"KyberLight\",\"https://kyberlight.com/\"]": {
+    "source": "https://kyberlight.com/pages/txq-shipping-information",
+    "catalogSource": "https://kyberlight.com/pages/txq-shipping-information",
+    "shippingSource": "https://kyberlight.com/pages/txq-shipping-information",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NeoSabers\",\"https://neosabers.com/\"]": {
+    "source": "https://neosabers.com/pages/faqs",
+    "catalogSource": "https://neosabers.com/",
+    "shippingSource": "https://neosabers.com/pages/faqs",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NovaSaber\",\"https://novasaber.com/\"]": {
+    "source": "https://novasaber.com/",
+    "catalogSource": "https://novasaber.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Nsabers\",\"https://nsabers.com/\"]": {
+    "source": "https://nsabers.com/pages/faqs",
+    "catalogSource": "https://nsabers.com/",
+    "shippingSource": "https://nsabers.com/pages/faqs",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Pach\",\"https://www.thepachstore.com/\"]": {
+    "source": "https://www.thepachstore.com/pages/store-location",
+    "catalogSource": "https://www.thepachstore.com/",
+    "shippingSource": "https://www.thepachstore.com/pages/store-location",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PadawanOutpost\",\"https://padawanoutpost.com/\"]": {
+    "source": "https://padawanoutpost.com/policies/shipping-policy",
+    "catalogSource": "https://padawanoutpost.com/",
+    "shippingSource": "https://padawanoutpost.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SaberCustoms\",\"https://www.sabercustom.com/\"]": {
+    "source": "https://www.sabercustom.com/",
+    "catalogSource": "https://www.sabercustom.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SaberTrio\",\"https://sabertrio.com/\"]": {
+    "source": "https://sabertrio.com/pages/support",
+    "catalogSource": "https://sabertrio.com/",
+    "shippingSource": "https://sabertrio.com/pages/support",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SuperMeoX\",\"https://superneox.com/\"]": {
+    "source": "https://superneox.com/pages/lightsaber-faqs",
+    "catalogSource": "https://superneox.com/",
+    "shippingSource": "https://superneox.com/pages/lightsaber-faqs",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TheorySabers\",\"https://www.theorysabers.com/\"]": {
+    "source": "https://www.theorysabers.com/collections/back-to-school-sale-temp?page=4",
+    "catalogSource": "https://www.theorysabers.com/",
+    "shippingSource": "https://www.theorysabers.com/collections/back-to-school-sale-temp?page=4",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TheSaberArmory\",\"https://thesaberarmory.com/\"]": {
+    "source": "https://thesaberarmory.com/pages/shipping-policies",
+    "catalogSource": "https://thesaberarmory.com/",
+    "shippingSource": "https://thesaberarmory.com/pages/shipping-policies",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TheSaberFactory\",\"https://www.thesaberfactory.com/\"]": {
+    "source": "https://www.thesaberfactory.com/policies/shipping-policy",
+    "catalogSource": "https://www.thesaberfactory.com/",
+    "shippingSource": "https://www.thesaberfactory.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"UltraSabers\",\"https://ultrasabers.com/\"]": {
+    "source": "https://ultrasabers.com/faq/",
+    "catalogSource": "https://ultrasabers.com/faq/",
+    "shippingSource": "https://ultrasabers.com/faq/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"VadersVaultt\",\"https://vadersvault.com/\"]": {
+    "source": "https://vadersvault.com/shipping-returns/",
+    "catalogSource": "https://vadersvault.com/shipping-returns/",
+    "shippingSource": "https://vadersvault.com/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MuseigenHobby\",\"https://www.museigenhobby.com/\"]": {
+    "source": "https://www.museigenhobby.com/shipping/",
+    "catalogSource": "https://www.museigenhobby.com/shipping/",
+    "shippingSource": "https://www.museigenhobby.com/shipping/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"OdinsMechaParts&Hobbies\",\"https://odinsmechapartsandhobbies.com/\"]": {
+    "source": "https://odinsmechapartsandhobbies.com/policies/shipping-policy",
+    "catalogSource": "https://odinsmechapartsandhobbies.com/policies/shipping-policy",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PlamoKitBash\",\"https://www.plamokitbash.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"EagleDigi\",\"https://eagledigi.com/\"]": {
+    "source": "https://eagledigi.com/pages/shipping-policy",
+    "catalogSource": "https://eagledigi.com/pages/shipping-policy",
+    "shippingSource": "https://eagledigi.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"InnovaToys\",\"https://www.innovatoys.com/\"]": {
+    "source": "https://www.innovatoys.com/faqs",
+    "catalogSource": "https://www.innovatoys.com/faqs",
+    "shippingSource": "https://www.innovatoys.com/faqs",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MecrobreRemake\",\"https://www.mecrobremake.com/\"]": {
+    "source": "https://www.mecrobremake.com/",
+    "catalogSource": "https://www.mecrobremake.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MetalEarth\",\"https://www.metalearth.com/\"]": {
+    "source": "https://www.metalearth.com/",
+    "catalogSource": "https://www.metalearth.com/",
+    "shippingSource": "https://www.metalearth.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MetalKitArts\",\"https://www.metalartkits.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MetalKitor\",\"https://metalkitor.com/\"]": {
+    "source": "https://metalkitor.com/",
+    "catalogSource": "https://metalkitor.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Mostarle\",\"https://www.mostarle.com/\"]": {
+    "source": "https://www.mostarle.com/es/policies/shipping-policy",
+    "catalogSource": "https://www.mostarle.com/",
+    "shippingSource": "https://www.mostarle.com/es/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MoyuStore\",\"https://www.moyustore.com/\"]": {
+    "source": "https://www.moyustore.com/pages/shipping-policy",
+    "catalogSource": "https://www.moyustore.com/pages/shipping-policy",
+    "shippingSource": "https://www.moyustore.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PieceCool\",\"https://piececool.world/\"]": {
+    "source": "https://piececool.world/us/postage-shipping/",
+    "catalogSource": "https://piececool.world/us/postage-shipping/",
+    "shippingSource": "https://piececool.world/us/postage-shipping/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RokrOnline\",\"https://www.rokronline.com/\"]": {
+    "source": "https://www.rokronline.com/en-global/pages/shipping-policy",
+    "catalogSource": "https://www.rokronline.com/",
+    "shippingSource": "https://www.rokronline.com/en-global/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SpecialtyProducts\",\"https://specialtyproducts.store/\"]": {
+    "source": "https://specialtyproducts.store/shipping-returns/",
+    "catalogSource": "https://specialtyproducts.store/shipping-returns/",
+    "shippingSource": "https://specialtyproducts.store/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"StirlingKit\",\"https://www.stirlingkit.com/\"]": {
+    "source": "https://www.stirlingkit.com/policies/shipping-policy",
+    "catalogSource": "https://www.stirlingkit.com/",
+    "shippingSource": "https://www.stirlingkit.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"UgearsModels\",\"https://ugearsmodels.com/\"]": {
+    "source": "https://ugearsmodels.com/policies/shipping-policy",
+    "catalogSource": "https://ugearsmodels.com/",
+    "shippingSource": "https://ugearsmodels.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"9Hanger\",\"https://9hangar.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AbsoluteHobbyz\",\"https://www.absolutehobbyz.com/\"]": {
+    "source": "https://www.absolutehobbyz.com/",
+    "catalogSource": "https://www.absolutehobbyz.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AdrenalineRCRacing\",\"https://www.adrenalinercracing.com/\"]": {
+    "source": "https://www.adrenalinercracing.com/",
+    "catalogSource": "https://www.adrenalinercracing.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AlignTrex UK\",\"https://www.align-trex.co.uk/\"]": {
+    "source": "https://www.align-trex.co.uk/",
+    "catalogSource": "https://www.align-trex.co.uk/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AmainHobbbies\",\"https://www.amainhobbies.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ArmaRC\",\"https://www.arrma-rc.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AshfordHobby\",\"https://www.ashfordhobby.com/\"]": {
+    "source": "https://www.ashfordhobby.com/",
+    "catalogSource": "https://www.ashfordhobby.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DollarHobbyz\",\"https://www.dollarhobbyz.com/\"]": {
+    "source": "https://www.dollarhobbyz.com/products/receiver-box-1",
+    "catalogSource": "https://www.dollarhobbyz.com/products/receiver-box-1",
+    "shippingSource": "https://www.dollarhobbyz.com/products/receiver-box-1",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"FMSHobby\",\"https://www.fmshobby.com/\"]": {
+    "source": "https://www.fmshobby.com/pages/shipping-policy",
+    "catalogSource": "https://www.fmshobby.com/pages/shipping-policy",
+    "shippingSource": "https://www.fmshobby.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HeliDirect\",\"https://www.helidirect.com/\"]": {
+    "source": "https://help.helidirect.com/en-US/shipping-policy-6314764",
+    "catalogSource": "https://help.helidirect.com/en-US/shipping-policy-6314764",
+    "shippingSource": "https://help.helidirect.com/en-US/shipping-policy-6314764",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyZone\",\"https://www.hobbyzone.com/\"]": {
+    "source": "https://www.hobbyzone.com/policies/shipping-policy",
+    "catalogSource": "https://www.hobbyzone.com/",
+    "shippingSource": "https://www.hobbyzone.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HorizonHobby\",\"https://www.horizonhobby.com/\"]": {
+    "source": "https://www.horizonhobby.com/train-support/",
+    "catalogSource": "https://www.horizonhobby.com/train-support/",
+    "shippingSource": "https://www.horizonhobby.com/train-support/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HPIRacing\",\"https://www.hpiracing.com/\"]": {
+    "source": "https://www.hpiracing.com/",
+    "catalogSource": "https://www.hpiracing.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"KyoshoAmerica\",\"https://kyoshoamerica.com/\"]": {
+    "source": "https://kyoshoamerica.com/",
+    "catalogSource": "https://kyoshoamerica.com/",
+    "shippingSource": "https://kyoshoamerica.com/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RadioMasterRC\",\"https://radiomasterrc.com/\"]": {
+    "source": "https://radiomasterrc.com/pages/shipping-delivery",
+    "catalogSource": "https://radiomasterrc.com/pages/shipping-delivery",
+    "shippingSource": "https://radiomasterrc.com/pages/shipping-delivery",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RCMart\",\"https://www.rcmart.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RCSuperStore\",\"https://www.rcsuperstore.com/\"]": {
+    "source": "https://www.rcsuperstore.com/shipping-returns/",
+    "catalogSource": "https://www.rcsuperstore.com/shipping-returns/",
+    "shippingSource": "https://www.rcsuperstore.com/shipping-returns/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RCVisions\",\"https://rcvisions.com/\"]": {
+    "source": "https://rcvisions.com/pages/shipping-policy",
+    "catalogSource": "https://rcvisions.com/pages/shipping-policy",
+    "shippingSource": "https://rcvisions.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ReadyMadeRC\",\"https://www.readymaderc.com/\"]": {
+    "source": "https://www.readymaderc.com/",
+    "catalogSource": "https://www.readymaderc.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RedCatRacing\",\"https://www.redcatracing.com/\"]": {
+    "source": "https://www.redcatracing.com/",
+    "catalogSource": "https://www.redcatracing.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RedwingRC\",\"https://www.redwingrc.com/\"]": {
+    "source": "https://www.redwingrc.com/",
+    "catalogSource": "https://www.redwingrc.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"SuperGDrift\",\"https://supergdrift.com/\"]": {
+    "source": "https://supergdrift.com/pages/shipping-policy",
+    "catalogSource": "https://supergdrift.com/pages/shipping-policy",
+    "shippingSource": "https://supergdrift.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TeamJBHobbies\",\"https://teamjbhobbies.com/\"]": {
+    "source": "https://teamjbhobbies.com/",
+    "catalogSource": "https://teamjbhobbies.com/",
+    "shippingSource": "https://teamjbhobbies.com/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TeamReved\",\"https://teamreved.com/\"]": {
+    "source": "https://teamreved.com/",
+    "catalogSource": "https://teamreved.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TowerHobbies\",\"https://www.towerhobbies.com/\"]": {
+    "source": "https://www.towerhobbies.com/policies-procedures/",
+    "catalogSource": "https://www.towerhobbies.com/policies-procedures/",
+    "shippingSource": "https://www.towerhobbies.com/policies-procedures/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Traxxas\",\"https://traxxas.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AK Interactive\",\"https://ak-interactive.com/\"]": {
+    "source": "https://ak-interactive.com/free-shipping/",
+    "catalogSource": "https://ak-interactive.com/free-shipping/",
+    "shippingSource": "https://ak-interactive.com/free-shipping/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Alclad\",\"https://alclad2.com/\"]": {
+    "source": "https://alclad2.com/",
+    "catalogSource": "https://alclad2.com/",
+    "shippingSource": "https://alclad2.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Citadel Colour\",\"https://citadelcolour.com/\"]": {
+    "source": "https://paint.warhammer.com/",
+    "catalogSource": "https://paint.warhammer.com/",
+    "shippingSource": "https://paint.warhammer.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Dspiae\",\"https://dspiaestore.com/\"]": {
+    "source": "https://dspiaestore.com/pages/shipping",
+    "catalogSource": "https://dspiaestore.com/pages/shipping",
+    "shippingSource": "https://dspiaestore.com/pages/shipping",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Evan Designs\",\"https://evandesigns.com/\"]": {
+    "source": "https://evandesigns.com/pages/shipping",
+    "catalogSource": "https://evandesigns.com/pages/shipping",
+    "shippingSource": "https://evandesigns.com/pages/shipping",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Gaahleeri\",\"https://www.gaahleri.com/\"]": {
+    "source": "https://www.gaahleri.com/pages/gaahleri-service-country",
+    "catalogSource": "https://www.gaahleri.com/pages/gaahleri-service-country",
+    "shippingSource": "https://www.gaahleri.com/pages/gaahleri-service-country",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Godhand\",\"https://www.godhandusa.store/\"]": {
+    "source": "https://www.godhandusa.store/",
+    "catalogSource": "https://www.godhandusa.store/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GunPrimer\",\"https://www.gunprimer.com/\"]": {
+    "source": "https://www.gunprimer.com/notice",
+    "catalogSource": "https://www.gunprimer.com/notice",
+    "shippingSource": "https://www.gunprimer.com/notice",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyIsHaven\",\"https://hobbyisthaven.com/\"]": {
+    "source": "https://hobbyisthaven.com/pages/shipping-information",
+    "catalogSource": "https://hobbyisthaven.com/",
+    "shippingSource": "https://hobbyisthaven.com/pages/shipping-information",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Madworks\",\"https://www.madworks.tw/\"]": {
+    "source": "https://www.madworks.tw/retailers",
+    "catalogSource": "https://www.madworks.tw/retailers",
+    "shippingSource": "https://www.madworks.tw/retailers",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Monument Hobbies\",\"https://monumenthobbies.com/\"]": {
+    "source": "https://monumenthobbies.com/pages/faq",
+    "catalogSource": "https://monumenthobbies.com/collections/pro-acryl-paints",
+    "shippingSource": "https://monumenthobbies.com/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Mr Hobby\",\"https://www.mr-hobby.com/\"]": {
+    "source": "https://www.mr-hobby.com/en/qa",
+    "catalogSource": "https://www.mr-hobby.com/",
+    "shippingSource": "https://www.mr-hobby.com/en/qa",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Mr Paint\",\"https://mrpaint.sk/\"]": {
+    "source": "https://mrpaint.sk/farby",
+    "catalogSource": "https://mrpaint.sk/farby",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Ray Studio\",\"https://raystudio.shop\"]": {
+    "source": "https://raystudio.shop/policies/shipping-policy",
+    "catalogSource": "https://raystudio.shop/zh-hant/pages/shipping-policy",
+    "shippingSource": "https://raystudio.shop/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Vallejo\",\"https://acrylicosvallejo.com/\"]": {
+    "source": "https://vallejocolors.com/",
+    "catalogSource": "https://vallejocolors.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"1001Hobbies UK\",\"https://www.1001hobbies.co.uk/\"]": {
+    "source": "https://1001maquetteshelp.zendesk.com/hc/en-gb/articles/207268515--Delivery-zones-and-countries",
+    "catalogSource": "https://www.1001hobbies.co.uk/",
+    "shippingSource": "https://1001maquetteshelp.zendesk.com/hc/en-gb/articles/207268515--Delivery-zones-and-countries",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"1999 HobbySearch\",\"https://www.1999.co.jp/eng/\"]": {
+    "source": "https://1999cojpsupporteng.zendesk.com/hc/en-001/articles/51004827632793-Which-countries-does-Hobby-Search-ship-to",
+    "catalogSource": "https://www.1999.co.jp/eng/",
+    "shippingSource": "https://1999cojpsupporteng.zendesk.com/hc/en-001/articles/51004827632793-Which-countries-does-Hobby-Search-ship-to",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Amazon\",\"https://www.amazon.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AmiAmi\",\"https://www.amiami.com/eng/\"]": {
+    "source": "https://support.amiami.com/hc/en-us/articles/360048840471-Available-Shipping-method-table-by-country",
+    "catalogSource": "https://www.amiami.com/eng/",
+    "shippingSource": "https://support.amiami.com/hc/en-us/articles/360048840471-Available-Shipping-method-table-by-country",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AnimeGami\",\"https://animegami.co.uk/\"]": {
+    "source": "https://find-and-update.company-information.service.gov.uk/company/09834669/insolvency",
+    "catalogSource": "",
+    "shippingSource": "https://find-and-update.company-information.service.gov.uk/company/09834669/insolvency",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AZToyHobby\",\"https://aztoyhobby.com/\"]": {
+    "source": "https://aztoyhobby.com/policies/shipping-policy",
+    "catalogSource": "https://aztoyhobby.com/policies/shipping-policy",
+    "shippingSource": "https://aztoyhobby.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"DreamersVault\",\"https://www.dreamersvault.com/\"]": {
+    "source": "https://www.dreamersvault.com/",
+    "catalogSource": "https://www.dreamersvault.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GalacticToys\",\"https://galactictoys.com/\"]": {
+    "source": "https://galactictoys.com/pages/shipping-policy",
+    "catalogSource": "https://galactictoys.com/policies/shipping-policy",
+    "shippingSource": "https://galactictoys.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GameNerdz\",\"https://www.gamenerdz.com/\"]": {
+    "source": "https://www.gamenerdz.com/shipping-returns?aff=85",
+    "catalogSource": "https://www.gamenerdz.com/miniatures",
+    "shippingSource": "https://www.gamenerdz.com/shipping-returns?aff=85",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GoblinHobbies\",\"https://goblinhobbies.com/\"]": {
+    "source": "https://goblinhobbies.com/pages/f-a-q",
+    "catalogSource": "https://goblinhobbies.com/pages/f-a-q",
+    "shippingSource": "https://goblinhobbies.com/pages/f-a-q",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GobotStore\",\"https://gobotstore.com/\"]": {
+    "source": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
+    "catalogSource": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
+    "shippingSource": "https://gobotstore.com/faqs/?v=d41d8cd98f00",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamCentralShop\",\"https://gundamcentralshop.com/\"]": {
+    "source": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
+    "catalogSource": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
+    "shippingSource": "https://www.gundamcentralshop.com/products/nuke-matrix-cyber-forest-the-shadow-of-war",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Gundamit\",\"https://gundamit.com/\"]": {
+    "source": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
+    "catalogSource": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
+    "shippingSource": "https://www.gundamit.com/art/shipping-amp-order-tracking_a0003.html",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamMad UK\",\"https://www.gundammad.co.uk/\"]": {
+    "source": "https://www.gundammad.co.uk/Terms",
+    "catalogSource": "https://www.gundammad.co.uk/",
+    "shippingSource": "https://www.gundammad.co.uk/Terms",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamMaker\",\"https://gundamaker.com/\"]": {
+    "source": "https://gundamaker.com/policies/shipping-policy",
+    "catalogSource": "https://gundamaker.com/policies/shipping-policy",
+    "shippingSource": "https://gundamaker.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamModelCenter\",\"https://www.gundammodelcenter.com/\"]": {
+    "source": "https://gundamcentralshop.com/products/mg-1-100-rick-dom-evo-ver-model-kit",
+    "catalogSource": "https://gundamcentralshop.com/",
+    "shippingSource": "https://gundamcentralshop.com/products/mg-1-100-rick-dom-evo-ver-model-kit",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamPlaceStore\",\"https://gundamplacestore.com/\"]": {
+    "source": "https://gundamplacestore.com/pages/shipping-policy",
+    "catalogSource": "https://gundamplacestore.com/pages/shipping-policy",
+    "shippingSource": "https://gundamplacestore.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamPlanet\",\"https://www.gundamplanet.com/\"]": {
+    "source": "https://www.gundamplanet.com/pages/faq",
+    "catalogSource": "https://www.gundamplanet.com/",
+    "shippingSource": "https://www.gundamplanet.com/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamPros\",\"https://www.gundampros.shop/\"]": {
+    "source": "https://www.gundampros.shop/gundam/",
+    "catalogSource": "https://www.gundampros.shop/gundam/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GundamShop UK\",\"https://www.gundamshop.uk/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Gunpla UK\",\"https://www.gunpla.co.uk/\"]": {
+    "source": "https://www.gunpla.co.uk/refund_returns/",
+    "catalogSource": "https://www.gunpla.co.uk/",
+    "shippingSource": "https://www.gunpla.co.uk/refund_returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"GunplaSan UK\",\"https://www.gunplasan.co.uk/\"]": {
+    "source": "https://www.gunplasan.co.uk/terms-conditions",
+    "catalogSource": "https://www.gunplasan.co.uk/about-us",
+    "shippingSource": "https://www.gunplasan.co.uk/terms-conditions",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HerrickGames\",\"https://herrickgames.com/\"]": {
+    "source": "https://herrickgames.com/pages/shipping-and-fulfillment-commitments",
+    "catalogSource": "https://herrickgames.com/",
+    "shippingSource": "https://herrickgames.com/pages/shipping-and-fulfillment-commitments",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyFrontline\",\"https://hobbyfrontline.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyG UK\",\"https://www.hobby-g.co.uk/\"]": {
+    "source": "https://www.hobby-g.co.uk/pages/faq",
+    "catalogSource": "https://www.hobby-g.co.uk/",
+    "shippingSource": "https://www.hobby-g.co.uk/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyHolics\",\"https://hobbyholics.com/\"]": {
+    "source": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
+    "catalogSource": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
+    "shippingSource": "https://hobbyholics.com/cancellation-shipping-returns-policy/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyLink Japan\",\"https://www.hlj.com/\"]": {
+    "source": "https://support.hlj.com/hc/en-us/articles/115001813894-Shipping-Methods-by-Country",
+    "catalogSource": "https://www.hlj.com/hobbylink-2026/",
+    "shippingSource": "https://support.hlj.com/hc/en-us/articles/115001813894-Shipping-Methods-by-Country",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyLobby\",\"https://www.hobbylobby.com/\"]": {
+    "source": "https://www.hobbylobby.com/customer-service/faq/shipping/delivery-to-alaska-hawaii-us-territories--military-addresses",
+    "catalogSource": "https://www.hobbylobby.com/",
+    "shippingSource": "https://www.hobbylobby.com/customer-service/faq/shipping/delivery-to-alaska-hawaii-us-territories--military-addresses",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyTown\",\"https://www.hobbytown.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HobbyZoneUK\",\"https://hobbyzoneuk.co.uk/\"]": {
+    "source": "https://hobbyzoneuk.co.uk/pages/shipping",
+    "catalogSource": "",
+    "shippingSource": "https://hobbyzoneuk.co.uk/pages/shipping",
+    "catalog": false,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HubHobby\",\"https://www.hubhobby.com/\"]": {
+    "source": "https://www.hubhobby.com/service/shipping-returns/",
+    "catalogSource": "https://www.hubhobby.com/",
+    "shippingSource": "https://www.hubhobby.com/service/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"IloveGunpla UK\",\"https://www.ilovegunpla.co.uk/\"]": {
+    "source": "https://www.ilovegunpla.co.uk/faq",
+    "catalogSource": "https://www.ilovegunpla.co.uk/",
+    "shippingSource": "https://www.ilovegunpla.co.uk/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"InnovativeHobbySupply\",\"https://innovativehobbysupply.com/\"]": {
+    "source": "https://help.innovativehobbysupply.com/kb/shipping-questions/can-you-combine-shipping-on-international-orders",
+    "catalogSource": "https://innovativehobbysupply.com/",
+    "shippingSource": "https://help.innovativehobbysupply.com/kb/shipping-questions/can-you-combine-shipping-on-international-orders",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"JapanCool\",\"https://japan-cool.uk/\"]": {
+    "source": "https://japan-cool.uk/help-info/",
+    "catalogSource": "https://japan-cool.uk/",
+    "shippingSource": "https://japan-cool.uk/help-info/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"KappaHobby\",\"https://www.kappahobby.com/\"]": {
+    "source": "https://www.kappahobby.com/pages/shipping-policy",
+    "catalogSource": "https://www.kappahobby.com/pages/shipping-policy",
+    "shippingSource": "https://www.kappahobby.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Kidultiverse\",\"https://kidultverse.com/\"]": {
+    "source": "https://kidultverse.com/collections/attack-on-titan",
+    "catalogSource": "https://kidultverse.com/collections/attack-on-titan",
+    "shippingSource": "https://kidultverse.com/collections/attack-on-titan",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Kikatek\",\"https://www.kikatek.com/\"]": {
+    "source": "https://www.kikatek.com/",
+    "catalogSource": "https://www.kikatek.com/",
+    "shippingSource": "https://www.kikatek.com/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"KingKongHobbies\",\"https://kingkonghobbies.com/\"]": {
+    "source": "https://kingkonghobbies.com/shipping-returns/",
+    "catalogSource": "https://kingkonghobbies.com/",
+    "shippingSource": "https://kingkonghobbies.com/shipping-returns/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Kotobukiya JPN\",\"https://www.kotobukiya.co.jp/en/\"]": {
+    "source": "https://www.kotobukiya.co.jp/en/",
+    "catalogSource": "https://www.kotobukiya.co.jp/en/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Kotobukiya USA\",\"https://kotobukiya-us.com/\"]": {
+    "source": "https://kotobukiya-us.com/policies/shipping-policy",
+    "catalogSource": "https://kotobukiya-us.com/",
+    "shippingSource": "https://kotobukiya-us.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LAPlaceHobbyCenter\",\"https://laplacehobbycenter.com/\"]": {
+    "source": "https://laplacehobbycenter.com/pages/contact",
+    "catalogSource": "https://laplacehobbycenter.com/pages/contact",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LAScaleModel\",\"https://lascalemodel.com/\"]": {
+    "source": "https://lascalemodel.com/",
+    "catalogSource": "https://lascalemodel.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LeapingPandaHobbies\",\"https://leapingpandahobbies.com/\"]": {
+    "source": "https://leapingpandahobbies.com/policies/shipping-policy",
+    "catalogSource": "https://leapingpandahobbies.com/",
+    "shippingSource": "https://leapingpandahobbies.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"LunarToyStore\",\"https://www.lunartoystore.com/\"]": {
+    "source": "https://support.lunartoystore.com/hc/en-us/sections/360011934653-International-Shipping",
+    "catalogSource": "https://www.lunartoystore.com/",
+    "shippingSource": "https://support.lunartoystore.com/hc/en-us/sections/360011934653-International-Shipping",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MechaUniverse\",\"https://www.mechauniverse.com/\"]": {
+    "source": "https://www.mechauniverse.com/",
+    "catalogSource": "https://www.mechauniverse.com/",
+    "shippingSource": "https://www.mechauniverse.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MechaWarehouse\",\"https://mechawarehouse.com/\"]": {
+    "source": "https://mechawarehouse.com/",
+    "catalogSource": "",
+    "shippingSource": "https://mechawarehouse.com/",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MegaHobby\",\"https://www.megahobby.com/\"]": {
+    "source": "https://megahobby.com/policies/shipping-policy",
+    "catalogSource": "https://megahobby.com/policies/shipping-policy",
+    "shippingSource": "https://megahobby.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MichToy\",\"https://www.michtoy.com/\"]": {
+    "source": "https://www.michtoy.com/page-Shipping_Rates_Policies.html",
+    "catalogSource": "https://www.michtoy.com/",
+    "shippingSource": "https://www.michtoy.com/page-Shipping_Rates_Policies.html",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"MiniatureMarket\",\"https://www.miniaturemarket.com/\"]": {
+    "source": "https://www.miniaturemarket.com/utility/customer-service",
+    "catalogSource": "https://www.miniaturemarket.com/utility/customer-service",
+    "shippingSource": "https://www.miniaturemarket.com/utility/customer-service",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Mofiho\",\"https://mofiho.com/\"]": {
+    "source": "https://mofiho.com/pages/shipping-policy",
+    "catalogSource": "https://mofiho.com/",
+    "shippingSource": "https://mofiho.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NakamaToys\",\"https://www.nakamatoys.com/\"]": {
+    "source": "https://www.nakamatoys.com/pages/faq",
+    "catalogSource": "https://www.nakamatoys.com/",
+    "shippingSource": "https://www.nakamatoys.com/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NewType US\",\"https://newtype.us/\"]": {
+    "source": "https://newtype.us/pages/faq",
+    "catalogSource": "https://newtype.us/",
+    "shippingSource": "https://newtype.us/pages/faq",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"NobleKnight\",\"https://www.nobleknight.com/\"]": {
+    "source": "https://www.nobleknight.com/ordering-and-shipping",
+    "catalogSource": "https://www.nobleknight.com/ordering-and-shipping",
+    "shippingSource": "https://www.nobleknight.com/ordering-and-shipping",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"OEShop\",\"https://oeshop.co.uk/\"]": {
+    "source": "https://oeshop.co.uk/policies/shipping-policy",
+    "catalogSource": "https://oeshop.co.uk/",
+    "shippingSource": "https://oeshop.co.uk/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"P Bandai\",\"https://p-bandai.com\"]": {
+    "source": "https://p-bandai.com",
+    "catalogSource": "https://p-bandai.com",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"P-Rex Hobby\",\"https://www.prexhobby.com/\"]": {
+    "source": "https://www.prexhobby.com/policies/shipping-policy",
+    "catalogSource": "https://www.prexhobby.com/policies/shipping-policy",
+    "shippingSource": "https://www.prexhobby.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PlazaJapan\",\"https://www.plazajapan.com/\"]": {
+    "source": "https://www.plazajapan.com/ordering-information/",
+    "catalogSource": "https://www.plazajapan.com/",
+    "shippingSource": "https://www.plazajapan.com/ordering-information/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"PrexHobby\",\"https://www.prexhobby.com/\"]": {
+    "source": "https://www.prexhobby.com/policies/shipping-policy",
+    "catalogSource": "https://www.prexhobby.com/policies/shipping-policy",
+    "shippingSource": "https://www.prexhobby.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"R4lus\",\"https://r4lus.com/\"]": {
+    "source": "https://robot4less.com/pages/shipping-return-policy",
+    "catalogSource": "https://robot4less.com/",
+    "shippingSource": "https://robot4less.com/pages/shipping-return-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ReaperMini\",\"https://www.reapermini.com/\"]": {
+    "source": "https://www.reapermini.com/company",
+    "catalogSource": "https://www.reapermini.com/company",
+    "shippingSource": "https://www.reapermini.com/company",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RobotKai\",\"https://robotkai.com/\"]": {
+    "source": "https://robotkai.com/pages/shipping-policy",
+    "catalogSource": "https://robotkai.com/",
+    "shippingSource": "https://robotkai.com/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"RoboToyBase\",\"https://robotoybase.com/\"]": {
+    "source": "https://robotoybase.com/",
+    "catalogSource": "https://robotoybase.com/",
+    "shippingSource": "https://robotoybase.com/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ScaleModelSupplies\",\"https://www.scalemodelsupplies.com/\"]": {
+    "source": "https://www.scalemodelsupplies.com/",
+    "catalogSource": "https://www.scalemodelsupplies.com/",
+    "shippingSource": "https://www.scalemodelsupplies.com/",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ShowZSttore\",\"https://showzstore.com/\"]": {
+    "source": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
+    "catalogSource": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
+    "shippingSource": "https://www.showzstore.com/art/shipping-amp-order-tracking_a0003.html",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Tamiya USA\",\"https://www.tamiyausa.com/\"]": {
+    "source": "https://www.tamiyausa.com/faq/store/",
+    "catalogSource": "https://www.tamiyausa.com/faq/store/",
+    "shippingSource": "https://www.tamiyausa.com/faq/store/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TatsuHobby\",\"https://tatsuhobby.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TheGundamGalaxy\",\"https://www.thegundamgalaxy.com/\"]": {
+    "source": "",
+    "catalogSource": "",
+    "shippingSource": "",
+    "catalog": false,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TokuCollectibles\",\"https://tokullectibles.com/\"]": {
+    "source": "https://tokullectibles.com/pages/frequently-asked-questions",
+    "catalogSource": "https://tokullectibles.com/",
+    "shippingSource": "https://tokullectibles.com/pages/frequently-asked-questions",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ToyArena\",\"https://toyarena.com/\"]": {
+    "source": "https://toyarena.com/policies/shipping-policy",
+    "catalogSource": "https://toyarena.com/",
+    "shippingSource": "https://toyarena.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"TravelingMan\",\"https://travellingman.com/\"]": {
+    "source": "https://travellingman.com/pages/returns-policy",
+    "catalogSource": "https://travellingman.com/",
+    "shippingSource": "https://travellingman.com/pages/returns-policy",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"UnionGundam UK\",\"https://www.uniongundam.co.uk/\"]": {
+    "source": "https://www.uniongundam.co.uk/policies/shipping-policy",
+    "catalogSource": "https://www.uniongundam.co.uk/",
+    "shippingSource": "https://www.uniongundam.co.uk/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"USAGundamStore\",\"https://www.usagundamstore.com/\"]": {
+    "source": "https://www.usagundamstore.com/pages/policies",
+    "catalogSource": "https://www.usagundamstore.com/pages/policies",
+    "shippingSource": "https://www.usagundamstore.com/pages/policies",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"VCGundam\",\"https://vcagundam.sg/\"]": {
+    "source": "https://vcagundam.sg/pages/shipping-policy",
+    "catalogSource": "https://vcagundam.sg/",
+    "shippingSource": "https://vcagundam.sg/pages/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"WhiteHorseHobbies\",\"https://www.whiterosehobbies.com/\"]": {
+    "source": "https://www.whiterosehobbies.com/policies/shipping-policy",
+    "catalogSource": "https://www.whiterosehobbies.com/",
+    "shippingSource": "https://www.whiterosehobbies.com/policies/shipping-policy",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ZeonMarket\",\"https://www.zeonmarket.com/\"]": {
+    "source": "https://www.zeonmarket.com/",
+    "catalogSource": "https://www.zeonmarket.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Reddit 40k Compendium\",\"https://www.reddit.com/r/Warhammer40k/wiki/retailers/\"]": {
+    "source": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
+    "catalogSource": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
+    "shippingSource": "https://www.reddit.com/r/Warhammer40k/wiki/retailers/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"AgeOfSail\",\"https://www.agesofsail.com/\"]": {
+    "source": "https://www.agesofsail.com/home/",
+    "catalogSource": "https://www.agesofsail.com/home/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"BlueJacketInc\",\"https://www.bluejacketinc.com/\"]": {
+    "source": "https://www.bluejacketinc.com/",
+    "catalogSource": "https://www.bluejacketinc.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HandCraftedModelShips\",\"https://www.handcraftedmodelships.com/\"]": {
+    "source": "https://www.handcraftedmodelships.com/dsfaq.php",
+    "catalogSource": "https://www.handcraftedmodelships.com/dsfaq.php",
+    "shippingSource": "https://www.handcraftedmodelships.com/dsfaq.php",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"HistoricShips\",\"https://www.historicships.com/\"]": {
+    "source": "https://www.historicships.com/information/warranty/",
+    "catalogSource": "https://www.historicships.com/information/warranty/",
+    "shippingSource": "https://www.historicships.com/information/warranty/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ModelersCentral\",\"https://www.modelerscentral.com/\"]": {
+    "source": "https://www.modelerscentral.com/about-us/",
+    "catalogSource": "https://www.modelerscentral.com/about-us/",
+    "shippingSource": "https://www.modelerscentral.com/about-us/",
+    "catalog": true,
+    "shipping": true,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"ModelExpo\",\"https://www.modelexpo-online.com/\"]": {
+    "source": "https://www.modelexpo-online.com/",
+    "catalogSource": "https://www.modelexpo-online.com/",
+    "shippingSource": "",
+    "catalog": true,
+    "shipping": false,
+    "date": "2026-12-13",
+    "attempted": true
+  },
+  "[\"Occre\",\"https://occre.com/\"]": {
+    "source": "https://occre.com/en-ca/pages/tarifas-de-transporte",
+    "catalogSource": "https://occre.com/",
+    "shippingSource": "https://occre.com/en-ca/pages/tarifas-de-transporte",
+    "catalog": true,
+    "shipping": true,
     "date": "2026-12-13",
     "attempted": true
   }

@@ -336,26 +336,34 @@ function libSortedResourceRows(group,sheet){
 function libRenderResources(group,sheet){
  libResources.replaceChildren();libResources.scrollTop=0;
  libResources.append(libEl('h3','','Resources · '+group.count));
- let previous=null;
+ let previous=null, byUrl=new Map(), lastSource=null;
  for(const ri of libSortedResourceRows(group,sheet)){
   const row=sheet.rows[ri];
   if(isSection(row)){libResources.append(libEl('h4','',clean(row[0])));previous=null;continue}
   const name=clean(row[0]);
   const entry=!name&&previous?previous:libEl('div','lib-resource');
-  if(entry!==previous){entry.append(libEl('strong','',name||'Additional resource'));libResources.append(entry)}
-  const existing=[...entry.querySelectorAll('a')];
-  const urls=[...new Set([...existing.map(a=>a.href),...libLinks(row)])];
-  if(urls.length!==existing.length){
-   const oldList=entry.querySelector('.resource-link-list');
-   if(oldList)oldList.remove();else existing.forEach(a=>a.remove());
-   const links=libEl('div','lib-link-group');appendWebsiteLinks(links,urls,true);
-   const previousGroup=entry.querySelector('.lib-link-group');if(previousGroup)previousGroup.replaceWith(links);else entry.querySelector('strong').after(links);
+  if(entry!==previous){entry.append(libEl('strong','',name||'Additional resource'));libResources.append(entry);byUrl=new Map();lastSource=null;}
+  const rowUrls=libLinks(row);
+  const urls=rowUrls.filter(url=>!byUrl.has(url));
+  if(urls.length){
+   const links=libEl('div','lib-link-group');const list=appendWebsiteLinks(links,urls,true);
+   const existing=entry.querySelector('.resource-link-list');
+   const items=Array.from(list.children);
+   urls.forEach((url,i)=>byUrl.set(url,items[i]));
+   if(existing){for(const item of items)existing.append(item);}else entry.append(links);
   }
+  // Keep each row's details under its own primary source, rather than collecting
+  // descriptions at the end of a game. Multiple links in one row are alternatives.
+  const source=rowUrls.length?byUrl.get(rowUrls[0]):lastSource;
+  const target=source||entry;
+  if(source)lastSource=source;
   for(let i=1;i<row.length;i++){
    const value=clean(row[i]);if(!value||websiteLinks(value).length)continue;
    const detail=value.replace(/https?:\/\/[^\s<>"']+/g,'').trim();if(!detail)continue;
    const field=libEl('p','lib-resource-detail');
-   const label=sheet.headers?.[i];if(i>=2&&label){field.append(libEl('span','lib-field-label',label+': '))}field.append(document.createTextNode(detail));entry.append(field);
+   const label=sheet.headers?.[i]||(i>=2?'Details':'');
+   if(i>=2&&label){field.append(libEl('span','lib-field-label',label+(rowUrls.length>1?' (shared with alternatives)':'')+': '))}
+   field.append(document.createTextNode(detail));target.append(field);
   }
   previous=entry;
  }
