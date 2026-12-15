@@ -14,3 +14,27 @@ const a=shops.find(e=>e.name==='1001Hobbies UK'),b=shops.find(e=>e.name==='1999 
 const reordered=vm.runInContext(`(()=>{const s=data.sheets.find(s=>s.name===HB_SHEET);return hbEntries({...s,rows:[['NEW HEADER'],['New shop','https://unreviewed.example/','Test','Test'],...s.rows.slice().reverse()]});})()`,ctx);
 for(const e of reordered){const old=shops.find(x=>x.name===e.name&&x.url===e.url);if(old){assert.equal(e.research,old.research);assert.equal(e.base,old.base)}else{assert.equal(e.research,undefined);assert.equal(e.base,undefined)}}
 console.log(`PASS: ${shops.length} RC resource previews each show only their own URL; location and audit metadata remain attached after insertions/reordering.`);
+// Only the former Collectibles and Various shops tabs may share a display category.
+// Every other existing specialty category must keep its original membership and name.
+const originalLabels={
+ 'AIRCRAFT FOCUSED':'Aircraft', 'Building Bricks/ Blocks':'Building Bricks/ Blocks',
+ 'TOY / COLLECTIBLE / POP CULTURE FOCUSED':'Multi-Focus Hobby and Collectible',
+ 'VARIOUS SHOPS':'Multi-Focus Hobby and Collectible', 'COSPLAY':'Cosplay',
+ 'DECALS (Many of the links above also offer decals but these are decal focused)':'Decals',
+ 'DIECAST FOCUSED':'Diecast','DRONES':'Drones / FPV','GAME TABLES':'Game tables',
+ 'Review model kits before you buy here':'Kit reviews','LARGE MODEL KITS / STATUES':'Large models',
+ 'LIGHTSABERS':'Lightsabers','MECHA REPLACEMENT PARTS & KITBASHING':'Mecha parts / kitbashing',
+ '3D METAL / WOODEN KITS':'Metal / wood kits','RC ( RemoteControl ) FOCUSED':'RC',
+ 'TOOL & MATERIAL FOCUSED':'Tools & materials','WARHAMMER & GENERAL GAMES WORKSHOP':'Warhammer',
+ 'Wooden Ships (some offer other models)':'Wooden ships'
+};
+const rcRows=data.sheets.find(s=>s.name==='RC & SCALE MODELS & COLLECTIBLES').rows;
+let heading='';
+for(const [i,row] of rcRows.entries()){
+ if(!row[1]){heading=row[0];continue;}
+ const expected=originalLabels[heading];
+ if(!expected)continue; // Future, explicitly added categories are not restricted by this mapping.
+ const e=shops.find(x=>x.id===i);assert.ok(e,row[0]);assert.equal(e.category,expected,row[0]);
+ assert.equal(e.name,row[0]);assert.equal(e.url,row[1]);assert.equal(e.spec,row[2]||'Specialties not recorded');assert.equal(e.shipping,row[3]||'Destination coverage not recorded');
+}
+console.log('PASS: RC display categories preserve original specialty memberships; only Collectibles and Various shops are merged.');

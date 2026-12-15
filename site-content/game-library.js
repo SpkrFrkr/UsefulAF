@@ -342,7 +342,13 @@ function libRenderResources(group,sheet){
   if(isSection(row)){libResources.append(libEl('h4','',clean(row[0])));previous=null;continue}
   const name=clean(row[0]);
   const entry=!name&&previous?previous:libEl('div','lib-resource');
-  if(entry!==previous){entry.append(libEl('strong','',name||'Additional resource'));libResources.append(entry);byUrl=new Map();lastSource=null;}
+  if(entry!==previous){
+   // The collection title is already displayed above the artwork. Only omit
+   // an identical resource heading; distinct mod names and sources stay visible.
+   const duplicateTitle=name&&name.toLocaleLowerCase('en-US')===clean(group.title).toLocaleLowerCase('en-US');
+   if(!duplicateTitle)entry.append(libEl('strong','',name||'Additional resource'));
+   libResources.append(entry);byUrl=new Map();lastSource=null;
+  }
   const rowUrls=libLinks(row);
   const urls=rowUrls.filter(url=>!byUrl.has(url));
   if(urls.length){
