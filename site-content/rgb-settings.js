@@ -2,9 +2,9 @@
 (()=>{
  'use strict';
  const root=document.documentElement, key='usefulaf.appearance.v1';
- const defaults={enabled:true,speed:4,staticColor:0};
+ const defaults={enabled:false,speed:4,staticColor:0};
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
- function clean(raw){return {enabled:raw?.enabled!==false,speed:Number.isFinite(raw?.speed)?clamp(raw.speed,.25,4):defaults.speed,staticColor:Number.isFinite(raw?.staticColor)?Math.round(clamp(raw.staticColor,0,360)):0};}
+ function clean(raw){return {enabled:raw?.enabled===true,speed:Number.isFinite(raw?.speed)?clamp(raw.speed,.25,4):defaults.speed,staticColor:Number.isFinite(raw?.staticColor)?Math.round(clamp(raw.staticColor,0,360)):0};}
  let prefs={...defaults};try{prefs=clean(JSON.parse(localStorage.getItem(key)));}catch{}
  let phase=0,virtualTime=0,last=performance.now();
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');

@@ -1,6 +1,6 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.87",
+  "version": "2.7.88",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
   "contentRows": 2360,
@@ -1810,11 +1810,6 @@
           "Multi-Game"
         ],
         [
-          "Modrinth",
-          "https://modrinth.com/",
-          "Minecraft"
-        ],
-        [
           "NexusMods",
           "https://www.nexusmods.com/",
           "Multi-Game"
@@ -1911,6 +1906,11 @@
           "ModMyFactory",
           "https://github.com/Artentus/ModMyFactory",
           "Factorio"
+        ],
+        [
+          "Modrinth",
+          "https://modrinth.com/",
+          "Minecraft"
         ],
         [
           "ModSync",
