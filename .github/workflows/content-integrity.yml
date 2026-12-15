@@ -27,6 +27,7 @@ jobs:
           node tools/test_platform_groups.js
           node tools/test_shop_identity.js
           node tools/test_arcade_and_rgb_defaults.js
+          node tools/test_mod_website_tabs.js
   deploy:
     # Opt-in: set repository variable UAF_GUARDED_PAGES=true and switch Pages source to GitHub Actions.
     # Until then this workflow checks content but does not change existing deployment behavior.

@@ -951,3 +951,8 @@ body::before,body::after{display:none!important}
 :is(.lib-resource,.hb-preview) .resource-link-list > li > .lib-resource-detail{margin:3px 0 3px; padding-left:0;}
 .hb-preview .resource-link-list > li > .hb-field h3{margin:7px 0 3px;}
 .hb-preview .resource-link-list > li > .hb-muted{margin:5px 0;}
+
+/* Mod Websites only: reuse the existing category selector styling. */
+.mod-website-section-nav{margin:0 0 9px;flex:none;grid-template-columns:repeat(3,minmax(0,1fr))}
+.mod-website-section-nav[hidden]{display:none!important}
+@media(max-width:600px){.mod-website-section-nav{grid-template-columns:1fr}.mod-website-section-nav .hb-category{min-height:44px}}

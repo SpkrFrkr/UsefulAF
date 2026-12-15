@@ -118,7 +118,51 @@ function makeTextCell(value){const td=document.createElement('td');td.textConten
 function makeContinuationCell(){const td=document.createElement('td');td.className='continuation-cell';const mark=document.createElement('span');mark.textContent='↳';mark.setAttribute('aria-label','Continuation of the resource above');td.append(mark);return td}
 function makeSectionCell(title,si,ri,row){const td=document.createElement('td');td.colSpan=headersLength();td.className='section-heading-cell';const wrap=document.createElement('div');wrap.className='section-heading';const label=document.createElement('span');label.className='section-title-text';label.textContent=title;wrap.append(label);td.append(wrap);return td}
 function headersLength(){return document.getElementById('tableHead').children.length}
+// Mod Websites only: display tabs without rewriting or moving any source data.
+const MOD_WEBSITES_SHEET='MOD WEBSITES & MOD MANAGERS';
+const MOD_WEBSITE_TABS=['POPULAR SITES / SOURCES','MULTI-GAME MOD LAUNCHERS / MANAGERS','GAME-SPECIFIC MOD LAUNCHERS / MANAGERS'];
+// Series-wide tools confirmed to support more than one title, plus generic managers.
+const MOD_MULTI_GAME_NAMES=new Set(['Frosty','Irony','ModSync','OpenModMan','Sonic Adventure Mod Manager']);
+let modWebsiteTab=MOD_WEBSITE_TABS[0];
+let modWebsiteNav=null;
+function modWebsiteGroups(sheet){
+ const groups=new Map(MOD_WEBSITE_TABS.map(title=>[title,[]]));
+ let section=MOD_WEBSITE_TABS[0];
+ for(const [ri,row] of sheet.rows.entries()){
+  if(isSection(row)){
+   if(clean(row[0])==='MOD LAUNCHERS & MANAGERS')section='launchers';
+   continue;
+  }
+  const tab=section===MOD_WEBSITE_TABS[0]?section:
+   (MOD_MULTI_GAME_NAMES.has(clean(row[0]))||/\bmulti[- ]game\b/i.test(clean(row[2]))?MOD_WEBSITE_TABS[1]:MOD_WEBSITE_TABS[2]);
+  groups.get(tab).push(ri);
+ }
+ // The popular sources retain their original order; launcher tabs are alphabetized.
+ for(const tab of MOD_WEBSITE_TABS.slice(1))groups.get(tab).sort((a,b)=>clean(sheet.rows[a][0]).localeCompare(clean(sheet.rows[b][0]),'en',{sensitivity:'base',numeric:true}));
+ return groups;
+}
+function modWebsiteRecords(records,global){
+ const sheet=db.sheets[activeSheet];
+ if(sheet.name!==MOD_WEBSITES_SHEET){modWebsiteTab=MOD_WEBSITE_TABS[0];if(modWebsiteNav)modWebsiteNav.hidden=true;return records;}
+ if(global){if(modWebsiteNav)modWebsiteNav.hidden=true;return records;}
+ if(!modWebsiteNav){
+  modWebsiteNav=document.createElement('div');modWebsiteNav.className='hb-categories mod-website-section-nav';
+  modWebsiteNav.setAttribute('aria-label','Mod website categories');
+  document.querySelector('.table-shell').before(modWebsiteNav);
+ }
+ const groups=modWebsiteGroups(sheet);
+ modWebsiteNav.hidden=false;modWebsiteNav.replaceChildren();
+ for(const [tab,indices] of groups){
+  const button=document.createElement('button');button.type='button';button.className='hb-category';
+  button.setAttribute('aria-pressed',String(tab===modWebsiteTab));
+  const label=document.createElement('span');label.textContent=tab;
+  const count=document.createElement('span');count.className='hb-count';count.textContent=String(indices.length);
+  button.append(label,count);button.onclick=()=>{modWebsiteTab=tab;renderAtTop();};modWebsiteNav.append(button);
+ }
+ return groups.get(modWebsiteTab).map(ri=>({sheet,si:activeSheet,ri,row:sheet.rows[ri]}));
+}
 function render(){bannerObserver?.disconnect();renderNav();const q=$('searchInput').value.trim().toLowerCase();const global=!!q;const gameContext=new Map();if(global){db.sheets.forEach((s,si)=>{if(isAccordionSheet(s))for(const g of gameGroups(s).values())for(const ri of g.rows)gameContext.set(si+':'+ri,g.title)})}let records=global?allRows().filter(x=>x.sheet.name==='ARCADE & PINBALL & JUKEBOX & LIGHTGUNS'&&typeof hbGlobalArcadeMatch==='function'?hbGlobalArcadeMatch(x.sheet,x.ri,q):(x.sheet.name+' '+directoryTitle(x.sheet.name)+' '+(gameContext.get(x.si+':'+x.ri)||'')+' '+x.row.join(' ')).toLowerCase().includes(q)):db.sheets[activeSheet].rows.map((row,ri)=>({sheet:db.sheets[activeSheet],si:activeSheet,ri,row}));
+ records=modWebsiteRecords(records,global);
  document.querySelector('.workspace').setAttribute('aria-label',global?'Search results':directoryTitle(db.sheets[activeSheet].name));$('versionLabel').textContent=db.version;
  const maxCols=Math.max(2,...records.map(x=>x.row.length));const headers=global?['Category','Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>`Field ${i+3}`)]:['Name','Website',...Array.from({length:Math.max(0,maxCols-2)},(_,i)=>{const raw=db.sheets[activeSheet].headers?.[i+2]||`Field ${i+3}`;return raw==='Details'?'Description':raw})];
  prefs.orders=prefs.orders||{};prefs.widths=prefs.widths||{};let order=prefs.orders[global?'global':activeSheet]||headers.map((_,i)=>i);order=order.filter(i=>i<headers.length);headers.forEach((_,i)=>{if(!order.includes(i))order.push(i)});
