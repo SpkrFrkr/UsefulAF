@@ -19,3 +19,6 @@ for(const name of ['ATLauncher','Modrinth','Prism Launcher','Elden Mod Loader','
 assert.equal(multi.filter(n=>n==='OpenModMan').length,sheet.rows.filter(r=>r[0]==='OpenModMan').length);
 for(const names of [multi,single])assert.deepEqual(names,names.slice().sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true})));
 console.log('PASS: Mod website tab membership, preservation and sorting — '+tabs.map(t=>`${t}: ${groups.get(t).length}`).join('; '));
+for(const i of groups.get(tabs[0]))assert.ok(!/\bmulti[- ]game\b/i.test(sheet.rows[i][2]||''),'Popular source must not have redundant multi-game tag: '+sheet.rows[i][0]);
+assert.ok(sheet.rows.some(r=>r[0]==='Vortex'&&/\bmulti[- ]game\b/i.test(r[2]||'')),'Launcher tags remain available');
+console.log('PASS: Popular source tags omitted; launcher tags retained');

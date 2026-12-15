@@ -1,6 +1,6 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.89",
+  "version": "2.7.90",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
   "contentRows": 2360,
@@ -1806,18 +1806,15 @@
         ],
         [
           "ModDB",
-          "https://www.moddb.com/",
-          "Multi-Game"
+          "https://www.moddb.com/"
         ],
         [
           "NexusMods",
-          "https://www.nexusmods.com/",
-          "Multi-Game"
+          "https://www.nexusmods.com/"
         ],
         [
           "Thunderstore",
-          "https://thunderstore.io/",
-          "Multi-Game"
+          "https://thunderstore.io/"
         ],
         [
           "MOD LAUNCHERS & MANAGERS"
