@@ -38,3 +38,17 @@ for(const [i,row] of rcRows.entries()){
  assert.equal(e.name,row[0]);assert.equal(e.url,row[1]);assert.equal(e.spec,row[2]||'Specialties not recorded');assert.equal(e.shipping,row[3]||'Destination coverage not recorded');
 }
 console.log('PASS: RC display categories preserve original specialty memberships; only Collectibles and Various shops are merged.');
+
+// Simulation country records must also survive additions, category moves, and reordering.
+const sim=data.sheets.find(s=>s.name==='SIMULATION GAMING');
+const simShops=ctx.hbEntries(sim), simMeta=JSON.parse(read('extended-browser-data.json')).countries[sim.name];
+for(const e of simShops){
+ const k=JSON.stringify([e.name,e.url]);assert.ok(simMeta[k],e.name);assert.deepEqual(JSON.parse(JSON.stringify(e.base)),simMeta[k],e.name);
+ const preview=element('aside');ctx.hbPreviewSources(preview,e);assert.equal(preview.children[0].children.length,1,e.name);assert.equal(preview.children[0].children[0].children[0].href,new URL(e.url).href,e.name);
+}
+const swapped=ctx.hbEntries({...sim,rows:[['NEW HEADER'],['Test sim','https://unreviewed.example/','Test','Test'],...sim.rows.slice().reverse()]});
+for(const e of swapped){const prior=simShops.find(x=>x.name===e.name&&x.url===e.url);assert.equal(e.base,prior?.base,e.name);}
+for(const [name,url] of [['Honeycomb','https://flyhoneycomb.com/'],['RedBird','https://simulators.redbirdflight.com/']]){
+ const found=simShops.filter(e=>e.url===url);assert.equal(found.length,1);assert.equal(found[0].name,name);assert.equal(found[0].category,'PERIPHERAL SPECIFIC');
+}
+console.log(`PASS: ${simShops.length} simulation entries keep their own source and country information even after reordering.`);

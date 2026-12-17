@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.93",
+  "version": "2.7.94",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2360,
+  "contentRows": 2379,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -1165,7 +1165,7 @@
         ],
         [
           "FLStudio",
-          "https://fl.studio/",
+          "https://www.image-line.com/",
           "Windows & Mac natively, Linux with Wine",
           "Beatmaking, sequencing, virtual instruments and mixing"
         ],
@@ -1228,6 +1228,12 @@
         ],
         [
           "GEAR"
+        ],
+        [
+          "Aeroband",
+          "https://www.aeroband.net/",
+          "",
+          "Smart guitars and compact electronic air-drum instruments (PocketDrum)"
         ],
         [
           "Allen & Heath",
@@ -1296,6 +1302,18 @@
           "DJ controllers, sound systems and lighting retailer"
         ],
         [
+          "LiteJam",
+          "https://litejam.com/",
+          "",
+          "Smart electric, acoustic and bass guitars with illuminated RGB fretboards and learning app"
+        ],
+        [
+          "LogicKeyboard",
+          "https://logickeyboard.com/",
+          "Windows & Mac",
+          "Application-specific shortcut keyboards for DAWs, audio editing and production"
+        ],
+        [
           "MusiciansFriend",
           "https://www.musiciansfriend.com/",
           "",
@@ -1336,6 +1354,12 @@
           "https://www.roland.com/",
           "",
           "Synthesizers, drum machines and music production hardware"
+        ],
+        [
+          "Serato",
+          "https://serato.com/",
+          "Windows & Mac",
+          "DJ Pro / Lite software, DVS and compatible DJ controllers, mixers and audio interfaces"
         ],
         [
           "Shure",
@@ -1528,6 +1552,24 @@
           "https://mixxx.org",
           "",
           "Open-source DJ mixing and performance software"
+        ],
+        [
+          "Rekordbox",
+          "https://rekordbox.com/",
+          "Windows & Mac",
+          "DJ library management, track preparation, USB export and performance mixing"
+        ],
+        [
+          "Set2tracks",
+          "https://github.com/davstr1/set2tracks",
+          "Python / self-hosted",
+          "Open-source DJ set track identification and tracklist generation; development paused, requires local setup"
+        ],
+        [
+          "Virtual DJ",
+          "https://virtualdj.com/",
+          "Windows & Mac",
+          "DJ mixing software, live stem separation, controller support and video mixing"
         ]
       ]
     },
@@ -1569,6 +1611,12 @@
           "https://www.firetoys.com",
           "Circus, juggling, aerial and flow arts equipment",
           "USA and international to eligible destinations"
+        ],
+        [
+          "FlowOnFire",
+          "https://www.etsy.com/shop/FlowOnFire",
+          "Handmade fire, LED and practice poi and custom props",
+          "Etsy delivery options vary by listing and destination"
         ],
         [
           "FlowToys",
@@ -1653,12 +1701,6 @@
           "https://www.ultrapoi.com",
           "LED poi, orbitals and light-up spinning props",
           "Check destination and restrictions with seller"
-        ],
-        [
-          "FlowOnFire",
-          "https://www.etsy.com/shop/FlowOnFire",
-          "Handmade fire, LED and practice poi and custom props",
-          "Etsy delivery options vary by listing and destination"
         ]
       ]
     },
@@ -8033,10 +8075,22 @@
           "US store; see regional storefronts for other markets"
         ],
         [
+          "Honeycomb",
+          "https://flyhoneycomb.com/",
+          "Honeycomb flight yokes, throttle quadrants and rudder pedals",
+          "Regional storefronts and dealers; delivery calculated by destination"
+        ],
+        [
           "ModdedSim",
           "https://www.moddedsim.com/",
           "3D-printed sim rig mounts, organizers and accessories",
           "US-made; destination coverage unverified"
+        ],
+        [
+          "QR4rigs",
+          "https://qr4rigs.com/",
+          "Quick-release controller mounts and adapters for racing and flight simulator rigs",
+          "UK and international; tracked postal and courier options, duties may apply"
         ],
         [
           "QuibicSystems",
@@ -8045,10 +8099,28 @@
           "Via regional distributors and integrators"
         ],
         [
+          "RedBird",
+          "https://simulators.redbirdflight.com/",
+          "Flight training simulators, desktop devices and aviation controls",
+          "Contact Redbird for freight and installation quotes"
+        ],
+        [
           "RigMetal",
           "https://rigmetal.com/",
           "Aluminum-profile cockpits, monitor stands and accessories",
           "US shipping; check other destinations with seller"
+        ],
+        [
+          "SimPit",
+          "https://www.simpit.co.nz/",
+          "Curved ALR projection screens, immersive domes and projection warping software",
+          "Worldwide from New Zealand; freight quoted per system"
+        ],
+        [
+          "SimRig",
+          "https://www.simrig.se/",
+          "3-DOF motion systems, actuators and belt tensioners for sim rigs",
+          "International options; country eligibility and shipping calculated at checkout"
         ],
         [
           "SimShield",
@@ -8063,16 +8135,34 @@
           "USA confirmed; check other destinations"
         ],
         [
+          "SimXperience",
+          "https://www.simxperience.com/",
+          "Motion simulators, actuator kits, force-feedback wheels, haptics and simulation software",
+          "USA and international; large simulators require freight quotes"
+        ],
+        [
           "TheButtKicker",
           "https://thebuttkicker.com",
           "Haptic transducers, amplifiers and vibration kits",
           "USA and Canada; use regional distributors elsewhere"
         ],
         [
+          "ViperWing",
+          "https://viperwing.com/",
+          "Fighter jet simulator cockpit replicas, controls and custom turnkey systems",
+          "Shipping and installation quoted for destination and configuration"
+        ],
+        [
           "MULTI ( BOTH DRIVING & FLIGHT )",
           "",
           "SPECIALTIES",
           "SHIPPING"
+        ],
+        [
+          "6SigmaRacing",
+          "https://6sigmasimracing.com/",
+          "Multiple Brands; sim racing cockpits, wheels, pedals, motion systems and MOZA flight controls",
+          "USA and Canada; regional warehouses, free shipping advertised"
         ],
         [
           "Abruzzi",
@@ -8169,6 +8259,12 @@
           "https://simfab.com/",
           "Modular driving and flight cockpits and mounts",
           "US store and EU warehouse; international options vary"
+        ],
+        [
+          "SimLine",
+          "https://simline.eu/",
+          "Multiple Brands; racing wheels, pedals, cockpits and flight simulator controls",
+          "Poland and EU; free shipping thresholds published for eligible orders"
         ],
         [
           "SimSpots",
@@ -8327,6 +8423,12 @@
           "International and regional dealers; eligibility varies"
         ],
         [
+          "SimRacing-Pro",
+          "https://simracing-pro.com/",
+          "Pneumatic sim racing pedals, handbrakes and pedal vibration kits",
+          "Worldwide from Spain; shipping calculated at checkout, import duties may apply"
+        ],
+        [
           "SimRacingWarehouse",
           "https://simracingwh.com/",
           "Multiple Brands; sim racing rigs, wheels and pedals",
@@ -8357,34 +8459,22 @@
           "Fulfillment in USA, Ireland, UK and Australia; address determines warehouse"
         ],
         [
-          "Sim Racing Pro",
-          "https://simracing-pro.com/",
-          "Load-cell racing pedals and pedal accessories",
-          "Worldwide from Spain"
-        ],
-        [
           "FLIGHT",
           "",
           "SPECIALTIES",
           "SHIPPING"
         ],
         [
-          "Fly",
-          "https://flyhoneycomb.com/",
-          "Honeycomb flight yokes, throttle quadrants and rudder pedals",
-          "US fulfillment and regional sellers; check destination"
-        ],
-        [
-          "HoneyComb",
-          "https://simulators.redbirdflight.com/",
-          "Redbird flight simulators and flight-training devices",
-          "Contact Redbird for freight and installation quotes"
-        ],
-        [
           "RealSimGear",
           "https://realsimgear.com/",
           "Avionics replicas, flight controls and cockpit packages",
           "USA; check policy for international or oversized orders"
+        ],
+        [
+          "SimGears",
+          "https://simgears.com/",
+          "Replica fighter aircraft avionics, F-16 ICP, DED, RWR, panels and deskpit accessories",
+          "Worldwide shipping advertised; free Europe shipping on eligible orders over €90"
         ],
         [
           "Virpil",
@@ -9149,6 +9239,11 @@
           "https://github.com/CircuitLord/CircuitLordVRModInstaller"
         ],
         [
+          "EmuVR",
+          "https://www.emuvr.net/wiki/Main_Page",
+          "Free Windows PCVR retro gaming room using RetroArch; virtual CRTs, cartridges and netplay. Meta Quest via PCVR only; supply your own games."
+        ],
+        [
           "Flat2VR",
           "https://beastsaber.notion.site/Flat2VR-Modding-Group-8eb9ae0535144eac843f428abb104de9"
         ],
@@ -9284,6 +9379,11 @@
           "",
           "https://www.nexusmods.com/cyberpunk2077/mods/30093",
           "Nexus download for the existing cyberpunk-vr-port (6DoF OpenXR, stereo rendering, physics hands)."
+        ],
+        [
+          "",
+          "https://github.com/Gozz1234/cyberpunk2077-vr-quest",
+          "Cyberpunk 2077 VR Quest — PCVR fork tuned for Meta Quest 3 via Virtual Desktop (VDXR), head aiming and 6DoF motion-controlled hands; requires PC game, RED4ext and CET for hands/HUD. Not standalone."
         ],
         [
           "Dark Souls III",
@@ -9674,6 +9774,11 @@
           "OpenMW-VR — VR implementation of the OpenMW engine; requires original Morrowind assets."
         ],
         [
+          "",
+          "https://github.com/mmry2940/openmw-vr-quest",
+          "OpenMW VR Quest — experimental native Quest / Quest 2 port of OpenMW-VR with OpenXR; requires original Morrowind assets and Android build setup."
+        ],
+        [
           "The Witcher 3",
           "https://github.com/tig3rmast3r/witcher3-vr"
         ],
@@ -9721,6 +9826,11 @@
         ],
         [
           "RESOURCES"
+        ],
+        [
+          "Flat2VR list",
+          "https://github.com/Rhiyo/flat2vr-list",
+          "Community-maintained list of flatscreen PC games with VR modes or mods."
         ],
         [
           "MegaList",
@@ -10905,5 +11015,5 @@
       ]
     }
   ],
-  "updatedOn": "2026-12-15"
+  "updatedOn": "2026-12-17"
 }
