@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),read=n=>fs.readFileSync(path.join(root,'site-content',n),'utf8');
+const data=JSON.parse(read('data.json')),hb=read('hobby-browser.js'),app=read('app.js');
+const ctx=vm.createContext({data,URL});const extract=(s,n)=>s.match(new RegExp('^function '+n+'\\(.*?(?=^function |^const |^let |^async function )','ms'))[0];
+vm.runInContext(hb.match(/^const HB_EMU_ART = .*;$/m)[0]+'\n'+hb.match(/^const HB_PLATFORM_NAMES=.*;$/m)[0]+'\nconst hbNorm=s=>String(s??\'\').toLowerCase();\n'+['hbSinglePlatformGroups','hbHostConsoleGroups','hbHostMatch'].map(n=>extract(hb,n)).join('\n')+'\n'+['clean','safeUrl','websiteLinks','isUrl'].map(n=>extract(app,n)).join('\n'),ctx);
+const result=JSON.parse(vm.runInContext(`(()=>{const sheet=data.sheets.find(s=>s.name==='EMULATION');let category='';const entries=[];for(const r of sheet.rows){if(r.length===1){category=r[0];continue;}entries.push({category,name:r[0],spec:r[2],tags:[],urls:websiteLinks(r[1])});}const hosts=hbHostConsoleGroups(entries),single=hbSinglePlatformGroups(entries);return JSON.stringify({hosts,single,entries,ps3:entries.filter(e=>e.category==='EMULATORS ON CONSOLES'&&hbHostMatch(e,'ps3')).map(e=>e.name)});})()`,ctx));
+const {hosts,single,entries,ps3}=result;const members=hosts.flatMap(g=>g.members);
+assert.equal(hosts.length,28);assert.equal(members.length,63);assert.equal(members.length,entries.filter(e=>e.category==='EMULATORS ON CONSOLES').length);
+assert.equal(new Set(members.map(e=>e.name)).size,members.length);for(const h of hosts){assert.ok(h.members.every(m=>m.name.startsWith(h.name+' — ')&&m.spec.startsWith('Host: '+h.name+'. ')&&m.urls.length));}
+assert.deepEqual(single.find(g=>g.name==='Nintendo 64').members.map(m=>m.name),['Gopher64','Mupen 64 Plus','Project 64','Rosalie’s Mupen']);
+assert.ok(ps3.includes('PlayStation 3 — RetroArch CE'));assert.ok(entries.some(e=>e.name==='Dolphin'&&e.category==='MULTI-PLATFORM EMULATORS'));assert.ok(entries.some(e=>e.name==='PlayStation 5 — PSXS5'&&e.category==='EMULATORS ON CONSOLES'));
+console.log(`PASS: ${hosts.length} distinct host consoles; ${members.length} independently linked resources; N64 desktop grouping, host aliases and source association verified.`);

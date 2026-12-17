@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.94",
+  "version": "2.7.96",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2379,
+  "contentRows": 2460,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -10083,6 +10083,11 @@
           "IBM PC compatibles (x86); IBM PC / XT / AT / PS/2, PCjr, Tandy 1000; MS-DOS (DOS); Windows 3.x / 95 / 98 / ME and other compatible retro PC operating systems"
         ],
         [
+          "A7800",
+          "https://github.com/7800-devtools/a7800",
+          "Atari 7800; standalone emulator and development/debugging features"
+        ],
+        [
           "AppleWin",
           "https://github.com/AppleWin/AppleWin",
           "Apple II / II+ / IIe; vintage computers"
@@ -10096,6 +10101,41 @@
           "Basilisk II",
           "https://basilisk.cebix.net/",
           "Apple Macintosh (68K); classic Mac OS; vintage computers"
+        ],
+        [
+          "Beetle Cygne",
+          "https://docs.libretro.com/guides/core-list/",
+          "Bandai WonderSwan (WS); WonderSwan Color (WSC); Libretro core (core list reference)"
+        ],
+        [
+          "Beetle NeoPop",
+          "https://docs.libretro.com/guides/core-list/",
+          "SNK Neo Geo Pocket (NGP); Neo Geo Pocket Color (NGPC); Libretro core (core list reference)"
+        ],
+        [
+          "Beetle PC-FX",
+          "https://docs.libretro.com/library/beetle_pc_fx/",
+          "NEC PC-FX; Libretro core for RetroArch"
+        ],
+        [
+          "Beetle PCE",
+          "https://docs.libretro.com/guides/core-list/",
+          "NEC PC Engine (PCE / TurboGrafx-16 / TG16); SuperGrafx; PC Engine CD; Libretro core (core list reference)"
+        ],
+        [
+          "Beetle VB",
+          "https://docs.libretro.com/library/beetle_vb/",
+          "Nintendo Virtual Boy; Libretro core for RetroArch"
+        ],
+        [
+          "BGB",
+          "https://bgb.bircd.org/",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB)"
+        ],
+        [
+          "BigPEmu",
+          "https://www.richwhitehouse.com/jaguar/",
+          "Atari Jaguar; Atari Jaguar CD; standalone emulator; commercial"
         ],
         [
           "bsnes",
@@ -10138,6 +10178,46 @@
           "Nintendo Switch (NSW)"
         ],
         [
+          "Exodus",
+          "https://www.exodusemulator.com/",
+          "Sega Genesis (Mega Drive / MD); cycle-accurate video emulation and debugging; legacy project"
+        ],
+        [
+          "FCEUX",
+          "https://github.com/TASEmulators/fceux",
+          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
+        ],
+        [
+          "FreeIntv",
+          "https://docs.libretro.com/library/freeintv/",
+          "Mattel Intellivision; Libretro core for RetroArch; no Intellivoice or ECS support"
+        ],
+        [
+          "Gambatte",
+          "https://github.com/libretro/gambatte-libretro",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); accuracy-focused Libretro core"
+        ],
+        [
+          "Gearboy",
+          "https://github.com/drhelius/Gearboy",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB); standalone and Libretro core"
+        ],
+        [
+          "Geargrafx",
+          "https://docs.libretro.com/library/geargrafx/",
+          "NEC PC Engine (PCE / TurboGrafx-16 / TG16); SuperGrafx; Libretro core"
+        ],
+        [
+          "Gopher64",
+          "https://github.com/gopher64/gopher64",
+          "Nintendo 64 (N64); modern standalone emulator, successor project by the simple64 developer"
+        ],
+        [
+          "Handy",
+          "https://github.com/libretro/libretro-handy",
+          "Atari Lynx; Libretro core for RetroArch"
+        ],
+        [
           "Hypseus Singe",
           "https://github.com/DirtBagXon/hypseus-singe",
           "Arcade; LaserDisc arcade games; Daphne / Singe game engines"
@@ -10153,14 +10233,49 @@
           "Sony PlayStation 5 (PS5) (open-source translation layer; compatibility varies); Windows and Linux; experimental macOS support"
         ],
         [
+          "melonDS",
+          "https://github.com/melonDS-emu/melonDS",
+          "Nintendo DS (NDS); Nintendo DSi; Nintendo DS Lite"
+        ],
+        [
+          "Mupen 64 Plus",
+          "https://mupen64plus.org/",
+          "Nintendo 64 (N64); Nintendo 64DD (N64DD) (64DD compatibility varies)"
+        ],
+        [
+          "NanoBoyAdvance",
+          "https://github.com/nba-emu/NanoBoyAdvance",
+          "Nintendo Game Boy Advance (GBA); cycle-accurate standalone emulator"
+        ],
+        [
+          "Nestopia",
+          "https://nestopia.sourceforge.net/",
+          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
+        ],
+        [
           "NetherSX2",
           "https://github.com/Trixarian/NetherSX2-patch",
           "Sony PlayStation 2 (PS2); Android; AetherSX2 community patch project (not an independent emulator)"
         ],
         [
+          "Nintendulator",
+          "https://www.qmtpro.com/~nes/nintendulator/",
+          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS)"
+        ],
+        [
+          "O2EM",
+          "https://docs.libretro.com/library/o2em/",
+          "Magnavox Odyssey 2 / Philips Videopac+; Libretro core for RetroArch"
+        ],
+        [
           "Opera",
           "https://github.com/libretro/opera-libretro",
           "3DO Interactive Multiplayer; Libretro core (RetroArch)"
+        ],
+        [
+          "Panda3DS",
+          "https://panda3ds.com/",
+          "Nintendo 3DS (N3DS); HLE emulator; experimental compatibility"
         ],
         [
           "PCem",
@@ -10183,14 +10298,34 @@
           "Sony PlayStation (PS1 / PSX)"
         ],
         [
+          "PokeMini",
+          "https://docs.libretro.com/library/pokemini/",
+          "Nintendo Pokémon Mini; Libretro core for RetroArch"
+        ],
+        [
           "PPSSPP",
           "https://www.ppsspp.org/",
           "Sony PlayStation Portable (PSP)"
         ],
         [
+          "Project 64",
+          "https://www.pj64-emu.com/?ref=retrododo.com",
+          "Nintendo 64 (N64); Nintendo 64DD (N64DD)"
+        ],
+        [
+          "puNES",
+          "https://github.com/punesemu/puNES",
+          "Nintendo Entertainment System (NES / Famicom); Famicom Disk System (FDS)"
+        ],
+        [
           "ReDream",
           "https://redream.io/?ref=retrododo.com/",
           "Sega Dreamcast (DC)"
+        ],
+        [
+          "Rosalie’s Mupen",
+          "https://github.com/Rosalie241/RMG",
+          "Nintendo 64 (N64); Nintendo 64DD (N64DD) (64DD compatibility varies)"
         ],
         [
           "RPCS3",
@@ -10203,6 +10338,11 @@
           "Nintendo Switch (NSW); Ryujinx continuation; community fork"
         ],
         [
+          "SameBoy",
+          "https://sameboy.github.io/",
+          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB); Nintendo Super Game Boy 2 (SGB2)"
+        ],
+        [
           "shadPS4",
           "https://github.com/shadps4-emu/shadPS4",
           "Sony PlayStation 4 (PS4) (experimental; compatibility varies)"
@@ -10213,6 +10353,11 @@
           "Apple Macintosh (PowerPC); classic Mac OS; vintage computers"
         ],
         [
+          "Snes9x",
+          "https://www.snes9x.com/?ref=retrododo.com",
+          "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo"
+        ],
+        [
           "Stella",
           "https://stella-emu.github.io/",
           "Atari 2600 (VCS)"
@@ -10221,6 +10366,16 @@
           "Supermodel",
           "https://github.com/trzy/Supermodel",
           "Sega Model 3 (Arcade)"
+        ],
+        [
+          "VecX",
+          "https://docs.libretro.com/library/vecx/",
+          "GCE Vectrex; Libretro core for RetroArch"
+        ],
+        [
+          "Virtual Jaguar",
+          "https://github.com/libretro/virtualjaguar-libretro",
+          "Atari Jaguar; Atari Jaguar CD; Libretro core and standalone app"
         ],
         [
           "Vita3K",
@@ -10248,6 +10403,11 @@
           "Sega Saturn; standalone emulator; work in progress"
         ],
         [
+          "ZSNES",
+          "https://www.zsnes.com/",
+          "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo (legacy; partial accessory compatibility)"
+        ],
+        [
           "MULTI-PLATFORM EMULATORS"
         ],
         [
@@ -10264,16 +10424,6 @@
           "Atari800",
           "https://atari800.github.io/",
           "Atari 400 / 800 / XL / XE; Atari 5200; Atari 8-bit computers; vintage computers"
-        ],
-        [
-          "BGB",
-          "https://bgb.bircd.org/",
-          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB)"
-        ],
-        [
-          "BigPEmu",
-          "https://www.richwhitehouse.com/jaguar/",
-          "Atari Jaguar; Atari Jaguar CD; standalone emulator; commercial"
         ],
         [
           "BizHawk",
@@ -10311,11 +10461,6 @@
           "IBM PC compatibles (x86); MS-DOS (DOS); Windows 3.x / 95 / 98 / ME; NEC PC-98; vintage computers"
         ],
         [
-          "FCEUX",
-          "https://github.com/TASEmulators/fceux",
-          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
-        ],
-        [
           "Final Burn Alpha",
           "https://www.emulator-zone.com/doc.php/arcade/finalburnalpha.html",
           "Arcade; Capcom CPS-1 / CPS-2 / CPS-3; SNK Neo Geo MVS / AES; IGS PGM; Cave; Konami; Sega System boards; Taito; Toaplan; Sega Genesis (Mega Drive / MD); Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; ColecoVision; MSX; NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC SuperGrafx; SNK Neo Geo CD (experimental, build-dependent); Console drivers vary by build"
@@ -10334,11 +10479,6 @@
           "FS-UAE",
           "https://fs-uae.net/",
           "Commodore Amiga; Amiga CD32; CDTV; vintage computers"
-        ],
-        [
-          "Gearboy",
-          "https://github.com/drhelius/Gearboy",
-          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB); standalone and Libretro core"
         ],
         [
           "Gearcoleco",
@@ -10386,11 +10526,6 @@
           "Apple II / II+ / IIe; Atari Lynx; SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Virtual Boy; NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC PC Engine CD (PCE CD / TurboGrafx-CD); NEC SuperGrafx; NEC PC-FX; Sega Game Gear (GG); Sega Genesis (Mega Drive / MD); Sega Master System (SMS / Mark III); Sega Saturn; Sony PlayStation (PS1 / PSX)"
         ],
         [
-          "melonDS",
-          "https://github.com/melonDS-emu/melonDS",
-          "Nintendo DS (NDS); Nintendo DSi; Nintendo DS Lite"
-        ],
-        [
           "Mesen",
           "https://www.mesen.ca/\nhttps://github.com/SourMesen/Mesen2/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo; Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC PC Engine CD (PCE CD / TurboGrafx-CD); NEC SuperGrafx; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; ColecoVision; Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); Benesse Pocket Challenge V2"
@@ -10401,24 +10536,9 @@
           "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA)"
         ],
         [
-          "Mupen 64 Plus",
-          "https://mupen64plus.org/",
-          "Nintendo 64 (N64); Nintendo 64DD (N64DD) (64DD compatibility varies)"
-        ],
-        [
           "Nemulator",
           "https://github.com/jslepicka/nemulator",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega Genesis (Mega Drive / MD); NEC PC Engine (PCE / TurboGrafx-16 / TG16); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Arcade (Pac-Man / Ms. Pac-Man / Space Invaders)"
-        ],
-        [
-          "Nestopia",
-          "https://nestopia.sourceforge.net/",
-          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
-        ],
-        [
-          "Nintendulator",
-          "https://www.qmtpro.com/~nes/nintendulator/",
-          "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS)"
         ],
         [
           "openMSX",
@@ -10436,34 +10556,14 @@
           "Sony PlayStation 2 (PS2); Namco System 2x6 (Arcade, experimental)"
         ],
         [
-          "Project 64",
-          "https://www.pj64-emu.com/?ref=retrododo.com",
-          "Nintendo 64 (N64); Nintendo 64DD (N64DD)"
-        ],
-        [
           "Provenance",
           "https://github.com/Provenance-Emu/Provenance",
           "Multisystem; iOS / iPadOS / tvOS / macOS; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo 64 (N64); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo DS (NDS); Nintendo DSi; Nintendo 3DS (N3DS); Nintendo GameCube (GC / GCN); Nintendo Wii; Nintendo Virtual Boy; Nintendo Famicom Disk System (FDS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sega SG-1000; Sega 32X; Sega Saturn; Sega Dreamcast (DC); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Atari, Bandai, NEC and SNK systems; system and core availability varies by build and device"
         ],
         [
-          "puNES",
-          "https://github.com/punesemu/puNES",
-          "Nintendo Entertainment System (NES / Famicom); Famicom Disk System (FDS)"
-        ],
-        [
-          "Rosalie’s Mupen",
-          "https://github.com/Rosalie241/RMG",
-          "Nintendo 64 (N64); Nintendo 64DD (N64DD) (64DD compatibility varies)"
-        ],
-        [
           "RPCSX",
           "https://github.com/RPCSX/rpcsx",
           "Sony PlayStation 4 (PS4); Sony PlayStation 5 (PS5); experimental emulator; Linux"
-        ],
-        [
-          "SameBoy",
-          "https://sameboy.github.io/",
-          "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Super Game Boy (SGB); Nintendo Super Game Boy 2 (SGB2)"
         ],
         [
           "ScummVM",
@@ -10476,11 +10576,6 @@
           "Sony PlayStation 5 (PS5) (experimental; compatibility varies); Sony PlayStation 4 (PS4) (in development); Windows, Linux, macOS"
         ],
         [
-          "Snes9x",
-          "https://www.snes9x.com/?ref=retrododo.com",
-          "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo"
-        ],
-        [
           "TeknoParrot",
           "https://teknoparrot.com/en/\nhttps://github.com/teknogods",
           "Arcade (selected games; native PC game loader and emulation); Sega ALLS, Europa-R, Lindbergh, Nu, RingEdge, RingEdge 2, RingWide, Chihiro, System 32 / Multi 32; Namco BNA1, ES1, ES3, ES4, N2, Super System 22; Taito Type X / X2 / X3 / X4 / Zero, NESiCAxLive; Capcom CPS-1; Konami PC-based, Raw Thrills, Global VR, Examu eX-Board, Gaelco PC-based; additional boards in official compatibility list"
@@ -10489,11 +10584,6 @@
           "VICE",
           "https://vice-emu.sourceforge.io/",
           "Commodore 64 (C64); Commodore 128 (C128); VIC-20; PET; Plus/4; CBM-II; vintage computers"
-        ],
-        [
-          "Virtual Jaguar",
-          "https://github.com/libretro/virtualjaguar-libretro",
-          "Atari Jaguar; Atari Jaguar CD; Libretro core and standalone app"
         ],
         [
           "Visual Boy Advance",
@@ -10511,9 +10601,322 @@
           "Microsoft Xbox (Original Xbox / Xbox 1); Sega Chihiro arcade hardware; Windows, Linux and Xbox Series X|S Developer Mode"
         ],
         [
-          "ZSNES",
-          "https://www.zsnes.com/",
-          "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo (legacy; partial accessory compatibility)"
+          "EMULATORS ON CONSOLES"
+        ],
+        [
+          "Nintendo 3DS / 2DS — nds-bootstrap",
+          "https://github.com/DS-Homebrew/nds-bootstrap",
+          "Host: Nintendo 3DS / 2DS. Native DS/DSi software loader, not an emulator; compatible custom firmware."
+        ],
+        [
+          "Nintendo 3DS / 2DS — open_agb_firm",
+          "https://github.com/profi200/open_agb_firm",
+          "Host: Nintendo 3DS / 2DS. GBA native hardware loader, not an emulator; requires compatible custom firmware."
+        ],
+        [
+          "Nintendo 3DS / 2DS — Red Viper",
+          "https://github.com/skyfloogle/red-viper",
+          "Host: Nintendo 3DS / 2DS. Virtual Boy; stereoscopic 3D support; homebrew."
+        ],
+        [
+          "Nintendo 3DS / 2DS — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Nintendo 3DS / 2DS. Multisystem homebrew; NES, SNES, Game Boy, Genesis and other available cores; New 3DS models offer better performance. Requires homebrew-capable firmware."
+        ],
+        [
+          "Nintendo 64 — N64FlashcartMenu emulator guide",
+          "https://github.com/n64brew/N64FlashcartMenu/blob/main/docs/18_emulators.md",
+          "Host: Nintendo 64. Reference for console-native emulator options supported by N64FlashcartMenu; individual emulator compatibility varies."
+        ],
+        [
+          "Nintendo 64 — Neon64",
+          "https://hcs64.com/neon64.html",
+          "Host: Nintendo 64. NES / Famicom emulator on original N64 hardware; homebrew-capable flashcart or equivalent required; compatibility varies."
+        ],
+        [
+          "Nintendo DS — GameYob",
+          "https://github.com/Stewmath/GameYob",
+          "Host: Nintendo DS. Game Boy and Game Boy Color emulator; compatible flashcart or homebrew setup."
+        ],
+        [
+          "Nintendo DS — nds-bootstrap",
+          "https://github.com/DS-Homebrew/nds-bootstrap",
+          "Host: Nintendo DS. DS/DSi native software loader, not an emulator; flashcart or DSi SD card homebrew as appropriate."
+        ],
+        [
+          "Nintendo DS — NesDS",
+          "https://github.com/DS-Homebrew/NesDS",
+          "Host: Nintendo DS. NES / Famicom emulator; compatible flashcart or homebrew setup."
+        ],
+        [
+          "Nintendo DSi — GameYob",
+          "https://github.com/Stewmath/GameYob",
+          "Host: Nintendo DSi. Game Boy and Game Boy Color emulator; compatible flashcart or homebrew setup."
+        ],
+        [
+          "Nintendo DSi — nds-bootstrap",
+          "https://github.com/DS-Homebrew/nds-bootstrap",
+          "Host: Nintendo DSi. DS/DSi native software loader, not an emulator; flashcart or DSi SD card homebrew as appropriate."
+        ],
+        [
+          "Nintendo DSi — NesDS",
+          "https://github.com/DS-Homebrew/NesDS",
+          "Host: Nintendo DSi. NES / Famicom emulator; compatible flashcart or homebrew setup."
+        ],
+        [
+          "Nintendo Entertainment System (NES) — Legacy hardware reference",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_third-generation_consoles",
+          "Host: Nintendo Entertainment System (NES). Experimental or very limited cross-system emulation on original 8-bit hardware; no general-purpose emulator recommended. Reference only."
+        ],
+        [
+          "Nintendo Game Boy Advance — Goomba Color",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_Game_Boy_Advance",
+          "Host: Nintendo Game Boy Advance. Game Boy / Game Boy Color emulator; legacy homebrew; reference page; flashcart required."
+        ],
+        [
+          "Nintendo Game Boy Advance — PocketNES",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_Game_Boy_Advance",
+          "Host: Nintendo Game Boy Advance. NES / Famicom emulator; legacy console-native software, reference page with options; flashcart required."
+        ],
+        [
+          "Nintendo Game Boy Color — GB-8",
+          "https://github.com/Ashiepaws/GB-8",
+          "Host: Nintendo Game Boy Color. CHIP-8 interpreter; experimental retro homebrew for Game Boy Color; requires homebrew-capable cartridge."
+        ],
+        [
+          "Nintendo Game Boy — Homebrew emulator reference",
+          "https://www.gamebrew.org/wiki/List_of_GB_homebrew_emulators",
+          "Host: Nintendo Game Boy. Small selection of CHIP-8 and experimental interpreter projects; verify original Game Boy versus Color requirements. Reference only."
+        ],
+        [
+          "Nintendo GameCube — FCE Ultra GX",
+          "https://github.com/dborth/fceugx",
+          "Host: Nintendo GameCube. NES / Famicom; GameCube homebrew build."
+        ],
+        [
+          "Nintendo GameCube — Genesis Plus GX",
+          "https://www.gamebrew.org/wiki/Genesis_Plus_GX_Wii",
+          "Host: Nintendo GameCube. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear and SG-1000; native GameCube/Wii homebrew builds."
+        ],
+        [
+          "Nintendo GameCube — Not64",
+          "https://github.com/extremscorner/not64",
+          "Host: Nintendo GameCube. Nintendo 64 emulator; GameCube port; compatibility and speed vary."
+        ],
+        [
+          "Nintendo GameCube — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Nintendo GameCube. Multisystem homebrew; 8/16-bit systems, core availability varies; homebrew-capable console required."
+        ],
+        [
+          "Nintendo Switch 2 — Console-specific emulator reference",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_Nintendo_Switch_2",
+          "Host: Nintendo Switch 2. Experimental homebrew options documented by the community; compatibility and firmware requirements are evolving. Reference, not a guaranteed install or universal recommendation."
+        ],
+        [
+          "Nintendo Switch — PPSSPP Community Build",
+          "https://github.com/SirSamael/ppsspp-switch-community-build",
+          "Host: Nintendo Switch. PSP; unofficial Switch homebrew port; check firmware and build compatibility."
+        ],
+        [
+          "Nintendo Switch — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Nintendo Switch. Multisystem Switch homebrew; NES, SNES, Game Boy, GBA, N64, Genesis and available cores; compatible homebrew firmware required."
+        ],
+        [
+          "Nintendo Wii U — Nintendont",
+          "https://github.com/FIX94/Nintendont",
+          "Host: Nintendo Wii U. GameCube games via Wii U vWii mode; compatibility loader, not full emulation."
+        ],
+        [
+          "Nintendo Wii U — Not64",
+          "https://github.com/extremscorner/not64",
+          "Host: Nintendo Wii U. Nintendo 64 via vWii; Wii-mode homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo Wii U — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Nintendo Wii U. Multisystem native Wii U port; classic systems; homebrew-capable Wii U required."
+        ],
+        [
+          "Nintendo Wii U — WiiStation",
+          "https://github.com/saulfabregwiivc/WiiStation",
+          "Host: Nintendo Wii U. PlayStation (PS1 / PSX) via vWii; compatibility varies."
+        ],
+        [
+          "Nintendo Wii — FCE Ultra GX",
+          "https://github.com/dborth/fceugx",
+          "Host: Nintendo Wii. NES / Famicom; Wii build."
+        ],
+        [
+          "Nintendo Wii — Genesis Plus GX",
+          "https://www.gamebrew.org/wiki/Genesis_Plus_GX_Wii",
+          "Host: Nintendo Wii. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear and SG-1000; native GameCube/Wii homebrew builds."
+        ],
+        [
+          "Nintendo Wii — Nintendont",
+          "https://github.com/FIX94/Nintendont",
+          "Host: Nintendo Wii. GameCube game loader using compatible hardware, not full emulation; requires Wii homebrew."
+        ],
+        [
+          "Nintendo Wii — Not64",
+          "https://github.com/extremscorner/not64",
+          "Host: Nintendo Wii. Nintendo 64; compatibility varies."
+        ],
+        [
+          "Nintendo Wii — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Nintendo Wii. Multisystem homebrew; classic consoles and arcade cores where available; Homebrew Channel or equivalent required."
+        ],
+        [
+          "Nintendo Wii — Visual Boy Advance GX",
+          "https://github.com/saulfabregwiivc/VBAGX",
+          "Host: Nintendo Wii. Game Boy / Color / Advance; Wii homebrew build."
+        ],
+        [
+          "Nintendo Wii — WiiStation",
+          "https://github.com/saulfabregwiivc/WiiStation",
+          "Host: Nintendo Wii. PlayStation (PS1 / PSX); Wii homebrew port; compatibility varies."
+        ],
+        [
+          "Original Xbox — Console-specific emulator reference",
+          "https://consolemods.org/wiki/Xbox%3AApps",
+          "Host: Original Xbox. Classic console and arcade emulators for modified original Xbox hardware; guide and application resources."
+        ],
+        [
+          "PlayStation (PS1) — It Might Be NES",
+          "https://www.psx-place.com/resources/it-might-be-nes.400/",
+          "Host: PlayStation (PS1). NES / Famicom; legacy homebrew emulator for original PlayStation; requires a compatible method to run homebrew."
+        ],
+        [
+          "PlayStation 2 — Console-specific emulator reference",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_PlayStation_2",
+          "Host: PlayStation 2. Additional PS2-hosted standalone options for classic consoles; compatibility and availability vary."
+        ],
+        [
+          "PlayStation 2 — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: PlayStation 2. Multisystem PS2 homebrew port; older systems; limited performance and available cores; homebrew-capable PS2 required."
+        ],
+        [
+          "PlayStation 3 — Built-in PlayStation compatibility",
+          "https://emulation.gametechwiki.com/index.php/Official_emulators",
+          "Host: PlayStation 3. PS3 games run natively; PS1 playback is built in, PS2 support depends on model and title, PSP support is limited to supported releases. Not a general emulator download."
+        ],
+        [
+          "PlayStation 3 — RetroArch CE",
+          "https://github.com/crystalct/RetroArch_PSX_CE",
+          "Host: PlayStation 3. Unofficial community PS3 build; NES, SNES, Game Boy, GBA, Genesis and available arcade cores; CFW/HEN-compatible system required; legacy community release."
+        ],
+        [
+          "PlayStation 4 — RetroArch",
+          "https://github.com/sealedace/retroarch-ps4",
+          "Host: PlayStation 4. Unofficial PS4 port; classic systems through available cores; supported homebrew firmware required; community rebuild of the PS4 port."
+        ],
+        [
+          "PlayStation 5 — Console-specific emulator reference",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_PlayStation_5",
+          "Host: PlayStation 5. Experimental PS5 homebrew ports; firmware and exploit support vary. PS5 and supported PS4 games run natively; no general PS3 compatibility implied. Reference, not a guaranteed install."
+        ],
+        [
+          "PlayStation 5 — PSXS5",
+          "https://github.com/SynoPiia/PSXS5",
+          "Host: PlayStation 5. PlayStation (PS1 / PSX) emulator for compatible homebrew-enabled PS5 firmware; experimental project; check project requirements."
+        ],
+        [
+          "PlayStation 5 — snes9xPS5",
+          "https://github.com/MisterTemaki/snes9xPS5",
+          "Host: PlayStation 5. SNES / Super Famicom homebrew port; requires compatible homebrew-enabled PS5 firmware."
+        ],
+        [
+          "PlayStation Portable (PSP) — DaedalusX64",
+          "https://github.com/DaedalusX64/daedalus",
+          "Host: PlayStation Portable (PSP). Nintendo 64 emulator for PSP; game performance varies; homebrew."
+        ],
+        [
+          "PlayStation Portable (PSP) — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: PlayStation Portable (PSP). Multisystem PSP port; classic 8/16-bit systems where cores are available; homebrew-capable PSP required."
+        ],
+        [
+          "PlayStation Vita / TV — Adrenaline",
+          "https://github.com/TheOfficialFloW/Adrenaline",
+          "Host: PlayStation Vita / TV. PSP and compatible PS1 games through the Vita built-in PSP environment; requires Vita homebrew."
+        ],
+        [
+          "PlayStation Vita / TV — DaedalusX64 Vita",
+          "https://github.com/Rinnegatamante/DaedalusX64-vitaGL",
+          "Host: PlayStation Vita / TV. Nintendo 64; native Vita homebrew port; compatibility varies."
+        ],
+        [
+          "PlayStation Vita / TV — Flycast Vita",
+          "https://github.com/Rinnegatamante/flycast-vita",
+          "Host: PlayStation Vita / TV. Dreamcast, Naomi and Atomiswave; demanding titles and performance vary on Vita."
+        ],
+        [
+          "PlayStation Vita / TV — RetroArch",
+          "https://docs.libretro.com/guides/install-psv/",
+          "Host: PlayStation Vita / TV. Multisystem Vita port; classic systems and available cores; homebrew-capable Vita required."
+        ],
+        [
+          "Sega Dreamcast — Console-specific emulator reference",
+          "https://dreamcast.wiki/Emulators_on_Dreamcast",
+          "Host: Sega Dreamcast. Additional Dreamcast-native homebrew emulators; legacy projects and compatibility limitations."
+        ],
+        [
+          "Sega Dreamcast — DreamSNES",
+          "https://dreamcast.wiki/DreamSNES",
+          "Host: Sega Dreamcast. SNES / Super Famicom; legacy Dreamcast homebrew port; speed varies."
+        ],
+        [
+          "Sega Dreamcast — NesterDC",
+          "https://dreamcast.wiki/NesterDC",
+          "Host: Sega Dreamcast. NES / Famicom; legacy Dreamcast homebrew emulator."
+        ],
+        [
+          "Sega Master System — Legacy hardware reference",
+          "https://emulation.gametechwiki.com/index.php/Emulators_on_Master_System",
+          "Host: Sega Master System. Original 8-bit hardware has very limited cross-system emulation; no general-purpose emulator recommended. Reference only."
+        ],
+        [
+          "Sega Saturn — Homebrew emulator reference",
+          "https://www.segasaturnshiro.com/saturn-community-projects/sega-saturn-homebrew-software/",
+          "Host: Sega Saturn. Community Saturn homebrew library lists CHIP-8 and PICO-8 interpreter projects; limited scope, not general-purpose console emulation."
+        ],
+        [
+          "Super Nintendo (SNES) — Project Nested",
+          "https://github.com/Myself086/Project-Nested",
+          "Host: Super Nintendo (SNES). NES emulator running on original SNES hardware; limited mapper and title compatibility; homebrew-capable cartridge or equivalent required."
+        ],
+        [
+          "Xbox 360 — Console-specific emulator reference",
+          "https://consolemods.org/wiki/Xbox_360%3AEmulators",
+          "Host: Xbox 360. NES, SNES, Genesis and other homebrew emulator options; generally requires a compatible modified console; reference with individual projects."
+        ],
+        [
+          "Xbox 360 — Mupen64-360",
+          "https://github.com/gligli/mupen64-360",
+          "Host: Xbox 360. Nintendo 64; legacy libxenon homebrew port; compatible modified hardware required; compatibility varies."
+        ],
+        [
+          "Xbox 360 — Original Xbox compatibility",
+          "https://consolemods.org/wiki/Xbox_360%3AOriginal_Xbox_Games",
+          "Host: Xbox 360. Built-in original Xbox compatibility; only supported titles on stock hardware, expanded compatibility on suitable modified hardware; not a general Xbox 360 emulator."
+        ],
+        [
+          "Xbox One — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Xbox One. Multisystem UWP build; classic consoles, PlayStation and other available cores; Developer Mode required. Core performance and availability vary by model."
+        ],
+        [
+          "Xbox Series X / S — RetroArch",
+          "https://retroarch.com/platforms.html",
+          "Host: Xbox Series X / S. Multisystem UWP build; classic consoles, PlayStation and other available cores; Developer Mode required. Core performance and availability vary by model."
+        ],
+        [
+          "Xbox Series X / S — XBased",
+          "https://xbased-emu.com/",
+          "Host: Xbox Series X / S. Original Xbox and Sega Chihiro; Xbox Series Developer Mode build; experimental compatibility."
         ],
         [
           "FRONTENDS & ALL-IN-ONE SYSTEMS"
