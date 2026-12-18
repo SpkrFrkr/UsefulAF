@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.4",
+  "version": "2.8.6",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2643,
+  "contentRows": 2646,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -7353,6 +7353,25 @@
           "Community rhythm game inspired by Guitar Hero."
         ],
         [
+          "Clone Hero Song Resources"
+        ],
+        [
+          "",
+          "Resources for more songs"
+        ],
+        [
+          "",
+          "https://www.enchor.us/"
+        ],
+        [
+          "",
+          "https://rhythmverse.co/"
+        ],
+        [
+          "",
+          "https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/htmlview?usp=drive_web"
+        ],
+        [
           "Command & Conquer - Renegade"
         ],
         [
@@ -7759,6 +7778,26 @@
           "https://zo.p-insurgence.com/index.php\nhttps://www.reddit.com/r/pokemonzetaomicron/comments/60yzji/pokemon_zetaomicron_1552/"
         ],
         [
+          "Richard Burns Rally"
+        ],
+        [
+          "Richard Burns Rally",
+          "https://www.rallysimfans.hu/rbr/index.php",
+          "Community rally simulator installations, launchers and multiplayer services for the original game."
+        ],
+        [
+          "Richard Burns Rally Pro",
+          "https://www.rbrpro.org/"
+        ],
+        [
+          "Richard Burns Rally Czech",
+          "https://rbr.onlineracing.cz/index.php?lng=eng"
+        ],
+        [
+          "EasyRBR",
+          "https://www.ptd-3d.com/"
+        ],
+        [
           "Savage XR"
         ],
         [
@@ -7801,6 +7840,21 @@
         [
           "The Battle for Middle Earth – Reforged ( Fan project in development )",
           "https://bfmereforged.org/"
+        ],
+        [
+          "Resources — BFME I, II & Rise of the Witch King"
+        ],
+        [
+          "T3Online ( Offers multiplayer )",
+          "https://t3aonline.net/download/"
+        ],
+        [
+          "Secondary link with install instructions",
+          "https://forums.revora.net/topic/105190-bfme1bfme2rotwk-games-download-installation-guide/"
+        ],
+        [
+          "All-in-one BFME Launcher",
+          "https://www.moddb.com/mods/battle-for-middle-earth-patch-222/downloads/patch-222"
         ],
         [
           "The Elder Scrolls: Skyrim"
@@ -8018,23 +8072,12 @@
           "RESOURCES"
         ],
         [
-          "Clone Hero Song Resources"
+          "DoomWorld"
         ],
         [
-          "",
-          "Resources for more songs"
-        ],
-        [
-          "",
-          "https://www.enchor.us/"
-        ],
-        [
-          "",
-          "https://rhythmverse.co/"
-        ],
-        [
-          "",
-          "https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/htmlview?usp=drive_web"
+          "DoomWorld",
+          "https://www.doomworld.com/",
+          "Doom community, WADs and mods"
         ],
         [
           "Empire Earth"
@@ -8088,39 +8131,20 @@
           "https://docs.google.com/spreadsheets/d/11GE18ORmCQM5qFi6IcFljpg7ztm6Js0XZxrEFrofmLc/edit?gid=0#gid=0"
         ],
         [
-          "Richard Burns Rally"
+          "ROM Hack Plaza"
         ],
         [
-          "Richard Burns Rally",
-          "https://www.rallysimfans.hu/rbr/index.php",
-          "Community rally simulator installations, launchers and multiplayer services for the original game."
+          "ROM Hack Plaza",
+          "https://romhackplaza.org/",
+          "ROM hack catalog and patches"
         ],
         [
-          "Richard Burns Rally Pro",
-          "https://www.rbrpro.org/"
+          "RomHacking"
         ],
         [
-          "Richard Burns Rally Czech",
-          "https://rbr.onlineracing.cz/index.php?lng=eng"
-        ],
-        [
-          "EasyRBR",
-          "https://www.ptd-3d.com/"
-        ],
-        [
-          "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King"
-        ],
-        [
-          "T3Online ( Offers multiplayer )",
-          "https://t3aonline.net/download/"
-        ],
-        [
-          "Secondary link with install instructions",
-          "https://forums.revora.net/topic/105190-bfme1bfme2rotwk-games-download-installation-guide/"
-        ],
-        [
-          "All-in-one BFME Launcher",
-          "https://www.moddb.com/mods/battle-for-middle-earth-patch-222/downloads/patch-222"
+          "RomHacking",
+          "https://www.romhacking.net/",
+          "ROM hacking resources and patches"
         ],
         [
           "ZDoom / Doom Tools"
@@ -11934,11 +11958,6 @@
           "EMULATOR RESOURCES"
         ],
         [
-          "DoomWorld",
-          "https://www.doomworld.com/",
-          "Doom community, WADs and mods"
-        ],
-        [
           "Emulation General Wiki",
           "https://emulation.gametechwiki.com/",
           "Emulator directory; multisystem compatibility reference and setup guides"
@@ -11952,16 +11971,6 @@
           "Emulator Zone",
           "https://www.emulator-zone.com/",
           "Emulator directory"
-        ],
-        [
-          "ROM Hack Plaza",
-          "https://romhackplaza.org/",
-          "ROM hack catalog and patches"
-        ],
-        [
-          "RomHacking",
-          "https://www.romhacking.net/",
-          "ROM hacking resources and patches"
         ],
         [
           "ROM PATCHERS"

@@ -295,7 +295,9 @@ const GAME_BANNERS = {
     "Demonheart ( NSFW )",
     "The Wink & Kiss ( NSFW )",
     "Tales from the Lake of Sorrows",
-    "RUN THESE NEXT 2 TOGETHER"
+    "RUN THESE NEXT 2 TOGETHER",
+    "Clone Hero Song Resources",
+    "Resources — BFME I, II & Rise of the Witch King"
   ],
   "customUrls": {
     "Age of Empires III: The Asian Dynasties": [
@@ -717,6 +719,9 @@ const GAME_BANNERS = {
     ]
   },
   "localFallbacks": {
+    "DoomWorld": "./site-content/assets/library/rom/doomworld-resource.svg",
+    "ROM Hack Plaza": "./site-content/assets/library/rom/rom-hack-plaza-resource.svg",
+    "RomHacking": "./site-content/assets/library/rom/romhacking-resource.svg",
     "YARG": "./site-content/assets/library/rom/yarg.svg",
     "OpenTOMB ( Tomb Raider 1-5 )": "./site-content/assets/library/rom/opentomb.svg",
     "Pokémon Red / Blue / Yellow Version": "./site-content/assets/banners/pokemon-rby-group.png",

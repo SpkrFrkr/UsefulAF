@@ -378,20 +378,24 @@
       "category": "FAN GAMES",
       "collection": "Clone Hero",
       "original_row_indices": [
-        16
-      ],
-      "basis": "Community rhythm game inspired by Guitar Hero."
-    },
-    {
-      "category": "RESOURCES",
-      "collection": "Clone Hero Song Resources",
-      "original_row_indices": [
+        16,
         17,
         18,
         19,
         20
       ],
-      "basis": "Existing project links and collection type; grouped by base game."
+      "basis": "Community rhythm game inspired by Guitar Hero.",
+      "preview_sections": [
+        {
+          "heading": "Clone Hero Song Resources",
+          "original_row_indices": [
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
     },
     {
       "category": "FAN GAMES",
@@ -480,7 +484,7 @@
       "basis": "Existing project links and collection type; grouped by base game."
     },
     {
-      "category": "RESOURCES",
+      "category": "FAN GAMES",
       "collection": "Richard Burns Rally",
       "original_row_indices": [
         202,
@@ -488,7 +492,7 @@
         204,
         205
       ],
-      "basis": "Community rally simulator installations, launchers and multiplayer services for the original game."
+      "basis": "Community rally simulator installations, launchers and multiplayer services for the original game. Grouped as playable community versions in Fan Games, without a separate resources divider."
     },
     {
       "category": "FAN GAMES",
@@ -507,22 +511,25 @@
       "basis": "Open-source enhanced engine/reimplementation; requires the original Sonic 3 & Knuckles ROM."
     },
     {
-      "category": "RESOURCES",
-      "collection": "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King",
+      "category": "FAN GAMES",
+      "collection": "The Battle for Middle Earth – Reforged",
       "original_row_indices": [
+        249,
         246,
         247,
         248
       ],
-      "basis": "Existing project links and collection type; grouped by base game."
-    },
-    {
-      "category": "FAN GAMES",
-      "collection": "The Battle for Middle Earth – Reforged",
-      "original_row_indices": [
-        249
-      ],
-      "basis": "Existing project links and collection type; grouped by base game."
+      "basis": "Existing project links and collection type; grouped by base game.",
+      "preview_sections": [
+        {
+          "heading": "Resources — BFME I, II & Rise of the Witch King",
+          "original_row_indices": [
+            246,
+            247,
+            248
+          ]
+        }
+      ]
     },
     {
       "category": "OPEN SOURCE GAMES",
@@ -692,6 +699,21 @@
         250
       ],
       "basis": "Open-source team-based FPS/RTS game."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "DoomWorld",
+      "basis": "Moved from EMULATOR RESOURCES to ROMHACKS & FAN GAMES / RESOURCES in 2.8.5; original link and details preserved."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "ROM Hack Plaza",
+      "basis": "Moved from EMULATOR RESOURCES to ROMHACKS & FAN GAMES / RESOURCES in 2.8.5; original link and details preserved."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "RomHacking",
+      "basis": "Moved from EMULATOR RESOURCES to ROMHACKS & FAN GAMES / RESOURCES in 2.8.5; original link and details preserved."
     }
   ],
   "additional_notes": [

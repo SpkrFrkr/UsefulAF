@@ -15,7 +15,7 @@ for(const child of [...es.relatedResources,...retro.relatedResources]){assert.ok
 const preview=element('aside');ctx.hbRelatedResourcePreview(preview,retro);assert.equal(preview.children[0].textContent,'Resources');
 for(const [i,child] of retro.relatedResources.entries()){const block=preview.children[i+1];assert.equal(block.children[0].textContent,child.name);const li=block.children[1].children[0];assert.equal(li.children[0].href,child.url);assert.equal(li.children[1].textContent,child.spec);}
 const orphan={name:'EmuDeck',urls:['https://www.emudeck.com/'],category:'FRONTENDS / ALL-IN-ONE SYSTEMS'};assert.equal(ctx.hbGroupEmuResources([orphan])[0],orphan);
-const publicNames=entries.filter(e=>e.category==='EMULATOR RESOURCES').map(e=>e.name);assert.deepEqual(publicNames,['DoomWorld','Emulation General Wiki','Emulation King','Emulator Zone','ROM Hack Plaza','RomHacking']);
+const publicNames=entries.filter(e=>e.category==='EMULATOR RESOURCES').map(e=>e.name);assert.deepEqual(publicNames,['Emulation General Wiki','Emulation King','Emulator Zone']);
 const secret=JSON.parse(read('secret-data.js').replace(/^window\.UAF_SECRET_ARCHIVE\s*=\s*/,'').trim().replace(/;$/,''));
 assert.ok(!secret.sheets[0].rows.some(r=>['ROMHACKS / DOOM WADS','DoomWorld','ROM Hack Plaza','RomHacking'].includes(r[0])));
-console.log('PASS: four related resources grouped, links/details stay beneath their own titles, three directories moved to public resources; no orphan rows lost.');
+console.log('PASS: four related resources grouped, links/details stay beneath their own titles, ROM directories excluded from Emulator Resources; no orphan rows lost.');
