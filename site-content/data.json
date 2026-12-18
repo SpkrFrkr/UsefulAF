@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.6",
+  "version": "2.8.7",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2646,
+  "contentRows": 2647,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -8881,12 +8881,6 @@
           "Steam achievement management utility"
         ],
         [
-          "SteamDB",
-          "https://steamdb.info",
-          "",
-          "Steam catalog, price history and game statistics"
-        ],
-        [
           "SteamHunters",
           "https://steamhunters.com",
           "",
@@ -9359,6 +9353,18 @@
           "https://makemydrivefun.com/",
           "Road trip route planner",
           "Find roadside attractions, unusual stops and scenic detours along a drive."
+        ],
+        [
+          "SteamCharts",
+          "https://steamcharts.com/",
+          "",
+          "Steam concurrent player counts, historical player trends and most-played game charts"
+        ],
+        [
+          "SteamDB",
+          "https://steamdb.info",
+          "",
+          "Steam catalog, price history and game statistics"
         ],
         [
           "WordCounter",
