@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.7",
+  "version": "2.8.9",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2647,
+  "contentRows": 2660,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -29,6 +29,16 @@
         [
           "Bloodborne",
           "https://www.nexusmods.com/bloodborne/mods/287"
+        ],
+        [
+          "Crimson Desert",
+          "https://www.nexusmods.com/crimsondesert/mods/3062",
+          "First-person mod — supplied link; project title and features not independently verified."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/crimsondesert/mods/4891",
+          "First-person mod — supplied link; project title and features not independently verified."
         ],
         [
           "Dark Souls 3",
@@ -799,6 +809,16 @@
           "https://github.com/MaxWasUnavailable/Virality"
         ],
         [
+          "Crimson Desert",
+          "https://github.com/blizz3010/CrimsonDesertCoop",
+          "CrimsonDesertCoop — unofficial two-player co-op mod; development-stage project."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/crimsondesert/mods/3814",
+          "Crimson Desert Multiplayer (CDMP) — unofficial two-player Steam co-op with room codes and a launcher; early alpha with incomplete synchronization."
+        ],
+        [
           "Crysis",
           "https://www.moddb.com/mods/crysis-co-op"
         ],
@@ -841,6 +861,11 @@
         [
           "Dark Souls 3",
           "https://www.nexusmods.com/darksouls3/mods/1895"
+        ],
+        [
+          "Days Gone",
+          "https://www.nexusmods.com/daysgone/mods/1037",
+          "Days Gone Multiplayer - Co-op Mod — free online co-op for 2–4 players; community-developed PC mod."
         ],
         [
           "Devil May Cry 5",
@@ -906,6 +931,26 @@
           "Fallout 3",
           "https://github.com/foxtacles/vaultmp\nhttps://www.nexusmods.com/fallout3/mods/17423",
           "VaultMP — multiplayer mod for Fallout 3; original GitHub repository and official Nexus page."
+        ],
+        [
+          "Fallout 4",
+          "https://www.nexusmods.com/fallout4/mods/107542",
+          "Commonwealth Online — experimental multiplayer with community-hosted dedicated servers and an in-game server browser."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/fallout4/mods/110983",
+          "F4MP - Fallout Multiplayer Mod — PC multiplayer modification for the Steam version of Fallout 4; check the project for supported game builds."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/fallout4/mods/109812",
+          "F4Multiplayer - Co-op over Steam — Steam invites, shared gameplay and voice chat; requires F4SE."
+        ],
+        [
+          "",
+          "https://fallout.mp/",
+          "Fallout MP — free PC multiplayer mod with server browsing, custom server-side game modes and scripting support."
         ],
         [
           "Fallout: New Vegas",
@@ -974,6 +1019,16 @@
         [
           "Kenshi",
           "https://github.com/nhoral/KenshiCoop"
+        ],
+        [
+          "Marvel's Spider-Man 2",
+          "https://www.nexusmods.com/marvelsspiderman2/mods/3225",
+          "The Great Web Project - Co-Op Multiplayer — early-alpha online free-roam for up to four players in Manhattan; uses Overstrike for installation."
+        ],
+        [
+          "The Last of Us: Part 2 Remastered",
+          "https://www.nexusmods.com/thelastofuspart2/mods/896",
+          "Local CO-OP (Alpha) — two-player split-screen on one PC, with separate controllers, cameras, HUDs and inventories."
         ],
         [
           "Metal Gear Solid 3: Snake Eater",
@@ -1881,6 +1936,16 @@
           "Baldurs Gate 3 Mod Manager",
           "https://bg3modmanager.net/",
           "Baldurs Gate 3"
+        ],
+        [
+          "Crimson Desert – Definitive Mod Manager (DMM)",
+          "https://www.nexusmods.com/crimsondesert/mods/633",
+          "Crimson Desert; mod installation and organization, Nexus integration, plugins and file-replacement mods."
+        ],
+        [
+          "Crimson Desert – Ultimate Mods Manager (CDUMM)",
+          "https://github.com/faisalkindi/CrimsonDesert-UltimateModsManager",
+          "Crimson Desert; delta-based PAZ/PAMT patching, script mods, conflict detection and drag-and-drop import."
         ],
         [
           "Curseforge",
