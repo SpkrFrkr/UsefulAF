@@ -8,6 +8,6 @@ const manifest=JSON.parse(fs.readFileSync(path.join(root,'tools/android-emulator
 assert.equal(out.groups.length,manifest.android_groups);const members=out.groups.flatMap(g=>g.members);assert.equal(members.length,manifest.android.length);assert.deepEqual(Object.fromEntries(members.map(e=>[e.name,e.urls[0]])),Object.fromEntries(manifest.android.map(r=>[r[0],r[1]])));
 assert.ok(members.every(e=>e.spec.startsWith('Host: Android. ')&&e.urls.length===1));assert.ok(out.androidSearch.includes('PlayStation 2 — ARMSX2'));assert.ok(out.androidSearch.includes('PlayStation 2 — NetherSX2'));
 const androidPC=out.single.find(g=>g.name==='Android');assert.equal(androidPC.members.length,8);assert.ok(androidPC.members.every(e=>e.spec.startsWith('Android; PC host. ')));
-assert.ok(!out.entries.some(e=>e.name==='NetherSX2'||e.name==='Lemuroid'));assert.ok(members.some(e=>e.name.endsWith(' — NetherSX2')));assert.ok(members.some(e=>e.name.endsWith(' — Lemuroid')));
+assert.ok(!out.entries.some(e=>['NetherSX2','Lemuroid','DraStic','Delta'].includes(e.name)));assert.ok(members.some(e=>e.name.endsWith(' — NetherSX2')));assert.ok(members.some(e=>e.name.endsWith(' — Lemuroid')));
 for(const [cat,rs] of [['SINGLE-PLATFORM EMULATORS',manifest.pc_single],['MULTI-PLATFORM EMULATORS',manifest.pc_multi]])for(const r of rs)assert.ok(out.entries.some(e=>e.category===cat&&e.name===r[0]&&e.urls[0]===r[1]));
 console.log(`PASS: ${members.length} Android-host emulator entries across ${out.groups.length} target collections; eight PC-host Android options; grouped links and searches verified.`);
