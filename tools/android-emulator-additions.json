@@ -1,0 +1,464 @@
+{
+  "baseline": "2.7.99",
+  "pc_single": [
+    [
+      "BlueStacks",
+      "https://www.bluestacks.com/",
+      "Android; PC host. Gaming, controller mapping, multi-instance; Windows and supported macOS builds."
+    ],
+    [
+      "GameLoop",
+      "https://www.gameloop.com/",
+      "Android; PC host. Tencent gaming-focused Android emulator; Windows; keyboard and mouse controls."
+    ],
+    [
+      "LDPlayer",
+      "https://www.ldplayer.net/",
+      "Android; PC host. Windows gaming; key mapping and multi-instance."
+    ],
+    [
+      "MEmu Play",
+      "https://www.memuplay.com/",
+      "Android; PC host. Windows gaming; multiple Android versions and instances."
+    ],
+    [
+      "MuMu Player",
+      "https://www.mumuplayer.com/",
+      "Android; PC host. Gaming, high-refresh-rate support; Windows and supported macOS builds."
+    ],
+    [
+      "NoxPlayer",
+      "https://www.bignox.com/",
+      "Android; PC host. Windows Android gaming, APK installation and key mapping."
+    ],
+    [
+      "Android Studio Emulator",
+      "https://developer.android.com/studio/run/emulator",
+      "Android; PC host. Official virtual Android devices; Windows, macOS, Linux; primarily app development and testing."
+    ],
+    [
+      "Genymotion Desktop",
+      "https://www.genymotion.com/product-desktop/",
+      "Android; PC host. Virtual Android devices for application testing; Windows, macOS and Linux; not optimized for gaming."
+    ],
+    [
+      "SSF",
+      "https://github.com/shimazzz/SEGASaturnEmulator-SSF",
+      "Sega Saturn; established Windows standalone alternative; compatibility varies."
+    ],
+    [
+      "Gearlynx",
+      "https://github.com/drhelius/Gearlynx",
+      "Atari Lynx; accuracy-focused standalone emulator and debugger; Windows, Linux and macOS."
+    ],
+    [
+      "Holani",
+      "https://github.com/LLeny/holani",
+      "Atari Lynx; cycle-stepped emulation; desktop and Libretro options."
+    ],
+    [
+      "Neko Project II Kai",
+      "https://github.com/AZO234/NP2kai",
+      "NEC PC-98; Japanese personal computers; standalone and Libretro options."
+    ],
+    [
+      "QUASI88",
+      "https://github.com/bubio/QUASI88",
+      "NEC PC-8801 (PC-88); vintage Japanese computer emulation; desktop builds."
+    ],
+    [
+      "PX68k",
+      "https://github.com/libretro/px68k-libretro",
+      "Sharp X68000; Libretro core; requires a compatible frontend and system files."
+    ],
+    [
+      "Tsugaru",
+      "https://github.com/captainys/TOWNSEMU",
+      "Fujitsu FM Towns / FM Towns Marty; vintage Japanese computer and console emulator."
+    ],
+    [
+      "Caprice32",
+      "https://github.com/ColinPitrat/caprice32",
+      "Amstrad CPC 464 / 664 / 6128; classic computer games; desktop emulator."
+    ],
+    [
+      "Fuse",
+      "https://sourceforge.net/projects/fuse-emulator/",
+      "Sinclair ZX Spectrum; multiple Spectrum hardware models; desktop emulator."
+    ],
+    [
+      "Spectaculator",
+      "https://www.spectaculator.com/",
+      "Sinclair ZX Spectrum; commercial Windows emulator; multiple Spectrum models."
+    ],
+    [
+      "NeoCD",
+      "https://docs.libretro.com/library/neocd/",
+      "SNK Neo Geo CD; dedicated Libretro core; requires compatible frontend and BIOS."
+    ],
+    [
+      "fpPS4",
+      "https://github.com/red-prig/fpPS4",
+      "Sony PlayStation 4 (PS4); experimental Windows emulator; limited compatibility; not a replacement for shadPS4."
+    ]
+  ],
+  "pc_multi": [
+    [
+      "Kronos",
+      "https://github.com/FCare/Kronos",
+      "Sega Saturn; Sega ST-V arcade hardware; OpenGL rendering; standalone and Libretro builds."
+    ],
+    [
+      "SkyEmu",
+      "https://github.com/skylersaleh/SkyEmu",
+      "Nintendo Game Boy (GB); Game Boy Color (GBC); Game Boy Advance (GBA); Nintendo DS (NDS); desktop builds."
+    ],
+    [
+      "NooDS",
+      "https://github.com/Hydr8gon/NooDS",
+      "Nintendo DS (NDS); Nintendo Game Boy Advance (GBA); desktop builds; performance varies."
+    ],
+    [
+      "MesenCE",
+      "https://github.com/nesdev-org/MesenCE",
+      "Community continuation of Mesen; NES / Famicom; SNES; Game Boy (GB / GBC); GBA; PC Engine (PCE); Sega Master System (SMS) / Game Gear (GG); WonderSwan; Windows, Linux, macOS."
+    ],
+    [
+      "Geolith",
+      "https://github.com/libretro/geolith-libretro",
+      "SNK Neo Geo AES; MVS arcade; Neo Geo CD / CDZ; accuracy-oriented Libretro core."
+    ],
+    [
+      "Keisho",
+      "https://github.com/Keisho-Emu/Keisho",
+      "Sega Model 1 / Model 2 / Model 3 arcade hardware; developing emulator, compatibility varies."
+    ],
+    [
+      "ZEsarUX",
+      "https://github.com/chernandezba/zesarux",
+      "Sinclair ZX Spectrum; ZX80; ZX81; other vintage computers and Spectrum derivatives."
+    ],
+    [
+      "XRoar",
+      "https://www.6809.org.uk/xroar/",
+      "Dragon 32 / 64; Tandy Color Computer (CoCo); vintage computer emulator."
+    ]
+  ],
+  "android": [
+    [
+      "Multi-System Emulators — RetroArch",
+      "https://www.retroarch.com/?page=platforms",
+      "Host: Android. Libretro emulation cores for NES, SNES, GB, GBC, GBA, NDS, N64, PS1, PSP, Saturn, Dreamcast, Sega Genesis, Game Gear, Master System, arcade (MAME / FinalBurn Neo), Atari, PC Engine, Neo Geo, WonderSwan, 3DO, vintage computers and more; choose an Android build; individual core availability varies."
+    ],
+    [
+      "Multi-System Emulators — SkyEmu",
+      "https://github.com/skylersaleh/SkyEmu/releases",
+      "Host: Android. Nintendo Game Boy (GB), Game Boy Color (GBC), Game Boy Advance (GBA) and Nintendo DS (NDS); portable multisystem emulator with Android releases. Nintendo DS support is beta."
+    ],
+    [
+      "Multi-System Emulators — Lemuroid",
+      "https://github.com/swordfish90/lemuroid",
+      "Host: Android. Multisystem; Android / Android TV; Libretro cores; Atari 2600 (VCS); Atari 7800; Atari Lynx; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo DS (NDS); Nintendo 3DS (N3DS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Arcade (FinalBurn Neo); NEC PC Engine (PCE / TurboGrafx-16 / TG16); SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); simple Android library and integrated controls."
+    ],
+    [
+      "Nintendo Entertainment System (NES) — NostalgiaNes",
+      "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.neslite",
+      "Host: Android. NES / Famicom; FCEUX-based standalone app; rewind and touch controls."
+    ],
+    [
+      "Super Nintendo (SNES) — Snes9x EX+",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus",
+      "Host: Android. SNES / Super Famicom; low-latency standalone emulator."
+    ],
+    [
+      "Nintendo Game Boy / Color — Pizza Boy C",
+      "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy",
+      "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); accurate standalone emulator; optional Pro edition."
+    ],
+    [
+      "Nintendo Game Boy / Color — My OldBoy!",
+      "https://play.google.com/store/apps/details?id=com.fastemulator.gbc",
+      "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); paid standalone emulator with link cable support."
+    ],
+    [
+      "Nintendo Game Boy Advance — Pizza Boy A",
+      "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
+      "Host: Android. Nintendo Game Boy Advance (GBA); lightweight standalone emulator; optional Pro edition."
+    ],
+    [
+      "Nintendo Game Boy Advance — My Boy!",
+      "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
+      "Host: Android. Nintendo Game Boy Advance (GBA); paid standalone emulator with link cable emulation."
+    ],
+    [
+      "Nintendo DS / DSi — melonDS",
+      "https://play.google.com/store/apps/details?id=me.magnum.melonds",
+      "Host: Android. Nintendo DS (NDS) and DSi; Android port; touchscreen and custom screen layouts."
+    ],
+    [
+      "Nintendo DS / DSi — NooDS",
+      "https://github.com/Hydr8gon/NooDS/releases",
+      "Host: Android. Nintendo DS (NDS) and Game Boy Advance (GBA); standalone Android releases; useful alternative."
+    ],
+    [
+      "Nintendo DS / DSi — Pizza Boy Double Slice",
+      "https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds",
+      "Host: Android. Nintendo DS (NDS); standalone emulator from Pizza Emulators; alternative to melonDS."
+    ],
+    [
+      "Nintendo DS / DSi — WatermelonDS",
+      "https://github.com/SapphireRhodonite/WatermelonDS/releases",
+      "Host: Android. Nintendo DS (NDS) / DSi; melonDS Android fork with dual-screen and external display features; device support varies."
+    ],
+    [
+      "Nintendo 3DS — Azahar",
+      "https://github.com/azahar-emu/azahar/releases",
+      "Host: Android. Nintendo 3DS / 2DS; maintained Citra successor; download Android APK; compatibility varies."
+    ],
+    [
+      "Nintendo 3DS — AzaharPlus",
+      "https://github.com/AzaharPlus/AzaharPlus/releases",
+      "Host: Android. Nintendo 3DS / 2DS; alternative Azahar fork; optional coexisting Android build."
+    ],
+    [
+      "Nintendo 64 — Joey64",
+      "https://github.com/JoeysRetroHandhelds/Joey64/releases",
+      "Host: Android. Nintendo 64 (N64); controller-first Android handheld emulator; per-game fixes and netplay."
+    ],
+    [
+      "Nintendo 64 — M64Plus FZ",
+      "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+      "Host: Android. Nintendo 64 (N64); established Mupen64Plus Android build; multiple graphics plugins; Pro version available."
+    ],
+    [
+      "Nintendo 64 — Mupen64Plus AE",
+      "https://github.com/mupen64plus-ae/mupen64plus-ae/actions",
+      "Host: Android. Nintendo 64 (N64); open-source Android alternative; use official CI APK builds."
+    ],
+    [
+      "Nintendo GameCube / Wii — Dolphin",
+      "https://dolphin-emu.org/download/",
+      "Host: Android. Nintendo GameCube (GC / GCN) and Nintendo Wii; official Android releases; Vulkan / OpenGL; stronger devices recommended."
+    ],
+    [
+      "Nintendo Wii U — Cemu (Android)",
+      "https://github.com/SSimco/Cemu/releases",
+      "Host: Android. Nintendo Wii U; unofficial Android port; experimental, demanding and compatibility varies."
+    ],
+    [
+      "Nintendo Switch — Eden",
+      "https://git.eden-emu.dev/eden-emu/eden/releases",
+      "Host: Android. Nintendo Switch; Android releases; demanding games need capable hardware; compatibility varies."
+    ],
+    [
+      "PlayStation (PS1) — DuckStation",
+      "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation",
+      "Host: Android. Sony PlayStation 1 (PS1 / PSX); accurate emulation, upscaling and controller support."
+    ],
+    [
+      "PlayStation (PS1) — ARMSX1",
+      "https://github.com/ARMSX2/ARMSX1",
+      "Host: Android. Sony PlayStation 1 (PS1 / PSX); newer standalone Android alternative; actively developing."
+    ],
+    [
+      "PlayStation (PS1) — ePSXe",
+      "https://play.google.com/store/apps/details?id=com.epsxe.ePSXe",
+      "Host: Android. Sony PlayStation 1 (PS1 / PSX); established paid standalone emulator; split-screen and controller support."
+    ],
+    [
+      "PlayStation (PS1) — FPseNG",
+      "https://play.google.com/store/apps/details?id=com.emulator.fpse64",
+      "Host: Android. Sony PlayStation 1 (PS1 / PSX); modern paid FPse alternative; CHD not supported."
+    ],
+    [
+      "PlayStation 2 — ARMSX2",
+      "https://github.com/ARMSX2/ARMSX2/releases",
+      "Host: Android. Sony PlayStation 2 (PS2); ARM64 Android builds; actively developed; device and game compatibility varies."
+    ],
+    [
+      "PlayStation 2 — NetherSX2",
+      "https://github.com/Trixarian/NetherSX2-patch",
+      "Host: Android. Sony PlayStation 2 (PS2); community-maintained patched AetherSX2 emulator; this official patch project is used to build the installable APK; not a separate core."
+    ],
+    [
+      "PlayStation 2 — Play!",
+      "https://www.purei.org/downloads.php",
+      "Host: Android. Sony PlayStation 2 (PS2); open-source Android alternative; no BIOS required; compatibility varies."
+    ],
+    [
+      "PlayStation 3 — ARMSX3",
+      "https://github.com/ARMSX2/ARMSX3/releases",
+      "Host: Android. Sony PlayStation 3 (PS3); RPCS3-based ARM64 Android port; early, high hardware requirements and game-dependent compatibility."
+    ],
+    [
+      "PlayStation Portable — PPSSPP",
+      "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp",
+      "Host: Android. Sony PlayStation Portable (PSP); official Android app; upscaling, controller support and save states."
+    ],
+    [
+      "PlayStation Vita — Vita3K",
+      "https://github.com/Vita3K/Vita3K/releases",
+      "Host: Android. Sony PlayStation Vita (PS Vita / PSV); official experimental emulator with Android releases; check compatibility."
+    ],
+    [
+      "PlayStation Vita — Vita3K Plus",
+      "https://github.com/nckstwrt/Vita3K-Plus/releases",
+      "Host: Android. Sony PlayStation Vita (PS Vita / PSV); actively developed community fork; Android builds; game compatibility varies."
+    ],
+    [
+      "Sega Dreamcast — Flycast",
+      "https://github.com/flyinghead/flycast/releases",
+      "Host: Android. Sega Dreamcast (DC), NAOMI, NAOMI 2, Atomiswave and selected Sega arcade systems; official Android builds."
+    ],
+    [
+      "Sega Dreamcast — Redream",
+      "https://play.google.com/store/apps/details?id=io.recompiled.redream",
+      "Host: Android. Sega Dreamcast (DC); easy-to-use standalone app; high-resolution rendering with premium option."
+    ],
+    [
+      "Sega Saturn — Yaba Sanshiro Z",
+      "https://www.yabasanshiro.com/download",
+      "Host: Android. Sega Saturn; Android standalone emulator formerly known as Yaba Sanshiro 2; enhanced graphics options."
+    ],
+    [
+      "Sega Genesis / Master System / Game Gear — Pizza Boy SC",
+      "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic",
+      "Host: Android. Sega Genesis / Mega Drive (MD); Master System (SMS); Game Gear (GG); standalone alternative; optional Pro edition."
+    ],
+    [
+      "Arcade — MAME4droid Current",
+      "https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024",
+      "Host: Android. Arcade; modern MAME Android port; broad arcade support; matching ROM sets required."
+    ],
+    [
+      "Original Xbox — hakuX",
+      "https://github.com/rfandango/hakuX/releases",
+      "Host: Android. Microsoft Original Xbox (Xbox 1); ARM64 Android emulator; newer port with game-dependent performance."
+    ],
+    [
+      "Xbox 360 — XenDroid",
+      "https://github.com/rfandango/XenDroid/releases",
+      "Host: Android. Microsoft Xbox 360; Xenia-based Android emulator; demanding hardware and experimental compatibility."
+    ],
+    [
+      "Xbox 360 — aX360e",
+      "https://play.google.com/store/apps/details?id=aenu.ax360e.free",
+      "Host: Android. Microsoft Xbox 360; alternative Android emulator; experimental and hardware-demanding."
+    ],
+    [
+      "IBM PC / DOS — Magic DOSBox",
+      "https://play.google.com/store/apps/details?id=bruenor.magicbox",
+      "Host: Android. MS-DOS (DOS); PC emulator for classic DOS games; touchscreen, keyboard and controller controls."
+    ],
+    [
+      "Nintendo Entertainment System (NES) — NES.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu",
+      "Host: Android. NES / Famicom (NES); standalone FCEUX-based emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Nintendo Game Boy / Color — GBC.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu",
+      "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); standalone Gambatte-based emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Nintendo Game Boy Advance — GBA.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.GbaEmu",
+      "Host: Android. Nintendo Game Boy Advance (GBA); standalone emulator based on VBA-M. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Sega Genesis / Master System / Game Gear — MD.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu",
+      "Host: Android. Sega Genesis / Mega Drive (MD), Sega CD and Master System (SMS); standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Sega Saturn — Saturn.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.SaturnEmu",
+      "Host: Android. Sega Saturn; Mednafen-based standalone Android alternative; device performance varies. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Atari 2600 — 2600.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu",
+      "Host: Android. Atari 2600 (VCS); Stella-based standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Atari Lynx — Lynx.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu",
+      "Host: Android. Atari Lynx; standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Commodore 64 — C64.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu",
+      "Host: Android. Commodore 64 (C64); VICE-based standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Neo Geo — NEO.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu",
+      "Host: Android. SNK Neo Geo AES / MVS; arcade and console emulation. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "Neo Geo Pocket / Color — NGP.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu",
+      "Host: Android. SNK Neo Geo Pocket (NGP) and Color (NGPC); standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "PC Engine / TurboGrafx-16 — PCE.emu",
+      "https://play.google.com/store/apps/details?id=com.PceEmu",
+      "Host: Android. NEC PC Engine (PCE / TG16); PC Engine CD; SuperGrafx; Mednafen-based emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "WonderSwan / Color — Swan.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu",
+      "Host: Android. Bandai WonderSwan (WS) and WonderSwan Color (WSC); standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "MSX — MSX.emu",
+      "https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu",
+      "Host: Android. MSX / MSX2; ColecoVision support; standalone emulator. Paid app; official EX Plus Alpha project."
+    ],
+    [
+      "ColecoVision / ADAM — ColEm",
+      "https://play.google.com/store/apps/details?id=com.fms.colem",
+      "Host: Android. ColecoVision and Coleco ADAM; standalone Android emulator; choose the correct system in settings."
+    ],
+    [
+      "MSX — fMSX",
+      "https://play.google.com/store/apps/details?id=com.fms.fmsx",
+      "Host: Android. MSX / MSX2; standalone Android alternative; Deluxe edition available."
+    ],
+    [
+      "Sinclair ZX Spectrum — Speccy",
+      "https://play.google.com/store/apps/details?id=com.fms.speccy",
+      "Host: Android. Sinclair ZX Spectrum and SAM Coupé; standalone Android emulator; Deluxe edition available."
+    ],
+    [
+      "PlayStation 3 — aPS3e",
+      "https://github.com/aenu1/aps3e",
+      "Host: Android. Sony PlayStation 3 (PS3); experimental RPCS3-based alternative; game and device compatibility varies."
+    ],
+    [
+      "Nintendo Switch — Citron",
+      "https://git.kintoki.dev/Kintoki/Emulator/releases",
+      "Host: Android. Nintendo Switch; alternative Switch emulator with Android APK releases; useful for games with different compatibility from Eden."
+    ]
+  ],
+  "moved": {
+    "Lemuroid": [
+      "Lemuroid",
+      "https://github.com/swordfish90/lemuroid",
+      "Multisystem; Android / Android TV; Libretro cores; Atari 2600 (VCS); Atari 7800; Atari Lynx; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo DS (NDS); Nintendo 3DS (N3DS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Arcade (FinalBurn Neo); NEC PC Engine (PCE / TurboGrafx-16 / TG16); SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC)"
+    ],
+    "NetherSX2": [
+      "NetherSX2",
+      "https://github.com/Trixarian/NetherSX2-patch",
+      "Sony PlayStation 2 (PS2); Android; AetherSX2 community patch project (not an independent emulator)"
+    ]
+  },
+  "android_groups": 33,
+  "research_sources": [
+    "https://retrogamecorps.com/2022/03/13/android-emulation-starter-guide/",
+    "https://docs.es-de.org/android/",
+    "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319/",
+    "https://www.joeysretrohandhelds.com/guides/ayn-odin-3-portal-setup-guide/",
+    "https://www.androidauthority.com/best-android-emulators-for-pc-655308/"
+  ]
+}

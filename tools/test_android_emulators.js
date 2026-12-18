@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'..'),read=n=>fs.readFileSync(path.join(root,'site-content',n),'utf8');
+const data=JSON.parse(read('data.json')),hb=read('hobby-browser.js'),app=read('app.js');
+const ctx=vm.createContext({data,URL});const extract=(s,n)=>s.match(new RegExp('^function '+n+'\\(.*?(?=^function |^const |^let |^async function )','ms'))[0];
+vm.runInContext(hb.match(/^const HB_EMU_ART = .*;$/m)[0]+'\n'+hb.match(/^const HB_PLATFORM_NAMES=.*;$/m)[0]+'\nconst hbNorm=s=>String(s??\'\').toLowerCase();\n'+['hbSinglePlatformGroups','hbAndroidGroups','hbHostMatch','hbEmuMatch'].map(n=>extract(hb,n)).join('\n')+'\n'+['clean','safeUrl','websiteLinks','isUrl'].map(n=>extract(app,n)).join('\n'),ctx);
+const out=JSON.parse(vm.runInContext(`(()=>{const sheet=data.sheets.find(s=>s.name==='EMULATION');let category='';const entries=[];for(const r of sheet.rows){if(r.length===1){category=r[0];continue;}entries.push({category,name:r[0],spec:r[2],tags:[],urls:websiteLinks(r[1])});}return JSON.stringify({groups:hbAndroidGroups(entries),single:hbSinglePlatformGroups(entries),entries,androidSearch:entries.filter(e=>e.category==='EMULATORS ON ANDROID'&&hbHostMatch(e,'ps2')).map(e=>e.name)});})()`,ctx));
+const manifest=JSON.parse(fs.readFileSync(path.join(root,'tools/android-emulator-additions.json'),'utf8'));
+assert.equal(out.groups.length,manifest.android_groups);const members=out.groups.flatMap(g=>g.members);assert.equal(members.length,manifest.android.length);assert.deepEqual(Object.fromEntries(members.map(e=>[e.name,e.urls[0]])),Object.fromEntries(manifest.android.map(r=>[r[0],r[1]])));
+assert.ok(members.every(e=>e.spec.startsWith('Host: Android. ')&&e.urls.length===1));assert.ok(out.androidSearch.includes('PlayStation 2 — ARMSX2'));assert.ok(out.androidSearch.includes('PlayStation 2 — NetherSX2'));
+const androidPC=out.single.find(g=>g.name==='Android');assert.equal(androidPC.members.length,8);assert.ok(androidPC.members.every(e=>e.spec.startsWith('Android; PC host. ')));
+assert.ok(!out.entries.some(e=>e.name==='NetherSX2'||e.name==='Lemuroid'));assert.ok(members.some(e=>e.name.endsWith(' — NetherSX2')));assert.ok(members.some(e=>e.name.endsWith(' — Lemuroid')));
+for(const [cat,rs] of [['SINGLE-PLATFORM EMULATORS',manifest.pc_single],['MULTI-PLATFORM EMULATORS',manifest.pc_multi]])for(const r of rs)assert.ok(out.entries.some(e=>e.category===cat&&e.name===r[0]&&e.urls[0]===r[1]));
+console.log(`PASS: ${members.length} Android-host emulator entries across ${out.groups.length} target collections; eight PC-host Android options; grouped links and searches verified.`);

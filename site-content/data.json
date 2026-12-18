@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.7.96",
+  "version": "2.8.0",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2460,
+  "contentRows": 2610,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -10088,6 +10088,11 @@
           "Atari 7800; standalone emulator and development/debugging features"
         ],
         [
+          "Android Studio Emulator",
+          "https://developer.android.com/studio/run/emulator",
+          "Android; PC host. Official virtual Android devices; Windows, macOS, Linux; primarily app development and testing."
+        ],
+        [
           "AppleWin",
           "https://github.com/AppleWin/AppleWin",
           "Apple II / II+ / IIe; vintage computers"
@@ -10138,9 +10143,19 @@
           "Atari Jaguar; Atari Jaguar CD; standalone emulator; commercial"
         ],
         [
+          "BlueStacks",
+          "https://www.bluestacks.com/",
+          "Android; PC host. Gaming, controller mapping, multi-instance; Windows and supported macOS builds."
+        ],
+        [
           "bsnes",
           "https://github.com/bsnes-emu/bsnes",
           "Super Nintendo Entertainment System (SNES / Super Famicom); accuracy-focused emulator"
+        ],
+        [
+          "Caprice32",
+          "https://github.com/ColinPitrat/caprice32",
+          "Amstrad CPC 464 / 664 / 6128; classic computer games; desktop emulator."
         ],
         [
           "Cemu",
@@ -10188,14 +10203,29 @@
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
         ],
         [
+          "fpPS4",
+          "https://github.com/red-prig/fpPS4",
+          "Sony PlayStation 4 (PS4); experimental Windows emulator; limited compatibility; not a replacement for shadPS4."
+        ],
+        [
           "FreeIntv",
           "https://docs.libretro.com/library/freeintv/",
           "Mattel Intellivision; Libretro core for RetroArch; no Intellivoice or ECS support"
         ],
         [
+          "Fuse",
+          "https://sourceforge.net/projects/fuse-emulator/",
+          "Sinclair ZX Spectrum; multiple Spectrum hardware models; desktop emulator."
+        ],
+        [
           "Gambatte",
           "https://github.com/libretro/gambatte-libretro",
           "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); accuracy-focused Libretro core"
+        ],
+        [
+          "GameLoop",
+          "https://www.gameloop.com/",
+          "Android; PC host. Tencent gaming-focused Android emulator; Windows; keyboard and mouse controls."
         ],
         [
           "Gearboy",
@@ -10208,6 +10238,16 @@
           "NEC PC Engine (PCE / TurboGrafx-16 / TG16); SuperGrafx; Libretro core"
         ],
         [
+          "Gearlynx",
+          "https://github.com/drhelius/Gearlynx",
+          "Atari Lynx; accuracy-focused standalone emulator and debugger; Windows, Linux and macOS."
+        ],
+        [
+          "Genymotion Desktop",
+          "https://www.genymotion.com/product-desktop/",
+          "Android; PC host. Virtual Android devices for application testing; Windows, macOS and Linux; not optimized for gaming."
+        ],
+        [
           "Gopher64",
           "https://github.com/gopher64/gopher64",
           "Nintendo 64 (N64); modern standalone emulator, successor project by the simple64 developer"
@@ -10216,6 +10256,11 @@
           "Handy",
           "https://github.com/libretro/libretro-handy",
           "Atari Lynx; Libretro core for RetroArch"
+        ],
+        [
+          "Holani",
+          "https://github.com/LLeny/holani",
+          "Atari Lynx; cycle-stepped emulation; desktop and Libretro options."
         ],
         [
           "Hypseus Singe",
@@ -10233,9 +10278,24 @@
           "Sony PlayStation 5 (PS5) (open-source translation layer; compatibility varies); Windows and Linux; experimental macOS support"
         ],
         [
+          "LDPlayer",
+          "https://www.ldplayer.net/",
+          "Android; PC host. Windows gaming; key mapping and multi-instance."
+        ],
+        [
           "melonDS",
           "https://github.com/melonDS-emu/melonDS",
           "Nintendo DS (NDS); Nintendo DSi; Nintendo DS Lite"
+        ],
+        [
+          "MEmu Play",
+          "https://www.memuplay.com/",
+          "Android; PC host. Windows gaming; multiple Android versions and instances."
+        ],
+        [
+          "MuMu Player",
+          "https://www.mumuplayer.com/",
+          "Android; PC host. Gaming, high-refresh-rate support; Windows and supported macOS builds."
         ],
         [
           "Mupen 64 Plus",
@@ -10248,19 +10308,29 @@
           "Nintendo Game Boy Advance (GBA); cycle-accurate standalone emulator"
         ],
         [
+          "Neko Project II Kai",
+          "https://github.com/AZO234/NP2kai",
+          "NEC PC-98; Japanese personal computers; standalone and Libretro options."
+        ],
+        [
+          "NeoCD",
+          "https://docs.libretro.com/library/neocd/",
+          "SNK Neo Geo CD; dedicated Libretro core; requires compatible frontend and BIOS."
+        ],
+        [
           "Nestopia",
           "https://nestopia.sourceforge.net/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Dendy"
         ],
         [
-          "NetherSX2",
-          "https://github.com/Trixarian/NetherSX2-patch",
-          "Sony PlayStation 2 (PS2); Android; AetherSX2 community patch project (not an independent emulator)"
-        ],
-        [
           "Nintendulator",
           "https://www.qmtpro.com/~nes/nintendulator/",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS)"
+        ],
+        [
+          "NoxPlayer",
+          "https://www.bignox.com/",
+          "Android; PC host. Windows Android gaming, APK installation and key mapping."
         ],
         [
           "O2EM",
@@ -10318,6 +10388,16 @@
           "Nintendo Entertainment System (NES / Famicom); Famicom Disk System (FDS)"
         ],
         [
+          "PX68k",
+          "https://github.com/libretro/px68k-libretro",
+          "Sharp X68000; Libretro core; requires a compatible frontend and system files."
+        ],
+        [
+          "QUASI88",
+          "https://github.com/bubio/QUASI88",
+          "NEC PC-8801 (PC-88); vintage Japanese computer emulation; desktop builds."
+        ],
+        [
           "ReDream",
           "https://redream.io/?ref=retrododo.com/",
           "Sega Dreamcast (DC)"
@@ -10358,6 +10438,16 @@
           "Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo"
         ],
         [
+          "Spectaculator",
+          "https://www.spectaculator.com/",
+          "Sinclair ZX Spectrum; commercial Windows emulator; multiple Spectrum models."
+        ],
+        [
+          "SSF",
+          "https://github.com/shimazzz/SEGASaturnEmulator-SSF",
+          "Sega Saturn; established Windows standalone alternative; compatibility varies."
+        ],
+        [
           "Stella",
           "https://stella-emu.github.io/",
           "Atari 2600 (VCS)"
@@ -10366,6 +10456,11 @@
           "Supermodel",
           "https://github.com/trzy/Supermodel",
           "Sega Model 3 (Arcade)"
+        ],
+        [
+          "Tsugaru",
+          "https://github.com/captainys/TOWNSEMU",
+          "Fujitsu FM Towns / FM Towns Marty; vintage Japanese computer and console emulator."
         ],
         [
           "VecX",
@@ -10496,6 +10591,11 @@
           "Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; Libretro core and console ports"
         ],
         [
+          "Geolith",
+          "https://github.com/libretro/geolith-libretro",
+          "SNK Neo Geo AES; MVS arcade; Neo Geo CD / CDZ; accuracy-oriented Libretro core."
+        ],
+        [
           "Hatari",
           "https://www.hatari-emu.org/",
           "Atari ST / STE / TT / Falcon; vintage computers"
@@ -10511,9 +10611,14 @@
           "Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega 32X; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; Sega SC-3000; Sega SF-7000; Sega Pico"
         ],
         [
-          "Lemuroid",
-          "https://github.com/swordfish90/lemuroid",
-          "Multisystem; Android / Android TV; Libretro cores; Atari 2600 (VCS); Atari 7800; Atari Lynx; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo DS (NDS); Nintendo 3DS (N3DS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Arcade (FinalBurn Neo); NEC PC Engine (PCE / TurboGrafx-16 / TG16); SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC)"
+          "Keisho",
+          "https://github.com/Keisho-Emu/Keisho",
+          "Sega Model 1 / Model 2 / Model 3 arcade hardware; developing emulator, compatibility varies."
+        ],
+        [
+          "Kronos",
+          "https://github.com/FCare/Kronos",
+          "Sega Saturn; Sega ST-V arcade hardware; OpenGL rendering; standalone and Libretro builds."
         ],
         [
           "Mame",
@@ -10531,6 +10636,11 @@
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Super Game Boy (SGB); Nintendo Satellaview (BS-X); Nintendo SuFami Turbo; Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); NEC PC Engine (PCE / TurboGrafx-16 / TG16); NEC PC Engine CD (PCE CD / TurboGrafx-CD); NEC SuperGrafx; Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega SG-1000; ColecoVision; Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); Benesse Pocket Challenge V2"
         ],
         [
+          "MesenCE",
+          "https://github.com/nesdev-org/MesenCE",
+          "Community continuation of Mesen; NES / Famicom; SNES; Game Boy (GB / GBC); GBA; PC Engine (PCE); Sega Master System (SMS) / Game Gear (GG); WonderSwan; Windows, Linux, macOS."
+        ],
+        [
           "mGBA",
           "https://mgba.io/",
           "Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA)"
@@ -10539,6 +10649,11 @@
           "Nemulator",
           "https://github.com/jslepicka/nemulator",
           "Nintendo Entertainment System (NES / Famicom); Nintendo Famicom Disk System (FDS); Sega Master System (SMS / Mark III); Sega Game Gear (GG); Sega Genesis (Mega Drive / MD); NEC PC Engine (PCE / TurboGrafx-16 / TG16); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Arcade (Pac-Man / Ms. Pac-Man / Space Invaders)"
+        ],
+        [
+          "NooDS",
+          "https://github.com/Hydr8gon/NooDS",
+          "Nintendo DS (NDS); Nintendo Game Boy Advance (GBA); desktop builds; performance varies."
         ],
         [
           "openMSX",
@@ -10576,6 +10691,11 @@
           "Sony PlayStation 5 (PS5) (experimental; compatibility varies); Sony PlayStation 4 (PS4) (in development); Windows, Linux, macOS"
         ],
         [
+          "SkyEmu",
+          "https://github.com/skylersaleh/SkyEmu",
+          "Nintendo Game Boy (GB); Game Boy Color (GBC); Game Boy Advance (GBA); Nintendo DS (NDS); desktop builds."
+        ],
+        [
           "TeknoParrot",
           "https://teknoparrot.com/en/\nhttps://github.com/teknogods",
           "Arcade (selected games; native PC game loader and emulation); Sega ALLS, Europa-R, Lindbergh, Nu, RingEdge, RingEdge 2, RingWide, Chihiro, System 32 / Multi 32; Namco BNA1, ES1, ES3, ES4, N2, Super System 22; Taito Type X / X2 / X3 / X4 / Zero, NESiCAxLive; Capcom CPS-1; Konami PC-based, Raw Thrills, Global VR, Examu eX-Board, Gaelco PC-based; additional boards in official compatibility list"
@@ -10601,17 +10721,27 @@
           "Microsoft Xbox (Original Xbox / Xbox 1); Sega Chihiro arcade hardware; Windows, Linux and Xbox Series X|S Developer Mode"
         ],
         [
+          "XRoar",
+          "https://www.6809.org.uk/xroar/",
+          "Dragon 32 / 64; Tandy Color Computer (CoCo); vintage computer emulator."
+        ],
+        [
+          "ZEsarUX",
+          "https://github.com/chernandezba/zesarux",
+          "Sinclair ZX Spectrum; ZX80; ZX81; other vintage computers and Spectrum derivatives."
+        ],
+        [
           "EMULATORS ON CONSOLES"
         ],
         [
-          "Nintendo 3DS / 2DS — nds-bootstrap",
-          "https://github.com/DS-Homebrew/nds-bootstrap",
-          "Host: Nintendo 3DS / 2DS. Native DS/DSi software loader, not an emulator; compatible custom firmware."
+          "Nintendo 3DS / 2DS — mGBA",
+          "https://mgba.io/downloads.html",
+          "Host: Nintendo 3DS / 2DS. Game Boy, Game Boy Color and Game Boy Advance; select the 3DS homebrew build; performance varies by model."
         ],
         [
-          "Nintendo 3DS / 2DS — open_agb_firm",
-          "https://github.com/profi200/open_agb_firm",
-          "Host: Nintendo 3DS / 2DS. GBA native hardware loader, not an emulator; requires compatible custom firmware."
+          "Nintendo 3DS / 2DS — PicoDrive 3DS",
+          "https://github.com/bubble2k16/emus3ds/blob/master/readme-picodrive.md",
+          "Host: Nintendo 3DS / 2DS. Sega Mega Drive / Genesis, Master System and Sega CD; standalone 3DS port; project-specific source and build instructions."
         ],
         [
           "Nintendo 3DS / 2DS — Red Viper",
@@ -10624,14 +10754,44 @@
           "Host: Nintendo 3DS / 2DS. Multisystem homebrew; NES, SNES, Game Boy, Genesis and other available cores; New 3DS models offer better performance. Requires homebrew-capable firmware."
         ],
         [
-          "Nintendo 64 — N64FlashcartMenu emulator guide",
-          "https://github.com/n64brew/N64FlashcartMenu/blob/main/docs/18_emulators.md",
-          "Host: Nintendo 64. Reference for console-native emulator options supported by N64FlashcartMenu; individual emulator compatibility varies."
+          "Nintendo 3DS / 2DS — Snes9x 3DS",
+          "https://github.com/bubble2k16/snes9x_3ds",
+          "Host: Nintendo 3DS / 2DS. SNES / Super Famicom; optimized for original 3DS and 2DS; homebrew."
+        ],
+        [
+          "Nintendo 3DS / 2DS — VirtuaNES 3DS",
+          "https://github.com/bubble2k16/emus3ds/blob/master/readme-virtuanes.md",
+          "Host: Nintendo 3DS / 2DS. NES / Famicom; mature standalone emulator still recommended by Hacks Guide for original 3DS / 2DS; homebrew required."
+        ],
+        [
+          "Nintendo 64 — GB64",
+          "https://github.com/lambertjamesd/gb64",
+          "Host: Nintendo 64. Game Boy; runs on actual Nintendo 64 hardware; compatible homebrew cartridge required."
+        ],
+        [
+          "Nintendo 64 — GB64 Next",
+          "https://github.com/UsaRandom/gb64-next/releases",
+          "Host: Nintendo 64. Game Boy / Game Boy Color; updated GB64 fork tuned for M64 and SummerCart64-family flashcarts. Use the original GB64 for other compatible hardware."
         ],
         [
           "Nintendo 64 — Neon64",
           "https://hcs64.com/neon64.html",
-          "Host: Nintendo 64. NES / Famicom emulator on original N64 hardware; homebrew-capable flashcart or equivalent required; compatibility varies."
+          "Host: Nintendo 64. NES / Famicom; supported by the current N64 homebrew flashcart ecosystem. Compatible homebrew cartridge required; compatibility varies."
+        ],
+        [
+          "Nintendo DS — A7800DS",
+          "https://github.com/wavemotion-dave/A7800DS",
+          "Host: Nintendo DS. Atari 7800; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — A8DS",
+          "https://github.com/wavemotion-dave/A8DS",
+          "Host: Nintendo DS. Atari 8-bit computers / XEGS; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — ColecoDS",
+          "https://github.com/wavemotion-dave/ColecoDS",
+          "Host: Nintendo DS. ColecoVision, ADAM, MSX1, SG-1000 and other vintage systems; DS/DSi build."
         ],
         [
           "Nintendo DS — GameYob",
@@ -10639,9 +10799,14 @@
           "Host: Nintendo DS. Game Boy and Game Boy Color emulator; compatible flashcart or homebrew setup."
         ],
         [
-          "Nintendo DS — nds-bootstrap",
-          "https://github.com/DS-Homebrew/nds-bootstrap",
-          "Host: Nintendo DS. DS/DSi native software loader, not an emulator; flashcart or DSi SD card homebrew as appropriate."
+          "Nintendo DS — GimliDS",
+          "https://github.com/wavemotion-dave/GimliDS",
+          "Host: Nintendo DS. Commodore 64; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — jEnesisDSPlus",
+          "https://github.com/DS-Homebrew/jEnesisDSPlus",
+          "Host: Nintendo DS. Sega Genesis / Mega Drive; improved jEnesisDS build distributed as a patch to the original emulator; smooth gameplay and sound; DSi SD usage may require RAM disk, saving limitations apply."
         ],
         [
           "Nintendo DS — NesDS",
@@ -10649,14 +10814,89 @@
           "Host: Nintendo DS. NES / Famicom emulator; compatible flashcart or homebrew setup."
         ],
         [
+          "Nintendo DS — NGPDS",
+          "https://github.com/FluBBaOfWard/NGPDS",
+          "Host: Nintendo DS. Neo Geo Pocket / Color; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — Nintellivision",
+          "https://github.com/wavemotion-dave/NINTV-DS",
+          "Host: Nintendo DS. Intellivision; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — NitroGrafx",
+          "https://github.com/FluBBaOfWard/NitroGrafx",
+          "Host: Nintendo DS. PC Engine / TurboGrafx-16; partial CD support; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — NitroSwan",
+          "https://github.com/FluBBaOfWard/NitroSwan",
+          "Host: Nintendo DS. WonderSwan / Color / Crystal; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — PicoDriveTWL",
+          "https://github.com/DS-Homebrew/PicoDriveTWL",
+          "Host: Nintendo DS. Sega Genesis / Mega Drive; alternative for larger ROMs and DSi SD saving; limited sound and speed compared with jEnesisDSPlus. Compatible flashcart or homebrew setup required."
+        ],
+        [
+          "Nintendo DS — S8DS",
+          "https://github.com/FluBBaOfWard/S8DS",
+          "Host: Nintendo DS. Master System, Game Gear, SG-1000 and ColecoVision; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — SNEmulDS",
+          "https://github.com/cotodevel/snemulds",
+          "Host: Nintendo DS. SNES; DS-mode homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo DS — SpeccySE",
+          "https://github.com/wavemotion-dave/SpeccySE",
+          "Host: Nintendo DS. ZX Spectrum 48K / 128K; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DS — StellaDS",
+          "https://github.com/wavemotion-dave/StellaDS",
+          "Host: Nintendo DS. Atari 2600; DS/DSi homebrew; enhanced performance on DSi."
+        ],
+        [
+          "Nintendo DS — SugarDS",
+          "https://github.com/wavemotion-dave/SugarDS",
+          "Host: Nintendo DS. Amstrad CPC; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — A5200DS",
+          "https://github.com/wavemotion-dave/A5200DS",
+          "Host: Nintendo DSi. Atari 5200; DSi-class hardware recommended for this build."
+        ],
+        [
+          "Nintendo DSi — A7800DS",
+          "https://github.com/wavemotion-dave/A7800DS",
+          "Host: Nintendo DSi. Atari 7800; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — A8DS",
+          "https://github.com/wavemotion-dave/A8DS",
+          "Host: Nintendo DSi. Atari 8-bit computers / XEGS; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — ColecoDS",
+          "https://github.com/wavemotion-dave/ColecoDS",
+          "Host: Nintendo DSi. ColecoVision, ADAM, MSX1, SG-1000 and other vintage systems; DS/DSi build."
+        ],
+        [
           "Nintendo DSi — GameYob",
           "https://github.com/Stewmath/GameYob",
           "Host: Nintendo DSi. Game Boy and Game Boy Color emulator; compatible flashcart or homebrew setup."
         ],
         [
-          "Nintendo DSi — nds-bootstrap",
-          "https://github.com/DS-Homebrew/nds-bootstrap",
-          "Host: Nintendo DSi. DS/DSi native software loader, not an emulator; flashcart or DSi SD card homebrew as appropriate."
+          "Nintendo DSi — GimliDS",
+          "https://github.com/wavemotion-dave/GimliDS",
+          "Host: Nintendo DSi. Commodore 64; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — jEnesisDSPlus",
+          "https://github.com/DS-Homebrew/jEnesisDSPlus",
+          "Host: Nintendo DSi. Sega Genesis / Mega Drive; improved jEnesisDS build distributed as a patch to the original emulator; smooth gameplay and sound; DSi SD usage may require RAM disk, saving limitations apply."
         ],
         [
           "Nintendo DSi — NesDS",
@@ -10664,29 +10904,84 @@
           "Host: Nintendo DSi. NES / Famicom emulator; compatible flashcart or homebrew setup."
         ],
         [
-          "Nintendo Entertainment System (NES) — Legacy hardware reference",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_third-generation_consoles",
-          "Host: Nintendo Entertainment System (NES). Experimental or very limited cross-system emulation on original 8-bit hardware; no general-purpose emulator recommended. Reference only."
+          "Nintendo DSi — NGPDS",
+          "https://github.com/FluBBaOfWard/NGPDS",
+          "Host: Nintendo DSi. Neo Geo Pocket / Color; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
         ],
         [
-          "Nintendo Game Boy Advance — Goomba Color",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_Game_Boy_Advance",
-          "Host: Nintendo Game Boy Advance. Game Boy / Game Boy Color emulator; legacy homebrew; reference page; flashcart required."
+          "Nintendo DSi — Nintellivision",
+          "https://github.com/wavemotion-dave/NINTV-DS",
+          "Host: Nintendo DSi. Intellivision; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
         ],
         [
-          "Nintendo Game Boy Advance — PocketNES",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_Game_Boy_Advance",
-          "Host: Nintendo Game Boy Advance. NES / Famicom emulator; legacy console-native software, reference page with options; flashcart required."
+          "Nintendo DSi — NitroGrafx",
+          "https://github.com/FluBBaOfWard/NitroGrafx",
+          "Host: Nintendo DSi. PC Engine / TurboGrafx-16; partial CD support; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
         ],
         [
-          "Nintendo Game Boy Color — GB-8",
-          "https://github.com/Ashiepaws/GB-8",
-          "Host: Nintendo Game Boy Color. CHIP-8 interpreter; experimental retro homebrew for Game Boy Color; requires homebrew-capable cartridge."
+          "Nintendo DSi — NitroSwan",
+          "https://github.com/FluBBaOfWard/NitroSwan",
+          "Host: Nintendo DSi. WonderSwan / Color / Crystal; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
         ],
         [
-          "Nintendo Game Boy — Homebrew emulator reference",
-          "https://www.gamebrew.org/wiki/List_of_GB_homebrew_emulators",
-          "Host: Nintendo Game Boy. Small selection of CHIP-8 and experimental interpreter projects; verify original Game Boy versus Color requirements. Reference only."
+          "Nintendo DSi — PicoDriveTWL",
+          "https://github.com/DS-Homebrew/PicoDriveTWL",
+          "Host: Nintendo DSi. Sega Genesis / Mega Drive; alternative for larger ROMs and DSi SD saving; limited sound and speed compared with jEnesisDSPlus. Compatible flashcart or homebrew setup required."
+        ],
+        [
+          "Nintendo DSi — S8DS",
+          "https://github.com/FluBBaOfWard/S8DS",
+          "Host: Nintendo DSi. Master System, Game Gear, SG-1000 and ColecoVision; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — SNEmulDS",
+          "https://github.com/cotodevel/snemulds",
+          "Host: Nintendo DSi. SNES; DS-mode homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo DSi — SpeccySE",
+          "https://github.com/wavemotion-dave/SpeccySE",
+          "Host: Nintendo DSi. ZX Spectrum 48K / 128K; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo DSi — StellaDS",
+          "https://github.com/wavemotion-dave/StellaDS",
+          "Host: Nintendo DSi. Atari 2600; DS/DSi homebrew; enhanced performance on DSi."
+        ],
+        [
+          "Nintendo DSi — SugarDS",
+          "https://github.com/wavemotion-dave/SugarDS",
+          "Host: Nintendo DSi. Amstrad CPC; dedicated DS/DSi emulator. Compatible flashcart or homebrew setup; performance varies by model."
+        ],
+        [
+          "Nintendo Game Boy Advance — Jagoomba Color",
+          "https://github.com/EvilJagaGenius/jagoombacolor",
+          "Host: Nintendo Game Boy Advance. Game Boy and Game Boy Color; improved Goomba Color fork with game fixes and flashcart-specific builds. Compatible GBA flashcart required."
+        ],
+        [
+          "Nintendo Game Boy Advance — LodjurGBA",
+          "https://github.com/FluBBaOfWard/LodjurGBA",
+          "Host: Nintendo Game Boy Advance. Atari Lynx; GBA homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo Game Boy Advance — NGPGBA",
+          "https://github.com/FluBBaOfWard/NGPGBA",
+          "Host: Nintendo Game Boy Advance. Neo Geo Pocket / Color; GBA homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo Game Boy Advance — S8GBA",
+          "https://github.com/FluBBaOfWard/S8GBA",
+          "Host: Nintendo Game Boy Advance. Sega Master System, Game Gear and SG-1000; modern standalone GBA emulator; compatible flashcart required."
+        ],
+        [
+          "Nintendo Game Boy Advance — SwanGBA",
+          "https://github.com/FluBBaOfWard/SwanGBA",
+          "Host: Nintendo Game Boy Advance. WonderSwan; GBA homebrew; compatibility varies."
+        ],
+        [
+          "Nintendo GameCube — Cube64 (Wii64)",
+          "https://github.com/emukidid/Wii64",
+          "Host: Nintendo GameCube. Nintendo 64; alternative to Not64 with different graphics plugins and game compatibility. Use GameCube build and compatible homebrew setup."
         ],
         [
           "Nintendo GameCube — FCE Ultra GX",
@@ -10695,8 +10990,8 @@
         ],
         [
           "Nintendo GameCube — Genesis Plus GX",
-          "https://www.gamebrew.org/wiki/Genesis_Plus_GX_Wii",
-          "Host: Nintendo GameCube. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear and SG-1000; native GameCube/Wii homebrew builds."
+          "https://github.com/ekeeke/Genesis-Plus-GX",
+          "Host: Nintendo GameCube. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear, SG-1000; standalone GameCube build."
         ],
         [
           "Nintendo GameCube — Not64",
@@ -10709,9 +11004,39 @@
           "Host: Nintendo GameCube. Multisystem homebrew; 8/16-bit systems, core availability varies; homebrew-capable console required."
         ],
         [
-          "Nintendo Switch 2 — Console-specific emulator reference",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_Nintendo_Switch_2",
-          "Host: Nintendo Switch 2. Experimental homebrew options documented by the community; compatibility and firmware requirements are evolving. Reference, not a guaranteed install or universal recommendation."
+          "Nintendo GameCube — Snes9x GX",
+          "https://github.com/dborth/snes9xgx",
+          "Host: Nintendo GameCube. SNES / Super Famicom; select the Nintendo GameCube homebrew build."
+        ],
+        [
+          "Nintendo GameCube — Visual Boy Advance GX",
+          "https://github.com/dborth/vbagx",
+          "Host: Nintendo GameCube. Game Boy, Game Boy Color and Game Boy Advance; select the Nintendo GameCube homebrew build."
+        ],
+        [
+          "Nintendo Switch — Flycast",
+          "https://github.com/flyinghead/flycast/releases",
+          "Host: Nintendo Switch. Dreamcast, NAOMI and Atomiswave through the Switch-supported Flycast build/core; homebrew required. Compatibility varies."
+        ],
+        [
+          "Nintendo Switch — melonDS Switch Upscale",
+          "https://github.com/trulymust/melonDS-switch-upscale",
+          "Host: Nintendo Switch. Nintendo DS; maintained Switch fork with internal-resolution scaling. Homebrew-enabled Switch required."
+        ],
+        [
+          "Nintendo Switch — mGBA",
+          "https://mgba.io/downloads.html",
+          "Host: Nintendo Switch. Game Boy, Game Boy Color and Game Boy Advance; choose the Nintendo Switch homebrew build."
+        ],
+        [
+          "Nintendo Switch — NooDS",
+          "https://github.com/Hydr8gon/NooDS",
+          "Host: Nintendo Switch. Nintendo DS / GBA; standalone alternative recommended by some Switch homebrew users; still work in progress and compatibility varies. Select Switch build."
+        ],
+        [
+          "Nintendo Switch — pEMU",
+          "https://github.com/Cpasjuste/pemu",
+          "Host: Nintendo Switch. Emulator suite for arcade (FBNeo), NES, SNES, GBA and Sega systems; select the Nintendo Switch build; homebrew firmware required."
         ],
         [
           "Nintendo Switch — PPSSPP Community Build",
@@ -10724,9 +11049,24 @@
           "Host: Nintendo Switch. Multisystem Switch homebrew; NES, SNES, Game Boy, GBA, N64, Genesis and available cores; compatible homebrew firmware required."
         ],
         [
-          "Nintendo Wii U — Nintendont",
-          "https://github.com/FIX94/Nintendont",
-          "Host: Nintendo Wii U. GameCube games via Wii U vWii mode; compatibility loader, not full emulation."
+          "Nintendo Wii U — FCE Ultra GX",
+          "https://github.com/dborth/fceugx",
+          "Host: Nintendo Wii U. NES / Famicom; native Wii U homebrew build."
+        ],
+        [
+          "Nintendo Wii U — Genesis Plus GX",
+          "https://github.com/ekeeke/Genesis-Plus-GX",
+          "Host: Nintendo Wii U. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear and SG-1000; standalone Wii build runs in vWii mode."
+        ],
+        [
+          "Nintendo Wii U — Maelle",
+          "https://github.com/michyprima/Maelle",
+          "Host: Nintendo Wii U. Nintendo DS / DSi, GBA, Game Boy and Game Boy Color; native Wii U port based on NooDS with PowerPC JIT and GamePad display support; compatible Wii U homebrew required."
+        ],
+        [
+          "Nintendo Wii U — mGBA",
+          "https://mgba.io/downloads.html",
+          "Host: Nintendo Wii U. Game Boy, Game Boy Color and Game Boy Advance; use Wii build in vWii mode; standalone alternative to Visual Boy Advance GX."
         ],
         [
           "Nintendo Wii U — Not64",
@@ -10737,6 +11077,21 @@
           "Nintendo Wii U — RetroArch",
           "https://retroarch.com/platforms.html",
           "Host: Nintendo Wii U. Multisystem native Wii U port; classic systems; homebrew-capable Wii U required."
+        ],
+        [
+          "Nintendo Wii U — Snes9x GX",
+          "https://github.com/dborth/snes9xgx",
+          "Host: Nintendo Wii U. SNES / Super Famicom; select the Nintendo Wii U homebrew build."
+        ],
+        [
+          "Nintendo Wii U — Visual Boy Advance GX",
+          "https://github.com/dborth/vbagx",
+          "Host: Nintendo Wii U. Game Boy, Game Boy Color and Game Boy Advance; select the Nintendo Wii U homebrew build."
+        ],
+        [
+          "Nintendo Wii U — Wii64",
+          "https://github.com/emukidid/Wii64",
+          "Host: Nintendo Wii U. Nintendo 64; alternative to Not64 with different graphics plugins and game compatibility. Use Wii-mode (vWii) build; compatible homebrew required."
         ],
         [
           "Nintendo Wii U — WiiStation",
@@ -10750,13 +11105,13 @@
         ],
         [
           "Nintendo Wii — Genesis Plus GX",
-          "https://www.gamebrew.org/wiki/Genesis_Plus_GX_Wii",
-          "Host: Nintendo Wii. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear and SG-1000; native GameCube/Wii homebrew builds."
+          "https://github.com/ekeeke/Genesis-Plus-GX",
+          "Host: Nintendo Wii. Sega Genesis / Mega Drive, Sega CD, Master System, Game Gear, SG-1000; standalone Wii build."
         ],
         [
-          "Nintendo Wii — Nintendont",
-          "https://github.com/FIX94/Nintendont",
-          "Host: Nintendo Wii. GameCube game loader using compatible hardware, not full emulation; requires Wii homebrew."
+          "Nintendo Wii — mGBA",
+          "https://mgba.io/downloads.html",
+          "Host: Nintendo Wii. Game Boy, Game Boy Color and Game Boy Advance; choose the Nintendo Wii homebrew build."
         ],
         [
           "Nintendo Wii — Not64",
@@ -10769,9 +11124,19 @@
           "Host: Nintendo Wii. Multisystem homebrew; classic consoles and arcade cores where available; Homebrew Channel or equivalent required."
         ],
         [
+          "Nintendo Wii — Snes9x GX",
+          "https://github.com/dborth/snes9xgx",
+          "Host: Nintendo Wii. SNES / Super Famicom; select the Nintendo Wii homebrew build."
+        ],
+        [
           "Nintendo Wii — Visual Boy Advance GX",
-          "https://github.com/saulfabregwiivc/VBAGX",
+          "https://github.com/dborth/vbagx",
           "Host: Nintendo Wii. Game Boy / Color / Advance; Wii homebrew build."
+        ],
+        [
+          "Nintendo Wii — Wii64",
+          "https://github.com/emukidid/Wii64",
+          "Host: Nintendo Wii. Nintendo 64; alternative to Not64 with different graphics plugins and game compatibility. Use Wii build; Homebrew Channel or compatible setup required."
         ],
         [
           "Nintendo Wii — WiiStation",
@@ -10779,19 +11144,9 @@
           "Host: Nintendo Wii. PlayStation (PS1 / PSX); Wii homebrew port; compatibility varies."
         ],
         [
-          "Original Xbox — Console-specific emulator reference",
-          "https://consolemods.org/wiki/Xbox%3AApps",
-          "Host: Original Xbox. Classic console and arcade emulators for modified original Xbox hardware; guide and application resources."
-        ],
-        [
-          "PlayStation (PS1) — It Might Be NES",
-          "https://www.psx-place.com/resources/it-might-be-nes.400/",
-          "Host: PlayStation (PS1). NES / Famicom; legacy homebrew emulator for original PlayStation; requires a compatible method to run homebrew."
-        ],
-        [
-          "PlayStation 2 — Console-specific emulator reference",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_PlayStation_2",
-          "Host: PlayStation 2. Additional PS2-hosted standalone options for classic consoles; compatibility and availability vary."
+          "PlayStation (PS1) — PSX-GBC",
+          "https://github.com/srgtcauliflour/PSX-GBC",
+          "Host: PlayStation (PS1). Game Boy and Game Boy Color; modern continuation of aGBe for real PS1 hardware. Homebrew-capable console required; compatibility varies."
         ],
         [
           "PlayStation 2 — RetroArch",
@@ -10799,29 +11154,59 @@
           "Host: PlayStation 2. Multisystem PS2 homebrew port; older systems; limited performance and available cores; homebrew-capable PS2 required."
         ],
         [
-          "PlayStation 3 — Built-in PlayStation compatibility",
-          "https://emulation.gametechwiki.com/index.php/Official_emulators",
-          "Host: PlayStation 3. PS3 games run natively; PS1 playback is built in, PS2 support depends on model and title, PSP support is limited to supported releases. Not a general emulator download."
+          "PlayStation 2 — SNESticle Aurora",
+          "https://github.com/itsveenee/SNESticleAurora",
+          "Host: PlayStation 2. SNES with additional NES, Sega, Game Boy and PC Engine cores; experimental PS2 project."
         ],
         [
-          "PlayStation 3 — RetroArch CE",
-          "https://github.com/crystalct/RetroArch_PSX_CE",
-          "Host: PlayStation 3. Unofficial community PS3 build; NES, SNES, Game Boy, GBA, Genesis and available arcade cores; CFW/HEN-compatible system required; legacy community release."
+          "PlayStation 3 — PicoDrive PS3",
+          "https://github.com/theheroGAC/picodrive-PS3",
+          "Host: PlayStation 3. Sega Master System, Mega Drive / Genesis, Sega CD and 32X; standalone PS3 port with 2026 releases; compatible homebrew firmware required."
         ],
         [
-          "PlayStation 4 — RetroArch",
-          "https://github.com/sealedace/retroarch-ps4",
-          "Host: PlayStation 4. Unofficial PS4 port; classic systems through available cores; supported homebrew firmware required; community rebuild of the PS4 port."
+          "PlayStation 3 — PPSSPP PS3",
+          "https://github.com/Calyps0man/ppsspp",
+          "Host: PlayStation 3. PSP; recent standalone community port with playable games; experimental compatibility, not a replacement for every native PSP title. Check CFW/HEN package requirements."
         ],
         [
-          "PlayStation 5 — Console-specific emulator reference",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_PlayStation_5",
-          "Host: PlayStation 5. Experimental PS5 homebrew ports; firmware and exploit support vary. PS5 and supported PS4 games run natively; no general PS3 compatibility implied. Reference, not a guaranteed install."
+          "PlayStation 3 — PSXonPS3",
+          "https://www.psx-place.com/resources/psxonps3-pcsx-rearmed-before-ver-0-4.1849/",
+          "Host: PlayStation 3. PlayStation 1; standalone PCSX-ReARMed-derived PS3 port, alternative to built-in PS1 playback; homebrew firmware required; compatibility varies."
+        ],
+        [
+          "PlayStation 3 — RetroArch",
+          "https://www.psx-place.com/threads/retroarch-community-edition-beta-4-unofficial-ps3-port-by-crystal.36469/",
+          "Host: PlayStation 3. Multisystem emulation: NES, SNES, Game Boy, GBA, Genesis and arcade through available PS3 cores. PSX-Place Community Edition is a mature unofficial PS3 build; official upstream download is unavailable. Compatible CFW/HEN required."
+        ],
+        [
+          "PlayStation 4 — DuckStation PS4",
+          "https://github.com/NeomaMonroy/DuckStation-PS4",
+          "Host: PlayStation 4. PlayStation 1; unofficial native PS4 port with save states and per-game memory cards. Requires compatible GoldHEN homebrew firmware; not supported by upstream DuckStation."
+        ],
+        [
+          "PlayStation 4 — pEMU",
+          "https://github.com/Cpasjuste/pemu",
+          "Host: PlayStation 4. Emulator suite for arcade (FBNeo), NES, SNES, GBA and Sega systems; select the PlayStation 4 build; homebrew firmware required."
+        ],
+        [
+          "PlayStation 4 — PPSSPP PS4",
+          "https://store.brewology.com/ps4/ppsspp/",
+          "Host: PlayStation 4. PSP; standalone native PS4 port based on PPSSPP 1.20.4 with Vulkan; compatible homebrew-enabled PS4 required."
+        ],
+        [
+          "PlayStation 4 — RetroArchV",
+          "https://prx0.com/retroarch/",
+          "Host: PlayStation 4. Multisystem emulator suite for PS4 with downloadable cores; native community build; homebrew firmware required; core availability and stability vary."
         ],
         [
           "PlayStation 5 — PSXS5",
           "https://github.com/SynoPiia/PSXS5",
-          "Host: PlayStation 5. PlayStation (PS1 / PSX) emulator for compatible homebrew-enabled PS5 firmware; experimental project; check project requirements."
+          "Host: PlayStation 5. PlayStation 1; native PS5 port based on PCSX-ReARMed, with save states and cheats. Compatible homebrew-enabled PS5 required."
+        ],
+        [
+          "PlayStation 5 — RetroArch PS5",
+          "https://github.com/SocialMDev/ps5_retroarch",
+          "Host: PlayStation 5. Multisystem emulation with native cores including NES, SNES, Game Boy, GBA and Genesis. Unofficial PS5 build; requires compatible homebrew firmware; core compatibility varies."
         ],
         [
           "PlayStation 5 — snes9xPS5",
@@ -10834,14 +11219,24 @@
           "Host: PlayStation Portable (PSP). Nintendo 64 emulator for PSP; game performance varies; homebrew."
         ],
         [
+          "PlayStation Portable (PSP) — FrogGBA",
+          "https://github.com/tzubertowski/FrogGBA",
+          "Host: PlayStation Portable (PSP). Game Boy Advance; modern TempGBA-derived standalone emulator with performance and compatibility improvements; homebrew-enabled PSP and GBA BIOS required."
+        ],
+        [
+          "PlayStation Portable (PSP) — gpSP Kai Mod",
+          "https://github.com/yai-dev/gpsp-kai-mod",
+          "Host: PlayStation Portable (PSP). Game Boy Advance; updated gpSP Kai-based PSP build; useful speed-oriented alternative to TempGBA-derived ports; homebrew and GBA BIOS required."
+        ],
+        [
           "PlayStation Portable (PSP) — RetroArch",
           "https://retroarch.com/platforms.html",
           "Host: PlayStation Portable (PSP). Multisystem PSP port; classic 8/16-bit systems where cores are available; homebrew-capable PSP required."
         ],
         [
-          "PlayStation Vita / TV — Adrenaline",
-          "https://github.com/TheOfficialFloW/Adrenaline",
-          "Host: PlayStation Vita / TV. PSP and compatible PS1 games through the Vita built-in PSP environment; requires Vita homebrew."
+          "PlayStation Portable (PSP) — ToadGBA",
+          "https://github.com/AlfonsoVM/ToadGBA",
+          "Host: PlayStation Portable (PSP). Game Boy Advance; updated FrogGBA fork with display filters, color modes and adaptive frameskip; homebrew-enabled PSP and GBA BIOS required."
         ],
         [
           "PlayStation Vita / TV — DaedalusX64 Vita",
@@ -10854,54 +11249,49 @@
           "Host: PlayStation Vita / TV. Dreamcast, Naomi and Atomiswave; demanding titles and performance vary on Vita."
         ],
         [
+          "PlayStation Vita / TV — mGBA",
+          "https://mgba.io/downloads.html",
+          "Host: PlayStation Vita / TV. Game Boy, Game Boy Color and Game Boy Advance; choose the PlayStation Vita / TV homebrew build."
+        ],
+        [
+          "PlayStation Vita / TV — pEMU",
+          "https://github.com/Cpasjuste/pemu",
+          "Host: PlayStation Vita / TV. Emulator suite for arcade (FBNeo), NES, SNES, GBA and Sega systems; select the PlayStation Vita / TV build; homebrew firmware required."
+        ],
+        [
           "PlayStation Vita / TV — RetroArch",
-          "https://docs.libretro.com/guides/install-psv/",
-          "Host: PlayStation Vita / TV. Multisystem Vita port; classic systems and available cores; homebrew-capable Vita required."
+          "https://retroarch.com/platforms.html",
+          "Host: PlayStation Vita / TV. Multi-system emulator suite; select the PS Vita build and compatible cores; homebrew-enabled Vita or PSTV required."
         ],
         [
-          "Sega Dreamcast — Console-specific emulator reference",
-          "https://dreamcast.wiki/Emulators_on_Dreamcast",
-          "Host: Sega Dreamcast. Additional Dreamcast-native homebrew emulators; legacy projects and compatibility limitations."
+          "Sega Dreamcast — DreanSMES",
+          "https://github.com/teamdreansmes/DreanSMES",
+          "Host: Sega Dreamcast. Super Nintendo; recently released Dreamcast-native SNES emulator. Homebrew-compatible Dreamcast; game compatibility varies."
         ],
         [
-          "Sega Dreamcast — DreamSNES",
-          "https://dreamcast.wiki/DreamSNES",
-          "Host: Sega Dreamcast. SNES / Super Famicom; legacy Dreamcast homebrew port; speed varies."
+          "Xbox 360 — FCE360 Enhanced",
+          "https://github.com/frankischilling/fce360-enhanced",
+          "Host: Xbox 360. NES / Famicom; Xbox 360 port of FCEUX; compatible homebrew environment required."
         ],
         [
-          "Sega Dreamcast — NesterDC",
-          "https://dreamcast.wiki/NesterDC",
-          "Host: Sega Dreamcast. NES / Famicom; legacy Dreamcast homebrew emulator."
+          "Xbox 360 — SNES360 Enhanced",
+          "https://github.com/frankischilling/snes360-enhanced",
+          "Host: Xbox 360. SNES; Xbox 360 homebrew emulator for RGH/JTAG consoles."
         ],
         [
-          "Sega Master System — Legacy hardware reference",
-          "https://emulation.gametechwiki.com/index.php/Emulators_on_Master_System",
-          "Host: Sega Master System. Original 8-bit hardware has very limited cross-system emulation; no general-purpose emulator recommended. Reference only."
+          "Xbox One — Dolphin UWP",
+          "https://github.com/danprice142/dolphin-uwp",
+          "Host: Xbox One. GameCube and Wii; maintained Xbox UWP port; Developer Mode required. Xbox One performance is limited; lighter games only, Series X/S preferable."
         ],
         [
-          "Sega Saturn — Homebrew emulator reference",
-          "https://www.segasaturnshiro.com/saturn-community-projects/sega-saturn-homebrew-software/",
-          "Host: Sega Saturn. Community Saturn homebrew library lists CHIP-8 and PICO-8 interpreter projects; limited scope, not general-purpose console emulation."
+          "Xbox One — Flycast",
+          "https://github.com/flyinghead/flycast",
+          "Host: Xbox One. Sega Dreamcast, Naomi, Naomi 2 and Atomiswave; select the Xbox UWP build; Developer Mode required."
         ],
         [
-          "Super Nintendo (SNES) — Project Nested",
-          "https://github.com/Myself086/Project-Nested",
-          "Host: Super Nintendo (SNES). NES emulator running on original SNES hardware; limited mapper and title compatibility; homebrew-capable cartridge or equivalent required."
-        ],
-        [
-          "Xbox 360 — Console-specific emulator reference",
-          "https://consolemods.org/wiki/Xbox_360%3AEmulators",
-          "Host: Xbox 360. NES, SNES, Genesis and other homebrew emulator options; generally requires a compatible modified console; reference with individual projects."
-        ],
-        [
-          "Xbox 360 — Mupen64-360",
-          "https://github.com/gligli/mupen64-360",
-          "Host: Xbox 360. Nintendo 64; legacy libxenon homebrew port; compatible modified hardware required; compatibility varies."
-        ],
-        [
-          "Xbox 360 — Original Xbox compatibility",
-          "https://consolemods.org/wiki/Xbox_360%3AOriginal_Xbox_Games",
-          "Host: Xbox 360. Built-in original Xbox compatibility; only supported titles on stock hardware, expanded compatibility on suitable modified hardware; not a general Xbox 360 emulator."
+          "Xbox One — PPSSPP",
+          "https://www.ppsspp.org/download/",
+          "Host: Xbox One. PSP; select a compatible UWP build for Xbox Developer Mode; official Xbox support documentation available from the project."
         ],
         [
           "Xbox One — RetroArch",
@@ -10909,14 +11299,372 @@
           "Host: Xbox One. Multisystem UWP build; classic consoles, PlayStation and other available cores; Developer Mode required. Core performance and availability vary by model."
         ],
         [
+          "Xbox One — XBSX2",
+          "https://github.com/XboxEmulationHub/XBSX2",
+          "Host: Xbox One. PlayStation 2; UWP / Developer Mode build; limited performance and compatibility on Xbox One."
+        ],
+        [
+          "Xbox Series X / S — Azahar UWP",
+          "https://emulationrevival.github.io/previews/emulators-azahar.html",
+          "Host: Xbox Series X / S. Nintendo 3DS; standalone community UWP emulator port; Developer Mode required; compatibility and performance vary."
+        ],
+        [
+          "Xbox Series X / S — Cemu UWP",
+          "https://github.com/PrismFox67/Cemu-UWP",
+          "Host: Xbox Series X / S. Wii U; community Direct3D 12 UWP port of Cemu; Developer Mode required; compatibility varies by game and console model."
+        ],
+        [
+          "Xbox Series X / S — Dolphin UWP (Game Vault build)",
+          "https://github.com/skitzellez/Dolphin-GameVault",
+          "Host: Xbox Series X / S. GameCube and Wii; updated unofficial UWP build with standalone installation support. Developer Mode required; Series hardware recommended."
+        ],
+        [
+          "Xbox Series X / S — Flycast",
+          "https://github.com/flyinghead/flycast",
+          "Host: Xbox Series X / S. Sega Dreamcast, Naomi, Naomi 2 and Atomiswave; select the Xbox UWP build; Developer Mode required."
+        ],
+        [
+          "Xbox Series X / S — PPSSPP",
+          "https://www.ppsspp.org/download/",
+          "Host: Xbox Series X / S. PSP; select a compatible UWP build for Xbox Developer Mode; official Xbox support documentation available from the project."
+        ],
+        [
           "Xbox Series X / S — RetroArch",
           "https://retroarch.com/platforms.html",
           "Host: Xbox Series X / S. Multisystem UWP build; classic consoles, PlayStation and other available cores; Developer Mode required. Core performance and availability vary by model."
         ],
         [
+          "Xbox Series X / S — Supermodel UWP",
+          "https://github.com/danprice142/Supermodel-uwp-gl/tree/uwp",
+          "Host: Xbox Series X / S. Sega Model 3 arcade; standalone UWP port for Xbox Developer Mode; game compatibility varies."
+        ],
+        [
           "Xbox Series X / S — XBased",
           "https://xbased-emu.com/",
           "Host: Xbox Series X / S. Original Xbox and Sega Chihiro; Xbox Series Developer Mode build; experimental compatibility."
+        ],
+        [
+          "Xbox Series X / S — XBSX2",
+          "https://github.com/XboxEmulationHub/XBSX2",
+          "Host: Xbox Series X / S. PlayStation 2; UWP / Developer Mode build; Series X/S recommended."
+        ],
+        [
+          "Xbox Series X / S — xemu UWP",
+          "https://github.com/skitzellez/xemu-uwp",
+          "Host: Xbox Series X / S. Original Xbox; updated unofficial UWP port with save states. Developer Mode and user-supplied system files required; compatibility varies."
+        ],
+        [
+          "Xbox Series X / S — Xenia Canary (Game Vault build)",
+          "https://github.com/skitzellez/Xenia-GameVault",
+          "Host: Xbox Series X / S. Xbox 360; updated unofficial Xenia Canary UWP build. Developer Mode required; game compatibility varies."
+        ],
+        [
+          "Xbox Series X / S — Xenia Netplay",
+          "https://github.com/danprice142/xenia-canary-uwp/tree/Blades-UWP-Netplay",
+          "Host: Xbox Series X / S. Xbox 360; Xenia Canary-based UWP alternative with online netplay support; Developer Mode required; compatibility varies."
+        ],
+        [
+          "Xbox Series X / S — Ymir UWP",
+          "https://github.com/marcelofrau/Ymir",
+          "Host: Xbox Series X / S. Sega Saturn; standalone Ymir-based UWP emulator; Developer Mode and Saturn BIOS required; game compatibility varies."
+        ],
+        [
+          "EMULATORS ON ANDROID"
+        ],
+        [
+          "Arcade — MAME4droid Current",
+          "https://play.google.com/store/apps/details?id=com.seleuco.mame4d2024",
+          "Host: Android. Arcade; modern MAME Android port; broad arcade support; matching ROM sets required."
+        ],
+        [
+          "Atari 2600 — 2600.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.A2600Emu",
+          "Host: Android. Atari 2600 (VCS); Stella-based standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Atari Lynx — Lynx.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.LynxEmu",
+          "Host: Android. Atari Lynx; standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "ColecoVision / ADAM — ColEm",
+          "https://play.google.com/store/apps/details?id=com.fms.colem",
+          "Host: Android. ColecoVision and Coleco ADAM; standalone Android emulator; choose the correct system in settings."
+        ],
+        [
+          "Commodore 64 — C64.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu",
+          "Host: Android. Commodore 64 (C64); VICE-based standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "IBM PC / DOS — Magic DOSBox",
+          "https://play.google.com/store/apps/details?id=bruenor.magicbox",
+          "Host: Android. MS-DOS (DOS); PC emulator for classic DOS games; touchscreen, keyboard and controller controls."
+        ],
+        [
+          "MSX — fMSX",
+          "https://play.google.com/store/apps/details?id=com.fms.fmsx",
+          "Host: Android. MSX / MSX2; standalone Android alternative; Deluxe edition available."
+        ],
+        [
+          "MSX — MSX.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu",
+          "Host: Android. MSX / MSX2; ColecoVision support; standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Multi-System Emulators — Lemuroid",
+          "https://github.com/swordfish90/lemuroid",
+          "Host: Android. Multisystem; Android / Android TV; Libretro cores; Atari 2600 (VCS); Atari 7800; Atari Lynx; Nintendo Entertainment System (NES / Famicom); Super Nintendo Entertainment System (SNES / Super Famicom); Nintendo Game Boy (GB); Nintendo Game Boy Color (GBC); Nintendo Game Boy Advance (GBA); Nintendo 64 (N64); Nintendo DS (NDS); Nintendo 3DS (N3DS); Sega Genesis (Mega Drive / MD); Sega CD (Mega CD); Sega Master System (SMS); Sega Game Gear (GG); Sony PlayStation (PS1 / PSX); Sony PlayStation Portable (PSP); Arcade (FinalBurn Neo); NEC PC Engine (PCE / TurboGrafx-16 / TG16); SNK Neo Geo Pocket (NGP); SNK Neo Geo Pocket Color (NGPC); Bandai WonderSwan (WS); Bandai WonderSwan Color (WSC); simple Android library and integrated controls."
+        ],
+        [
+          "Multi-System Emulators — RetroArch",
+          "https://www.retroarch.com/?page=platforms",
+          "Host: Android. Libretro emulation cores for NES, SNES, GB, GBC, GBA, NDS, N64, PS1, PSP, Saturn, Dreamcast, Sega Genesis, Game Gear, Master System, arcade (MAME / FinalBurn Neo), Atari, PC Engine, Neo Geo, WonderSwan, 3DO, vintage computers and more; choose an Android build; individual core availability varies."
+        ],
+        [
+          "Multi-System Emulators — SkyEmu",
+          "https://github.com/skylersaleh/SkyEmu/releases",
+          "Host: Android. Nintendo Game Boy (GB), Game Boy Color (GBC), Game Boy Advance (GBA) and Nintendo DS (NDS); portable multisystem emulator with Android releases. Nintendo DS support is beta."
+        ],
+        [
+          "Neo Geo Pocket / Color — NGP.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.NgpEmu",
+          "Host: Android. SNK Neo Geo Pocket (NGP) and Color (NGPC); standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Neo Geo — NEO.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.NeoEmu",
+          "Host: Android. SNK Neo Geo AES / MVS; arcade and console emulation. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Nintendo 3DS — Azahar",
+          "https://github.com/azahar-emu/azahar/releases",
+          "Host: Android. Nintendo 3DS / 2DS; maintained Citra successor; download Android APK; compatibility varies."
+        ],
+        [
+          "Nintendo 3DS — AzaharPlus",
+          "https://github.com/AzaharPlus/AzaharPlus/releases",
+          "Host: Android. Nintendo 3DS / 2DS; alternative Azahar fork; optional coexisting Android build."
+        ],
+        [
+          "Nintendo 64 — Joey64",
+          "https://github.com/JoeysRetroHandhelds/Joey64/releases",
+          "Host: Android. Nintendo 64 (N64); controller-first Android handheld emulator; per-game fixes and netplay."
+        ],
+        [
+          "Nintendo 64 — M64Plus FZ",
+          "https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita",
+          "Host: Android. Nintendo 64 (N64); established Mupen64Plus Android build; multiple graphics plugins; Pro version available."
+        ],
+        [
+          "Nintendo 64 — Mupen64Plus AE",
+          "https://github.com/mupen64plus-ae/mupen64plus-ae/actions",
+          "Host: Android. Nintendo 64 (N64); open-source Android alternative; use official CI APK builds."
+        ],
+        [
+          "Nintendo DS / DSi — melonDS",
+          "https://play.google.com/store/apps/details?id=me.magnum.melonds",
+          "Host: Android. Nintendo DS (NDS) and DSi; Android port; touchscreen and custom screen layouts."
+        ],
+        [
+          "Nintendo DS / DSi — NooDS",
+          "https://github.com/Hydr8gon/NooDS/releases",
+          "Host: Android. Nintendo DS (NDS) and Game Boy Advance (GBA); standalone Android releases; useful alternative."
+        ],
+        [
+          "Nintendo DS / DSi — Pizza Boy Double Slice",
+          "https://play.google.com/store/apps/details?id=com.pizzaemulators.pbds",
+          "Host: Android. Nintendo DS (NDS); standalone emulator from Pizza Emulators; alternative to melonDS."
+        ],
+        [
+          "Nintendo DS / DSi — WatermelonDS",
+          "https://github.com/SapphireRhodonite/WatermelonDS/releases",
+          "Host: Android. Nintendo DS (NDS) / DSi; melonDS Android fork with dual-screen and external display features; device support varies."
+        ],
+        [
+          "Nintendo Entertainment System (NES) — NES.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu",
+          "Host: Android. NES / Famicom (NES); standalone FCEUX-based emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Nintendo Entertainment System (NES) — NostalgiaNes",
+          "https://play.google.com/store/apps/details?id=com.nostalgiaemulators.neslite",
+          "Host: Android. NES / Famicom; FCEUX-based standalone app; rewind and touch controls."
+        ],
+        [
+          "Nintendo Game Boy / Color — GBC.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu",
+          "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); standalone Gambatte-based emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Nintendo Game Boy / Color — My OldBoy!",
+          "https://play.google.com/store/apps/details?id=com.fastemulator.gbc",
+          "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); paid standalone emulator with link cable support."
+        ],
+        [
+          "Nintendo Game Boy / Color — Pizza Boy C",
+          "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy",
+          "Host: Android. Nintendo Game Boy (GB) and Game Boy Color (GBC); accurate standalone emulator; optional Pro edition."
+        ],
+        [
+          "Nintendo Game Boy Advance — GBA.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.GbaEmu",
+          "Host: Android. Nintendo Game Boy Advance (GBA); standalone emulator based on VBA-M. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Nintendo Game Boy Advance — My Boy!",
+          "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
+          "Host: Android. Nintendo Game Boy Advance (GBA); paid standalone emulator with link cable emulation."
+        ],
+        [
+          "Nintendo Game Boy Advance — Pizza Boy A",
+          "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygba",
+          "Host: Android. Nintendo Game Boy Advance (GBA); lightweight standalone emulator; optional Pro edition."
+        ],
+        [
+          "Nintendo GameCube / Wii — Dolphin",
+          "https://dolphin-emu.org/download/",
+          "Host: Android. Nintendo GameCube (GC / GCN) and Nintendo Wii; official Android releases; Vulkan / OpenGL; stronger devices recommended."
+        ],
+        [
+          "Nintendo Switch — Citron",
+          "https://git.kintoki.dev/Kintoki/Emulator/releases",
+          "Host: Android. Nintendo Switch; alternative Switch emulator with Android APK releases; useful for games with different compatibility from Eden."
+        ],
+        [
+          "Nintendo Switch — Eden",
+          "https://git.eden-emu.dev/eden-emu/eden/releases",
+          "Host: Android. Nintendo Switch; Android releases; demanding games need capable hardware; compatibility varies."
+        ],
+        [
+          "Nintendo Wii U — Cemu (Android)",
+          "https://github.com/SSimco/Cemu/releases",
+          "Host: Android. Nintendo Wii U; unofficial Android port; experimental, demanding and compatibility varies."
+        ],
+        [
+          "Original Xbox — hakuX",
+          "https://github.com/rfandango/hakuX/releases",
+          "Host: Android. Microsoft Original Xbox (Xbox 1); ARM64 Android emulator; newer port with game-dependent performance."
+        ],
+        [
+          "PC Engine / TurboGrafx-16 — PCE.emu",
+          "https://play.google.com/store/apps/details?id=com.PceEmu",
+          "Host: Android. NEC PC Engine (PCE / TG16); PC Engine CD; SuperGrafx; Mednafen-based emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "PlayStation (PS1) — ARMSX1",
+          "https://github.com/ARMSX2/ARMSX1",
+          "Host: Android. Sony PlayStation 1 (PS1 / PSX); newer standalone Android alternative; actively developing."
+        ],
+        [
+          "PlayStation (PS1) — DuckStation",
+          "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation",
+          "Host: Android. Sony PlayStation 1 (PS1 / PSX); accurate emulation, upscaling and controller support."
+        ],
+        [
+          "PlayStation (PS1) — ePSXe",
+          "https://play.google.com/store/apps/details?id=com.epsxe.ePSXe",
+          "Host: Android. Sony PlayStation 1 (PS1 / PSX); established paid standalone emulator; split-screen and controller support."
+        ],
+        [
+          "PlayStation (PS1) — FPseNG",
+          "https://play.google.com/store/apps/details?id=com.emulator.fpse64",
+          "Host: Android. Sony PlayStation 1 (PS1 / PSX); modern paid FPse alternative; CHD not supported."
+        ],
+        [
+          "PlayStation 2 — ARMSX2",
+          "https://github.com/ARMSX2/ARMSX2/releases",
+          "Host: Android. Sony PlayStation 2 (PS2); ARM64 Android builds; actively developed; device and game compatibility varies."
+        ],
+        [
+          "PlayStation 2 — NetherSX2",
+          "https://github.com/Trixarian/NetherSX2-patch",
+          "Host: Android. Sony PlayStation 2 (PS2); community-maintained patched AetherSX2 emulator; this official patch project is used to build the installable APK; not a separate core."
+        ],
+        [
+          "PlayStation 2 — Play!",
+          "https://www.purei.org/downloads.php",
+          "Host: Android. Sony PlayStation 2 (PS2); open-source Android alternative; no BIOS required; compatibility varies."
+        ],
+        [
+          "PlayStation 3 — aPS3e",
+          "https://github.com/aenu1/aps3e",
+          "Host: Android. Sony PlayStation 3 (PS3); experimental RPCS3-based alternative; game and device compatibility varies."
+        ],
+        [
+          "PlayStation 3 — ARMSX3",
+          "https://github.com/ARMSX2/ARMSX3/releases",
+          "Host: Android. Sony PlayStation 3 (PS3); RPCS3-based ARM64 Android port; early, high hardware requirements and game-dependent compatibility."
+        ],
+        [
+          "PlayStation Portable — PPSSPP",
+          "https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp",
+          "Host: Android. Sony PlayStation Portable (PSP); official Android app; upscaling, controller support and save states."
+        ],
+        [
+          "PlayStation Vita — Vita3K",
+          "https://github.com/Vita3K/Vita3K/releases",
+          "Host: Android. Sony PlayStation Vita (PS Vita / PSV); official experimental emulator with Android releases; check compatibility."
+        ],
+        [
+          "PlayStation Vita — Vita3K Plus",
+          "https://github.com/nckstwrt/Vita3K-Plus/releases",
+          "Host: Android. Sony PlayStation Vita (PS Vita / PSV); actively developed community fork; Android builds; game compatibility varies."
+        ],
+        [
+          "Sega Dreamcast — Flycast",
+          "https://github.com/flyinghead/flycast/releases",
+          "Host: Android. Sega Dreamcast (DC), NAOMI, NAOMI 2, Atomiswave and selected Sega arcade systems; official Android builds."
+        ],
+        [
+          "Sega Dreamcast — Redream",
+          "https://play.google.com/store/apps/details?id=io.recompiled.redream",
+          "Host: Android. Sega Dreamcast (DC); easy-to-use standalone app; high-resolution rendering with premium option."
+        ],
+        [
+          "Sega Genesis / Master System / Game Gear — MD.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.MdEmu",
+          "Host: Android. Sega Genesis / Mega Drive (MD), Sega CD and Master System (SMS); standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Sega Genesis / Master System / Game Gear — Pizza Boy SC",
+          "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboyscbasic",
+          "Host: Android. Sega Genesis / Mega Drive (MD); Master System (SMS); Game Gear (GG); standalone alternative; optional Pro edition."
+        ],
+        [
+          "Sega Saturn — Saturn.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.SaturnEmu",
+          "Host: Android. Sega Saturn; Mednafen-based standalone Android alternative; device performance varies. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Sega Saturn — Yaba Sanshiro Z",
+          "https://www.yabasanshiro.com/download",
+          "Host: Android. Sega Saturn; Android standalone emulator formerly known as Yaba Sanshiro 2; enhanced graphics options."
+        ],
+        [
+          "Sinclair ZX Spectrum — Speccy",
+          "https://play.google.com/store/apps/details?id=com.fms.speccy",
+          "Host: Android. Sinclair ZX Spectrum and SAM Coupé; standalone Android emulator; Deluxe edition available."
+        ],
+        [
+          "Super Nintendo (SNES) — Snes9x EX+",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus",
+          "Host: Android. SNES / Super Famicom; low-latency standalone emulator."
+        ],
+        [
+          "WonderSwan / Color — Swan.emu",
+          "https://play.google.com/store/apps/details?id=com.explusalpha.SwanEmu",
+          "Host: Android. Bandai WonderSwan (WS) and WonderSwan Color (WSC); standalone emulator. Paid app; official EX Plus Alpha project."
+        ],
+        [
+          "Xbox 360 — aX360e",
+          "https://play.google.com/store/apps/details?id=aenu.ax360e.free",
+          "Host: Android. Microsoft Xbox 360; alternative Android emulator; experimental and hardware-demanding."
+        ],
+        [
+          "Xbox 360 — XenDroid",
+          "https://github.com/rfandango/XenDroid/releases",
+          "Host: Android. Microsoft Xbox 360; Xenia-based Android emulator; demanding hardware and experimental compatibility."
         ],
         [
           "FRONTENDS & ALL-IN-ONE SYSTEMS"
