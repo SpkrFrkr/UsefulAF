@@ -277,7 +277,15 @@ const GAME_BANNERS = {
     "Doom 3: BFG Edition": 208200,
     "The Elder Scrolls III: Morrowind": 22320,
     "Deus Ex: Human Revolution": 238010,
-    "Uncharted 4: Legacy of Thieves Collection": 1659420
+    "Uncharted 4: Legacy of Thieves Collection": 1659420,
+    "Doom 3 Source Port": 9050,
+    "FreeSpace Open Installer / Manager": 273620,
+    "FreeSpace Fan Games": 273620,
+    "The Witcher 3: Wild Hunt": 292030,
+    "Firewatch": 383870,
+    "The Stanley Parable": 1703340,
+    "Simutrans": 434520,
+    "OpenMW Modding Resources": 22320
   },
   "inlineHeadings": [
     "*These 2 overhaul mods below work in synchrony*",
@@ -437,6 +445,12 @@ const GAME_BANNERS = {
     "Need for Speed: Underground 2": [
       "https://images.launchbox-app.com/r2_cc9b4e7b-faad-4507-af27-179b64c03794.jpg",
       "https://images.launchbox-app.com/d17ce24a-ca99-40a2-94fa-330708c82d9f.jpg"
+    ],
+    "The Battle for Middle Earth – Reforged": [
+      "https://www.vice.com/wp-content/uploads/sites/2/2025/04/Retro-Runback-Lord-of-the-Rings-Battle-for-Middle-Earth-II.jpg?resize=2000%2C1028",
+      "https://www.speedrun.com/static/theme/qrvl9lwn/background.jpg?v=4b7d46e",
+      "https://www.gry-online.pl/i/h/23/-1484122078.jpg",
+      "https://typelish.com/c/WbzKdVr"
     ]
   },
   "coverPages": {
@@ -663,7 +677,21 @@ const GAME_BANNERS = {
     "PC": "Personal computer",
     "SONY PLAYSTATION CLASSIC ( mini ps1 remake )": "PlayStation Classic",
     "Star Trek Elite Force II": "Star Trek: Elite Force II",
-    "Need for Speed: Underground 2": "Need for Speed: Underground 2"
+    "Need for Speed: Underground 2": "Need for Speed: Underground 2",
+    "Clone Hero Song Resources": "Clone Hero",
+    "ZDoom / Doom Tools": "Doom (1993 video game)",
+    "Doom 3 Source Port": "Doom 3",
+    "FreeSpace Open Installer / Manager": "FreeSpace 2",
+    "FreeSpace Fan Games": "FreeSpace 2",
+    "Sonic 3 A.I.R.": "Sonic the Hedgehog (1991 video game)",
+    "The Battle for Middle Earth – Reforged": "The Lord of the Rings: The Battle for Middle-earth II",
+    "The Witcher 3: Wild Hunt": "The Witcher 3",
+    "Stone Kingdoms ( Stronghold )": "Stronghold (2001 video game)",
+    "Savage XR": "Savage XR",
+    "Simutrans": "Simutrans",
+    "Unvanquished": "Unvanquished",
+    "OSGL": "OSGL",
+    "OpenMW Modding Resources": "The Elder Scrolls: Morrowind"
   },
   "coverStrips": {
     "Pokémon Red / Blue / Yellow Version": [
@@ -700,7 +728,12 @@ const GAME_BANNERS = {
     "Pokémon Brilliant Diamond / Shining Pearl": "./site-content/assets/banners/pokemon-bdsp-group.png",
     "Pokémon Standalone Fan Games & Multiplayer": "./site-content/assets/banners/pokemon-fangames-group.png",
     "Pokémon Misc. / Base Unconfirmed": "./site-content/assets/banners/pokemon-misc-group.png",
-    "Pokémon Resources": "./site-content/assets/banners/pokemon-resources-group.png"
+    "Pokémon Resources": "./site-content/assets/banners/pokemon-resources-group.png",
+    "Stone Kingdoms ( Stronghold )": "./site-content/assets/library/vr/release283-stone-kingdoms-stronghold.svg",
+    "Savage XR": "./site-content/assets/library/vr/release283-savage-xr.svg",
+    "Simutrans": "./site-content/assets/library/vr/release283-simutrans.svg",
+    "Unvanquished": "./site-content/assets/library/vr/release283-unvanquished.svg",
+    "OSGL": "./site-content/assets/library/vr/release283-osgl.svg"
   },
   "pcKeyArt": {
     "Manhunt 2": [
@@ -811,6 +844,9 @@ const GAME_BANNERS = {
     ],
     "Gears of War: E-Day": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg"
+    ],
+    "The Battle for Middle Earth – Reforged": [
+      "https://typelish.com/c/WbzKdVr"
     ]
   },
   "libraryIcons": {
@@ -1204,6 +1240,9 @@ const GAME_BANNERS = {
     "Need for Speed: Underground 2": [
       "https://images.launchbox-app.com/r2_cc9b4e7b-faad-4507-af27-179b64c03794.jpg",
       "https://images.launchbox-app.com/d17ce24a-ca99-40a2-94fa-330708c82d9f.jpg"
+    ],
+    "The Battle for Middle Earth – Reforged": [
+      "https://m.media-amazon.com/images/M/MV5BMmM5ZmRiYjUtYjQyMi00MjQ2LWFmYzAtN2Y5MWEyZmFiNmUzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
     ]
   },
   "romArtwork": {
@@ -1325,6 +1364,28 @@ const GAME_BANNERS = {
     ],
     "Need for Speed: Underground 2": [
       "https://images.cgames.de/images/gamestar/4/need-for-speed-underground-2_1778016.jpg"
+    ],
+    "Clone Hero Song Resources": [
+      "https://cdn2.steamgriddb.com/grid/1be42486b669cf3f7b8a4bbc89f2b776.png"
+    ],
+    "ZDoom / Doom Tools": [
+      "https://heise.cloudimg.io/bound/1200x1200/q85.png-lossy-85.webp-lossy-85.foil1/_www-heise-de_/imgs/18/4/5/5/0/0/5/7/doom-coverart-hd-version-dff3df6d81c6eeb8.webp"
+    ],
+    "Sonic 3 A.I.R.": [
+      "https://i0.wp.com/aiptcomics.com/wp-content/uploads/2020/02/Sonic-the-Hedgehog-2.jpg?fit=740%2C675&ssl=1"
+    ],
+    "Stone Kingdoms ( Stronghold )": [
+      "https://img.itch.zone/aW1nLzEwNjczOTQxLnBuZw%3D%3D/original/b501H3.png"
+    ],
+    "Savage XR": [
+      "https://www.savagexr.com/media/savagexr_box.jpg",
+      "https://www.savagexr.com/media/savagexr_logo_600.png"
+    ],
+    "Unvanquished": [
+      "https://unvanquished.net/wp-content/uploads/2021/04/perseus_tyrant.jpg"
+    ],
+    "OSGL": [
+      "https://trilarion.github.io/opensourcegames/collage_games.jpg"
     ]
   },
   "romCropPositions": {
@@ -1338,7 +1399,8 @@ const GAME_BANNERS = {
     "Wing Commander Saga": "50% 30%",
     "Fate of the Galaxy ( Star Wars built in the FSO engine )": "50% 48%",
     "Need for Speed: Underground 2": "50% 50%",
-    "Mother 4": "50% 65%"
+    "Mother 4": "50% 65%",
+    "Sonic 3 A.I.R.": "60% 48%"
   },
   "vrGameArt": {
     "PEAK": [
@@ -1394,6 +1456,21 @@ const GAME_BANNERS = {
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule.jpg",
       "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3932890/df4e504f2a0aa246750265c44bc2578895ff043e/library_capsule.jpg",
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg"
+    ],
+    "The Legend of Zelda: Breath of the Wild": [
+      "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/5a/BotW_NA_Wii_U_Box_Art.png/420px-BotW_NA_Wii_U_Box_Art.png"
+    ],
+    "The Legend of Zelda: Ocarina of Time": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
+      "https://thumbnails.libretro.com/Nintendo - Nintendo 64/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png"
+    ],
+    "The Legend of Zelda: The Wind Waker": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20%28USA%29.png",
+      "https://thumbnails.libretro.com/Nintendo - GameCube/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20%28USA%29.png"
+    ],
+    "The Legend of Zelda: Twilight Princess": [
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Twilight%20Princess%20%28USA%29.png",
+      "https://thumbnails.libretro.com/Nintendo - GameCube/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Twilight%20Princess%20%28USA%29.png"
     ]
   },
   "vrGameFallbacks": {
@@ -1482,6 +1559,15 @@ const GAME_BANNERS = {
     "Doom 3: BFG Edition": "./site-content/assets/library/vr/game-doom-3-bfg-edition.svg",
     "The Elder Scrolls III: Morrowind": "./site-content/assets/library/vr/game-the-elder-scrolls-iii-morrowind.svg",
     "Quake": "./site-content/assets/library/vr/game-quake.svg",
-    "Fallout: New Vegas": "./site-content/assets/library/vr/game-fallout-new-vegas.svg"
+    "Fallout: New Vegas": "./site-content/assets/library/vr/game-fallout-new-vegas.svg",
+    "The Legend of Zelda: Breath of the Wild": "./site-content/assets/library/vr/game-zelda-breath-of-the-wild.svg",
+    "The Witcher 3: Wild Hunt": "./site-content/assets/library/vr/game-the-witcher-3.svg",
+    "The Legend of Zelda: Ocarina of Time": "./site-content/assets/library/vr/release283-the-legend-of-zelda-ocarina-of-time.svg",
+    "The Legend of Zelda: The Wind Waker": "./site-content/assets/library/vr/release283-the-legend-of-zelda-the-wind-waker.svg",
+    "The Legend of Zelda: Twilight Princess": "./site-content/assets/library/vr/release283-the-legend-of-zelda-twilight-princess.svg",
+    "Firewatch": "./site-content/assets/library/vr/release283-firewatch.svg",
+    "The Stanley Parable": "./site-content/assets/library/vr/release283-the-stanley-parable.svg",
+    "Minecraft": "./site-content/assets/library/vr/release283-minecraft.svg",
+    "Subnautica: Below Zero": "./site-content/assets/library/vr/release283-subnautica-below-zero.svg"
   }
 };

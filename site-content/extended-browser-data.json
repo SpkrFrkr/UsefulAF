@@ -975,6 +975,55 @@
         "location": "Not applicable — online resource",
         "status": "Online resource",
         "source": ""
+      },
+      "[\"YawVR\",\"https://www.yawvr.com/\"]": {
+        "code": "HU",
+        "country": "Hungary",
+        "location": "Hungary (manufacturing)",
+        "status": "Location source reviewed",
+        "source": "https://www.yawvr.com/aboutus"
+      },
+      "[\"Sabelt Sim Racing\",\"https://sabeltsimracing.com/\"]": {
+        "code": "IT",
+        "country": "Italy",
+        "location": "Italy",
+        "status": "Location source reviewed",
+        "source": "https://sabeltsimracing.com/"
+      },
+      "[\"SimPanel\",\"https://www.simpanel.com/\"]": {
+        "code": "US",
+        "country": "United States",
+        "location": "United States (assembly)",
+        "status": "Location source reviewed",
+        "source": "https://www.simpanel.com/"
+      },
+      "[\"GTRsimulator\",\"https://gtrsimulator.com/\"]": {
+        "code": "US",
+        "country": "United States",
+        "location": "Ontario, California, USA",
+        "status": "Location source reviewed",
+        "source": "https://gtrsimulator.com/policies/contact-information"
+      },
+      "[\"RCRacingCockpits\",\"https://racingcockpits.com/\"]": {
+        "code": "US",
+        "country": "United States",
+        "location": "United States",
+        "status": "Location source reviewed",
+        "source": "https://racingcockpits.com/"
+      },
+      "[\"Reddit Sim Racing Buying Guide\",\"https://www.reddit.com/r/simracing/wiki/buyingguide/\"]": {
+        "code": "",
+        "country": "Unknown / other",
+        "location": "Online community resource",
+        "status": "Location unverified",
+        "source": "https://www.reddit.com/r/simracing/wiki/buyingguide/"
+      },
+      "[\"BoostedMedia\",\"https://boostedmedia.net/\"]": {
+        "code": "",
+        "country": "Unknown / other",
+        "location": "Online editorial resource; base not confirmed",
+        "status": "Location unverified",
+        "source": "https://boostedmedia.net/"
       }
     }
   },

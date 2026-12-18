@@ -27,6 +27,18 @@ const ACCORDION_SHEETS=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & F
 const isAccordionSheet=s=>ACCORDION_SHEETS.has(s.name.toUpperCase());
 const isGameHeading=(row)=>isSection(row)&&!GAME_BANNERS.inlineHeadings.includes(clean(row[0]));
 function gameGroups(sheet){
+ if(sheet.name==='ROMHACKS & FAN GAMES'){
+  const sections=new Set(['ROMHACKS','FAN GAMES','OPEN SOURCE GAMES','RESOURCES']);
+  const groups=new Map();let group=null,section='';
+  for(const [ri,row] of sheet.rows.entries()){
+   const title=clean(row[0]);
+   if(isGameHeading(row)){
+    if(sections.has(title)){section=title;group=null;continue;}
+    group={title,start:ri,count:0,rows:[],section};groups.set(ri,group);
+   }else if(group){group.rows.push(ri);if(!isSection(row))group.count++;}
+  }
+  return groups;
+ }
  const mode=sheet.name==='CONSOLE MODDING'?'headings':['1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','VR MODS','PASSTHROUGH / BRIDGE MODS'].includes(sheet.name)?'named':'original';
  if(mode==='named'){
   const groups=new Map();let group=null,section='';

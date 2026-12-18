@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.1",
+  "version": "2.8.3",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2608,
+  "contentRows": 2640,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -904,7 +904,8 @@
         ],
         [
           "Fallout 3",
-          "https://github.com/foxtacles/vaultmp"
+          "https://github.com/foxtacles/vaultmp\nhttps://www.nexusmods.com/fallout3/mods/17423",
+          "VaultMP — multiplayer mod for Fallout 3; original GitHub repository and official Nexus page."
         ],
         [
           "Fallout: New Vegas",
@@ -1047,6 +1048,11 @@
         [
           "Return To Castle Wolfenstein",
           "https://www.rtcwcoop.com/"
+        ],
+        [
+          "The Witcher 3: Wild Hunt",
+          "https://www.nexusmods.com/witcher3/mods/11590",
+          "Witcher Online — online multiplayer modification with co-op MMO-style play."
         ],
         [
           "RESOURCES"
@@ -1960,10 +1966,6 @@
           "OpenModMan",
           "https://github.com/iquercorb/OpenModMan",
           "Multi-Game"
-        ],
-        [
-          "OpenModMan",
-          "https://github.com/iquercorb/OpenModMan"
         ],
         [
           "Primal Mod Installer",
@@ -7070,18 +7072,259 @@
       ],
       "rows": [
         [
-          "0 A.D. ( Ancient Warfare )"
+          "ROMHACKS"
         ],
         [
-          "",
-          "https://play0ad.com/"
+          "Banjo Kazooie"
+        ],
+        [
+          "The Corrupted Jiggys",
+          "https://patch.wedarobi.com/the_corrupted_jiggys"
+        ],
+        [
+          "F-ZERO"
+        ],
+        [
+          "BS F-Zero Deluxe",
+          "https://www.romhacking.net/hacks/8437/"
+        ],
+        [
+          "Pokémon Black Version 2 / White Version 2"
+        ],
+        [
+          "Blaze Black 2 & Volt White 2 Redux",
+          "https://smilingzero.github.io/BlazeBlack2ReduxWiki/"
+        ],
+        [
+          "Pokémon Brilliant Diamond / Shining Pearl"
+        ],
+        [
+          "Luminescent",
+          "https://www.nexusmods.com/pokemonbdsp/mods/1\nhttps://luminescent.team/"
+        ],
+        [
+          "Pokémon Crystal Version"
+        ],
+        [
+          "Black and White 3: Genesis",
+          "https://www.pokecommunity.com/threads/pokemon-black-and-white-3-genesis-complete.444114/"
+        ],
+        [
+          "Fools Gold",
+          "https://www.pokeharbor.com/2021/05/pokemon-fools-gold/"
+        ],
+        [
+          "Prism",
+          "https://rainbowdevs.com/title/prism/"
+        ],
+        [
+          "Pokémon Emerald Version"
+        ],
+        [
+          "Emerald Rogue",
+          "https://www.pokecommunity.com/threads/pokemon-emerald-rogue.479406/"
+        ],
+        [
+          "Emerald Seaglass",
+          "https://pokemonemeraldseaglass.com/"
+        ],
+        [
+          "Lazarus",
+          "https://pokemonlazarus.net/"
+        ],
+        [
+          "League of Legends",
+          "https://www.pokecommunity.com/threads/pokemon-league-of-legends.359945/"
+        ],
+        [
+          "R.O.W.E. 2.0",
+          "https://www.pokecommunity.com/threads/pokemon-r-o-w-e-2-0-an-open-world-version-of-pok%C3%A9mon-emerald-gen-9-16-badges-sevii-islands-following-pok%C3%A9mon-costumes-and-much-more.442592/"
+        ],
+        [
+          "Scorched Silver",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-scorched-silver-v1-3-complete.529230/"
+        ],
+        [
+          "Super MarioMon",
+          "https://supermariomon.com/"
+        ],
+        [
+          "Team Rocket Edition: Dragonsden Version",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-team-rocket-edition-dragonsden-version-complete-kanto-and-sevii-included-johto-release-in-april.527368/"
+        ],
+        [
+          "Pokémon FireRed / LeafGreen Version"
+        ],
+        [
+          "Digimon Nova Red",
+          "https://www.pokecommunity.com/threads/digimon-nova-red-ver-3-1-completed-updated-8-12-2022.455680/"
+        ],
+        [
+          "Gaia",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-gaia-version.326118/"
+        ],
+        [
+          "Order & Chaos Remastered 2024",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-order-chaos-remastered-2024-complete.369231/"
+        ],
+        [
+          "Radical Red",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-radical-red-version-4-1-released-gen-9-dlc-pokemon-character-customization-now-available.437688/"
+        ],
+        [
+          "Rijon Adventures",
+          "https://rainbowdevs.com/title/rijonadventures/"
+        ],
+        [
+          "Rocket Edition",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-firered-rocket-edition-completed.360725/"
+        ],
+        [
+          "SORS",
+          "https://www.pokemoncoders.com/pokemon-sors/"
+        ],
+        [
+          "Sword and Shield Ultimate Plus",
+          "https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-1.526384/"
+        ],
+        [
+          "Unbound",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound-completed.382178/"
+        ],
+        [
+          "Vega",
+          "https://www.pokecommunity.com/threads/pok%C3%A9mon-vega-and-altair-sirius-english-version.365959/"
+        ],
+        [
+          "Yu-Gi-Oh POKeDUEL",
+          "https://www.pokecommunity.com/threads/yu-gi-oh-pokeduel.445345/"
+        ],
+        [
+          "Pokémon Pinball (GBC)"
+        ],
+        [
+          "Pinball – Generations",
+          "https://rainbowdevs.com/title/pinball/"
+        ],
+        [
+          "Pokémon Red / Blue / Yellow Version"
+        ],
+        [
+          "Brown",
+          "https://rainbowdevs.com/title/brown/"
+        ],
+        [
+          "Super Mario 64"
+        ],
+        [
+          "The Junuary Project",
+          "https://www.romhacking.net/hacks/6262/"
+        ],
+        [
+          "SM64: Beyond the Cursed Mirror",
+          "https://www.romhacking.net/hacks/7809/"
+        ],
+        [
+          "Super mushroom kingdom hearts 64",
+          "https://www.romhacking.net/hacks/7535/"
+        ],
+        [
+          "Super Mario 64 Land",
+          "https://www.romhacking.net/hacks/6422/"
+        ],
+        [
+          "SM64 Lug’s Delightful Dioramas",
+          "https://www.romhacking.net/hacks/6419/"
+        ],
+        [
+          "Luigi’s Meme Mayhem",
+          "https://www.romhacking.net/hacks/5306/"
+        ],
+        [
+          "Super Mario 64 – Play as a Dragon!",
+          "https://www.romhacking.net/hacks/6801/"
+        ],
+        [
+          "Super Yeezus 64",
+          "https://www.romhacking.net/hacks/4233/"
+        ],
+        [
+          "SM64: Last Impact",
+          "https://www.romhacking.net/hacks/5964/"
+        ],
+        [
+          "The Final Star 2",
+          "https://www.romhacking.net/hacks/2109/"
+        ],
+        [
+          "Super Mario 420",
+          "https://www.romhacking.net/hacks/2105/"
+        ],
+        [
+          "Super Mario 64: The Final Star",
+          "https://www.romhacking.net/hacks/2096/"
+        ],
+        [
+          "StarRevenge 0.5 – Unused Levels",
+          "https://www.romhacking.net/hacks/2355/"
+        ],
+        [
+          "Super Mario & Planet Stardust’s Rampage",
+          "https://www.romhacking.net/hacks/1625/"
+        ],
+        [
+          "Super Mario 64 – The Green Stars",
+          "https://www.romhacking.net/hacks/1507/"
+        ],
+        [
+          "Mario’s Nightmare 64",
+          "https://www.romhacking.net/hacks/1504/"
+        ],
+        [
+          "Super Mario – The Power Star Journey",
+          "https://www.romhacking.net/hacks/1506/"
+        ],
+        [
+          "Super Mario 64 – Twisted Adventures",
+          "https://www.romhacking.net/hacks/1510/"
+        ],
+        [
+          "Super Mario 64 StarRevenge",
+          "https://www.romhacking.net/hacks/1509/"
+        ],
+        [
+          "Super Mario 74",
+          "https://www.romhacking.net/hacks/1425/"
+        ],
+        [
+          "Super Mario Star Road",
+          "https://www.romhacking.net/hacks/873/"
+        ],
+        [
+          "Super Mario 64: The Missing Stars",
+          "https://www.romhacking.net/hacks/543/"
+        ],
+        [
+          "Super Smash Bros Brawl"
+        ],
+        [
+          "Project M",
+          "https://pmunofficial.com/en/"
+        ],
+        [
+          "Project +",
+          "https://projectplusgame.com/"
+        ],
+        [
+          "FAN GAMES"
         ],
         [
           "Alien Swarm"
         ],
         [
           "Link to game ( free to play )",
-          "https://store.steampowered.com/app/630/Alien_Swarm/"
+          "https://store.steampowered.com/app/630/Alien_Swarm/",
+          "Base game and Lambda Wars standalone Source RTS mod."
         ],
         [
           "Lambda Wars ( standalone )",
@@ -7095,13 +7338,6 @@
           "https://gamejolt.com/games/alteredbeastremake/954814"
         ],
         [
-          "Banjo Kazooie"
-        ],
-        [
-          "The Corrupted Jiggys",
-          "https://patch.wedarobi.com/the_corrupted_jiggys"
-        ],
-        [
           "Battlefield 2"
         ],
         [
@@ -7109,41 +7345,12 @@
           "https://www.realitymod.com/\nhttps://www.moddb.com/mods/project-reality"
         ],
         [
-          "Beyond All Reason"
-        ],
-        [
-          "",
-          "https://www.beyondallreason.info/"
-        ],
-        [
-          "C-EVO"
-        ],
-        [
-          "",
-          "http://c-evo.org/"
-        ],
-        [
           "Clone Hero"
         ],
         [
           "Link to game ( free to play )",
-          "https://clonehero.net/"
-        ],
-        [
-          "",
-          "Resources for more songs"
-        ],
-        [
-          "",
-          "https://www.enchor.us/"
-        ],
-        [
-          "",
-          "https://rhythmverse.co/"
-        ],
-        [
-          "",
-          "https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/htmlview?usp=drive_web"
+          "https://clonehero.net/",
+          "Community rhythm game inspired by Guitar Hero."
         ],
         [
           "Command & Conquer - Renegade"
@@ -7155,13 +7362,6 @@
         [
           "Renegade X Black Dawn",
           "https://totemarts.games/games/black-dawn/"
-        ],
-        [
-          "CorsixTH ( Theme Hospital )"
-        ],
-        [
-          "",
-          "https://corsixth.com/"
         ],
         [
           "Diablo 2"
@@ -7178,16 +7378,9 @@
           "Doom / Zdoom"
         ],
         [
-          "",
-          "https://zdoom.org/downloads"
-        ],
-        [
           "P.T. in Doom",
-          "https://batandy.itch.io/gz-pt"
-        ],
-        [
-          "Obhack ( Random map generator for Doom, Doom 2, & Heretic )",
-          "https://www.samiam.org/ObHack/"
+          "https://batandy.itch.io/gz-pt",
+          "Community Doom-engine total conversions and mods; original game files may be required."
         ],
         [
           "Ghoul School 3D",
@@ -7224,6 +7417,13 @@
         [
           "Aliens TC",
           "https://www.moddb.com/mods/aliens-tc"
+        ],
+        [
+          "Doom 3"
+        ],
+        [
+          "Grimm: Quest for the Gatherer’s Key",
+          "https://www.moddb.com/mods/grimm-quest-for-the-gatherers-key"
         ],
         [
           "Doom II"
@@ -7377,17 +7577,6 @@
           "https://www.moddb.com/mods/zombies-extreme-epidemic-edition"
         ],
         [
-          "Doom 3"
-        ],
-        [
-          "dhewm3 ( Doom 3 source port )",
-          "https://dhewm3.org/mods.html"
-        ],
-        [
-          "Grimm: Quest for the Gatherer’s Key",
-          "https://www.moddb.com/mods/grimm-quest-for-the-gatherers-key"
-        ],
-        [
           "Duke Nukem 3D"
         ],
         [
@@ -7399,34 +7588,6 @@
           "https://www.moddb.com/games/wgrealms-2"
         ],
         [
-          "The Elder Scrolls: Daggerfall"
-        ],
-        [
-          "Daggerfall Unity ( Daggerfall completely remade in Unity )",
-          "https://www.dfworkshop.net/"
-        ],
-        [
-          "The Elder Scrolls: Morrowind"
-        ],
-        [
-          "OpenMW",
-          "https://modding-openmw.com/"
-        ],
-        [
-          "The Elder Scrolls: Skyrim"
-        ],
-        [
-          "Skywind ( Morrowind remade inside of the Skyrim engine )",
-          "https://tesrskywind.com/"
-        ],
-        [
-          "Empire Earth"
-        ],
-        [
-          "",
-          "https://empireearth.eu/"
-        ],
-        [
           "Empires"
         ],
         [
@@ -7434,44 +7595,14 @@
           "https://store.steampowered.com/app/17740/Empires_Mod/"
         ],
         [
-          "F-ZERO"
-        ],
-        [
-          "BS F-Zero Deluxe",
-          "https://www.romhacking.net/hacks/8437/"
-        ],
-        [
-          "Free Heroes 2 ( Heroes of Might and Magic II )"
+          "Fate of the Galaxy ( Star Wars built in the FSO engine )"
         ],
         [
           "",
-          "https://github.com/ihhub/fheroes2"
+          "https://www.moddb.com/games/fate-of-the-galaxy"
         ],
         [
-          "Freeciv ( Civilization )"
-        ],
-        [
-          "",
-          "https://freeciv.org/"
-        ],
-        [
-          "Freecol ( Colonization )"
-        ],
-        [
-          "",
-          "https://www.freecol.org/"
-        ],
-        [
-          "Freespace Open Source"
-        ],
-        [
-          "",
-          "http://www.fsoinstaller.com/\nhttps://scp.indiegames.us/downloads.php"
-        ],
-        [
-          "",
-          "https://fsnebula.org/knossos/",
-          "(installer that can also handle updates and mods)"
+          "FreeSpace Fan Games"
         ],
         [
           "The Babylon Project",
@@ -7482,18 +7613,32 @@
           "https://www.moddb.com/mods/star-wars-the-original-trilogy-mod"
         ],
         [
-          "Fate of the Galaxy ( Star Wars built in the FSO engine )"
-        ],
-        [
-          "",
-          "https://www.moddb.com/games/fate-of-the-galaxy"
-        ],
-        [
           "GoldenEye: Source"
         ],
         [
           "",
           "https://www.geshl2.com/"
+        ],
+        [
+          "MECH WARRIOR: LIVING LEGENDS"
+        ],
+        [
+          "",
+          "https://mechlivinglegends.net/"
+        ],
+        [
+          "Mega Man Maker"
+        ],
+        [
+          "",
+          "https://megamanmaker.com/"
+        ],
+        [
+          "Mother 4"
+        ],
+        [
+          "",
+          "http://www.mother4game.com/"
         ],
         [
           "MUGEN"
@@ -7543,207 +7688,12 @@
           "https://www.andersonkenya1.net/files/file/39034-the-king-of-fighters-mugen-rainbow-edition-%E6%8B%B3%E7%9A%87mugen%E5%BD%A9%E8%99%B9%E7%89%88-ramon/"
         ],
         [
-          "MECH WARRIOR: LIVING LEGENDS"
-        ],
-        [
-          "",
-          "https://mechlivinglegends.net/"
-        ],
-        [
-          "Mega Man Maker"
-        ],
-        [
-          "",
-          "https://megamanmaker.com/"
-        ],
-        [
-          "Mother 4"
-        ],
-        [
-          "",
-          "http://www.mother4game.com/"
-        ],
-        [
-          "Nazi Zombies Portable ( Call of Duty: Zombies demake )"
-        ],
-        [
-          "",
-          "https://nzp.gay/"
-        ],
-        [
           "Need for Speed: Underground 2"
         ],
         [
           "Need for Speed: Underground 2",
           "https://nfsu2.xyz/#play",
           "Browser game"
-        ],
-        [
-          "OpenLara ( Tomb Raider )"
-        ],
-        [
-          "",
-          "https://github.com/XProger/OpenLara"
-        ],
-        [
-          "OpenRA ( Command & Conquer, Dune 2000 )"
-        ],
-        [
-          "",
-          "https://www.openra.net/"
-        ],
-        [
-          "OpenRCT2 ( Rollercoaster Tycoon 2 )"
-        ],
-        [
-          "",
-          "https://openrct2.io/"
-        ],
-        [
-          "OpenTOMB ( Tomb Raider 1-5 )"
-        ],
-        [
-          "",
-          "https://opentomb.github.io/"
-        ],
-        [
-          "OpenTTD ( Transport Tycoon Deluxe )"
-        ],
-        [
-          "",
-          "https://www.openttd.org/\nhttps://store.steampowered.com/app/1536610/OpenTTD/"
-        ],
-        [
-          "OpenTyrian ( Tyrian )"
-        ],
-        [
-          "",
-          "https://github.com/opentyrian/opentyrian"
-        ],
-        [
-          "Pokémon Red / Blue / Yellow Version"
-        ],
-        [
-          "Brown",
-          "https://rainbowdevs.com/title/brown/"
-        ],
-        [
-          "Pokémon Crystal Version"
-        ],
-        [
-          "Black and White 3: Genesis",
-          "https://www.pokecommunity.com/threads/pokemon-black-and-white-3-genesis-complete.444114/"
-        ],
-        [
-          "Fools Gold",
-          "https://www.pokeharbor.com/2021/05/pokemon-fools-gold/"
-        ],
-        [
-          "Prism",
-          "https://rainbowdevs.com/title/prism/"
-        ],
-        [
-          "Pokémon Pinball (GBC)"
-        ],
-        [
-          "Pinball – Generations",
-          "https://rainbowdevs.com/title/pinball/"
-        ],
-        [
-          "Pokémon FireRed / LeafGreen Version"
-        ],
-        [
-          "Digimon Nova Red",
-          "https://www.pokecommunity.com/threads/digimon-nova-red-ver-3-1-completed-updated-8-12-2022.455680/"
-        ],
-        [
-          "Gaia",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-gaia-version.326118/"
-        ],
-        [
-          "Order & Chaos Remastered 2024",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-order-chaos-remastered-2024-complete.369231/"
-        ],
-        [
-          "Radical Red",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-radical-red-version-4-1-released-gen-9-dlc-pokemon-character-customization-now-available.437688/"
-        ],
-        [
-          "Rijon Adventures",
-          "https://rainbowdevs.com/title/rijonadventures/"
-        ],
-        [
-          "Rocket Edition",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-firered-rocket-edition-completed.360725/"
-        ],
-        [
-          "SORS",
-          "https://www.pokemoncoders.com/pokemon-sors/"
-        ],
-        [
-          "Sword and Shield Ultimate Plus",
-          "https://www.pokecommunity.com/threads/sword-and-shield-ultimate-plus-gba-english-version-complete-1-2-1-1.526384/"
-        ],
-        [
-          "Unbound",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound-completed.382178/"
-        ],
-        [
-          "Vega",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-vega-and-altair-sirius-english-version.365959/"
-        ],
-        [
-          "Yu-Gi-Oh POKeDUEL",
-          "https://www.pokecommunity.com/threads/yu-gi-oh-pokeduel.445345/"
-        ],
-        [
-          "Pokémon Emerald Version"
-        ],
-        [
-          "Emerald Rogue",
-          "https://www.pokecommunity.com/threads/pokemon-emerald-rogue.479406/"
-        ],
-        [
-          "Emerald Seaglass",
-          "https://pokemonemeraldseaglass.com/"
-        ],
-        [
-          "Lazarus",
-          "https://pokemonlazarus.net/"
-        ],
-        [
-          "League of Legends",
-          "https://www.pokecommunity.com/threads/pokemon-league-of-legends.359945/"
-        ],
-        [
-          "R.O.W.E. 2.0",
-          "https://www.pokecommunity.com/threads/pokemon-r-o-w-e-2-0-an-open-world-version-of-pok%C3%A9mon-emerald-gen-9-16-badges-sevii-islands-following-pok%C3%A9mon-costumes-and-much-more.442592/"
-        ],
-        [
-          "Scorched Silver",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-scorched-silver-v1-3-complete.529230/"
-        ],
-        [
-          "Super MarioMon",
-          "https://supermariomon.com/"
-        ],
-        [
-          "Team Rocket Edition: Dragonsden Version",
-          "https://www.pokecommunity.com/threads/pok%C3%A9mon-team-rocket-edition-dragonsden-version-complete-kanto-and-sevii-included-johto-release-in-april.527368/"
-        ],
-        [
-          "Pokémon Black Version 2 / White Version 2"
-        ],
-        [
-          "Blaze Black 2 & Volt White 2 Redux",
-          "https://smilingzero.github.io/BlazeBlack2ReduxWiki/"
-        ],
-        [
-          "Pokémon Brilliant Diamond / Shining Pearl"
-        ],
-        [
-          "Luminescent",
-          "https://www.nexusmods.com/pokemonbdsp/mods/1\nhttps://luminescent.team/"
         ],
         [
           "Pokémon Standalone Fan Games & Multiplayer"
@@ -7809,6 +7759,316 @@
           "https://zo.p-insurgence.com/index.php\nhttps://www.reddit.com/r/pokemonzetaomicron/comments/60yzji/pokemon_zetaomicron_1552/"
         ],
         [
+          "Savage XR"
+        ],
+        [
+          "Savage XR",
+          "https://savagexr.com/",
+          "Community-developed freeware overhaul of Savage: The Battle for Newerth."
+        ],
+        [
+          "Sonic"
+        ],
+        [
+          "Omens",
+          "https://gamejolt.com/games/SonicOmens/469351",
+          "Sonic Omens — fan game."
+        ],
+        [
+          "Stalker"
+        ],
+        [
+          "GAMMA",
+          "https://anomalymod.com/repacks/stalker-gamma/"
+        ],
+        [
+          "Stalker: Call of Pripyat"
+        ],
+        [
+          "Anomaly",
+          "https://www.moddb.com/mods/stalker-anomaly"
+        ],
+        [
+          "Star Wars Dark Forces 2 (in Unreal Engine )"
+        ],
+        [
+          "",
+          "https://www.patreon.com/Ruppertle/posts/dark-forces-2-v1-174098878"
+        ],
+        [
+          "The Battle for Middle Earth – Reforged"
+        ],
+        [
+          "The Battle for Middle Earth – Reforged ( Fan project in development )",
+          "https://bfmereforged.org/"
+        ],
+        [
+          "The Elder Scrolls: Skyrim"
+        ],
+        [
+          "Skywind ( Morrowind remade inside of the Skyrim engine )",
+          "https://tesrskywind.com/"
+        ],
+        [
+          "Wing Commander Saga"
+        ],
+        [
+          "",
+          "https://www.wcsaga.com/"
+        ],
+        [
+          "World of Warcraft"
+        ],
+        [
+          "Ascension ( Free to play classless WoW )",
+          "https://ascension.gg/"
+        ],
+        [
+          "OPEN SOURCE GAMES"
+        ],
+        [
+          "0 A.D. ( Ancient Warfare )"
+        ],
+        [
+          "",
+          "https://play0ad.com/",
+          "Open-source historical RTS."
+        ],
+        [
+          "Beyond All Reason"
+        ],
+        [
+          "",
+          "https://www.beyondallreason.info/",
+          "Open-source RTS."
+        ],
+        [
+          "C-EVO"
+        ],
+        [
+          "",
+          "http://c-evo.org/",
+          "Free strategy game with public-domain source code."
+        ],
+        [
+          "CorsixTH ( Theme Hospital )"
+        ],
+        [
+          "",
+          "https://corsixth.com/",
+          "Open-source Theme Hospital engine; original game assets required."
+        ],
+        [
+          "Doom 3 Source Port"
+        ],
+        [
+          "dhewm3 ( Doom 3 source port )",
+          "https://dhewm3.org/mods.html",
+          "dhewm3 — open-source engine port; requires original Doom 3 game data."
+        ],
+        [
+          "Free Heroes 2 ( Heroes of Might and Magic II )"
+        ],
+        [
+          "",
+          "https://github.com/ihhub/fheroes2",
+          "Open-source Heroes II engine recreation; original game data required."
+        ],
+        [
+          "Freeciv ( Civilization )"
+        ],
+        [
+          "",
+          "https://freeciv.org/",
+          "Open-source Civilization-inspired strategy game."
+        ],
+        [
+          "Freecol ( Colonization )"
+        ],
+        [
+          "",
+          "https://www.freecol.org/",
+          "Open-source Colonization-inspired strategy game."
+        ],
+        [
+          "Freespace Open Source"
+        ],
+        [
+          "",
+          "http://www.fsoinstaller.com/\nhttps://scp.indiegames.us/downloads.php",
+          "Open-source engine project; original FreeSpace 2 assets required for the original campaign."
+        ],
+        [
+          "Nazi Zombies Portable ( Call of Duty: Zombies demake )"
+        ],
+        [
+          "",
+          "https://nzp.gay/",
+          "Open-source fan demake; GPL code and separately licensed assets."
+        ],
+        [
+          "OpenLara ( Tomb Raider )"
+        ],
+        [
+          "",
+          "https://github.com/XProger/OpenLara",
+          "Open-source Tomb Raider engine; original data required."
+        ],
+        [
+          "OpenRA ( Command & Conquer, Dune 2000 )"
+        ],
+        [
+          "",
+          "https://www.openra.net/",
+          "Open-source RTS engine and recreations."
+        ],
+        [
+          "OpenRCT2 ( Rollercoaster Tycoon 2 )"
+        ],
+        [
+          "",
+          "https://openrct2.io/",
+          "Open-source RollerCoaster Tycoon 2 reimplementation; original game assets required."
+        ],
+        [
+          "OpenTOMB ( Tomb Raider 1-5 )"
+        ],
+        [
+          "",
+          "https://opentomb.github.io/",
+          "Open-source Tomb Raider engine; original data required."
+        ],
+        [
+          "OpenTTD ( Transport Tycoon Deluxe )"
+        ],
+        [
+          "",
+          "https://www.openttd.org/\nhttps://store.steampowered.com/app/1536610/OpenTTD/",
+          "Open-source transport simulation."
+        ],
+        [
+          "OpenTyrian ( Tyrian )"
+        ],
+        [
+          "",
+          "https://github.com/opentyrian/opentyrian",
+          "Open-source Tyrian port; game data separate."
+        ],
+        [
+          "Simutrans"
+        ],
+        [
+          "Simutrans",
+          "https://www.simutrans.com/en/",
+          "Open-source transportation simulation."
+        ],
+        [
+          "Sonic 3 A.I.R."
+        ],
+        [
+          "Sonic 3 AIR",
+          "https://sonic3air.org/",
+          "Open-source enhanced engine/reimplementation; requires the original Sonic 3 & Knuckles ROM."
+        ],
+        [
+          "Stone Kingdoms ( Stronghold )"
+        ],
+        [
+          "Stone Kingdoms ( Stronghold )",
+          "https://gitlab.com/stone-kingdoms/stone-kingdoms",
+          "Open-source Stronghold fan remake."
+        ],
+        [
+          "The Elder Scrolls: Daggerfall"
+        ],
+        [
+          "Daggerfall Unity ( Daggerfall completely remade in Unity )",
+          "https://www.dfworkshop.net/",
+          "Open-source Daggerfall recreation; requires Daggerfall data."
+        ],
+        [
+          "The Elder Scrolls: Morrowind"
+        ],
+        [
+          "OpenMW",
+          "https://openmw.org/",
+          "Open-source engine reimplementation for Morrowind; original game assets required."
+        ],
+        [
+          "Unvanquished"
+        ],
+        [
+          "Unvanquished",
+          "https://unvanquished.net/",
+          "Open-source team-based FPS/RTS game."
+        ],
+        [
+          "YARG"
+        ],
+        [
+          "",
+          "https://yarg.in",
+          "Open-source rhythm game."
+        ],
+        [
+          "",
+          "https://github.com/YARC-Official/YARG"
+        ],
+        [
+          "RESOURCES"
+        ],
+        [
+          "Clone Hero Song Resources"
+        ],
+        [
+          "",
+          "Resources for more songs"
+        ],
+        [
+          "",
+          "https://www.enchor.us/"
+        ],
+        [
+          "",
+          "https://rhythmverse.co/"
+        ],
+        [
+          "",
+          "https://docs.google.com/spreadsheets/d/13B823ukxdVMocowo1s5XnT3tzciOfruhUVePENKc01o/htmlview?usp=drive_web"
+        ],
+        [
+          "Empire Earth"
+        ],
+        [
+          "",
+          "https://empireearth.eu/",
+          "Community support, patches and multiplayer for the original game."
+        ],
+        [
+          "FreeSpace Open Installer / Manager"
+        ],
+        [
+          "",
+          "https://fsnebula.org/knossos/",
+          "(installer that can also handle updates and mods)"
+        ],
+        [
+          "OpenMW Modding Resources"
+        ],
+        [
+          "OpenMW Modding Resources",
+          "https://modding-openmw.com/",
+          "Mod lists, guides and setup resources for OpenMW."
+        ],
+        [
+          "OSGL"
+        ],
+        [
+          "OSGL",
+          "https://trilarion.github.io/opensourcegames/",
+          "Open Source Game Library"
+        ],
+        [
           "Pokémon Resources"
         ],
         [
@@ -7832,7 +8092,8 @@
         ],
         [
           "Richard Burns Rally",
-          "https://www.rallysimfans.hu/rbr/index.php"
+          "https://www.rallysimfans.hu/rbr/index.php",
+          "Community rally simulator installations, launchers and multiplayer services for the original game."
         ],
         [
           "Richard Burns Rally Pro",
@@ -7845,156 +8106,6 @@
         [
           "EasyRBR",
           "https://www.ptd-3d.com/"
-        ],
-        [
-          "Star Wars Dark Forces 2 (in Unreal Engine )"
-        ],
-        [
-          "",
-          "https://www.patreon.com/Ruppertle/posts/dark-forces-2-v1-174098878"
-        ],
-        [
-          "Stalker"
-        ],
-        [
-          "GAMMA",
-          "https://anomalymod.com/repacks/stalker-gamma/"
-        ],
-        [
-          "Stalker: Call of Pripyat"
-        ],
-        [
-          "Anomaly",
-          "https://www.moddb.com/mods/stalker-anomaly"
-        ],
-        [
-          "Stone Kingdoms ( Stronghold )",
-          "https://gitlab.com/stone-kingdoms/stone-kingdoms"
-        ],
-        [
-          "Savage XR",
-          "https://savagexr.com/"
-        ],
-        [
-          "Simutrans",
-          "https://www.simutrans.com/en/"
-        ],
-        [
-          "Steel Beasts",
-          "https://www.esimgames.com/"
-        ],
-        [
-          "Sonic"
-        ],
-        [
-          "Sonic 3 AIR",
-          "https://sonic3air.org/"
-        ],
-        [
-          "Omens",
-          "https://gamejolt.com/games/SonicOmens/469351"
-        ],
-        [
-          "Super Mario 64"
-        ],
-        [
-          "The Junuary Project",
-          "https://www.romhacking.net/hacks/6262/"
-        ],
-        [
-          "SM64: Beyond the Cursed Mirror",
-          "https://www.romhacking.net/hacks/7809/"
-        ],
-        [
-          "Super mushroom kingdom hearts 64",
-          "https://www.romhacking.net/hacks/7535/"
-        ],
-        [
-          "Super Mario 64 Land",
-          "https://www.romhacking.net/hacks/6422/"
-        ],
-        [
-          "SM64 Lug’s Delightful Dioramas",
-          "https://www.romhacking.net/hacks/6419/"
-        ],
-        [
-          "Luigi’s Meme Mayhem",
-          "https://www.romhacking.net/hacks/5306/"
-        ],
-        [
-          "Super Mario 64 – Play as a Dragon!",
-          "https://www.romhacking.net/hacks/6801/"
-        ],
-        [
-          "Super Yeezus 64",
-          "https://www.romhacking.net/hacks/4233/"
-        ],
-        [
-          "SM64: Last Impact",
-          "https://www.romhacking.net/hacks/5964/"
-        ],
-        [
-          "The Final Star 2",
-          "https://www.romhacking.net/hacks/2109/"
-        ],
-        [
-          "Super Mario 420",
-          "https://www.romhacking.net/hacks/2105/"
-        ],
-        [
-          "Super Mario 64: The Final Star",
-          "https://www.romhacking.net/hacks/2096/"
-        ],
-        [
-          "StarRevenge 0.5 – Unused Levels",
-          "https://www.romhacking.net/hacks/2355/"
-        ],
-        [
-          "Super Mario & Planet Stardust’s Rampage",
-          "https://www.romhacking.net/hacks/1625/"
-        ],
-        [
-          "Super Mario 64 – The Green Stars",
-          "https://www.romhacking.net/hacks/1507/"
-        ],
-        [
-          "Mario’s Nightmare 64",
-          "https://www.romhacking.net/hacks/1504/"
-        ],
-        [
-          "Super Mario – The Power Star Journey",
-          "https://www.romhacking.net/hacks/1506/"
-        ],
-        [
-          "Super Mario 64 – Twisted Adventures",
-          "https://www.romhacking.net/hacks/1510/"
-        ],
-        [
-          "Super Mario 64 StarRevenge",
-          "https://www.romhacking.net/hacks/1509/"
-        ],
-        [
-          "Super Mario 74",
-          "https://www.romhacking.net/hacks/1425/"
-        ],
-        [
-          "Super Mario Star Road",
-          "https://www.romhacking.net/hacks/873/"
-        ],
-        [
-          "Super Mario 64: The Missing Stars",
-          "https://www.romhacking.net/hacks/543/"
-        ],
-        [
-          "Super Smash Bros Brawl"
-        ],
-        [
-          "Project M",
-          "https://pmunofficial.com/en/"
-        ],
-        [
-          "Project +",
-          "https://projectplusgame.com/"
         ],
         [
           "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King"
@@ -8012,44 +8123,15 @@
           "https://www.moddb.com/mods/battle-for-middle-earth-patch-222/downloads/patch-222"
         ],
         [
-          "The Battle for Middle Earth – Reforged ( Fan project in development )",
-          "https://bfmereforged.org/"
-        ],
-        [
-          "Unvanquished",
-          "https://unvanquished.net/"
-        ],
-        [
-          "World of Warcraft"
-        ],
-        [
-          "Ascension ( Free to play classless WoW )",
-          "https://ascension.gg/"
-        ],
-        [
-          "Wing Commander Saga"
+          "ZDoom / Doom Tools"
         ],
         [
           "",
-          "https://www.wcsaga.com/"
+          "https://zdoom.org/downloads"
         ],
         [
-          "WWII Online"
-        ],
-        [
-          "",
-          "https://www.wwiionline.com"
-        ],
-        [
-          "YARG"
-        ],
-        [
-          "",
-          "https://yarg.in"
-        ],
-        [
-          "",
-          "https://github.com/YARC-Official/YARG"
+          "Obhack ( Random map generator for Doom, Doom 2, & Heretic )",
+          "https://www.samiam.org/ObHack/"
         ]
       ]
     },
@@ -8111,6 +8193,18 @@
           "US shipping; check other destinations with seller"
         ],
         [
+          "Sabelt Sim Racing",
+          "https://sabeltsimracing.com/",
+          "GT, formula, rally and kart cockpits; seats, harnesses, mounts and accessories",
+          "Worldwide delivery advertised; country and product rates vary."
+        ],
+        [
+          "SimPanel",
+          "https://www.simpanel.com/",
+          "Simulator button boxes and control panels for racing, flight and trucking",
+          "Free shipping advertised for selected products; international destination coverage unverified."
+        ],
+        [
           "SimPit",
           "https://www.simpit.co.nz/",
           "Curved ALR projection screens, immersive domes and projection warping software",
@@ -8151,6 +8245,12 @@
           "https://viperwing.com/",
           "Fighter jet simulator cockpit replicas, controls and custom turnkey systems",
           "Shipping and installation quoted for destination and configuration"
+        ],
+        [
+          "YawVR",
+          "https://www.yawvr.com/",
+          "VR motion simulator platforms; racing and flight motion rigs",
+          "International shipping examples include USA, UK, France and Australia; rates vary by configuration."
         ],
         [
           "MULTI ( BOTH DRIVING & FLIGHT )",
@@ -8199,6 +8299,12 @@
           "https://fullpush.ca/",
           "Multiple Brands; sim racing controls, rigs and components",
           "Canada-based; destination coverage unverified"
+        ],
+        [
+          "GTRsimulator",
+          "https://gtrsimulator.com/",
+          "Racing and flight simulator cockpits, seats, stands and complete systems",
+          "Ships from USA; international orders subject to destination, freight and import fees."
         ],
         [
           "Logitech",
@@ -8267,16 +8373,16 @@
           "Poland and EU; free shipping thresholds published for eligible orders"
         ],
         [
-          "SimSpots",
-          "https://www.simspots.com/",
-          "Multiple Brands; sim racing accessories and gear",
-          "Check checkout for eligible destinations"
-        ],
-        [
           "SimMotion",
           "https://simmotion.com/",
           "Direct-drive wheels, pedals, rigs and accessories",
           "Regional coverage listed in policy; no standard delivery outside listed regions"
+        ],
+        [
+          "SimSpots",
+          "https://www.simspots.com/",
+          "Multiple Brands; sim racing accessories and gear",
+          "Check checkout for eligible destinations"
         ],
         [
           "Simufy",
@@ -8321,28 +8427,28 @@
           "SHIPPING"
         ],
         [
-          "Asetek",
-          "https://www.asetek.com/",
-          "Asetek SimSports direct-drive bases, wheels and pedals",
-          "Regional fulfillment; shipping varies by weight and address"
-        ],
-        [
           "Ascher Racing",
           "https://ascher-racing.com/int/",
           "Sim racing wheels, button plates and accessories",
           "International; rates vary by destination"
         ],
         [
-          "BoneOneRacing",
-          "https://boxoneracing.com/",
-          "Sim racing cockpit equipment and accessories",
-          "Germany, EU, UK, Switzerland, USA and other listed destinations"
+          "Asetek",
+          "https://www.asetek.com/",
+          "Asetek SimSports direct-drive bases, wheels and pedals",
+          "Regional fulfillment; shipping varies by weight and address"
         ],
         [
           "BDH Race Sim",
           "https://bdhracesim.com/",
           "H-pattern and sequential sim racing shifters",
           "Ships from UK workshop; destination and cost depend on order."
+        ],
+        [
+          "BoneOneRacing",
+          "https://boxoneracing.com/",
+          "Sim racing cockpit equipment and accessories",
+          "Germany, EU, UK, Switzerland, USA and other listed destinations"
         ],
         [
           "Cammus",
@@ -8399,16 +8505,22 @@
           "Worldwide through multiple couriers"
         ],
         [
+          "P1Sim",
+          "https://p1sim.fr/",
+          "Sim racing steering wheels, dashboards and accessories",
+          "Europe confirmed; check other destinations"
+        ],
+        [
           "RaceBoxSimRacing",
           "https://raceboxsimracing.com/",
           "Sim racing rig accessories and cockpit hardware",
           "Worldwide; duties and taxes may apply"
         ],
         [
-          "P1Sim",
-          "https://p1sim.fr/",
-          "Sim racing steering wheels, dashboards and accessories",
-          "Europe confirmed; check other destinations"
+          "RCRacingCockpits",
+          "https://racingcockpits.com/",
+          "Aluminum-profile racing rigs, monitor stands, seats, pedals, shifters and motion accessories",
+          "USA-based; international orders available according to company overview; destination and freight terms vary."
         ],
         [
           "SimLab",
@@ -8501,6 +8613,18 @@
           "SHIPPING"
         ],
         [
+          "BoostedMedia",
+          "https://boostedmedia.net/",
+          "Sim racing hardware reviews, buyer guides, product comparisons and rig builder",
+          "Online reference; retailers set shipping"
+        ],
+        [
+          "OC Racing",
+          "https://ocracing.com/",
+          "Sim racing reviews, buying guides and deal links",
+          "Online resource; retailers set shipping"
+        ],
+        [
           "Overtake",
           "https://www.overtake.gg/",
           "Sim racing mods, tracks, cars, news, reviews and community guides",
@@ -8513,10 +8637,10 @@
           "Online tool; retailers set shipping"
         ],
         [
-          "OC Racing",
-          "https://ocracing.com/",
-          "Sim racing reviews, buying guides and deal links",
-          "Online resource; retailers set shipping"
+          "Reddit Sim Racing Buying Guide",
+          "https://www.reddit.com/r/simracing/wiki/buyingguide/",
+          "Community buying guide wiki for sim racing equipment and setup choices",
+          "Online reference; no physical shipping"
         ]
       ]
     },
@@ -8833,6 +8957,12 @@
           "https://www.boot.dev/",
           "",
           "Interactive backend programming courses"
+        ],
+        [
+          "Learn Anything",
+          "https://learn-anything.xyz/",
+          "Open-source knowledge map",
+          "Explore connected topics and curated learning resources."
         ],
         [
           "PC SHOPPING"
@@ -9189,12 +9319,6 @@
           "TOOLS"
         ],
         [
-          "WordCounter",
-          "https://wordcounter.net/alphabetize",
-          "Alphabetize lists easily",
-          "Alphabetize and organize text lists"
-        ],
-        [
           "EmuMovies",
           "https://emumovies.com",
           "Media library artwork database",
@@ -9205,6 +9329,18 @@
           "https://www.ifixit.com",
           "Fix anything",
           "Repair guides, tools and replacement parts"
+        ],
+        [
+          "MakeMyDriveFun",
+          "https://makemydrivefun.com/",
+          "Road trip route planner",
+          "Find roadside attractions, unusual stops and scenic detours along a drive."
+        ],
+        [
+          "WordCounter",
+          "https://wordcounter.net/alphabetize",
+          "Alphabetize lists easily",
+          "Alphabetize and organize text lists"
         ],
         [
           "QUICKLY INSTALL MULTIPLE APPS"
@@ -9640,7 +9776,8 @@
         ],
         [
           "Outer Wilds",
-          "https://github.com/Raicuparta/nomai-vr"
+          "https://github.com/Raicuparta/nomai-vr\nhttps://outerwildsmods.com/mods/nomaivr/",
+          "NomaiVR — 6DoF tracking and full motion controls; alternate project download page."
         ],
         [
           "Outlast",
@@ -9812,17 +9949,48 @@
           "https://github.com/NeuralF/Rea-Virtua-Cop-2-VR"
         ],
         [
-          "ViveCraft ( Minecraft )",
-          "https://www.vivecraft.org/"
+          "Minecraft",
+          "https://www.vivecraft.org/",
+          "Vivecraft — VR mod for Minecraft: Java Edition."
         ],
         [
           "Warhammer 40,000: Space Marine 2",
           "https://github.com/Joe975/space-marine-2-vr"
         ],
         [
-          "Zelda: Breath of the Wild",
+          "The Legend of Zelda: Breath of the Wild",
           "https://github.com/Crementif/BotW-BetterVR",
           "BetterVR — PCVR via Cemu (Wii U version 1.5.0); OpenXR, stereoscopic 6DoF room-scale VR, motion-controlled combat and interactions; first- and third-person modes."
+        ],
+        [
+          "Firewatch",
+          "https://github.com/Raicuparta/two-forks-vr",
+          "Two Forks VR — SteamVR PC mod with motion controls and comfort settings."
+        ],
+        [
+          "The Legend of Zelda: Ocarina of Time",
+          "https://github.com/gibranfelix/oot-vr",
+          "oot-vr — first-person VR on Meta Quest 3S; original game assets required; experimental."
+        ],
+        [
+          "The Legend of Zelda: The Wind Waker",
+          "https://github.com/VR-WakerHD/VR-WakerHD",
+          "VR-WakerHD — Wind Waker HD recompilation VR port; OpenXR PCVR and standalone Quest 3/3S, motion controls; original game required."
+        ],
+        [
+          "The Legend of Zelda: Twilight Princess",
+          "https://github.com/noahsmaximum/dusklight-vr",
+          "Dusklight VR — OpenXR mod for Dusklight 2.0 with stereoscopic rendering, 6DoF and HUD layer."
+        ],
+        [
+          "Subnautica: Below Zero",
+          "https://www.nexusmods.com/subnauticabelowzero/mods/118",
+          "Native VR Support — restores native VR support; check game-version compatibility."
+        ],
+        [
+          "The Stanley Parable",
+          "https://raicuparta.com/stanley-parable-vr-mod/",
+          "StanleyVR — Ultra Deluxe edition only; playable through the story with motion controls."
         ],
         [
           "RESOURCES"
@@ -10007,6 +10175,11 @@
           "eSimGames (Steel Beasts)",
           "https://www.esimgames.com/",
           "Steel Beasts Pro PE; realistic armored vehicle, tank gunnery and combined-arms tactical simulation for PC."
+        ],
+        [
+          "HydroSim",
+          "https://www.patreon.com/cw/HydroSim",
+          "Free online hydroplane racing simulator; independent project and community-supported development."
         ],
         [
           "Live for Speed",

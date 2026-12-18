@@ -1,0 +1,702 @@
+{
+  "basis": "Classification by base ROM modification, fan game/PC conversion, open source engine or game, supporting resource. Mixed collections split; not every individual link independently verified live.",
+  "removed_from_rom_only": [
+    "Steel Beasts (already in Physical / Premium Games)",
+    "WWII Online (already in Physical / Premium Games)"
+  ],
+  "collections": [
+    {
+      "category": "ROMHACKS",
+      "collection": "Banjo Kazooie",
+      "original_row_indices": [
+        8
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "F-ZERO",
+      "original_row_indices": [
+        97
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Red / Blue / Yellow Version",
+      "original_row_indices": [
+        148
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Crystal Version",
+      "original_row_indices": [
+        150,
+        151,
+        152
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Pinball (GBC)",
+      "original_row_indices": [
+        154
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon FireRed / LeafGreen Version",
+      "original_row_indices": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Emerald Version",
+      "original_row_indices": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Black Version 2 / White Version 2",
+      "original_row_indices": [
+        177
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Pokémon Brilliant Diamond / Shining Pearl",
+      "original_row_indices": [
+        179
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Super Mario 64",
+      "original_row_indices": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "ROMHACKS",
+      "collection": "Super Smash Bros Brawl",
+      "original_row_indices": [
+        243,
+        244
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Altered Beast Remake",
+      "original_row_indices": [
+        6
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Battlefield 2",
+      "original_row_indices": [
+        10
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Command & Conquer - Renegade",
+      "original_row_indices": [
+        22,
+        23
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Diablo 2",
+      "original_row_indices": [
+        27,
+        28
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Doom II",
+      "original_row_indices": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Duke Nukem 3D",
+      "original_row_indices": [
+        84,
+        85
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "The Elder Scrolls: Skyrim",
+      "original_row_indices": [
+        91
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Empires",
+      "original_row_indices": [
+        95
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Fate of the Galaxy ( Star Wars built in the FSO engine )",
+      "original_row_indices": [
+        110
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "GoldenEye: Source",
+      "original_row_indices": [
+        112
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "MUGEN",
+      "original_row_indices": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "MECH WARRIOR: LIVING LEGENDS",
+      "original_row_indices": [
+        126
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Mega Man Maker",
+      "original_row_indices": [
+        128
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Mother 4",
+      "original_row_indices": [
+        130
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Need for Speed: Underground 2",
+      "original_row_indices": [
+        134
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Pokémon Standalone Fan Games & Multiplayer",
+      "original_row_indices": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Star Wars Dark Forces 2 (in Unreal Engine )",
+      "original_row_indices": [
+        207
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Stalker",
+      "original_row_indices": [
+        209
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Stalker: Call of Pripyat",
+      "original_row_indices": [
+        211
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "World of Warcraft",
+      "original_row_indices": [
+        252
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Wing Commander Saga",
+      "original_row_indices": [
+        254
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Alien Swarm",
+      "original_row_indices": [
+        3,
+        4
+      ],
+      "basis": "Base game and Lambda Wars standalone Source RTS mod."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Clone Hero",
+      "original_row_indices": [
+        16
+      ],
+      "basis": "Community rhythm game inspired by Guitar Hero."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "Clone Hero Song Resources",
+      "original_row_indices": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Doom / Zdoom",
+      "original_row_indices": [
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "basis": "Community Doom-engine total conversions and mods; original game files may be required."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "ZDoom / Doom Tools",
+      "original_row_indices": [
+        30,
+        32
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Doom 3 Source Port",
+      "original_row_indices": [
+        81
+      ],
+      "basis": "dhewm3 — open-source engine port; requires original Doom 3 game data."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Doom 3",
+      "original_row_indices": [
+        82
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Freespace Open Source",
+      "original_row_indices": [
+        105
+      ],
+      "basis": "Open-source engine project; original FreeSpace 2 assets required for the original campaign."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "FreeSpace Open Installer / Manager",
+      "original_row_indices": [
+        106
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "FreeSpace Fan Games",
+      "original_row_indices": [
+        107,
+        108
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "Empire Earth",
+      "original_row_indices": [
+        93
+      ],
+      "basis": "Community support, patches and multiplayer for the original game."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "Pokémon Resources",
+      "original_row_indices": [
+        197,
+        198,
+        199,
+        200
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "Richard Burns Rally",
+      "original_row_indices": [
+        202,
+        203,
+        204,
+        205
+      ],
+      "basis": "Community rally simulator installations, launchers and multiplayer services for the original game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Sonic",
+      "original_row_indices": [
+        218
+      ],
+      "basis": "Sonic Omens — fan game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Sonic 3 A.I.R.",
+      "original_row_indices": [
+        217
+      ],
+      "basis": "Open-source enhanced engine/reimplementation; requires the original Sonic 3 & Knuckles ROM."
+    },
+    {
+      "category": "RESOURCES",
+      "collection": "The Lord of the Rings The Battle for Middle Earth 1 & 2 + The Rise of the Witch King",
+      "original_row_indices": [
+        246,
+        247,
+        248
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "The Battle for Middle Earth – Reforged",
+      "original_row_indices": [
+        249
+      ],
+      "basis": "Existing project links and collection type; grouped by base game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "0 A.D. ( Ancient Warfare )",
+      "original_row_indices": [
+        1
+      ],
+      "basis": "Open-source historical RTS."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Beyond All Reason",
+      "original_row_indices": [
+        12
+      ],
+      "basis": "Open-source RTS."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "C-EVO",
+      "original_row_indices": [
+        14
+      ],
+      "basis": "Free strategy game with public-domain source code."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "CorsixTH ( Theme Hospital )",
+      "original_row_indices": [
+        25
+      ],
+      "basis": "Open-source Theme Hospital engine; original game assets required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "The Elder Scrolls: Daggerfall",
+      "original_row_indices": [
+        87
+      ],
+      "basis": "Open-source Daggerfall recreation; requires Daggerfall data."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "The Elder Scrolls: Morrowind",
+      "original_row_indices": [
+        89
+      ],
+      "basis": "OpenMW — open-source Morrowind engine; link is a modding resource for this engine; original assets required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Free Heroes 2 ( Heroes of Might and Magic II )",
+      "original_row_indices": [
+        99
+      ],
+      "basis": "Open-source Heroes II engine recreation; original game data required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Freeciv ( Civilization )",
+      "original_row_indices": [
+        101
+      ],
+      "basis": "Open-source Civilization-inspired strategy game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Freecol ( Colonization )",
+      "original_row_indices": [
+        103
+      ],
+      "basis": "Open-source Colonization-inspired strategy game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Nazi Zombies Portable ( Call of Duty: Zombies demake )",
+      "original_row_indices": [
+        132
+      ],
+      "basis": "Open-source fan demake; GPL code and separately licensed assets."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenLara ( Tomb Raider )",
+      "original_row_indices": [
+        136
+      ],
+      "basis": "Open-source Tomb Raider engine; original data required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenRA ( Command & Conquer, Dune 2000 )",
+      "original_row_indices": [
+        138
+      ],
+      "basis": "Open-source RTS engine and recreations."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenRCT2 ( Rollercoaster Tycoon 2 )",
+      "original_row_indices": [
+        140
+      ],
+      "basis": "Open-source RollerCoaster Tycoon 2 reimplementation; original game assets required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenTOMB ( Tomb Raider 1-5 )",
+      "original_row_indices": [
+        142
+      ],
+      "basis": "Open-source Tomb Raider engine; original data required."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenTTD ( Transport Tycoon Deluxe )",
+      "original_row_indices": [
+        144
+      ],
+      "basis": "Open-source transport simulation."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "OpenTyrian ( Tyrian )",
+      "original_row_indices": [
+        146
+      ],
+      "basis": "Open-source Tyrian port; game data separate."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "YARG",
+      "original_row_indices": [
+        258,
+        259
+      ],
+      "basis": "Open-source rhythm game."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Stone Kingdoms ( Stronghold )",
+      "original_row_indices": [
+        212
+      ],
+      "basis": "Open-source Stronghold fan remake."
+    },
+    {
+      "category": "FAN GAMES",
+      "collection": "Savage XR",
+      "original_row_indices": [
+        213
+      ],
+      "basis": "Community-developed freeware overhaul of Savage: The Battle for Newerth."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Simutrans",
+      "original_row_indices": [
+        214
+      ],
+      "basis": "Open-source transportation simulation."
+    },
+    {
+      "category": "OPEN SOURCE GAMES",
+      "collection": "Unvanquished",
+      "original_row_indices": [
+        250
+      ],
+      "basis": "Open-source team-based FPS/RTS game."
+    }
+  ],
+  "additional_notes": [
+    "OpenMW official project link added; the original modding-openmw link moved to its own Resources card.",
+    "PC total conversions are grouped in Fan Games; original-game dependencies may still apply.",
+    "Source-code availability is distinguished from free original game assets."
+  ]
+}

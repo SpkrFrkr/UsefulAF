@@ -22,6 +22,7 @@ jobs:
           python tools/test_content_guard.py
           node tools/test_archive_runtime.js
           node tools/test_preview_order.js
+          node tools/test_rom_categories.js
           node tools/test_preview_links.js
           node tools/test_preview_details.js
           node tools/test_platform_groups.js
