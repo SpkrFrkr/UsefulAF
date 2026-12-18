@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.3",
+  "version": "2.8.4",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2640,
+  "contentRows": 2643,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -11848,6 +11848,11 @@
           "Customizable EmulationStation-based game library frontend"
         ],
         [
+          "EmuDeck",
+          "https://www.emudeck.com/",
+          "Emulator installation and configuration; frontend integration; Steam Deck, Linux, Windows and supported handhelds"
+        ],
+        [
           "HyperSpin",
           "https://hyperspin-fe.com/",
           "Frontend"
@@ -11883,6 +11888,21 @@
           "Frontend"
         ],
         [
+          "EmulatorJS",
+          "https://github.com/EmulatorJS/EmulatorJS",
+          "Browser-based emulation framework; multisystem; Libretro cores; web integration"
+        ],
+        [
+          "Libretro Documentation",
+          "https://docs.libretro.com/",
+          "Libretro core documentation; RetroArch; compatibility and setup guides"
+        ],
+        [
+          "RetroAchievements",
+          "https://retroachievements.org/",
+          "Multisystem achievement tracking; compatible emulator integrations"
+        ],
+        [
           "Retrobat",
           "https://www.retrobat.org/",
           "Frontend"
@@ -11914,9 +11934,9 @@
           "EMULATOR RESOURCES"
         ],
         [
-          "EmuDeck",
-          "https://www.emudeck.com/",
-          "Emulator installation and configuration; frontend integration; Steam Deck, Linux, Windows and supported handhelds"
+          "DoomWorld",
+          "https://www.doomworld.com/",
+          "Doom community, WADs and mods"
         ],
         [
           "Emulation General Wiki",
@@ -11934,19 +11954,14 @@
           "Emulator directory"
         ],
         [
-          "EmulatorJS",
-          "https://github.com/EmulatorJS/EmulatorJS",
-          "Browser-based emulation framework; multisystem; Libretro cores; web integration"
+          "ROM Hack Plaza",
+          "https://romhackplaza.org/",
+          "ROM hack catalog and patches"
         ],
         [
-          "Libretro Documentation",
-          "https://docs.libretro.com/",
-          "Libretro core documentation; RetroArch; compatibility and setup guides"
-        ],
-        [
-          "RetroAchievements",
-          "https://retroachievements.org/",
-          "Multisystem achievement tracking; compatible emulator integrations"
+          "RomHacking",
+          "https://www.romhacking.net/",
+          "ROM hacking resources and patches"
         ],
         [
           "ROM PATCHERS"

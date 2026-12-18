@@ -67,8 +67,8 @@ function render(){renderNav();const q=$('searchInput').value.trim().toLowerCase(
 function applyPrefs(){document.body.classList.remove('comfortable')}
 $('searchInput').addEventListener('input',()=>{if(!db)return;clearTimeout(searchTimer);searchTimer=setTimeout(renderAtTop,90)});
 // Secret archive integrity: never load the public directory into this page.
-const SECRET_SHEETS_FINGERPRINT = 1652588575;
-const SECRET_RELEASE = "2.8.3";
+const SECRET_SHEETS_FINGERPRINT = 2308421301;
+const SECRET_RELEASE = "2.8.4";
 function validSecretArchive(candidate){
  try{
   if(candidate?.archiveKind !== 'usefulaf-secret-v1' || candidate.version !== SECRET_RELEASE || !Array.isArray(candidate.sheets)) return false;

@@ -28,6 +28,7 @@ jobs:
           node tools/test_platform_groups.js
           node tools/test_host_emulators.js
           node tools/test_android_emulators.js
+          node tools/test_emulation_related_resources.js
           node tools/test_shop_identity.js
           node tools/test_arcade_and_rgb_defaults.js
           node tools/test_mod_website_tabs.js
