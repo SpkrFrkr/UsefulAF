@@ -979,3 +979,39 @@ body::before,body::after{display:none!important}
 .bridge-preview-tags button[aria-pressed=true]{border-color:var(--ua-frame);color:var(--yellow)}
 @media(min-width:951px){.workspace>.game-library:not([hidden]):has(>.bridge-top:not([hidden])){grid-template-rows:auto minmax(0,1fr)}}
 @media(max-width:600px){.bridge-categories .hb-category{flex:0 1 145px;min-height:36px}.bridge-search-bar .hb-search{font-size:16px;min-height:40px;flex-basis:145px;width:145px;max-width:175px}.bridge-search-bar .bridge-game-select{font-size:16px;min-height:40px;flex-basis:155px;width:155px;max-width:200px}.bridge-search-bar .hb-reset{min-height:40px}.bridge-search-status{flex-basis:100%}.bridge-preview-tags button{min-height:32px}}
+
+/* Passthrough Sources: independent resource rows, not a game-art collection. */
+.bridge-source-list[hidden],.game-library>.lib-grid[hidden],.game-library>.lib-detail[hidden]{display:none!important}
+.bridge-source-list{grid-column:1/-1;min-width:0;min-height:0;overflow:auto;align-self:stretch;background:#000;border:1px solid var(--ua-frame,#684c83);border-radius:8px}
+.bridge-source-table{width:100%;min-width:0!important;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:12px;text-align:left}
+.bridge-source-table th,.bridge-source-table td{padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45;overflow-wrap:anywhere;border-bottom:1px solid var(--ua-frame-divider,#282333);background:#000}
+.bridge-source-table thead th{position:sticky;top:0;z-index:2;color:var(--yellow);background:#11101a!important;font-weight:700}
+.bridge-source-table thead th:nth-child(1){width:25%}.bridge-source-table thead th:nth-child(2){width:34%}.bridge-source-table thead th:nth-child(3){width:41%}
+.bridge-source-table tbody th{color:var(--yellow);font-weight:700}.bridge-source-table td a{color:var(--cyan);overflow-wrap:anywhere}
+.bridge-source-table tbody tr:hover>*{background:#311426!important}.bridge-source-table tbody tr:last-child>*{border-bottom:0}
+.bridge-source-table a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+@media(max-width:600px){.bridge-source-table{font-size:11px}.bridge-source-table th,.bridge-source-table td{padding:6px 5px}.bridge-source-table thead th:nth-child(1){width:26%}.bridge-source-table thead th:nth-child(2){width:31%}.bridge-source-table thead th:nth-child(3){width:43%}}
+
+/* Passthrough game directory: scoped compact controls and per-project previews. */
+.bridge-search-bar{flex-wrap:wrap}
+.bridge-search-bar .bridge-game-select,.bridge-search-bar .bridge-type-select,.bridge-search-bar .bridge-sort-select{flex:0 1 auto;width:155px;max-width:180px;min-width:0;min-height:30px;background:#08080f;color:var(--text);border:1px solid var(--ua-frame);border-radius:4px;padding:4px 6px;font:inherit;box-sizing:border-box}
+.bridge-search-bar .bridge-sort-select{width:120px}
+.bridge-search-bar .bridge-search-status{flex:1 1 100%;padding:1px 2px}
+.bridge-single-cover{aspect-ratio:1/1!important;display:grid!important;place-items:center;background:#0a0a12!important}
+.bridge-single-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.bridge-single-cover.bridge-preview-cover{max-width:200px;margin:auto}
+.bridge-partner-block{padding:6px 0;border-bottom:1px solid var(--ua-frame-soft)}
+.bridge-partner-block:last-child{border-bottom:0}
+.bridge-partner-heading,.bridge-project-tags{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.bridge-partner-button{border:1px solid var(--ua-frame-soft);background:#11101a;color:var(--yellow);border-radius:4px;cursor:pointer;padding:4px 6px;font-size:12px;font-weight:700;text-align:left}
+.bridge-partner-button:hover,.bridge-partner-button:focus-visible{border-color:var(--ua-frame);background:#311426;color:var(--yellow)}
+.bridge-pair-caption{color:var(--text);font-size:10px;line-height:1.4;margin-top:3px}
+.bridge-meta-tag{font-size:10px;line-height:1.4;border:1px solid var(--ua-frame-soft);border-radius:3px;padding:2px 5px;color:var(--text)}
+.bridge-project-tags{margin-top:5px}
+.bridge-project-fields{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 8px;font-size:11px;margin:7px 0 2px;line-height:1.4}
+.bridge-project-fields dt{font-weight:700;color:var(--yellow)}
+.bridge-project-fields dd{margin:0;overflow-wrap:anywhere;color:var(--text)}
+.bridge-project:last-child{border-bottom:0}
+@media(max-width:600px){.bridge-search-bar .bridge-game-select,.bridge-search-bar .bridge-type-select,.bridge-search-bar .bridge-sort-select{flex:0 1 145px;width:145px;min-height:40px;font-size:13px}.bridge-categories .hb-category{min-width:88px;flex:1 1 95px}.bridge-partner-button{min-height:34px}}
+.bridge-partner-button{display:inline-flex;align-items:center;gap:6px;max-width:100%}
+.bridge-partner-thumb{width:32px;height:32px;object-fit:contain;flex:none;background:#0a0a12;border-radius:2px}

@@ -34,6 +34,8 @@ jobs:
           node tools/test_mod_website_tabs.js
           node tools/test_bridge_expansion.js
           node tools/test_bridge_search.js
+          node tools/test_bridge_sources.js
+          node tools/test_bridge_directory.js
   deploy:
     # Opt-in: set repository variable UAF_GUARDED_PAGES=true and switch Pages source to GitHub Actions.
     # Until then this workflow checks content but does not change existing deployment behavior.
