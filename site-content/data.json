@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.16",
+  "version": "2.8.19",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2726,
+  "contentRows": 2730,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -1019,6 +1019,11 @@
         [
           "Kenshi",
           "https://github.com/nhoral/KenshiCoop"
+        ],
+        [
+          "",
+          "https://steamcommunity.com/sharedfiles/filedetails/?id=3808257125",
+          "Kenshi Multiplayer (Anarchy) — free early-access shared-world multiplayer; author advertises servers for up to 200 players, factions and base building. Workshop page displays removal/incompatibility notices; availability and compatibility unverified."
         ],
         [
           "Marvel's Spider-Man 2",
@@ -3654,6 +3659,11 @@
         [
           "Genesis",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=2228579107"
+        ],
+        [
+          "MeitouClient",
+          "https://meitou.kenshi.wiki/",
+          "Open-source Kenshi engine reimplementation with Vulkan and Metal rendering, optional graphical and gameplay enhancements, and multiplayer co-op and clans. Supports FCS mods and vanilla saves; requires an installed copy of Kenshi."
         ],
         [
           "Kingdom Hearts"
@@ -9750,6 +9760,11 @@
           "https://github.com/paultaran00/GoWEDay-VR"
         ],
         [
+          "Gears of War: Reloaded",
+          "https://pcvrcentral.com/mods/gears-of-war-reloaded-gears-vr",
+          "GearsVR by gjc9620 — free experimental dedicated PCVR mod with stereoscopic head tracking and a first-person preview; OpenXR, keyboard/mouse or gamepad only. Requires supported Steam executable (1.0.381.6947); no motion-controller aiming or physical reloads."
+        ],
+        [
           "Ghost of Tsushima",
           "https://github.com/YouBungy/GhostofTsushimaVR",
           "GoTVR — work-in-progress OpenXR mod with native stereo rendering, 6DoF tracking and motion controls; installer available."
@@ -10280,6 +10295,11 @@
         ],
         [
           "STANDALONE-LAUNCHER GAMES"
+        ],
+        [
+          "Caligo Tempestas",
+          "https://caligo-tempestas.com/",
+          "Realistic tactical mech and combined-arms simulator; modeled ballistics, component damage and thermal optics; single-player AI squad; co-op and PvP planned. In development; playable demo sign-up; web and PC release planned."
         ],
         [
           "Escape from Tarkov",

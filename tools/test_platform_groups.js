@@ -8,5 +8,5 @@ const {groups,original,sections,coopCount}=JSON.parse(result);
 assert.deepEqual(groups.flatMap(g=>g.members).sort((a,b)=>a.name.localeCompare(b.name)),original.slice().sort((a,b)=>a.name.localeCompare(b.name)));
 assert.deepEqual(groups.find(g=>g.name==='Nintendo Switch').members.map(m=>m.name),['Eden','Kenji-NX','Ryubing']);
 assert.deepEqual(groups.find(g=>g.name==='PlayStation (PS1)').members.map(m=>m.name),['DuckStation','PCSX','PCSXR']);
-assert.deepEqual(sections,['MULTI-GAME','GAME SPECIFIC','RESOURCES']);
+assert.deepEqual(sections,['GAME SPECIFIC','MULTI-GAME','RESOURCES']);
 console.log(`PASS: ${original.length} single-platform emulators grouped in ${groups.length} console cards; ${coopCount} co-op collections in ${sections.length} sections.`);

@@ -237,6 +237,7 @@ const GAME_BANNERS = {
     "Big Walk": 1478500,
     "Mirror's Edge": 17410,
     "Gears of War: E-Day": 3010850,
+    "Gears of War: Reloaded": 2523720,
     "Dishonored": 205100,
     "Bioshock Remastered": 409710,
     "Earth Defense Force 6": 2291060,

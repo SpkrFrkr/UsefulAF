@@ -135,7 +135,8 @@ const MOD_WEBSITES_SHEET='MOD WEBSITES & MOD MANAGERS';
 const MOD_WEBSITE_TABS=['POPULAR SITES / SOURCES','MULTI-GAME MOD LAUNCHERS / MANAGERS','GAME-SPECIFIC MOD LAUNCHERS / MANAGERS'];
 // Game-series-specific tools belong with game-specific managers; broad engine/platform managers remain multi-game.
 const MOD_MULTI_GAME_NAMES=new Set(['Frosty','Irony','OpenModMan']);
-let modWebsiteTab=MOD_WEBSITE_TABS[0];
+const modWebsiteDisplayTabs=()=>MOD_WEBSITE_TABS.slice().sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true}));
+let modWebsiteTab=modWebsiteDisplayTabs()[0];
 let modWebsiteNav=null;
 function modWebsiteGroups(sheet){
  const groups=new Map(MOD_WEBSITE_TABS.map(title=>[title,[]]));
@@ -155,7 +156,7 @@ function modWebsiteGroups(sheet){
 }
 function modWebsiteRecords(records,global){
  const sheet=db.sheets[activeSheet];
- if(sheet.name!==MOD_WEBSITES_SHEET){modWebsiteTab=MOD_WEBSITE_TABS[0];if(modWebsiteNav)modWebsiteNav.hidden=true;return records;}
+ if(sheet.name!==MOD_WEBSITES_SHEET){modWebsiteTab=modWebsiteDisplayTabs()[0];if(modWebsiteNav)modWebsiteNav.hidden=true;return records;}
  if(global){if(modWebsiteNav)modWebsiteNav.hidden=true;return records;}
  if(!modWebsiteNav){
   modWebsiteNav=document.createElement('div');modWebsiteNav.className='hb-categories mod-website-section-nav';
@@ -164,7 +165,8 @@ function modWebsiteRecords(records,global){
  }
  const groups=modWebsiteGroups(sheet);
  modWebsiteNav.hidden=false;modWebsiteNav.replaceChildren();
- for(const [tab,indices] of groups){
+ for(const tab of modWebsiteDisplayTabs()){
+  const indices=groups.get(tab);
   const button=document.createElement('button');button.type='button';button.className='hb-category';
   button.setAttribute('aria-pressed',String(tab===modWebsiteTab));
   const label=document.createElement('span');label.textContent=tab;
