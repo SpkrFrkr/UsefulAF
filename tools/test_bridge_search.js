@@ -23,7 +23,7 @@ assert.deepEqual(pairs.filter(g=>ctx.tagMatch(g,'Skyrim')).map(g=>g.title),title
 assert.ok(pairs.filter(g=>ctx.tagMatch(g,'Doom')).some(g=>g.title.includes('Doom / Doom II')));
 assert.ok(!ctx.tagMatch(sources[0],'Minecraft'));
 assert.ok(lib.includes('const bridgeOn=on&&sheet.name===bridgeLibrary;bridgeTop.hidden=!bridgeOn;'));
-assert.ok(lib.includes("if(!bridgeOn){bridgeCategory='GAMES';bridgeResetFilters();"));
+assert.ok(lib.includes("if(!bridgeOn){bridgeCategory='PAIRINGS';bridgeResetFilters();"));
 assert.ok(lib.includes("['SOURCES','SOURCES'"));assert.ok(lib.includes("bridgeSearchBar.hidden=bridgeCategory==='SOURCES'"));
 assert.ok(lib.includes("bridgeGameSelect.value=game;bridgeSecondGame.value='';"));
 console.log('PASS: scoped search, exact game tags, dropdown options, category counts, multi-term matching and reset guards.');

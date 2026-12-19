@@ -409,7 +409,7 @@ const bridgeSearchClear=libEl('button','hb-reset','Reset');bridgeSearchClear.typ
 const bridgeSearchStatus=libEl('span','bridge-search-status');bridgeSearchStatus.setAttribute('role','status');bridgeSearchStatus.setAttribute('aria-live','polite');
 bridgeSearchBar.append(bridgeSearchInput,bridgeGameSelect,bridgeSecondGame,bridgeTypeSelect,bridgeStatusSelect,bridgeSortSelect,bridgeSearchClear,bridgeSearchStatus);bridgeTop.append(bridgeCategories,bridgeSearchBar);
 const bridgeSourceList=libEl('section','bridge-source-list');bridgeSourceList.hidden=true;bridgeSourceList.setAttribute('aria-label','Passthrough sources');libView.append(bridgeSourceList);
-let bridgeCategory='GAMES';
+let bridgeCategory='PAIRINGS';
 // Each resource row is an independent project, even when the master data uses continuation rows.
 function bridgeSourceEntries(groups,sheet){
  return groups.flatMap(group=>group.rows.flatMap(ri=>{
@@ -519,7 +519,7 @@ function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);
  libView.hidden=!on;tableShell.hidden=on;if(on)controls.hidden=true;
  const bridgeOn=on&&sheet.name===bridgeLibrary;bridgeTop.hidden=!bridgeOn;
- if(!bridgeOn){bridgeCategory='GAMES';bridgeResetFilters();bridgeSearchClear.hidden=true;bridgeSearchStatus.textContent='';bridgeSearchBar.hidden=true;}
+ if(!bridgeOn){bridgeCategory='PAIRINGS';bridgeResetFilters();bridgeSearchClear.hidden=true;bridgeSearchStatus.textContent='';bridgeSearchBar.hidden=true;}
 
  vrNav.hidden=!on||!librarySectionPages.has(sheet.name);if(vrNav.hidden||sectionSheet!==sheet.name)vrSection='MULTI-GAME';sectionSheet=vrNav.hidden?null:sheet.name;
  setBridgeSourceMode(bridgeOn&&bridgeCategory==='SOURCES');
@@ -541,7 +541,7 @@ function syncGameLibrary(global){
    select.value=games.includes(selected)?selected:'';
   }
   bridgeCategories.replaceChildren();
-  for(const [key,label,count] of [['SOURCES','SOURCES',sources.reduce((n,g)=>n+g.count,0)],['GAMES','GAMES',games.length],['PAIRINGS','ALL PAIRINGS',allPairs.length]]){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(bridgeCategory===key));btn.append(libEl('span','',label),libEl('span','hb-count',String(count)));btn.onclick=()=>{if(bridgeCategory===key)return;bridgeCategory=key;refreshBridgeSearch();};bridgeCategories.append(btn);}
+  for(const [key,label,count] of [['PAIRINGS','ALL PAIRINGS',allPairs.length],['GAMES','GAMES',games.length],['SOURCES','SOURCES',sources.reduce((n,g)=>n+g.count,0)]]){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(bridgeCategory===key));btn.append(libEl('span','',label),libEl('span','hb-count',String(count)));btn.onclick=()=>{if(bridgeCategory===key)return;bridgeCategory=key;refreshBridgeSearch();};bridgeCategories.append(btn);}
   bridgeSearchBar.hidden=bridgeCategory==='SOURCES';
   if(bridgeCategory==='SOURCES'){renderBridgeSourceList(sources,sheet);return;}
   const query=bridgeSearchInput.value.trim(),first=bridgeGameSelect.value,second=bridgeSecondGame.value,type=bridgeTypeSelect.value,status=bridgeStatusSelect.value;
