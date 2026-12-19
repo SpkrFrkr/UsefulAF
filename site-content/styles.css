@@ -963,11 +963,19 @@ body::before,body::after{display:none!important}
 .bridge-resource-cover .bridge-titles{display:none;}
 .bridge-resource-cover:after{display:none;}
 
-/* Passthrough only: local game search shares the existing hobby search styling. */
-.bridge-search-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 9px;flex:none;min-width:0}
-.bridge-search-bar[hidden],.bridge-search-bar .hb-reset[hidden]{display:none!important}
-.bridge-search-bar .hb-search{flex:1 1 230px;min-width:0;width:100%;max-width:none;min-height:36px}
-.bridge-search-bar .hb-reset{flex:none;min-height:36px;padding:0 10px}
+/* Passthrough only: same compact category and filter controls as hobby pages. */
+.bridge-top{grid-column:1/-1;min-width:0;display:flex;flex-direction:column;gap:7px}
+.bridge-top[hidden],.bridge-search-bar[hidden],.bridge-search-bar .hb-reset[hidden],.bridge-preview-tags[hidden]{display:none!important}
+.bridge-categories{display:flex;flex-wrap:wrap;gap:5px;margin:0}
+.bridge-categories .hb-category{flex:0 1 165px;min-width:120px}
+.bridge-search-bar{align-items:center;gap:6px;min-width:0;font-size:12px}
+.bridge-search-bar .hb-search{flex:0 1 190px;width:190px;min-width:100px;max-width:190px;min-height:30px;box-sizing:border-box}
+.bridge-search-bar .bridge-game-select{flex:0 1 220px;width:220px;max-width:220px;min-width:110px;min-height:30px;box-sizing:border-box}
+.bridge-search-bar .hb-reset{flex:none;min-height:30px;padding:0 9px}
 .bridge-search-status{color:var(--yellow);font:700 11px/1.4 Consolas,monospace;white-space:normal}
 .bridge-search-empty{grid-column:1/-1;padding:12px 4px;color:var(--text);margin:0}
-@media(max-width:600px){.bridge-search-bar .hb-search{font-size:16px;min-height:44px;flex-basis:180px}.bridge-search-bar .hb-reset{min-height:44px}.bridge-search-status{flex-basis:100%}}
+.bridge-preview-tags{align-items:center;margin:8px 0}
+.bridge-tag-label{color:var(--yellow);font:700 10px Consolas,monospace;margin-right:3px}
+.bridge-preview-tags button[aria-pressed=true]{border-color:var(--ua-frame);color:var(--yellow)}
+@media(min-width:951px){.workspace>.game-library:not([hidden]):has(>.bridge-top:not([hidden])){grid-template-rows:auto minmax(0,1fr)}}
+@media(max-width:600px){.bridge-categories .hb-category{flex:0 1 145px;min-height:36px}.bridge-search-bar .hb-search{font-size:16px;min-height:40px;flex-basis:145px;width:145px;max-width:175px}.bridge-search-bar .bridge-game-select{font-size:16px;min-height:40px;flex-basis:155px;width:155px;max-width:200px}.bridge-search-bar .hb-reset{min-height:40px}.bridge-search-status{flex-basis:100%}.bridge-preview-tags button{min-height:32px}}

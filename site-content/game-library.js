@@ -292,18 +292,19 @@ function libCoverSlot(title,explicit=null){const slot=libEl('div','lib-cover-slo
 const libView=libEl('section','game-library');libView.hidden=true;libView.setAttribute('aria-label','Game box library');
 const libGrid=libEl('div','lib-grid');const libDetail=libEl('aside','lib-detail');libDetail.setAttribute('aria-label','Game preview');
 const libTitle=libEl('h2','lib-title','Choose a collection');const libInfo=libEl('p','lib-info','Hover or focus a box to see all resources. Click to select.');
+const bridgePreviewTags=libEl('div','hb-tags bridge-preview-tags');bridgePreviewTags.hidden=true;
 const libMedia=libEl('div','lib-media');const libMediaLabel=libEl('div','lib-media-label');const libResources=libEl('div','lib-resources');
-libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,libResources);libView.append(libGrid,libDetail);
+libDetail.append(libTitle,libInfo,libMedia,libMediaLabel,bridgePreviewTags,libResources);libView.append(libGrid,libDetail);
 const tableShell=document.querySelector('.table-shell');tableShell.before(libView);
 const controls=document.getElementById('gameControls');
 libDetail.addEventListener('pointerenter',e=>{if(e.pointerType==='touch'||libView.hidden)return;const sheet=db.sheets[activeSheet];if(sheet?.name===libBuilt)libRestoreSelection(sheet,libGrid.querySelectorAll('.lib-card').length)});
-function libStop(){libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';}
+function libStop(){bridgePreviewTags.replaceChildren();bridgePreviewTags.hidden=true;libMedia.classList.remove('vr-preview-media');previewEpoch++;clearTimeout(previewTimer);clearTimeout(videoTimer);libMedia.replaceChildren();libMediaLabel.textContent='';}
 function libProject(slug){if(!libraryGalleryCache.has(slug))libraryGalleryCache.set(slug,fetch('https://api.modrinth.com/v2/project/'+encodeURIComponent(slug),{credentials:'omit',signal:AbortSignal.timeout(7000)}).then(r=>r.ok?r.json():null).catch(()=>null));return libraryGalleryCache.get(slug)}
 function libSource(label,url){libMediaLabel.replaceChildren(libEl('span','',label));appendWebsiteLinks(libMediaLabel,[url],true)}
 function libVideoPreview(id,url,name,token,auto){if(token!==previewEpoch)return;const frame=libEl('iframe','lib-video');frame.title=name+' video preview';frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay='+(auto?'1':'0')+'&mute=1&playsinline=1&rel=0';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';libMedia.replaceChildren(frame);libSource('Linked video: '+name,url)}
 async function libPreview(group,sheet,auto){libStop();displayedGame=group;const token=previewEpoch;const valid=()=>token===previewEpoch&&!libView.hidden;
  libTitle.textContent=group.title;libInfo.classList.add('is-resource-count');libInfo.textContent=group.count+' '+(group.count===1?'resource':'resources');libRenderResources(group,sheet);
- if(sheet.name===bridgeLibrary){libMedia.classList.add('vr-preview-media');const frame=libEl('div','lib-cover-frame bridge-preview-cover');const panels=bridgeCover(frame,group.title);libMedia.replaceChildren(frame);bridgeLoad(panels,valid);return;}
+ if(sheet.name===bridgeLibrary){renderBridgePreviewTags(group);libMedia.classList.add('vr-preview-media');const frame=libEl('div','lib-cover-frame bridge-preview-cover');const panels=bridgeCover(frame,group.title);libMedia.replaceChildren(frame);bridgeLoad(panels,valid);return;}
  if(sheet.name==='VR MODS'&&Object.hasOwn(vrDualCollections,group.title)){const frame=libEl('div','lib-cover-frame vr-preview-cover');const covers=vrDualCover(frame,group.title);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);for(const {image,title,explicit} of covers)libPicture(image,title,false,valid,false,explicit);return;}
  if(sheet.name==='VR MODS'&&vrProjectCovers[group.title]){const project=vrProjectCovers[group.title];const frame=libEl('div','lib-cover-frame vr-preview-cover');const cover=vrCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);vrPicture(cover.image,group.title,valid);return;}
  if(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)){const frame=libEl('div','lib-cover-frame lib-portrait-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);libPicture(cover.image,group.title,true,valid,false,vrGameArtwork(group.title));return;}
@@ -385,12 +386,25 @@ function libRestoreSelection(sheet,groupCount){
 }
 function libSelect(group,sheet,card){chosenGame=group;for(const b of libGrid.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===card));libPreview(group,sheet,false);if(matchMedia('(max-width: 900px)').matches)libDetail.scrollIntoView({block:'start',behavior:'auto'});}
 let libBuilt=null, libObserver=null;
-// Local game search: only the passthrough library owns this input and query.
+// Passthrough-only category tabs and compact game filters.
+const bridgeTop=libEl('div','bridge-top');bridgeTop.hidden=true;libView.prepend(bridgeTop);
+const bridgeCategories=libEl('div','hb-categories bridge-categories');bridgeCategories.setAttribute('aria-label','Passthrough categories');
 const bridgeSearchBar=libEl('div','hb-toolbar bridge-search-bar');bridgeSearchBar.hidden=true;
-const bridgeSearchInput=libEl('input','hb-search');bridgeSearchInput.type='search';bridgeSearchInput.id='bridgeSearchInput';bridgeSearchInput.placeholder='Search games in passthrough mods…';bridgeSearchInput.setAttribute('aria-label','Search games in passthrough and bridge mods');bridgeSearchInput.autocomplete='off';
-const bridgeSearchClear=libEl('button','hb-reset','CLEAR');bridgeSearchClear.type='button';bridgeSearchClear.setAttribute('aria-label','Clear passthrough search');bridgeSearchClear.hidden=true;
+const bridgeSearchInput=libEl('input','hb-search');bridgeSearchInput.type='search';bridgeSearchInput.id='bridgeSearchInput';bridgeSearchInput.placeholder='Search games…';bridgeSearchInput.setAttribute('aria-label','Search games in passthrough and bridge mods');bridgeSearchInput.autocomplete='off';
+const bridgeGameSelect=libEl('select','bridge-game-select');bridgeGameSelect.id='bridgeGameSelect';bridgeGameSelect.setAttribute('aria-label','Filter by game');bridgeGameSelect.append(new Option('All games',''));
+const bridgeSearchClear=libEl('button','hb-reset','Reset');bridgeSearchClear.type='button';bridgeSearchClear.setAttribute('aria-label','Reset passthrough game filters');bridgeSearchClear.hidden=true;
 const bridgeSearchStatus=libEl('span','bridge-search-status');bridgeSearchStatus.setAttribute('role','status');bridgeSearchStatus.setAttribute('aria-live','polite');
-bridgeSearchBar.append(bridgeSearchInput,bridgeSearchClear,bridgeSearchStatus);libView.before(bridgeSearchBar);
+bridgeSearchBar.append(bridgeSearchInput,bridgeGameSelect,bridgeSearchClear,bridgeSearchStatus);bridgeTop.append(bridgeCategories,bridgeSearchBar);
+let bridgeCategory='GAMES';
+function bridgeGameTags(group){if(group.section==='RESOURCES')return [];return [...new Set((bridgePairs[group.title]||group.title.split(' × ')).flatMap(game=>game==='Doom / Doom II'?['Doom','Doom II']:[game]))];}
+function bridgeTagMatch(group,game){return !game||bridgeGameTags(group).includes(game);}
+function bridgeTagOptions(groups){return [...new Set(groups.flatMap(bridgeGameTags))].sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true}));}
+function renderBridgePreviewTags(group){
+ const games=bridgeGameTags(group);bridgePreviewTags.replaceChildren();bridgePreviewTags.hidden=!games.length;
+ if(!games.length)return;
+ bridgePreviewTags.append(libEl('span','bridge-tag-label','GAMES'));
+ for(const game of games){const btn=libEl('button','',game);btn.type='button';btn.title='Show all pairings with '+game;btn.setAttribute('aria-pressed',String(bridgeGameSelect.value===game));btn.onclick=()=>{bridgeCategory='GAMES';bridgeSearchInput.value='';bridgeGameSelect.value=game;refreshBridgeSearch();};bridgePreviewTags.append(btn);}
+}
 const bridgeSearchAliases={'gta':'grand theft auto','sm64':'super mario 64','ck3':'crusader kings iii','ckiii':'crusader kings iii','cod':'call of duty','mw2':'modern warfare 2','tf2':'team fortress 2','gmod':"garry's mod",'botw':'breath of the wild','fnv':'fallout new vegas','rdr2':'red dead redemption 2','csgo':'counter strike global offensive','l4d2':'left 4 dead 2'};
 function bridgeSearchNormalize(value){return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();}
 function bridgeSearchMatch(group,query){
@@ -401,10 +415,11 @@ function bridgeSearchMatch(group,query){
  const haystack=bridgeSearchNormalize([group.title,...games].join(' ')).replace(/\bgta\b/g,'grand theft auto');
  return words.every(word=>haystack.includes(word));
 }
-function refreshBridgeSearch(){if(bridgeSearchBar.hidden)return;libBuilt=null;syncGameLibrary(false);}
+function refreshBridgeSearch(){if(bridgeTop.hidden)return;libBuilt=null;syncGameLibrary(false);}
 bridgeSearchInput.addEventListener('input',refreshBridgeSearch);
+bridgeGameSelect.addEventListener('change',refreshBridgeSearch);
 bridgeSearchInput.addEventListener('keydown',e=>{if(e.key==='Escape'&&bridgeSearchInput.value){e.preventDefault();bridgeSearchInput.value='';refreshBridgeSearch();}});
-bridgeSearchClear.addEventListener('click',()=>{bridgeSearchInput.value='';refreshBridgeSearch();bridgeSearchInput.focus();});
+bridgeSearchClear.addEventListener('click',()=>{bridgeSearchInput.value='';bridgeGameSelect.value='';refreshBridgeSearch();bridgeSearchInput.focus();});
 
 const vrNav=libEl('div','hb-categories vr-section-nav');vrNav.hidden=true;libView.prepend(vrNav);
 let vrSection='MULTI-GAME', sectionSheet=null;
@@ -413,8 +428,8 @@ function libSectionNames(groups){return [...new Set(groups.map(g=>g.section))].f
 function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);
  libView.hidden=!on;tableShell.hidden=on;if(on)controls.hidden=true;
- const bridgeOn=on&&sheet.name===bridgeLibrary;bridgeSearchBar.hidden=!bridgeOn;
- if(!bridgeOn){bridgeSearchInput.value='';bridgeSearchClear.hidden=true;bridgeSearchStatus.textContent='';}
+ const bridgeOn=on&&sheet.name===bridgeLibrary;bridgeTop.hidden=!bridgeOn;
+ if(!bridgeOn){bridgeCategory='GAMES';bridgeSearchInput.value='';bridgeGameSelect.value='';bridgeSearchClear.hidden=true;bridgeSearchStatus.textContent='';bridgeSearchBar.hidden=true;}
 
  vrNav.hidden=!on||!librarySectionPages.has(sheet.name);if(vrNav.hidden||sectionSheet!==sheet.name)vrSection='MULTI-GAME';sectionSheet=vrNav.hidden?null:sheet.name;
  if(on&&libBuilt===sheet.name)return;
@@ -428,11 +443,18 @@ function syncGameLibrary(global){
   groups=allGroups.filter(g=>g.section===vrSection);
  }
  if(bridgeOn){
-  const query=bridgeSearchInput.value.trim();const allPairs=allGroups.filter(g=>g.section!=='RESOURCES');
-  groups=allGroups.filter(g=>bridgeSearchMatch(g,query));const matches=groups.filter(g=>g.section!=='RESOURCES');
-  bridgeSearchClear.hidden=!bridgeSearchInput.value;
-  bridgeSearchStatus.textContent=matches.length+' of '+allPairs.length+' game pairings · '+matches.reduce((n,g)=>n+g.count,0)+' mod links';
-  if(!groups.length)libGrid.append(libEl('p','bridge-search-empty','No matching game pairings. Try another game title or clear the search.'));
+  const allPairs=allGroups.filter(g=>g.section!=='RESOURCES');const sources=allGroups.filter(g=>g.section==='RESOURCES');
+  const selectedGame=bridgeGameSelect.value;
+  bridgeGameSelect.replaceChildren(new Option('All games',''),...bridgeTagOptions(allPairs).map(game=>new Option(game+' ('+allPairs.filter(g=>bridgeTagMatch(g,game)).length+')',game)));
+  bridgeGameSelect.value=selectedGame||'';if(bridgeGameSelect.selectedIndex<0)bridgeGameSelect.value='';
+  bridgeCategories.replaceChildren();
+  for(const [key,label,count] of [['SOURCES','SOURCES',sources.reduce((n,g)=>n+g.count,0)],['GAMES','GAME PAIRINGS',allPairs.length]]){const btn=libEl('button','hb-category');btn.type='button';btn.setAttribute('aria-pressed',String(bridgeCategory===key));btn.append(libEl('span','',label),libEl('span','hb-count',String(count)));btn.onclick=()=>{if(bridgeCategory===key)return;bridgeCategory=key;refreshBridgeSearch();};bridgeCategories.append(btn);}
+  bridgeSearchBar.hidden=bridgeCategory==='SOURCES';
+  const query=bridgeSearchInput.value.trim();
+  groups=bridgeCategory==='SOURCES'?sources:allPairs.filter(g=>bridgeSearchMatch(g,query)&&bridgeTagMatch(g,bridgeGameSelect.value));
+  bridgeSearchClear.hidden=!bridgeSearchInput.value&&!bridgeGameSelect.value;
+  bridgeSearchStatus.textContent=groups.length+' of '+allPairs.length+' pairings · '+groups.reduce((n,g)=>n+g.count,0)+' mod links';
+  if(!groups.length)libGrid.append(libEl('p','bridge-search-empty','No matching game pairings. Try another game title or reset the filters.'));
  }
  libGrid.scrollTop=0;libGrid.scrollLeft=0;libTitle.textContent='Choose a collection';libInfo.classList.remove('is-resource-count');libInfo.textContent=groups.length+' collections · Hover for full details, click to select';chosenGame=null;
  const valid=card=>epoch===libraryEpoch&&!libView.hidden&&card.isConnected;
@@ -440,7 +462,7 @@ function syncGameLibrary(global){
  const io=libObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){io.unobserve(e.target);load(e.target)}},{root:libGrid,rootMargin:'250px'}):null;
  let lastSection=null;
  for(const group of groups){
-  if(group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
+  if(!bridgeOn&&group.section&&group.section!==lastSection){libGrid.append(libEl('div','lib-section-label',group.section));lastSection=group.section;}
   const card=libEl('button','lib-card');card.type='button';card.setAttribute('aria-pressed','false');
   const frame=libEl('div','lib-cover-frame');
   if(sheet.name===romLibrary)frame.classList.add('rom-cover-fit');
@@ -458,6 +480,7 @@ function syncGameLibrary(global){
   card.addEventListener('focus',()=>{if(!card.matches(':focus-visible'))return;clearTimeout(previewTimer);if(displayedGame!==group)previewTimer=setTimeout(()=>{if(valid(card)&&document.activeElement===card)libPreview(group,sheet,false)},180)});
   card.addEventListener('blur',()=>{if(!card.matches(':hover'))libRestoreSelection(sheet,groups.length)});card.onclick=()=>{clearTimeout(previewTimer);libSelect(group,sheet,card)};
   libGrid.append(card);if(io)io.observe(card);else load(card);
+  if(bridgeOn&&bridgeCategory==='SOURCES'&&!chosenGame){chosenGame=group;card.setAttribute('aria-pressed','true');libPreview(group,sheet,false);}
  }
 }
 // app.js initializes before this module.
