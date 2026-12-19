@@ -1,6 +1,8 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
   "steamAppIds": {
+    "Red Dead Redemption (2024)": 2668510,
+    "Red Dead Redemption 2": 1174180,
     "Crimson Desert": 3321460,
     "Warhammer 40,000: Space Marine 2": 2183900,
     "Manhunt": 12130,

@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.9",
+  "version": "2.8.10",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2660,
+  "contentRows": 2664,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -9598,6 +9598,11 @@
           "CWVR — VR interactions and multiplayer."
         ],
         [
+          "Crimson Desert",
+          "https://github.com/mark-mon/crimson-desert-vr",
+          "Crimson Desert VR (CDVR) — native stereoscopic VR for the Steam PC game; release candidate."
+        ],
+        [
           "Crysis (2007)",
           "https://github.com/fholger/crysis_vrmod",
           "Crysis VR — OpenXR, 6DoF and motion controls; original 2007 game."
@@ -9899,6 +9904,11 @@
           "https://github.com/Gistix/portal2vr"
         ],
         [
+          "Project Zomboid",
+          "https://steamcommunity.com/sharedfiles/filedetails/?id=3816830877",
+          "PZVR — VR integration for Build 42 using Project Viewpoint, ZombieBuddy and OpenXR; check Workshop availability and requirements."
+        ],
+        [
           "Quake",
           "https://github.com/vittorioromeo/quakevr",
           "QuakeVR — room-scale movement and physical interactions."
@@ -9922,6 +9932,16 @@
         [
           "Ready or Not",
           "https://www.nexusmods.com/readyornot/mods/6914"
+        ],
+        [
+          "Red Dead Redemption (2024)",
+          "https://github.com/Disonomouss/RDRVR",
+          "RDRVR — native stereoscopic VR for the 2024 PC port, with tracked hands and motion-controlled weapon handling."
+        ],
+        [
+          "Red Dead Redemption 2",
+          "https://www.nexusmods.com/reddeadredemption2/mods/12078",
+          "VR mod — supplied Nexus Mods link; project title and features not independently verified."
         ],
         [
           "Resident Evil 2",
