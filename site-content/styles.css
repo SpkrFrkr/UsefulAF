@@ -956,3 +956,18 @@ body::before,body::after{display:none!important}
 .mod-website-section-nav{margin:0 0 9px;flex:none;grid-template-columns:repeat(3,minmax(0,1fr))}
 .mod-website-section-nav[hidden]{display:none!important}
 @media(max-width:600px){.mod-website-section-nav{grid-template-columns:1fr}.mod-website-section-nav .hb-category{min-height:44px}}
+
+/* Bridge utilities are not game crossovers; keep their single neutral cover readable. */
+.bridge-resource-cover .bridge-panel[data-layer="0"]{height:100%;}
+.bridge-resource-cover .bridge-image{object-fit:contain;}
+.bridge-resource-cover .bridge-titles{display:none;}
+.bridge-resource-cover:after{display:none;}
+
+/* Passthrough only: local game search shares the existing hobby search styling. */
+.bridge-search-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 9px;flex:none;min-width:0}
+.bridge-search-bar[hidden],.bridge-search-bar .hb-reset[hidden]{display:none!important}
+.bridge-search-bar .hb-search{flex:1 1 230px;min-width:0;width:100%;max-width:none;min-height:36px}
+.bridge-search-bar .hb-reset{flex:none;min-height:36px;padding:0 10px}
+.bridge-search-status{color:var(--yellow);font:700 11px/1.4 Consolas,monospace;white-space:normal}
+.bridge-search-empty{grid-column:1/-1;padding:12px 4px;color:var(--text);margin:0}
+@media(max-width:600px){.bridge-search-bar .hb-search{font-size:16px;min-height:44px;flex-basis:180px}.bridge-search-bar .hb-reset{min-height:44px}.bridge-search-status{flex-basis:100%}}

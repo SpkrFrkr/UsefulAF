@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.10",
+  "version": "2.8.12",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2664,
+  "contentRows": 2726,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -12132,14 +12132,44 @@
           "ArkWeb — Batman: Arkham Knight / Spider-Man Remastered game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "BeamNG.drive × Minecraft",
+          "https://github.com/JASGENIUS/minecraft-beamng",
+          "Minecraft-BeamNG — Two-way vehicle/world integration; experimental. Status: Source-only / development project."
+        ],
+        [
           "BeamNG.drive × Super Mario 64",
           "https://github.com/zer0ducksgiven/NG64",
           "NG64 — Play as Mario using SM64 movement and animations inside BeamNG.drive; requires owned ROM."
         ],
         [
+          "Beat Saber × Super Mario 64",
+          "https://github.com/ckosmic/SM64BS",
+          "SM64BS — Controls Mario using VR controllers; verify Beat Saber version. Status: Availability or compatibility unconfirmed."
+        ],
+        [
+          "Borderlands × Kingdom Hearts",
+          "https://github.com/tvllerr/SoraInBorderlands",
+          "Sora in Borderlands — Early test project for Kingdom Hearts combat and abilities. Status: Experimental alpha / prerelease."
+        ],
+        [
           "Bully: Scholarship Edition × Skate 3",
           "https://github.com/Faiqie/BullySkate",
           "BullySkate — Experimental Skate 3 skating integration in Bully."
+        ],
+        [
+          "Call of Duty: Modern Warfare 2 × Skate 3 × Minecraft",
+          "https://github.com/chasmlol/2010-rust-rewrite-mashup/releases",
+          "2010 Rust Rewrite Mashup — Combines three game systems in a single Rust runtime. Status: Download or release available."
+        ],
+        [
+          "ClassiCube × Super Mario 64",
+          "https://github.com/headshot2017/Classic64",
+          "Classic64 — Mario movement inside Minecraft Classic-style worlds. Status: Download or release available."
+        ],
+        [
+          "Counter-Strike: Global Offensive × Minecraft",
+          "https://github.com/FrosttysBots/CS-Craft",
+          "CS-Craft — Minecraft world and progression integrated with a CS:GO engine project. Status: Download or release available."
         ],
         [
           "Crusader Kings III × Mount & Blade II: Bannerlord",
@@ -12152,6 +12182,16 @@
           "CK3 Bannerlord Bridge — Alternative battle bridge with CK3 battle export, Bannerlord combat and result import."
         ],
         [
+          "",
+          "https://okano666.itch.io/kingsblade",
+          "KingsBlade — Transfers battles, sieges, duels and tournaments back to the CK3 campaign; newer alternative. Status: Download or release available."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/11483",
+          "CrusadeKnightRedux — Another battle-transfer implementation for the existing pairing. Status: Download or release available."
+        ],
+        [
           "Crusader Kings III × Total War: Attila",
           "https://crusader-conflicts.vercel.app/",
           "Crusader Conflicts — Community successor to Crusader Wars; exports tactical battles and imports results. Original Crusader Wars is already listed under Modlists & Total Conversion Mods."
@@ -12162,14 +12202,44 @@
           "CyberCraft — Cyberpunk 2077 / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "",
+          "https://github.com/Duocor3/minepunk",
+          "Minepunk — Minecraft movement and items in Night City; alternative to CyberCraft. Status: Source-only / development project."
+        ],
+        [
+          "Dark Souls × Halo: Combat Evolved",
+          "https://www.patreon.com/infernoplus/posts/dark-souls-90413873",
+          "Remastest / Remastester — Halo-inspired PvP modes, maps and equipment in Dark Souls; content/mechanics conversion, not live IPC. Content/mechanics conversion rather than a live engine bridge. Status: Download or release available."
+        ],
+        [
           "Dark Souls × Super Mario 64",
           "https://github.com/TedCassirer/mariosouls",
           "MarioSouls — libsm64 movement and attacks in Dark Souls: Prepare to Die Edition; experimental pre-release."
         ],
         [
+          "Dark Souls × The Legend of Zelda: Twilight Princess",
+          "https://arthenfold.org/creators/artholos/twilight-souls",
+          "Twilight Souls — Dark Souls world and mechanics rebuilt in Twilight Princess. Status: Download or release available."
+        ],
+        [
+          "DDRaceNetwork × Super Mario 64",
+          "https://github.com/headshot2017/ddnet-sm64",
+          "DDNet SM64 — Mario inside Teeworlds/DDNet; older project, check build instructions. Status: Availability or compatibility unconfirmed."
+        ],
+        [
           "Doom / Doom II × Minecraft",
           "https://github.com/roryekay/doomcraft",
           "DoomCraft — Doom / Doom II / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Doom × Garry's Mod",
+          "https://steamcommunity.com/sharedfiles/filedetails?id=133300986",
+          "gmDoom — Partial Doom port: enemies, items and combat in Source worlds; optional gmDoom Maps. Status: Established release."
+        ],
+        [
+          "Doom × Super Mario 64",
+          "https://github.com/headshot2017/gzdoom-sm64",
+          "GZDoom-SM64 — Mario movement inside Doom levels. Status: Download or release available."
         ],
         [
           "Dying Light × Garry's Mod",
@@ -12187,6 +12257,11 @@
           "EldenCraft — Elden Ring / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "",
+          "https://github.com/justbustin/minecraft-crossover-bridge",
+          "Minecraft Crossover Bridge — Alternative Apple Silicon-oriented crossover; check platform requirements. Status: Source-only / development project."
+        ],
+        [
           "Elden Ring × Super Mario 64",
           "https://github.com/deltarooo/er-mario",
           "ER Mario — Super Mario 64 movement and physics inside Elden Ring; experimental."
@@ -12197,6 +12272,11 @@
           "UltraRing — Elden Ring / ULTRAKILL game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "Factorio × Satisfactory",
+          "https://ficsit.app/mod/BetweenFactorio",
+          "FactorioToSatisfactory — Transfers resources between both running factory games. Status: Download or release available."
+        ],
+        [
           "Fallout 4 × Minecraft",
           "https://github.com/zeyvu/FalloutCraft",
           "FalloutCraft — Fallout 4 / Minecraft game bridge; experimental project, consult project instructions and supported versions."
@@ -12205,6 +12285,11 @@
           "Fallout: New Vegas × Minecraft",
           "https://github.com/benedettoscala/VegasCraft",
           "VegasCraft — Fallout: New Vegas / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Fallout: New Vegas × Super Mario 64",
+          "https://github.com/larsoyd/fnv-libsm64",
+          "FNV-LibSM64 — Mario physics and combat in the Mojave; in development. Status: Source-only / development project."
         ],
         [
           "FNAF: Security Breach × Minecraft",
@@ -12272,6 +12357,11 @@
           "GTA Skate 3 Trilogy — Skate 3 runtime in GTA Vice City and GTA III engine rewrites; experimental."
         ],
         [
+          "Hades × Hades II",
+          "https://github.com/NikkelM/Hades-II-HadesBiomes",
+          "Zagreus’ Journey — Original Hades regions, enemies and bosses brought into the sequel. Status: Download or release available."
+        ],
+        [
           "Half Sword × Minecraft",
           "https://mineplus.org/p/halfcraft/",
           "Halfcraft — Half Sword / Minecraft game bridge; experimental project, consult project instructions and supported versions."
@@ -12280,6 +12370,11 @@
           "Half-Life 2 × Minecraft",
           "https://mineplus.org/p/halfcraft-whiskydumb/",
           "HalfCraft — Half-Life 2 / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Half-Life × Minecraft",
+          "https://github.com/sogutemir/HalfCraft",
+          "HalfCraft — Original Half-Life with Minecraft systems; catalog lists in progress. Status: Source-only / development project."
         ],
         [
           "Halo: Combat Evolved × Call of Duty: Modern Warfare 2",
@@ -12302,9 +12397,19 @@
           "L4D2 x Minecraft — Left 4 Dead 2 / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "",
+          "https://github.com/ShadowBlade83/Left4Craft2",
+          "Left4Craft2 — Separate passthrough implementation for existing pairing. Status: Download or release available."
+        ],
+        [
           "Lethal Company × Minecraft",
           "https://mineplus.org/p/lethalcraft/",
           "LethalCraft — Lethal Company / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Lethal Company × Super Mario 64",
+          "https://thunderstore.io/c/lethal-company/p/Kosmikstars/LethalMario64",
+          "LethalMario64 — Mario movement and third-person gameplay. Status: Download or release available."
         ],
         [
           "Marvel's Spider-Man 2 × Super Mario 64",
@@ -12312,9 +12417,64 @@
           "Mario Mode — Actual Super Mario 64 movement, models and attacks via libsm64; requires owned ROM."
         ],
         [
+          "Minecraft × Death Stranding",
+          "https://github.com/mihailinl/minecraft-in-death-stranding",
+          "Minecraft in Death Stranding — Director’s Cut bridge; Linux source build documented, not Windows-ready. Status: Source-only / development project."
+        ],
+        [
+          "Minecraft × Hytale",
+          "https://www.curseforge.com/hytale/mods/hycraft-crossplay",
+          "HyCraft Crossplay — Protocol translation to let Minecraft clients join a Hytale server. Status: Download or release available."
+        ],
+        [
+          "",
+          "https://hytale2mc.com/",
+          "hytale2mc — Crossplay service connecting the two game communities; inspect server availability. Crossplay service; current server availability unverified. Status: Availability or compatibility unconfirmed."
+        ],
+        [
+          "Minecraft × Megabonk",
+          "https://github.com/MGuibas/Minebonk",
+          "Minebonk — Reimplements Minecraft systems inside Megabonk; no second Minecraft process. Reimplementation, not live IPC. Status: Source-only / development project."
+        ],
+        [
+          "Minecraft × Monster Hunter: World",
+          "https://github.com/RXTIGA90/mhw-minecraft-bridge-windows",
+          "MHW Minecraft Bridge — Experimental Windows bridge bringing Minecraft systems into Monster Hunter. Status: Experimental alpha / prerelease."
+        ],
+        [
+          "Minecraft × Palworld",
+          "https://bailo167.github.io/awesome-game-mashups/projects/palcraft/",
+          "PalCraft — Catalog describes live Minecraft gameplay in Palworld; direct repository could not be opened. Catalogue link only; direct repository not verified. Status: Availability or compatibility unconfirmed."
+        ],
+        [
+          "Minecraft × PEAK",
+          "https://github.com/E1GAT0-dotcom/MinePeak",
+          "MinePeak — Rebuilds PEAK daily islands and climbing rules in Minecraft. Status: Experimental alpha / prerelease."
+        ],
+        [
+          "",
+          "https://github.com/aeironnsarmiento/PeakCraft",
+          "PeakCraft — Minecraft gameplay in PEAK (opposite direction to MinePeak). Status: Source-only / development project."
+        ],
+        [
           "Minecraft × Quake III Arena",
           "https://github.com/kilobyt1/QuakeCraft",
           "QuakeCraft — Minecraft / Quake III Arena game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Minecraft × Saints Row: The Third Remastered",
+          "https://github.com/SawyerTheNerd/Minecraft-X-SaintsRow3Remastered",
+          "Saints Row Passthrough — Minecraft systems in Stilwater. Status: Source-only / development project."
+        ],
+        [
+          "Minecraft × Sekiro: Shadows Die Twice",
+          "https://github.com/Xu060113/SekiroCraft-Passthrough",
+          "SekiroCraft-Passthrough — Minecraft in Sekiro; Windows release, requires version-specific setup. Status: Experimental alpha / prerelease."
+        ],
+        [
+          "Minecraft × Skate 3",
+          "https://github.com/tomTTFB/mineskate3",
+          "MineSkate3 — Skate 3 physics inside Minecraft. Status: Source-only / development project."
         ],
         [
           "Minecraft × Stellar Blade",
@@ -12322,9 +12482,34 @@
           "Stellar Bridge — Minecraft / Stellar Blade game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "Minecraft × Super Mario 64",
+          "https://github.com/Zckyy/mario64-in-minecraft",
+          "Mario64 in Minecraft — Original Mario movement and physics in Minecraft. Status: Download or release available."
+        ],
+        [
+          "",
+          "https://github.com/Retro64Mod/Retro64Mod",
+          "Retro64 — Alternative libsm64 Minecraft integration. Status: Download or release available."
+        ],
+        [
+          "Minecraft × Super Mario Galaxy 2",
+          "https://www.smog.games/games/",
+          "GalaxyCraft — Minecraft-inspired gameplay on spherical planets; verify launcher availability. Launcher catalogue, not a direct download. Status: Availability or compatibility unconfirmed."
+        ],
+        [
+          "Minecraft × The Legend of Zelda: Breath of the Wild",
+          "https://github.com/arskyandre/botwcraft-fabric",
+          "BOTWCraft — Cemu Wii U game and Minecraft Java; public pre-release, extensive setup. Status: Experimental alpha / prerelease."
+        ],
+        [
           "Mount & Blade II: Bannerlord × Minecraft",
           "https://github.com/emretrksy/bannerlord-minecraft-passthrough",
           "Minecraft Passthrough — Mount & Blade II: Bannerlord / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Muck × Super Mario 64",
+          "https://github.com/Heisenberg-87s/Muck64",
+          "Muck64 — Mario as a playable character with original movement. Status: Download or release available."
         ],
         [
           "My Summer Car × Minecraft",
@@ -12342,9 +12527,24 @@
           "PortalCraft — Portal 2 / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "",
+          "https://github.com/zannafella/Portalcraft",
+          "Portalcraft (ZannaFella) — Separate implementation from the existing Stink-O project. Status: Download or release available."
+        ],
+        [
+          "Ratchet & Clank: Rift Apart × Skyrim",
+          "https://github.com/DenQQQQQ/libratchet-skyrim",
+          "LibRatchet — Ratchet movement, weapons and currency in Skyrim. Status: Download or release available."
+        ],
+        [
           "Ready or Not × Minecraft",
           "https://mineplus.org/p/blockbreach/",
           "BlockBreach — Ready or Not / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Rec Room × Super Mario 64",
+          "https://github.com/Shippy089/SM64-Mario_RecRoom",
+          "Mario for Rec Room — Offline Mario integration for old 2019–2020 Rec Room builds; not modern Rec Room. Status: Download or release available."
         ],
         [
           "Red Dead Redemption 2 × Garry's Mod",
@@ -12357,6 +12557,11 @@
           "RE4Craft — Resident Evil 4 (UHD) / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "Resonite × Super Mario 64",
+          "https://thunderstore.io/c/resonite/p/art0007i/ResoniteMario64/",
+          "ResoniteMario64 — Controllable libsm64 Mario inside Resonite worlds; own ROM required. Status: Download or release available."
+        ],
+        [
           "RimWorld × Call of Duty: Modern Warfare 2",
           "https://github.com/rkwitz/rimworld-mw2",
           "RimWorld MW2 — First-person colonist control through IW4L, a reconstructed MW2 engine; source build required."
@@ -12365,6 +12570,26 @@
           "Risk of Rain 2 × Call of Duty: Modern Warfare 2",
           "https://github.com/buhhrad/MW2xRoR2",
           "MW2xRoR2 — MW2 movement, loadouts, HUD, progression and killstreaks in Risk of Rain 2; experimental."
+        ],
+        [
+          "Risk of Rain 2 × Super Mario 64",
+          "https://github.com/missingtextures-sudo/mario-64-survivor",
+          "Mario 64 Survivor — Mario as a survivor with integrated movement. Status: Download or release available."
+        ],
+        [
+          "Rocket League × Super Mario 64",
+          "https://github.com/Serialbocks/SupersonicMarioPlugin",
+          "Supersonic Mario — Mario playable in Rocket League. Status: Download or release available."
+        ],
+        [
+          "Sekiro: Shadows Die Twice × Super Mario 64",
+          "https://github.com/BassGaming/super-sekiro-64",
+          "Super Sekiro 64 — Mario movement and combat in Sekiro. Status: Download or release available."
+        ],
+        [
+          "Skate 3 × Super Mario 64",
+          "https://github.com/SAitken91/Skating-with-a-Plumber-in-a-magical-land",
+          "Skate 64 — Skate 3 engine integration for sm64coopdx; skating poses and replay tools. Status: Source-only / development project."
         ],
         [
           "Skyrim × Doom",
@@ -12387,6 +12612,16 @@
           "PerkeleRim — Skyrim / My Summer Car game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "Skyrim × Super Mario 64",
+          "https://github.com/zer0ducksgiven/TES64",
+          "TES64 — Mario movement, attacks and physics in Skyrim. Status: Download or release available."
+        ],
+        [
+          "Skyrim × Zelda: Ocarina of Time Remake",
+          "https://github.com/Majora-beep/ootr-bridge",
+          "OOTR Bridge — Link gameplay in Skyrim; experimental. Status: Source-only / development project."
+        ],
+        [
           "Sonic Generations × Super Mario 64",
           "https://gamebanana.com/mods/368411",
           "SM64 Generations — Original Mario physics and moveset inside Sonic Generations; requires owned ROM."
@@ -12400,6 +12635,11 @@
           "Subnautica 2 × GTA: Vice City",
           "https://bailo167.github.io/awesome-game-mashups/projects/viceabyss/",
           "ViceAbyss — Live Vice City character, animation and weapon data in Subnautica 2; experimental Windows alpha; catalogue page, direct repository unverified."
+        ],
+        [
+          "Team Fortress 2 × Minecraft",
+          "https://github.com/VVRLD/FortressCraft/releases",
+          "FortressCraft — TF2 movement and combat in Minecraft terrain; public Windows/Linux builds. Status: Experimental alpha / prerelease."
         ],
         [
           "Team Fortress 2 × Skate 3",
@@ -12422,9 +12662,19 @@
           "Killcraft — ULTRAKILL / Minecraft game bridge; experimental project, consult project instructions and supported versions."
         ],
         [
+          "",
+          "https://github.com/niliota/MINEKILL/releases",
+          "MINEKILL — Minecraft player, physics and interface inside ULTRAKILL. Alternative to existing Killcraft. Status: Experimental alpha / prerelease."
+        ],
+        [
           "Valheim × Minecraft",
           "https://github.com/strangemap/valcraft",
           "ValCraft — Valheim / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "Warcraft III × Counter-Strike 1.6 × Half-Life",
+          "https://github.com/YazgulDev/warcraft-cs",
+          "Warcraft CS — First-person gameplay in Warcraft III; version-specific setup. Status: Download or release available."
         ],
         [
           "World of Warcraft × Minecraft",
@@ -12440,6 +12690,64 @@
           "Zelda: Ocarina of Time × Minecraft",
           "https://mineplus.org/p/sohcraft/",
           "SoHCraft — Zelda: Ocarina of Time / Minecraft game bridge; experimental project, consult project instructions and supported versions."
+        ],
+        [
+          "RESOURCES"
+        ],
+        [
+          "Bridge discovery & development",
+          "https://github.com/bailo167/awesome-game-mashups",
+          "Awesome Game Mashups — Curated cross-game mechanics and engine projects."
+        ],
+        [
+          "",
+          "https://github.com/SuperSonicHub1/awesome-libsm64",
+          "Awesome LibSM64 — Further Mario engine integrations."
+        ],
+        [
+          "",
+          "https://game-mashups.com/",
+          "Game Mashups — Project discovery and developer resources."
+        ],
+        [
+          "",
+          "https://github.com/libsm64/libsm64",
+          "LibSM64 — Mario movement and rendering integration library."
+        ],
+        [
+          "",
+          "https://merging.games/",
+          "Merging Games — Searchable mashup directory."
+        ],
+        [
+          "",
+          "https://mineplus.org/projects/",
+          "Mineplus — Minecraft crossover discovery."
+        ],
+        [
+          "",
+          "https://github.com/Orinkle/passthrough-mod-toolkit",
+          "Passthrough Mod Toolkit — Shared-memory bridge development tools."
+        ],
+        [
+          "",
+          "https://recomp.gg/m",
+          "Recomp.gg — Recompilations and mashups; 159 listings observed."
+        ],
+        [
+          "",
+          "https://github.com/patodois/rewrite-bridge",
+          "Rewrite Bridge — Rust bridge tooling; verify project maturity."
+        ],
+        [
+          "",
+          "https://www.smog.games/",
+          "SMOG — Mashup and port launcher."
+        ],
+        [
+          "",
+          "https://github.com/rehan-remade/universal-modder",
+          "Universal Modder — Cross-game development tooling; verify maturity."
         ]
       ]
     }
