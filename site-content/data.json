@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.19",
+  "version": "2.8.20",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2730,
+  "contentRows": 2732,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -9052,10 +9052,22 @@
           "Interactive backend programming courses"
         ],
         [
+          "freeCodeCamp",
+          "https://www.freecodecamp.org/",
+          "",
+          "Free interactive coding lessons, projects and certifications"
+        ],
+        [
           "Learn Anything",
           "https://learn-anything.xyz/",
           "Open-source knowledge map",
           "Explore connected topics and curated learning resources."
+        ],
+        [
+          "The Odin Project",
+          "https://www.theodinproject.com/",
+          "",
+          "Free full-stack web development curriculum with hands-on projects"
         ],
         [
           "PC SHOPPING"
@@ -12772,5 +12784,5 @@
       ]
     }
   ],
-  "updatedOn": "2026-12-18"
+  "updatedOn": "2026-12-22"
 }
