@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.26",
+  "version": "2.8.30",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2749,
+  "contentRows": 2752,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -1611,6 +1611,18 @@
           "https://mixedinkey.com/",
           "",
           "Harmonic mixing, key detection and DJ library tools"
+        ],
+        [
+          "MusicMap",
+          "https://musicmap.info/",
+          "Web",
+          "Explore the history of popular music and connections between genres"
+        ],
+        [
+          "Music-Map",
+          "https://www.music-map.com/",
+          "Web",
+          "Find similar artists on an interactive map by entering an artist’s name"
         ],
         [
           "PeteTongDJ Academy",
@@ -10228,6 +10240,11 @@
           "PCVR Central",
           "https://pcvrcentral.com/",
           "Searchable PCVR mod database, game compatibility, conversion guides and setup resources."
+        ],
+        [
+          "XRM64",
+          "https://github.com/EmuDenXR/XRM64",
+          "Mixed Reality N64"
         ]
       ]
     },

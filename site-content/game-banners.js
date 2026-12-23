@@ -1,5 +1,24 @@
 // Game artwork sources. Direct HTTPS image URLs; no API keys required.
 const GAME_BANNERS = {
+  "modlistCovers": {
+    "Gothic II": "./site-content/assets/library/modlists/gothic-ii.png",
+    "Arcanum: Of Steamworks and Magick Obscura": "./site-content/assets/library/modlists/arcanum-of-steamworks-and-magick-obscura.jpeg",
+    "Diablo: Hellfire": "./site-content/assets/library/modlists/diablo-hellfire.jpeg",
+    "Duke Nukem 3D": "./site-content/assets/library/modlists/duke-nukem-3d.png",
+    "Final Fantasy Tactics": "./site-content/assets/library/modlists/final-fantasy-tactics.jpeg",
+    "Grid": "./site-content/assets/library/modlists/grid.png",
+    "Halo 4": "./site-content/assets/library/modlists/halo-4.png",
+    "Halo 3: ODST": "./site-content/assets/library/modlists/halo-3-odst.png",
+    "Homeworld 2": "./site-content/assets/library/modlists/homeworld-2.jpeg",
+    "Knights of Honor": "./site-content/assets/library/modlists/knights-of-honor.png",
+    "Peak": "./site-content/assets/library/modlists/peak.jpg",
+    "Star Wars Empire at War Gold Pack": "./site-content/assets/library/modlists/star-wars-empire-at-war-gold-pack.jpeg",
+    "Star Wars Jedi Knight Jedi Academy": "./site-content/assets/library/modlists/star-wars-jedi-knight-jedi-academy.jpeg",
+    "Star Wars Jedi Knight Mysteries of the Sith": "./site-content/assets/library/modlists/star-wars-jedi-knight-mysteries-of-the-sith.jpeg",
+    "Star Wars X-Wing Alliance": "./site-content/assets/library/modlists/star-wars-x-wing-alliance.png",
+    "The Elder Scrolls: Oblivion – Remastered": "./site-content/assets/library/modlists/the-elder-scrolls-oblivion-remastered.webp",
+    "Warlords Battlecry III": "./site-content/assets/library/modlists/warlords-battlecry-iii.jpeg"
+  },
   "steamAppIds": {
     "Red Dead Redemption (2024)": 2668510,
     "Red Dead Redemption 2": 1174180,
@@ -90,6 +109,7 @@ const GAME_BANNERS = {
     "Final Fantasy VIII (8)": 39150,
     "Final Fantasy IX (9)": 377840,
     "Gothic 2": 39510,
+    "Gothic II": 39510,
     "Gothic 3": 39500,
     "Grand Theft Auto: San Andreas": 12120,
     "Grand Theft Auto V": 271590,
@@ -586,6 +606,7 @@ const GAME_BANNERS = {
     "Final Fantasy VIII (8)": "Final Fantasy VIII (8)",
     "Final Fantasy IX (9)": "Final Fantasy IX (9)",
     "Gothic 2": "Gothic 2",
+    "Gothic II": "Gothic 2",
     "Gothic 3": "Gothic 3",
     "Grand Theft Auto: San Andreas": "Grand Theft Auto: San Andreas",
     "Grand Theft Auto V": "Grand Theft Auto V",
@@ -859,6 +880,7 @@ const GAME_BANNERS = {
     ]
   },
   "libraryIcons": {
+    "XRM64": ["./site-content/assets/library/emulation/color/0-0.webp"],
     "86Box": [
       "./site-content/assets/library/emulation/86box.svg"
     ],
