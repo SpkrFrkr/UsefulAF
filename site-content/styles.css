@@ -508,6 +508,9 @@ body::before,body::after{display:none!important}
 /* Transparent border preserves card dimensions; retain RGB fill highlights on interaction. */
 .lib-card,.lib-card:not(:hover):not(:focus-visible):not([aria-pressed=true]),.lib-card:hover,.lib-card:focus-visible,.lib-card[aria-pressed=true]{border:1px solid transparent!important;box-shadow:none!important}
 .lib-card:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+/* Keep the selected game framed when the pointer moves to another preview. */
+.lib-grid .lib-card[aria-pressed="true"]{box-shadow:inset 0 0 0 3px var(--ua-frame,var(--cyan))!important}
+.lib-grid .lib-card[aria-pressed="true"]:focus-visible{outline:1px dashed white;outline-offset:-5px}
 
 /* v2.6.53: synchronized footer motto, no redundant branding or top link. */
 .archive-footer{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
@@ -1015,3 +1018,8 @@ body::before,body::after{display:none!important}
 @media(max-width:600px){.bridge-search-bar .bridge-game-select,.bridge-search-bar .bridge-type-select,.bridge-search-bar .bridge-sort-select{flex:0 1 145px;width:145px;min-height:40px;font-size:13px}.bridge-categories .hb-category{min-width:88px;flex:1 1 95px}.bridge-partner-button{min-height:34px}}
 .bridge-partner-button{display:inline-flex;align-items:center;gap:6px;max-width:100%}
 .bridge-partner-thumb{width:32px;height:32px;object-fit:contain;flex:none;background:#0a0a12;border-radius:2px}
+
+/* Keep multi-system thumbnails visible even when platform names wrap. */
+.hb-hardware-art:not(.hb-hardware-full):not(.hb-hardware-single) .hb-hardware-tile{display:grid;grid-template-rows:minmax(0,1fr) auto;grid-template-columns:100%}
+.hb-hardware-art:not(.hb-hardware-full) .hb-hardware-image{height:100%}
+.hb-hardware-art:not(.hb-hardware-full):not(.hb-hardware-single) .hb-hardware-label{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

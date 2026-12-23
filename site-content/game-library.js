@@ -227,6 +227,9 @@ function libArtworkUrls(title,portrait,rom){
 }
 // Single Modlists covers prefer real portrait images. A landscape image is retained
 // only as a crop-safe fallback, while the loader continues searching for a portrait.
+function modlistCover(sheet,title){
+ return sheet.name==='MODLISTS & TOTAL CONVERSION MODS' ? GAME_BANNERS.modlistCovers?.[title] : null;
+}
 async function libPicture(img,title,portrait,valid,rom=false,explicit=null){
  const sources=explicit||libArtworkUrls(title,portrait,rom);
  const vrFallback=explicit&&GAME_BANNERS.vrGameFallbacks?.[title];
@@ -316,7 +319,10 @@ async function libPreview(group,sheet,auto){libStop();displayedGame=group;const 
  if(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)){const frame=libEl('div','lib-cover-frame lib-portrait-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);libPicture(cover.image,group.title,true,valid,false,vrGameArtwork(group.title));return;}
  const rows=group.rows.map(i=>sheet.rows[i]).filter(r=>!isSection(r));const entries=rows.flatMap(row=>libLinks(row).map(url=>({url,name:clean(row[0])||'Resource'})));
  if(sheet.name===romLibrary&&romTitledCovers.has(group.title)){const frame=libEl('div','lib-cover-frame rom-cover-fit vr-preview-cover');const cover=libCoverSlot(group.title);frame.append(cover.slot);libMedia.classList.add('vr-preview-media');libMedia.replaceChildren(frame);loadRomImage(cover.image,group.title,valid);return;}
- const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);if(sheet.name===romLibrary){loadRomImage(picture,group.title,valid,GAME_BANNERS.coverStrips?.[group.title]||null).then(ok=>{if(!ok&&valid()&&GAME_BANNERS.localFallbacks?.[group.title])picture.src=GAME_BANNERS.localFallbacks[group.title]});}else libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
+ const picture=libEl('img','lib-preview-image');picture.alt='Game artwork for '+group.title;picture.src=makeFallbackBanner(group.title);libMedia.replaceChildren(picture);
+ const coverUrl=modlistCover(sheet,group.title);
+ if(coverUrl){picture.src=coverUrl;picture.dataset.ready='true';}
+ else if(sheet.name===romLibrary){loadRomImage(picture,group.title,valid,GAME_BANNERS.coverStrips?.[group.title]||null).then(ok=>{if(!ok&&valid()&&GAME_BANNERS.localFallbacks?.[group.title])picture.src=GAME_BANNERS.localFallbacks[group.title]});}else libPicture(picture,group.title==='Fallout 3 / Fallout: New Vegas'?'Fallout 3':group.title,false,valid,(sheet.name===romLibrary||sheet.name==='CONSOLE MODDING'||group.title==='Super Mario 64'),GAME_BANNERS.coverStrips?.[group.title]&&sheet.name===romLibrary?GAME_BANNERS.coverStrips[group.title]:null);
  // Actual media from existing project URLs, not scraped from arbitrary third-party HTML.
  const direct=entries.find(e=>libVideo(e.url));if(direct){const id=libVideo(direct.url);const play=libEl('button','lib-play','▶ Play linked video');play.type='button';play.onclick=()=>libVideoPreview(id,direct.url,direct.name,token,true);libMedia.append(play);libSource('Video available: '+direct.name,direct.url);if(auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches)videoTimer=setTimeout(()=>libVideoPreview(id,direct.url,direct.name,token,true),1200);return}
  for(const entry of entries.filter(e=>libModrinth(e.url)).slice(0,3)){const project=await libProject(libModrinth(entry.url));if(!valid())return;const images=(project?.gallery||[]).map(g=>g.url).filter(u=>typeof u==='string'&&u.startsWith('https://cdn.modrinth.com/'));if(!images.length)continue;let index=0;const img=libEl('img','lib-preview-image');img.alt=entry.name+' project screenshot';img.src=images[0];img.onerror=()=>{if(valid()){libMedia.replaceChildren(picture);libMediaLabel.replaceChildren()}};libMedia.replaceChildren(img);if(images.length>1){const next=libEl('button','lib-play','Next screenshot ›');next.type='button';next.onclick=()=>{index=(index+1)%images.length;img.src=images[index]};libMedia.append(next)}return}
@@ -573,10 +579,19 @@ function syncGameLibrary(global){
   const covers=sheet.name===bridgeLibrary?[]:sheet.name==='VR MODS'&&Object.hasOwn(vrDualCollections,group.title)?vrDualCover(frame,group.title):strip?.length?strip.map(url=>slotMaker(group.title,[url])):(group.title==='Fallout 3 / Fallout: New Vegas'?['Fallout 3','Fallout: New Vegas']:[group.title]).map(t=>slotMaker(t));
   if(covers.length>1){frame.classList.add('lib-multi-cover');frame.style.setProperty('--cover-count',covers.length)}
   else if(sheet.name==='MODLISTS & TOTAL CONVERSION MODS'||(sheet.name==='VR MODS'&&vrGameTitles.has(group.title)))frame.classList.add('lib-portrait-fit');
-  for(const {slot} of covers)frame.append(slot);
+  const coverUrl=modlistCover(sheet,group.title);
+  for(const {slot,image} of covers){
+   if(coverUrl){
+    image.src=coverUrl;
+    image.dataset.source=coverUrl;
+    image.dataset.ready='true';
+    image.style.objectFit='contain';
+   }
+   frame.append(slot);
+  }
   if(sheet.name===bridgeLibrary)card.bridgePanels=group.bridgeIndividual?bridgeSingleCover(frame,group.title):bridgeCover(frame,group.title);
   if(vrProject)card.classList.add('vr-project-card');
-  card.libraryArtwork=covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.bridgeIndividual?group.pairingCount+' '+(group.pairingCount===1?'pairing':'pairings'):group.count+' '+(group.count===1?'resource':'resources')));
+  card.libraryArtwork=coverUrl?[]:covers;card.append(frame,libEl('span','lib-card-title',group.title),libEl('span','lib-card-count',group.bridgeIndividual?group.pairingCount+' '+(group.pairingCount===1?'pairing':'pairings'):group.count+' '+(group.count===1?'resource':'resources')));
   card.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;clearTimeout(previewTimer);if(displayedGame!==group)previewTimer=setTimeout(()=>{if(valid(card)&&card.matches(':hover'))libPreview(group,sheet,true)},150)});
   card.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')libRestoreSelection(sheet,groups.length)});
   card.addEventListener('focus',()=>{if(!card.matches(':focus-visible'))return;clearTimeout(previewTimer);if(displayedGame!==group)previewTimer=setTimeout(()=>{if(valid(card)&&document.activeElement===card)libPreview(group,sheet,false)},180)});
