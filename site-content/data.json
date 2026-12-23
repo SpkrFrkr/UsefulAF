@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.20",
+  "version": "2.8.26",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2732,
+  "contentRows": 2749,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -955,6 +955,11 @@
         [
           "Fallout: New Vegas",
           "https://github.com/NVMP/ClientDistribution/releases/tag/4.75"
+        ],
+        [
+          "",
+          "https://ngnm.newvegasonline.com/",
+          "New Vegas: Online"
         ],
         [
           "Gothic",
@@ -3195,7 +3200,7 @@
           "https://sites.google.com/view/moguri-mod/home?authuser=0"
         ],
         [
-          "Gothic 2"
+          "Gothic II"
         ],
         [
           "Graphics Overhaul",
@@ -3237,6 +3242,22 @@
           "https://g3csp.de/en/"
         ],
         [
+          "Grand Theft Auto III"
+        ],
+        [
+          "GTA III Advance",
+          "https://www.gtainside.com/gta3/mods/modifications/210898-a-new-gta-advance-pc",
+          "Grand Theft Auto Advance with fully 3D Liberty City"
+        ],
+        [
+          "Grand Theft Auto IV"
+        ],
+        [
+          "Advanced Vice City Next Gen",
+          "https://www.nexusmods.com/gta4/mods/2043",
+          "Vice City, its full city and story, inside GTA IV: The Complete Edition"
+        ],
+        [
           "Grand Theft Auto: San Andreas"
         ],
         [
@@ -3257,6 +3278,21 @@
         [
           "LCPDFR ( First responder overhaul )",
           "https://www.lcpdfr.com/lspdfr/index/"
+        ],
+        [
+          "Grand Theft Auto: Vice City"
+        ],
+        [
+          "Grand Theft Auto: Vice City Extended Features",
+          "https://www.moddb.com/mods/grand-theft-auto-vice-city-extended-features"
+        ],
+        [
+          "Leo Teal's Story",
+          "https://www.moddb.com/mods/leo-teals-story"
+        ],
+        [
+          "The Backstabber's Blues",
+          "https://www.moddb.com/mods/grand-theft-auto-the-backstabbers-blues"
         ],
         [
           "Grid"
@@ -3913,12 +3949,20 @@
           "https://www.nexusmods.com/mountandblade2bannerlord/mods/6723"
         ],
         [
+          "Burning Empires",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/7750"
+        ],
+        [
+          "CA - Eagle Rising - Rise of an Empire",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/2428"
+        ],
+        [
           "cRPG",
           "https://www.moddb.com/mods/crpg"
         ],
         [
-          "Eagle Rising – Dawn of an Empire ( Calradic Antiquity )",
-          "https://www.nexusmods.com/mountandblade2bannerlord/mods/2428"
+          "Dell'Arte Della Guerra (DADG)",
+          "https://www.moddb.com/mods/dellarte-della-guerra"
         ],
         [
           "Eastern Europe 1259",
@@ -3931,6 +3975,10 @@
         [
           "Empires of Europe 1700",
           "https://www.nexusmods.com/mountandblade2bannerlord/mods/6733"
+        ],
+        [
+          "Empires of Europe: Americas",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/9919"
         ],
         [
           "Forge of Dragons",
@@ -3969,12 +4017,20 @@
           "https://steamcommunity.com/sharedfiles/filedetails/?id=3496296180\nhttps://www.nexusmods.com/mountandblade2bannerlord/mods/8417\nhttps://www.moddb.com/mods/shokuho"
         ],
         [
+          "Star Wars: Banner of the Republic",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/14691"
+        ],
+        [
+          "Tales from the Age of Men",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/7748"
+        ],
+        [
           "The Land of Sika",
           "https://www.nexusmods.com/mountandblade2bannerlord/mods/4211"
         ],
         [
           "The Old Realms ( Warhammer )",
-          "https://www.moddb.com/mods/the-old-realms"
+          "https://www.moddb.com/mods/the-old-realms\nhttps://steamcommunity.com/profiles/76561199545157628/myworkshopfiles/?appid=261550"
         ],
         [
           "Three Kingdoms",
@@ -3987,6 +4043,10 @@
         [
           "Victorian Era 1970",
           "https://www.moddb.com/mods/victorian-era-1870"
+        ],
+        [
+          "Viking Storm",
+          "https://www.nexusmods.com/mountandblade2bannerlord/mods/2874"
         ],
         [
           "War For The Iron Throne – A Dance of Dragons (Game of Thrones )",
@@ -5181,6 +5241,13 @@
         [
           "Redux",
           "https://steamcommunity.com/sharedfiles/filedetails/?id=1536476791"
+        ],
+        [
+          "Warhammer 40,000: Space Marine 2"
+        ],
+        [
+          "Astartes Overhaul",
+          "https://www.nexusmods.com/warhammer40000spacemarine2/mods/89"
         ],
         [
           "Warlords Battlecry III"
