@@ -744,6 +744,9 @@ const GAME_BANNERS = {
     ]
   },
   "localFallbacks": {
+    "Black Dawn": "./site-content/assets/library/rom/black-dawn.svg",
+    "Firestorm": "./site-content/assets/library/rom/firestorm.svg",
+    "Renegade X": "./site-content/assets/library/rom/renegade-x.svg",
     "DoomWorld": "./site-content/assets/library/rom/doomworld-resource.svg",
     "ROM Hack Plaza": "./site-content/assets/library/rom/rom-hack-plaza-resource.svg",
     "RomHacking": "./site-content/assets/library/rom/romhacking-resource.svg",

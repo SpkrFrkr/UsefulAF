@@ -1,5 +1,5 @@
 // Both game collection pages use the permanent game-box library.
-const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FAN GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
+const libraryPages=new Set(['MODLISTS & TOTAL CONVERSION MODS','FAN GAMES & ROMHACKS','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS']);
 // VR project names are sourced from their own pages. Local name covers are custom, not official box art.
 const vrProjectCovers={
 "REFramework":{"cover": "./site-content/assets/library/vr/reframework.jpg", "name": "REFramework", "source": "https://github.com/praydog/REFramework", "color": "#ae2935", "images": [], "credit": "UsefulAF custom multi-game illustration (not official artwork)", "fit": "cover"},
@@ -210,7 +210,7 @@ function bridgeSingleCover(frame,game){
 }
 function bridgeLoad(panels,valid){for(const {game,img} of panels)bridgeImage(game).then(url=>{if(url&&valid())img.src=url;});}
 
-const romLibrary='ROMHACKS & FAN GAMES';
+const romLibrary='FAN GAMES & ROMHACKS';
 let libraryEpoch=0, previewEpoch=0, previewTimer, videoTimer, chosenGame=null, displayedGame=null;
 const libraryGalleryCache=new Map();
 function libEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
@@ -519,7 +519,7 @@ bridgeSearchClear.addEventListener('click',()=>{bridgeResetFilters();refreshBrid
 
 const vrNav=libEl('div','hb-categories vr-section-nav');vrNav.hidden=true;libView.prepend(vrNav);
 let vrSection=null, sectionSheet=null;
-const librarySectionPages=new Set(['VR MODS','CO-OP & MULTIPLAYER MODS','ROMHACKS & FAN GAMES']);
+const librarySectionPages=new Set(['VR MODS','CO-OP & MULTIPLAYER MODS','FAN GAMES & ROMHACKS']);
 function libSectionNames(groups){return [...new Set(groups.map(g=>g.section))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base',numeric:true}));}
 function syncGameLibrary(global){
  const sheet=db.sheets[activeSheet];const on=!global&&libraryPages.has(sheet?.name);

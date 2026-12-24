@@ -15,7 +15,7 @@ ctx.data=data;
 const result=vm.runInContext(`(()=>{
  const collator=new Intl.Collator('en',{sensitivity:'base',numeric:true});
  let groups=0, resources=0;
- const sheets=data.sheets.filter(s=>['MODLISTS & TOTAL CONVERSION MODS','ROMHACKS & FAN GAMES','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS'].includes(s.name));
+ const sheets=data.sheets.filter(s=>['MODLISTS & TOTAL CONVERSION MODS','FAN GAMES & ROMHACKS','1ST PERSON MODS','CO-OP & MULTIPLAYER MODS','CONSOLE MODDING','VR MODS','PASSTHROUGH / BRIDGE MODS'].includes(s.name));
  for(const sheet of sheets)for(const group of gameGroups(sheet).values()){
   const original=group.rows.slice(), sorted=libSortedResourceRows(group,sheet);
   const fail=msg=>{throw Error(sheet.name+' / '+group.title+': '+msg)};

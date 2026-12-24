@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 840" role="img" aria-label="BLACK DAWN archive placeholder artwork">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#2f5876"/></linearGradient><radialGradient id="glow"><stop stop-color="#a9d5f0" stop-opacity=".45"/><stop offset="1" stop-color="#a9d5f0" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="840" fill="url(#bg)"/><circle cx="300" cy="330" r="300" fill="url(#glow)"/>
+<path d="M0 610 L600 260 M0 690 L600 340 M0 770 L600 420" stroke="#a9d5f0" stroke-opacity=".25" stroke-width="3"/>
+<rect x="28" y="28" width="544" height="784" rx="10" fill="none" stroke="#a9d5f0" stroke-opacity=".75" stroke-width="3"/>
+<text x="300" y="365" fill="#a9d5f0" font-family="Arial,sans-serif" font-size="58" font-weight="800" text-anchor="middle" letter-spacing="4">BLACK DAWN</text>
+<path d="M120 410 H480" stroke="#a9d5f0" stroke-width="3" opacity=".8"/>
+<text x="300" y="465" fill="#e8edf2" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" letter-spacing="2">USEFULAF FAN GAMES ARCHIVE</text>
+<text x="300" y="770" fill="#c7d0da" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">A COVERT-WAR ATMOSPHERE</text>
+</svg>
