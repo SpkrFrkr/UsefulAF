@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.32",
+  "version": "2.8.33",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2755,
+  "contentRows": 2757,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -239,6 +239,16 @@
         [
           "Weird West",
           "https://mod.io/g/weirdwest/m/first-person-mode1"
+        ],
+        [
+          "Crimson Desert – Realistic First-Person Camera - Updated",
+          "https://www.nexusmods.com/crimsondesert/mods/3329",
+          "Updated version of the Realistic First-Person Camera; adds first-person coverage for additional activities including underwater swimming and weapon use."
+        ],
+        [
+          "",
+          "https://www.nexusmods.com/crimsondesert/mods/2583",
+          "TrueFirstPerson — first-person view mod."
         ]
       ]
     },
@@ -12881,5 +12891,5 @@
       ]
     }
   ],
-  "updatedOn": "2026-12-24"
+  "updatedOn": "2026-12-26"
 }
