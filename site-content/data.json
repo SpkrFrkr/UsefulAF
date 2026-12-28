@@ -1,9 +1,9 @@
 {
   "appName": "UsefulAF",
-  "version": "2.8.35",
+  "version": "2.8.36",
   "source": "UsefulAF - Website Version(10)(1).ods",
   "sourceRows": 1938,
-  "contentRows": 2782,
+  "contentRows": 2781,
   "blankRowsSkipped": 0,
   "duplicateCellsRemoved": 0,
   "sheets": [
@@ -4550,12 +4550,8 @@
           "Star Wars Battlefront 1 & 2"
         ],
         [
-          "SWGR VR Cockpit",
-          "https://github.com/unuruu5760/SWGR-VR-Cockpit"
-        ],
-        [
           "Battlefront Eternal",
-          "https://github.com/centrevilletech/battlefront-eternal"
+          "https://github.com/centrevilletech/battlefront-eternal\nhttps://battlefronteternal.com/"
         ],
         [
           "Star Wars Empire at War Gold Pack"

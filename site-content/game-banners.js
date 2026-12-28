@@ -768,12 +768,9 @@ const GAME_BANNERS = {
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097",
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
     ],
-    "Star Wars Battlefront 1 & 2": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1058020/header.jpg",
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6060/header.jpg"
-    ]
   },
   "localFallbacks": {
+    "Star Wars Battlefront 1 & 2": "./site-content/assets/library/modlists/star-wars-battlefront-1-and-2.svg",
     "Open Source Games Repository": "./site-content/assets/library/console-sources.svg",
     "Black Dawn": "./site-content/assets/library/rom/black-dawn.svg",
     "Firestorm": "./site-content/assets/library/rom/firestorm.svg",

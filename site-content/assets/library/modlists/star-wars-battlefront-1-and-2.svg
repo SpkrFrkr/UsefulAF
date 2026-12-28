@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Star Wars Battlefront 1 and 2</title>
+<desc id="desc">A split cinematic sci-fi battlefield artwork with two futuristic planetary battle scenes.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071321"/><stop offset=".55" stop-color="#17334a"/><stop offset="1" stop-color="#080d18"/></linearGradient>
+  <linearGradient id="left" x2="0" y2="1"><stop stop-color="#345a70"/><stop offset="1" stop-color="#101c2a"/></linearGradient>
+  <linearGradient id="right" x2="0" y2="1"><stop stop-color="#76604b"/><stop offset="1" stop-color="#171b24"/></linearGradient>
+  <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#c9eaff" stop-opacity=".9"/><stop offset="1" stop-color="#6fc5ff" stop-opacity="0"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="0" y="0" width="594" height="675" fill="url(#left)"/>
+<rect x="606" y="0" width="594" height="675" fill="url(#right)"/>
+<g fill="#fff" opacity=".7">
+ <circle cx="72" cy="76" r="2"/><circle cx="178" cy="145" r="1.7"/><circle cx="321" cy="58" r="2"/><circle cx="470" cy="120" r="1.5"/><circle cx="544" cy="40" r="2"/>
+ <circle cx="676" cy="91" r="2"/><circle cx="793" cy="42" r="1.5"/><circle cx="958" cy="112" r="2"/><circle cx="1098" cy="56" r="1.6"/><circle cx="1150" cy="170" r="2"/>
+</g>
+<circle cx="438" cy="242" r="90" fill="#a8d9ee" opacity=".22" filter="url(#blur)"/>
+<circle cx="438" cy="242" r="62" fill="#a8d9ee" opacity=".28"/>
+<path d="M0 470 Q150 420 300 478 T594 455 V675 H0Z" fill="#0b1724"/>
+<path d="M606 470 Q770 405 930 465 T1200 445 V675 H606Z" fill="#14151c"/>
+<g fill="#b8d7e5" opacity=".82">
+ <path d="M90 390 l35 -18 34 18 -34 9z"/><path d="M180 340 l48 -24 50 24 -50 12z"/><path d="M350 395 l42 -20 40 20 -40 10z"/>
+ <path d="M700 390 l42 -21 42 21 -42 10z"/><path d="M900 350 l58 -28 56 28 -56 13z"/><path d="M1080 402 l38 -19 40 19 -40 10z"/>
+</g>
+<g fill="#07111b">
+ <path d="M0 520 L110 475 165 520 235 488 300 530 370 480 430 525 510 480 594 535 V675 H0Z"/>
+ <path d="M606 535 L690 485 760 530 825 478 890 535 970 488 1040 535 1120 480 1200 530 V675 H606Z"/>
+</g>
+<g stroke="#9fdcff" stroke-width="5" opacity=".65"><path d="M110 0 V330"/><path d="M1080 0 V320"/></g>
+<rect x="594" y="0" width="12" height="675" fill="#d8edff" opacity=".75"/>
+<rect x="0" y="545" width="1200" height="130" fill="#050a12" opacity=".74"/>
+<text x="600" y="594" fill="#fff" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="800" letter-spacing="5">BATTLEFRONT</text>
+<text x="600" y="632" fill="#b8d7eb" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="8">CLASSIC BATTLE COLLECTION</text>
+</svg>
