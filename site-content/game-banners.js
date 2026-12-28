@@ -744,6 +744,7 @@ const GAME_BANNERS = {
     ]
   },
   "localFallbacks": {
+    "Open Source Games Repository": "./site-content/assets/library/console-sources.svg",
     "Black Dawn": "./site-content/assets/library/rom/black-dawn.svg",
     "Firestorm": "./site-content/assets/library/rom/firestorm.svg",
     "Renegade X": "./site-content/assets/library/rom/renegade-x.svg",
@@ -1280,6 +1281,9 @@ const GAME_BANNERS = {
     ]
   },
   "romArtwork": {
+    "Hawken": [
+      "https://image.api.playstation.com/cdn/EP4040/CUSA04210_00/LuUjy5iy4AlkLvMkAbjUgI6oxvcbf2Ec.png?w=440"
+    ],
     "Battlefield 2": [
       "https://images.launchbox-app.com/d0a92a2c-abd2-4ea8-abfe-941d62fee94e.jpg"
     ],
@@ -1437,6 +1441,10 @@ const GAME_BANNERS = {
     "Sonic 3 A.I.R.": "60% 48%"
   },
   "vrGameArt": {
+    "Gears of War: Reloaded": [
+      "https://gfn.co.kr/en/games/media/images/art_image-gears-of-war-reload-d41d6b46.original.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2523720/library_600x900.jpg"
+    ],
     "PEAK": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg",
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900.jpg",
