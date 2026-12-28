@@ -14,12 +14,22 @@ const GAME_BANNERS = {
     "Peak": "./site-content/assets/library/modlists/peak.jpg",
     "Star Wars Empire at War Gold Pack": "./site-content/assets/library/modlists/star-wars-empire-at-war-gold-pack.jpeg",
     "Star Wars Jedi Knight Jedi Academy": "./site-content/assets/library/modlists/star-wars-jedi-knight-jedi-academy.jpeg",
+    "Star Wars Jedi Knight: Jedi Academy": "./site-content/assets/library/modlists/star-wars-jedi-knight-jedi-academy.jpeg",
     "Star Wars Jedi Knight Mysteries of the Sith": "./site-content/assets/library/modlists/star-wars-jedi-knight-mysteries-of-the-sith.jpeg",
     "Star Wars X-Wing Alliance": "./site-content/assets/library/modlists/star-wars-x-wing-alliance.png",
     "The Elder Scrolls: Oblivion – Remastered": "./site-content/assets/library/modlists/the-elder-scrolls-oblivion-remastered.webp",
     "Warlords Battlecry III": "./site-content/assets/library/modlists/warlords-battlecry-iii.jpeg"
   },
   "steamAppIds": {
+    "Hawken": 271290,
+    "BioShock Remastered Trilogy": 409710,
+    "Bioshock Remastered Trilogy": 409710,
+    "Call of Duty: Modern Warfare 2": 10180,
+    "Dead Space 2": 47780,
+    "Queen's Domain": 1799840,
+    "Borderlands 2": 49520,
+    "Star Wars: Galactic Racer": 4078430,
+    "Sea Power": 1286220,
     "Red Dead Redemption (2024)": 2668510,
     "Red Dead Redemption 2": 1174180,
     "Crimson Desert": 3321460,
@@ -156,6 +166,8 @@ const GAME_BANNERS = {
     "Star Wars Empire at War Gold Pack": 32470,
     "Star Wars Galactic Battlegrounds Saga": 356500,
     "Star Wars Jedi Knight Jedi Academy": 6020,
+    "Star Wars Jedi Knight: Jedi Academy": 6020,
+    "IL-2: Sturmovik": 307960,
     "Star Wars Jedi Knight Dark Forces II": 32380,
     "Star Wars Jedi Knight Mysteries of the Sith": 32390,
     "Star Wars Knights of the Old Republic": 32370,
@@ -324,6 +336,15 @@ const GAME_BANNERS = {
     "Resources — BFME I, II & Rise of the Witch King"
   ],
   "customUrls": {
+    "Dead Space 2": ["https://gandoriongames.com/cdn/shop/products/Dead_Space_2_Microsoft_Xbox_360_Game.jpg?v=1776037345"],
+    "Grand Theft Auto: San Andreas Definitive Edition": ["https://cdn2.steamgriddb.com/grid/e08c205c6bcf1885279ca5704eddcfa7.png"],
+    "Mario Kart Wii": ["https://i5.walmartimages.com/asr/ed635b86-e0dd-4cf7-9daa-aeb1c27b74d8.a73e75b4c9ccef4144edb4cf7539284c.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768"],
+    "S.T.A.L.K.E.R. Anomaly": ["https://cdn.steamgriddb.com/grid/d34f3f49ddbbc3e787524ba2289dc643.png"],
+    "Virtua Cop 2": ["https://i.ebayimg.com/images/g/VgMAAOSwEMFje~8w/s-l1200.jpg"],
+    "Black": ["https://m.gjcdn.net/fireside-post-image/900/49176600-rxxugrcj-v4.webp"],
+    "Metal Gear Solid 4: Guns of the Patriots": ["https://www.audioholics.com/news/metal-gear-solid-4/image_large2"],
+    "Resonance: A Plague's Tale": ["https://www.weareplaystation.fr/api/upload/media/post/0006/97/5d8bd4e8e1db9193d9b99c4b07c0a2f37c63c345.jpg"],
+    "Dirt Town": ["https://opengraph.githubassets.com/1/Laffer/DirtTownVR"],
     "Age of Empires III: The Asian Dynasties": [
       "https://images.launchbox-app.com/b2e87f40-4bf1-4232-ab25-a26e13de825b.png",
       "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/egwAAOSwMQhh4uO9/%24_12.JPG?set_id=880000500F"
@@ -480,6 +501,11 @@ const GAME_BANNERS = {
     ]
   },
   "coverPages": {
+    "The Legend of Zelda: Breath of the Wild": "The Legend of Zelda: Breath of the Wild",
+    "The Legend of Zelda: Ocarina of Time": "The Legend of Zelda: Ocarina of Time",
+    "The Legend of Zelda: The Wind Waker": "The Legend of Zelda: The Wind Waker",
+    "The Legend of Zelda: Twilight Princess": "The Legend of Zelda: Twilight Princess",
+    "Hytale": "Hytale",
     "Bloodborne": "Bloodborne",
     "Diablo: Hellfire": "Diablo: Hellfire",
     "Minecraft": "Minecraft",
@@ -741,6 +767,10 @@ const GAME_BANNERS = {
     "Fallout 3 / Fallout: New Vegas": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22370/header.jpg?t=1732208097",
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876"
+    ],
+    "Star Wars Battlefront 1 & 2": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1058020/header.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/6060/header.jpg"
     ]
   },
   "localFallbacks": {

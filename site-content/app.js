@@ -59,10 +59,12 @@ function gameGroups(sheet){
 const bannerSuccess=new Map();
 function bannerUrls(title){
  const custom=GAME_BANNERS.customUrls[title]||[];
+ const vrArt=GAME_BANNERS.vrGameArt?.[title]||[];
+ const vrFallback=GAME_BANNERS.vrGameFallbacks?.[title];
  const id=GAME_BANNERS.steamAppIds[title];
  const bases=['https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/','https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/','https://cdn.cloudflare.steamstatic.com/steam/apps/','https://cdn.akamai.steamstatic.com/steam/apps/','https://cdn.fastly.steamstatic.com/steam/apps/'];
  const steam=id?[...bases.map(base=>base+id+'/header.jpg'),...bases.slice(0,3).map(base=>base+id+'/capsule_616x353.jpg')]:[];
- return [...new Set([bannerSuccess.get(title),...custom,...steam].filter(Boolean))];
+ return [...new Set([bannerSuccess.get(title),...custom,...vrArt,...(vrFallback?[vrFallback]:[]),...steam].filter(Boolean))];
 }
 // PC game artwork only: no retail cover lookups or console packaging on Modlists.
 function pcArtworkUrls(title,portrait=false){
@@ -93,10 +95,10 @@ const bannerObserver=typeof IntersectionObserver==='function'?new IntersectionOb
 function artworkImage(url){return new Promise(resolve=>{const img=new Image();img.className='game-banner-art';img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';let done=false;const timer=setTimeout(()=>finish(false),6500);function finish(ok){if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;if(!ok)img.removeAttribute('src');resolve(ok&&img.naturalWidth>=100&&img.naturalHeight>=40?img:null)}img.onload=()=>finish(true);img.onerror=()=>finish(false);img.src=url})}
 function loadBannerArt(title,b,art,pcOnly=false){
  const fallback=document.createElement('img');fallback.className='game-banner-art';fallback.alt='';fallback.src=makeFallbackBanner(title);art.replaceChildren(fallback);art.hidden=false;b.dataset.artworkState='pending';
- const local=GAME_BANNERS.localFallbacks?.[title];if(local){artworkImage(local).then(img=>{if(img&&b.isConnected&&b.dataset.artworkState!=='loaded'&&b.dataset.artworkState!=='partial')art.replaceChildren(img)})}
- function show(images,partial=false){if(!b.isConnected)return;art.classList.toggle('cover-strip',images.length>1);art.classList.toggle('landscape-strip',images.length>1&&title==='Fallout 3 / Fallout: New Vegas');art.replaceChildren(...images);b.dataset.artworkState=partial?'partial':'loaded'}
+ const local=GAME_BANNERS.localFallbacks?.[title]||GAME_BANNERS.vrGameFallbacks?.[title];if(local){artworkImage(local).then(img=>{if(img&&b.isConnected&&b.dataset.artworkState!=='loaded'&&b.dataset.artworkState!=='partial')art.replaceChildren(img)})}
+ function show(images,partial=false){if(!b.isConnected)return;art.classList.toggle('cover-strip',images.length>1);art.classList.toggle('landscape-strip',images.length>1&&['Fallout 3 / Fallout: New Vegas','Star Wars Battlefront 1 & 2'].includes(title));art.replaceChildren(...images);b.dataset.artworkState=partial?'partial':'loaded'}
  b.startArtwork=async()=>{if(b.dataset.artworkState!=='pending')return;b.dataset.artworkState='loading';
-  const strip=(!pcOnly||title==='Fallout 3 / Fallout: New Vegas')?GAME_BANNERS.coverStrips?.[title]:null;if(strip?.length){const images=(await Promise.all(strip.map(artworkImage))).filter(Boolean);if(!b.isConnected)return;if(images.length){show(images,images.length<strip.length);return}}
+  const strip=(!pcOnly||['Fallout 3 / Fallout: New Vegas','Star Wars Battlefront 1 & 2'].includes(title))?GAME_BANNERS.coverStrips?.[title]:null;if(strip?.length){const images=(await Promise.all(strip.map(artworkImage))).filter(Boolean);if(!b.isConnected)return;if(images.length){show(images,images.length<strip.length);return}}
   // Try the known sources in parallel batches, respecting their order, then an exact-title cover lookup.
   const urls=pcOnly?pcArtworkUrls(title):bannerUrls(title);for(let i=0;i<urls.length;i+=3){const batch=urls.slice(i,i+3);const images=await Promise.all(batch.map(artworkImage));if(!b.isConnected)return;const index=images.findIndex(Boolean);if(index>=0){bannerSuccess.set(title,batch[index]);show([images[index]]);return}}
   const url=pcOnly?null:await coverBackup(title);if(!b.isConnected)return;if(url){const image=await artworkImage(url);if(!b.isConnected)return;if(image){show([image]);return}}b.dataset.artworkState='fallback';
