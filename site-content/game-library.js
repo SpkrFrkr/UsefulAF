@@ -384,6 +384,7 @@ function libRenderResources(group,sheet){
    if(i>=2&&label){field.append(libEl('span','lib-field-label',label+(rowUrls.length>1?' (shared with alternatives)':'')+': '))}
    field.append(document.createTextNode(detail));target.append(field);
   }
+  const extra=sheet.previewDetails?.[ri];if(extra){const field=libEl('p','lib-resource-detail');field.append(libEl('span','lib-field-label','Details: '),document.createTextNode(extra));target.append(field);}
   previous=entry;
  }
 }
